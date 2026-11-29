@@ -113,3 +113,6 @@ results_ranked/*.partial.jsonl
 results_cause/*.partial.jsonl
 # And the smoke run and the runs of PLAN_IMPASSE.md (impasse/run.py).
 results_impasse/*.partial.jsonl
+# And the smoke run, the passes and the rarest queue's session of PLAN_DECIDED.md
+# (decided/ask.py).
+results_decided/*.partial.jsonl
