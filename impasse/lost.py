@@ -216,6 +216,30 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN: WHAT STOOD AT EACH TICKET OF THE QUEUE AS IT ARRIVED
+--------------------------------------------------------------------------
+The first run found Q3 holding: case 954 met v1n r1's base as a decision by a
+rule born at case 0, an impasse whose first call carried the notice. Read after
+it, v1c r1's first call at case 0 had drawn the same region without the notice,
+and in v1c r1 case 954 met a conflict. So the clause held by its letter, and the
+notice is not what parts the two runs at case 954. This part reads, for both
+runs under run 1's draws:
+- **every ticket of the queue as it arrived**: the base replayed to the moment
+  before the ticket, birth by birth with each birth's edges, as
+  `channel/lost.py` replays it; the rules the ticket matched; the ones that
+  stood undefeated; and, for each of the others, what beat it, by containment
+  or by a declared edge, with the birth that installed the edge, that birth's
+  cause, and whether its first call carried the notice;
+- **case 0's first call** in each run: its class, its draft and whether it
+  carried the notice.
+
+And a seventh gate: every arrival, replayed, gives the outcome the run's row
+keeps for its ticket.
+
+It was written after the eight clauses above had been read. It carries no
+expectation and moves no clause.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-11-29, after Stage C. The expectation
@@ -239,6 +263,7 @@ from harness.provenance import describe, environment
 
 from blind import rows as brows
 from channel import lost as L
+from fidelity.replay import rule_from
 from channel import oncall as O
 from corrections import paths as CP
 from edges import rebuild as erb
@@ -276,6 +301,11 @@ PROVENANCE = (
     "POST-RUN: asked for by Sergi on 2026-11-29, after Stage C. The expectation in the "
     "module's docstring was written and committed before the reading ran. Not a signed row; "
     "no verdict moves.")
+ADDED = (
+    "Added after the first run, after its eight clauses were read: what stood at each ticket of "
+    "the queue as it arrived, under run 1's draws, and case 0's first call in each run. No "
+    "expectation; no clause moves.")
+CASE_0 = 0
 
 frac, share = L.frac, L.share
 
@@ -611,6 +641,86 @@ def read_gap(c: dict[str, Any], n: dict[str, Any], c_record: dict, n_record: dic
 
 
 # ---------------------------------------------------------------------------
+# ADDED AFTER THE FIRST RUN: what stood at each ticket of the queue as it arrived
+# ---------------------------------------------------------------------------
+
+def at_arrival(record: dict, idx: int, space, cases) -> dict[str, Any]:
+    """The base as case `idx` arrived, replayed birth by birth with each
+    birth's edges: the rules the case matched, those that stood undefeated, and
+    what beat each of the others."""
+    born, by_birth = erb.births(record), erb.edges_by_birth(record)
+    escs = escalations_by_idx(record)
+    notice = set(record.get("notice_at") or [])
+    engine = PriorityEngine(space=space)
+    installed: dict[tuple[str, str], int] = {}
+    for b in sorted(born):
+        if b >= idx:
+            break
+        engine.add(rule_from(born[b]), born_at=b, keep_id=True)
+        for e in by_birth.get(b, []):
+            before = e.loser in engine.decl_above.get(e.winner, set())
+            if (engine.try_edge(e.winner, e.loser) == EDGE_OK and not before
+                    and e.loser in engine.decl_above[e.winner]):
+                installed[(e.winner, e.loser)] = b
+    action, birth = actions(engine), births(engine)
+
+    def who(rid: str) -> dict[str, Any]:
+        b = birth[rid]
+        return {"rule_id": rid, "action": action[rid], "born_at": b,
+                "birth_cause": (escs.get(b) or {}).get("kind"),
+                "birth_carried_the_notice": b in notice}
+
+    matched = [r.rule_id for r in engine.rules if r.matches(cases[idx])]
+    ids = set(matched)
+    rows = []
+    for rid in matched:
+        beaten = sorted(engine.beats_me(rid) & ids)
+        rows.append({**who(rid), "stood": not beaten,
+                     "beaten_by": [{**who(x), "by": "containment" if x in engine.sub_below[rid]
+                                    else "edge", "installed_at": installed.get((x, rid))}
+                                   for x in beaten]})
+    stood = {action[r["rule_id"]] for r in rows if r["stood"]}
+    return {"idx": idx, "matched": rows,
+            "outcome": "IMPASSE" if not rows else "ACTION" if len(stood) == 1 else "CONFLICT",
+            "stood_queues": sorted(stood)}
+
+
+def case_zero(record: dict) -> dict[str, Any]:
+    """Case 0's first call: its class, its draft, and whether it carried the
+    notice."""
+    d = next((x for x in R.drafts_of(record) if x["idx"] == CASE_0), None)
+    esc = escalations_by_idx(record).get(CASE_0) or {}
+    payload = ((esc.get("calls") or [{}])[0].get("payload")) or {}
+    return {"cause": esc.get("kind"), "class": d and d["class"], "verdict": esc.get("verdict"),
+            "rule_id": esc.get("rule_id"), "action": payload.get("action"),
+            "conditions": payload.get("conditions"),
+            "notice": CASE_0 in set(record.get("notice_at") or [])}
+
+
+def arrivals_gate(records: dict[str, dict], got: dict[str, Any]) -> list[dict[str, Any]]:
+    """Gate 7, added after the first run: every ticket's arrival, replayed, gives
+    the outcome the run's row keeps."""
+    out = []
+    for t, rows in got["arrivals"].items():
+        kept = rows_by_idx(records[t])
+        out.append({"run": t, "gate": 7, "what": "every arrival replayed gives the row's outcome",
+                    "passes": bool(rows) and all(a["outcome"] == kept[a["idx"]]["outcome"]
+                                                 for a in rows)})
+    return out
+
+
+def added(records: dict[str, dict], space, cases) -> dict[str, Any]:
+    out: dict[str, Any] = {"note": ADDED, "arrivals": {}, "case_zero": {}}
+    for arm in plan.ARMS:
+        t = tag(arm, B_DRAWS)
+        rec = records[t]
+        tickets = sorted(r["idx"] for r in rec["records"] if r.get("truth") == ONCALL)
+        out["arrivals"][t] = [at_arrival(rec, i, space, cases) for i in tickets]
+        out["case_zero"][t] = case_zero(rec)
+    return out
+
+
+# ---------------------------------------------------------------------------
 # The expectation
 # ---------------------------------------------------------------------------
 
@@ -769,7 +879,8 @@ def read_everything(records: dict[str, dict], stage_c: dict[str, Any]) -> dict[s
                                  parts)
     facts = {t: facts_of(rec, runs[t], wholes[t], queue_runs[t], parts, truth_q)
              for t, rec in records.items()}
-    return {"wholes": wholes, "queues": queue_runs, "gaps": gaps, "facts": facts}
+    return {"wholes": wholes, "queues": queue_runs, "gaps": gaps, "facts": facts,
+            "added": added(records, space, cases)}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -781,7 +892,7 @@ def main(argv: list[str] | None = None) -> int:
     gate = plan.refuse_unsigned(f"impasse/lost.py writes {record_path()}")
     records, stage_c = read_all()
     got = read_everything(records, stage_c)
-    checked = gates(got["facts"])
+    checked = gates(got["facts"]) + arrivals_gate(records, got["added"])
     for g in checked:
         print(f"  gate {g['gate']} run {g['run']}: {'PASS' if g['passes'] else 'FAIL'}"
               f"  {g['what']}")
@@ -812,6 +923,7 @@ def main(argv: list[str] | None = None) -> int:
         "rarest_queue": got["queues"],
         "gaps": got["gaps"],
         "expectation": clauses,
+        "added_after_the_first_run": got["added"],
     })}), indent=2, default=RF.plain, ensure_ascii=False) + "\n")
     for c in clauses:
         print(f"  {c['clause']}: {'holds' if c['holds'] else 'fails'}")
