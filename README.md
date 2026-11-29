@@ -65,6 +65,7 @@ up in four places at once.
 | **CR** · the learning regime | `PLAN_PLACEMENT.md`'s v1c at level 1, the catalogue, with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, with and without a report that carries the reported ticket's true queue, beside the same labels compiled at once and handed to the inducer and the students, to see whether the loop learns what its prompt does not hold — closed 2026-11-14 | [`results_corrections/FINDINGS_CORRECTIONS.md`](results_corrections/FINDINGS_CORRECTIONS.md) |
 | **RK** · the conflicts settled by the loop's own ranking | `PLAN_CORRECTIONS.md`'s arm L on an engine that decides each CONFLICT by the ranking of the queues its own placement votes choose, beside the same loop on rung 2's engine, which asks, in one period, with each run's labels compiled at once and handed to the inducer and the students — closed 2026-11-20 | [`results_ranked/FINDINGS_RANKED.md`](results_ranked/FINDINGS_RANKED.md) |
 | **CA** · the first call told why its ticket escalated | the loop's first call asked alone at `PLAN_HALVES.md`'s 136 tickets, with level 3's manual and reasoning on, pinned to DeepInfra, under four paragraphs where the base would be — the empty base, v2b's paragraph, and v2b's paragraph with a notice that no rule of the base matches the ticket or that a reviewer marked the engine's decision wrong — in two passes and a session of the rarest queue's tickets, to see whether telling the first call why the engine stopped gives the governing region back — closed 2026-11-26 | [`results_cause/FINDINGS_CAUSE.md`](results_cause/FINDINGS_CAUSE.md) |
+| **IM** · the impasse notice in the loop | `PLAN_PLACEMENT.md`'s v1c at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1n, which is v1c with `PLAN_CAUSE.md`'s impasse notice at the first call of each impasse and nowhere else, three runs an arm, alternating, to see whether a loop that tells its first call why the engine stopped compiles more of the function — closed 2026-11-29 | [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1100,6 +1101,42 @@ PYTHONHASHSEED=0 .venv/bin/python -m cause.ask --session smoke  # Stage B · spe
 PYTHONHASHSEED=0 .venv/bin/python -m cause.ask --session pass1  # then pass2 and oncall, one session at a time
 ```
 
+**[`PLAN_IMPASSE.md`](PLAN_IMPASSE.md) closed on 2026-11-29**: the loop whose
+first call is told, at an impasse, that no rule of the base matches. Sergi
+signed §0 on 2026-11-28, before any of its figures existed.
+- **What it asked.** It ran `PLAN_PLACEMENT.md`'s v1c arm again with level 3's
+  manual and reasoning on, every call pinned to DeepInfra's fp8 endpoint, under
+  `PLAN_CHANNEL.md`'s channel at coverage 1/2. Three runs an arm, the arms
+  alternating, run `k` of each under the draws of that plan's c r`k`:
+  - **v1c**, `PLAN_PLACEMENT.md`'s arm, called and not changed;
+  - **v1n**, v1c with `PLAN_CAUSE.md`'s impasse notice after v2b's paragraph, at
+    the first call of each impasse and nowhere else.
+- **Why.** Asked alone, the notice had given the governing region back, and no
+  loop had sent it.
+
+Its record is [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its three writers. `placement/`, `whole/`, `channel/`, `reasoned_loop/`,
+`cause/`, `manual/`, `blind/`, `authorship/`, `escalations/`, `reuse/` and
+`rung2/` are called by it and not edited; its proposer and its asker are
+`placement/`'s, with that plan's pin.
+
+Stages A and C are free, and each reproduces from the committed records in a
+few minutes, most of it the suite inside its first check. **Stage B spent**:
+its records are guarded, and a re-run neither overwrites them nor gives the
+same rules back. A paid run does not start without Sergi asking for it. The six
+runs took 6 hours 35 minutes of calls on DeepInfra, which refused no call for
+the rate. A run stopped by an outage resumes from its partial file with the
+same command.
+
+```bash
+python3 -m impasse.run --dry-run                                    # IM-g1..IM-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m impasse.sample                          # Stage A · the references
+PYTHONHASHSEED=0 python3 -m impasse.score                           # Stage C · IM-a to IM-f, and IM-g
+PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --smoke            # Stage B · spends · only on Sergi's say
+PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --arm v1c --rep 1  # then §2.3's order, one run at a time
+```
+
 What each of them should produce is in the record it belongs to; the corrected
 figures are indexed in [`STATUS.md`](STATUS.md). And before touching anything,
 the test suite — **no API calls and no writes to `results*/`**:
@@ -1393,7 +1430,8 @@ the change is in [`results2/CHANGELOG.md`](results2/CHANGELOG.md).
 > `PLAN_WHOLE.md`'s, and the three of `halves/`, which run
 > `PLAN_HALVES.md`'s, and the four of `corrections/`, which run
 > `PLAN_CORRECTIONS.md`'s, and the four of `ranked/`, which run
-> `PLAN_RANKED.md`'s, and the three of `cause/`, which run `PLAN_CAUSE.md`'s.
+> `PLAN_RANKED.md`'s, and the three of `cause/`, which run `PLAN_CAUSE.md`'s,
+> and the three of `impasse/`, which run `PLAN_IMPASSE.md`'s.
 >
 > **Since August 8, 2026 the two paid commands refuse to overwrite.** The guard
 > is in [`harness/record_guard.py`](harness/record_guard.py) and it distinguishes
@@ -2458,6 +2496,15 @@ adaptive-policy-compilation/
 │   ├── general.py           POST-RUN · why the impasse notice cuts at T1_GENERAL's tickets: each answer's draft against its governing rule, its note's code and its reasoning's
 │   └── narrow.py            POST-RUN · why the model narrows a missing default: each answer's governing rule by what its region holds of other queues' rules, what its draft holds, and its reasoning's two codes
 │
+├── impasse/              IM · the loop whose first call is told, at an impasse, that no rule of the base matches, beside v1c
+│   ├── plan.py              the gate, §11's constants, the draws, §0's lines and the figures §0 declared
+│   ├── protocol.py          v1n's messages, its flag and its proposer: v1c's, with the notice at an impasse · the proposer's path
+│   ├── references.py        whole_I, whole_D, born_W, impasses(r), the lost points by the causes their rules met, and the drafting reading
+│   ├── gates.py             IM-g1..IM-g4 · blocking
+│   ├── sample.py            Stage A · the references
+│   ├── run.py               Stage B · the smoke run and the six runs · spends · resumes · the proposer's path
+│   └── score.py             Stage C · IM-a to IM-f and IM-g, gated on PLAN_IMPASSE.md
+│
 ├── edges/                W · what the edges declared at write time bought
 │   ├── plan.py              the gate and §8's constants; §0's three lines
 │   ├── rebuild.py           a Stage B run rebuilt, each edge declared, flipped or absent
@@ -2545,7 +2592,7 @@ adaptive-policy-compilation/
     results_spotcheck/  results_unreached/  results_manual/  results_apply/
     results_queue_alone/  results_first_match/  results_reasoned_rule/
     results_reasoned_loop/  results_channel/  results_placement/  results_whole/  results_halves/
-    results_corrections/  results_ranked/  results_cause/
+    results_corrections/  results_ranked/  results_cause/  results_impasse/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:
