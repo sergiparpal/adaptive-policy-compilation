@@ -157,6 +157,8 @@ item it answers is struck in place. **The loop whose first call is told, at an
 impasse, that no rule of the base matches closed on November 29, 2026**:
 `PLAN_IMPASSE.md`, seven signed rows, five held, one refuted and one reported,
 written up in `results_impasse/`. The item it answers is struck in place.
+**Four things its Stage C left free were read POST-RUN the same day**, and the
+four items they answer are struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -590,6 +592,11 @@ against, a threshold a next run would have to clear.
   error or a conflict, so the notice reached none of them. Both arms' median
   recall of the queue over the space is 32/63. See *What `PLAN_IMPASSE.md`
   opens*.
+  **[NOTE 2026-11-29, later] Read POST-RUN: a draw and a side.** Under run 1's
+  draws v1n r1 lost `H05`'s part to one first call's draw, sent the same
+  messages in both arms. It lost `H04`'s to a side the notice's first call
+  declared at a later impasse, which let a wrong rule decide one of the queue's
+  tickets unreported. See *What `PLAN_IMPASSE.md` opens*.
 - **Online ordering.** It was Step B of rung 4 and it was decided not to run it:
   the asymmetry already answers the question and online ordering would only
   degrade things further. It is noted that it is a different problem from Step A
@@ -616,25 +623,49 @@ it. The one pair v1n gained turned on `H01`'s first ticket, which the notice
 never reached: a whole draft at an earlier impasse had made it a reported
 error, answered under v1c's text. What that leaves:
 
-- **Why v1n r2's whole births lost points under their own rules.** A whole
-  draft was born at an impasse for `H13`, `H01` and `H17`, no narrower rule of
-  another queue lies inside one of them, and 3,600 of their points were lost.
-  The right edges refused for a cycle leave 2,120 points open in that base.
-  Which rules took the points, and through which edges, is free on the records.
-- **Why v1n r1 lost the rarest queue**, under draws that let v1c r1 recall
-  19/21 of it. Every first call at the queue's tickets carried v1c's text in
-  both arms, and at case 257 v1c wrote `H05`'s region whole where v1n cut it.
-  Whether the base the notice built changed what those calls met, or the draw
-  did, is free on the records.
+- ~~**Why v1n r2's whole births lost points under their own rules.**~~ **Read
+  POST-RUN on 2026-11-29** (`FINDINGS_IMPASSE.md`, *Four things Stage C left
+  free*, A). 2,120 of the 3,600 points are left open where one newborn,
+  `R0039`, declared itself below `R0001` and `R0023`. The engine refused both
+  losses: its own win, installed first, already reached them, through rules no
+  point of the pairs sees. Two newborns declared above a whole birth, wrongly,
+  took the other 1,480. Over the six runs, the edges that take a whole birth's
+  points are pointed wrong, and the edges refused on them are right.
+- ~~**Why v1n r1 lost the rarest queue**~~, under draws that let v1c r1 recall
+  19/21 of it. **Read POST-RUN on 2026-11-29** (the same section, B). `H05`'s
+  part is case 257's draw: the same messages drew the region whole in v1c r1
+  and a cut in v1n r1. `H04`'s part is the rule v1c r1 bore at case 954, where
+  its base met a conflict. Case 0 drew the same rule in both runs. v1n r1 met
+  954 as a wrong decision by it, because a draw at case 85 left case 658 an
+  impasse, and the notice's first call there declared `H08`'s whole rule below
+  it. A draw first, then a side declared under the notice.
 - **How often one first call draws `H01`'s region whole.** The same messages at
   case 44 drew a cut in v1c r3 and the region whole in v1n r3, and the pair's
   verdict turned on it. Asking that first call several times would say how much
   of a loop's spread one ticket's draw is. Calls, few.
-- **Why the notice wrote `H08` and `H28` whole and never `H29`.** It wrote 4 of
-  10 drafts whole at the first two, and none of 8 at the catch-all. On few
-  drafts, and the notes and the reasoning are kept whole. Free on the records.
-- **Why the notice works in the loop.** No stage codes the notes or the
-  reasoning. Free on the records.
+  **[NOTE 2026-11-29, later] Read in part POST-RUN, and free.** The records
+  already hold five draws of case 44's first call under `v`, in this plan's runs
+  and in `PLAN_CAUSE.md`'s asks, and two were whole. Of the prompts the loop sent
+  drawn twice or more, about half drew both kinds. `PLAN_HALVES.md`'s,
+  `PLAN_PLACEMENT.md`'s and `PLAN_WHOLE.md`'s records hold more draws of the same
+  bytes, once each record's request is held to this one. `FINDINGS_IMPASSE.md`,
+  *Four things Stage C left free*, D.
+- ~~**Why the notice wrote `H08` and `H28` whole and never `H29`.**~~ **Read
+  POST-RUN on 2026-11-29** (the same section, C). `H29`'s eight drafts are four
+  prompts, and asked alone in `PLAN_CAUSE.md` they were whole once in eight.
+  `H08`'s whole drafts are one prompt's. Where the notice narrows a default, it
+  writes a particular case of it, as asked alone.
+- ~~**Why the notice works in the loop.**~~ **Read POST-RUN on 2026-11-29** (the
+  same section, D). The loop's first call at an impasse is `PLAN_CAUSE.md`'s
+  arm `i`'s prompt, byte for byte under the same request, and the loop wrote
+  the region whole as often as the same prompts' asks. It is read as the
+  governing rule missing, and names no conflict between two listed rules.
+- **Why the same bytes read apart in two arms.** At the reported errors, where
+  both arms sent the same messages, `cause/general.py`'s `ABSENT` was in more of
+  v1n's first calls than of v1c's, ticket by ticket and run by run, mostly in
+  words a listed rule's conditions also carry (the same section, D3). The runs
+  alternated in one period, and one provider served every call. Free on the
+  records.
 - **The review notice that says what the base decided**, and **a first-call
   text that gets a missing default written whole**, are still
   *What `PLAN_CAUSE.md` opens*'s. In four runs of six most of what a base lost
@@ -660,6 +691,18 @@ Lessons it leaves:
 - **Name the clock.** The records keep UTC, and the machine's commits carry
   CET, so Stage C's record is dated a day before its commit. A findings record
   should say which clock a date is read on.
+- **A loop's first call is a prompt asked elsewhere.** v1n's first call at an
+  impasse was `PLAN_CAUSE.md`'s arm `i`'s prompt byte for byte, so free draws of
+  it existed before this plan's runs. A reading of a loop's first calls should
+  look for the same bytes asked alone, and hold them to the bytes.
+- **A clause can hold by its letter and miss its account.** `impasse/lost.py`'s
+  Q3 asked whether the rule that decided case 954 in v1n r1 was born under the
+  notice, and it was; v1c r1 had drawn the same rule without it. A clause that
+  reads a cause should read the other arm at the same point.
+- **A control across arms on the same bytes reads the arms' runs too.**
+  `impasse/notice.py`'s D3 failed at the reported errors, where nothing of the
+  notice was sent. A plan that bands a code across arms should say in §0 what a
+  difference between the arms' runs on the same bytes means.
 
 ---
 

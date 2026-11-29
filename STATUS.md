@@ -3213,6 +3213,29 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      records.
 
    [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md).
+   **[NOTE 2026-11-29, later] Four things Stage C left free, read POST-RUN.**
+   - **The notice works in the loop because the loop asks the prompt that works
+     alone.** v1n's first call at an impasse is `PLAN_CAUSE.md`'s arm `i`'s
+     prompt, byte for byte and under the same request, and the loop wrote the
+     region whole as often as the same prompts' asks. It is read as the
+     governing rule missing, and names no conflict between two listed rules.
+   - **The *never* at `H29` is four prompts'**, which asked alone narrowed seven
+     times in eight.
+   - **v1n r2's whole births lost their points to rules born after them.** One
+     newborn's right losses were refused, because its own win, installed first,
+     already reached them. Two newborns' wins over them were pointed wrong.
+   - **v1n r1 lost the rarest queue to a draw and a side.** A draw at one ticket
+     decided `H05`'s part. A draw at another left a later ticket an impasse,
+     where the notice's first call declared a side that let a wrong rule decide
+     a ticket of the queue unreported.
+   - **What is open now** is unchanged in kind: a review notice that says what
+     the base decided, and a first-call text that gets a missing default
+     written whole. Both take calls. Two things are free on the records: why
+     the same bytes drew a frozen code's words at different rates in the two
+     arms' runs, and how wide one prompt's draw is over every record that sent
+     it.
+
+   [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md), *Four things Stage C left free*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`
