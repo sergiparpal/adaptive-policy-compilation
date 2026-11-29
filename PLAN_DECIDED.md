@@ -4,10 +4,10 @@
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
 record is written until Sergi has signed §0.** The signature has to land before
 any figure named here exists, in its own commit, staged by name. That includes
-Stage A, which spends nothing: §10 says why. **§2's choices are Sergi's.** Each
-carries the drafter's recommendation, but §2.5, which carries none. §§5 to 11
-describe the package, `decided/`, as it is to be written. It is not written
-yet, and §0 will say what writing it showed, dated in place.
+Stage A, which spends nothing: §10 says why. **Sergi chose §2's
+recommendations on 2026-11-30**, as drafted. §2.5, which carries none, is still
+his to choose. §§5 to 11 are written against the package, `decided/`, and §0
+says what writing it showed. Each later correction is dated in place.
 
 **Asked for by Sergi on 2026-11-29**, the day the drafter proposed it, after a
 reading of what the project leaves open. [`STATUS.md`](STATUS.md)'s *What is
@@ -186,6 +186,47 @@ in the system prompt and reasoning on, of one provider and in one period:
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
+
+**[Added before signature, 2026-11-30] What writing the package showed.** Sergi
+chose §2's recommendations on 2026-11-30, and the package was written the same
+day. Its checks were run before the signature, as §6 asks.
+
+- **`DE-g1` to `DE-g3` pass**, with the suite green, in `python3 -m decided.ask
+  --dry-run`. They print whether each check passes, and no figure.
+- **§0's five figures came back as declared.** Stage A's `figures` recomputed
+  them in memory, printed only which did not come back, none, and wrote
+  nothing.
+- **The frozen errors came back.** The draw at `EVENT_SEED`, rebuilt from the 30
+  records, gives back all 110, and none names its ticket's own queue.
+  `decided/errors.py` was written from the records by that draw, and not by
+  hand.
+- **The instrument came back.** `cause/score.py`, run over `PLAN_CAUSE.md`'s
+  closed records, gave back that plan's six verdicts, fraction for fraction, and
+  its classes by arm. Only whether each agreed was printed.
+- **`v` and `r` are `PLAN_CAUSE.md`'s prompts.** All 276 of their asks carry the
+  digests that plan's Stage A record froze, and its sessions asked 496 rows of
+  them under the same digests.
+- **Stage C's scorer ran only on what nobody answered.** It read rows written by
+  hand, and one rule written by hand at every ask of every session. No answer of
+  the model was classed for this plan, and no reference class was printed.
+- **What was printed while writing it, and is read by no line.**
+  - **The drawn rule at five tickets.** At 2, 3 and 4 it is `R0002: SI severity
+    gte 1 ENTONCES T1_GENERAL`, a catch-all. At 954 it is `R0001: SI
+    customer_tier eq enterprise AND prior_tickets_30d gte 5 ENTONCES
+    ACCOUNT_MANAGER`. At 338 it is `R0036: SI customer_tier in ['business',
+    'enterprise'] ENTONCES T1_GENERAL`.
+  - **How the 110 render.** Every one renders with no side and an `R`
+    identifier, in 44 to 148 characters. Their conditions use `eq` 134 times,
+    `gte` 53, `lte` 15, `in` 3 and `neq` 2, and three carry a list value.
+  - **The digests** of the tickets and of the table.
+- **`ORDER_SEED = 149` was fixed when the package was written**, before any
+  order was drawn, as `EVENT_SEED` had been fixed before the draw.
+- **No rule of §0 changed.** The asker's validity flag is `decided/plan.py`'s
+  `valid`, which is §0's, and the scorer calls the same function.
+- **Three sentences of the draft were corrected**, none in a row or a band:
+  §2.2's on what the notices describe, §2.1's on where the impasse notice would
+  be false, and §5's on the rule a notice shows. §10's line on the call sites
+  was corrected too: the package adds none.
 
 **The surface is the corpus, and the population is `PLAN_HALVES.md`'s design
 cut to the reported errors.**
@@ -426,6 +467,15 @@ In that session it read:
     `tests/test_prose_tables.py` reads.
   - **Level 3's system prompt**, as `reasoned_loop/protocol.py` holds it,
     printed whole but for 27 of its 29 rules.
+  - **[Added before signature, 2026-11-30] While writing the package**:
+    `cause/ask.py`, `gates.py`, `population.py`, `sample.py` and `score.py`,
+    whole; `tests/test_cause.py`, whole; `halves/score.py`'s `valid`,
+    `classed_rows`, `selected`, `tally`, `share`, `contrast`, `invalid_share`,
+    `breadths` and `calls`; `escalations/gates.py`'s `TRUTH_NAMES`;
+    `reasoned_loop/score.py`'s verdict words and `frac`;
+    `tests/test_prose_tables.py`'s `verdict`; `rung2/engine2.py`'s `Rule2`;
+    `harness/dsl.py`'s `Condition`; and the registries the package touched. No
+    answer's class was printed.
 - **One closed loop record's shape.** `results_impasse/loop_v1c_r1.json`: its
   keys, the keys of its records and escalations, a count of its causes, three of
   its records, all impasses, and its first escalation, an impasse, whose first
@@ -803,7 +853,7 @@ reasoning on at high effort and 16,000 tokens.
 
 ## 2. The choices that have to be made at signature time
 
-### 2.1 The four texts
+### 2.1 The four texts — Sergi chose them as written on 2026-11-30
 
 Each stands where the base would be, at the head of the first call's user
 message. `rung2.proposers2.user_msg` appends the ticket after it, under
@@ -889,12 +939,12 @@ follows, `{cola}` is the drawn error's queue, and `{regla}` its rule, written by
 - **The rule alone, without the queue line.** The rule's `ENTONCES` already
   names the queue. It would read the rule shown against `r`, and lose the read
   of the queue alone.
-- **A fifth arm, the impasse notice**, `PLAN_CAUSE.md`'s `i`, false at these
-  tickets in every loop on record. It would read what the region does when the
+- **A fifth arm, the impasse notice**, `PLAN_CAUSE.md`'s `i`, false at every
+  drawn error, where the base had decided the ticket. It would read what the region does when the
   model is told something untrue that it reads as a gap. The drafter recommends
   leaving it out.
 
-### 2.2 The tickets, and the error at each
+### 2.2 The tickets, and the error at each — Sergi chose the 110 on 2026-11-30
 
 - **The recommendation.** The 110 tickets of `PLAN_HALVES.md`'s 136 that a
   reasoning loop at level 3 reported, each with one error drawn at
@@ -902,8 +952,8 @@ follows, `{cola}` is the drawn error's queue, and `{regla}` its rule, written by
   and 4).
 - **Why these.** `v` and `r` are then `PLAN_CAUSE.md`'s prompts, byte for byte,
   at every ticket, so `DE-a` and `DE-b` are read against recorded answers.
-  Every ticket was reported as decided wrongly, so every notice is one a loop
-  sent its ticket's cause with. `T₇` is the rarest queue whole.
+  Every ticket was reported as decided wrongly in some run, so the notices
+  describe a base that existed at each. `T₇` is the rarest queue whole.
 - **Why one error a ticket.** Each prompt is then asked as often as each other,
   and a ticket is one cluster. A ticket that met two queues decided shows the
   model one of them.
@@ -918,7 +968,7 @@ follows, `{cola}` is the drawn error's queue, and `{regla}` its rule, written by
     error rather than a ticket. It would read the spread between bases, and
     half again the asks.
 
-### 2.3 Two passes, then the rarest queue's session
+### 2.3 Two passes, then the rarest queue's session — Sergi chose it on 2026-11-30
 
 Pass 1, then pass 2, each asking the 440 prompts once, in its own seeded order,
 the arms interleaved. Then the rarest queue's session asks the 28 prompts at
@@ -936,7 +986,7 @@ side by side.
   a prompt: about 580 asks. *Thin* then reads the error alone, and `DE-a` reads
   one answer a ticket.
 
-### 2.4 The smoke run
+### 2.4 The smoke run — Sergi chose two tickets an arm on 2026-11-30
 
 Eight asks: for each arm two tickets, drawn at a fixed seed from `T_r` outside
 `T₇`. It checks the pin, the texts, the records and the resume, and measures the
@@ -969,7 +1019,7 @@ DeepInfra met no refusal for the rate in `PLAN_CAUSE.md`'s sessions.
 All are `PLAN_CAUSE.md`'s, which are `PLAN_HALVES.md`'s, called and not
 changed, with `placement/plan.py`'s pin.
 
-### 2.8 The loop plan comes after it, as a plan of its own
+### 2.8 The loop plan comes after it, as a plan of its own — Sergi chose it on 2026-11-30
 
 The loop that sends a notice at its reported errors, beside v1c, is the next
 plan if a notice here keeps the queue (§12). Joined to this one, every gate and
@@ -1041,8 +1091,8 @@ and its record will own them.
 - **A wider draft holds its part too.** `DE-h` reports breadth, so that a hold
   carried by drafts wider than the region can be seen.
 - **The texts could leak the policy in code.** The notices name the base's
-  queue and the base's rule, never the right queue and never a rule of the
-  policy, and reach the proposer through the frozen route only.
+  queue and the base's rule, never the right queue, and a rule only as the base
+  wrote it, and reach the proposer through the frozen route only.
   `tests/test_oracle_separation.py` is to watch the package's proposer-path
   modules, as the authority channel.
 - **The drawn errors are read from closed records**, which hold each case's
@@ -1247,9 +1297,10 @@ A package of its own, `decided/`. It calls `cause/`, `halves/`, `corrections/`,
   `CODE_ROOTS`. `decided/errors.py`, `decided/prompts.py` and `decided/ask.py`
   are watched as the authority channel in `tests/test_oracle_separation.py`.
   `decided/ask.py` is among the guarded writers in `tests/test_writer_lists.py`
-  and the README's table, with Stage A and Stage C beside it, and its client
-  among the call sites `tests/test_call_record.py` classifies. `.gitignore`
-  ignores the partial files.
+  and the README's table, with Stage A and Stage C beside it. Its client is
+  `first_match/ask.py`'s, through `placement/protocol.py`'s asker, a call site
+  `tests/test_call_record.py` already classifies, so the package adds none.
+  `.gitignore` ignores the partial files.
 
 ---
 
