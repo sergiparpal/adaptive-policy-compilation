@@ -2,30 +2,36 @@
 
 Record opened on November 29, 2026, under [`PLAN_IMPASSE.md`](../PLAN_IMPASSE.md).
 Sergi signed §0 on 2026-11-28, before any figure below existed, in a commit of
-its own: `adbc977`, on the branch of #314.
+its own: `a2bbc49` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke run, the six runs,
-  Stage C, this record, the banner that closes the plan and the indexes** are
-  all on that branch, and reach `main` in #314, the pull request this record was
-  opened in.
-- **The hashes below are the branch's.** A rebase merge gives each commit a new
-  hash on `main`, and a later commit names them, as for the earlier threads.
+  Stage C, this record, the banner that closes the plan and the indexes**
+  reached `main` in #314, the pull request this record was opened in, merged
+  on 2026-11-29 at Sergi's word.
 
-| record | written from | code digest | `git_dirty`, `code_dirty` |
-|---|---|---|---|
-| `sample.json` | `adbc977`, the signature | `f7f9fd4f564355b9` | true, false |
-| `loop_smoke.json` | `13f3e96`, Stage A's commit | `f7f9fd4f564355b9` | true, false |
-| `loop_v1c_r1.json` | `955fbb4`, the smoke run's commit | `f7f9fd4f564355b9` | true, false |
-| `loop_v1n_r1.json` | `d1f81aa`, v1c r1's commit | `f7f9fd4f564355b9` | true, false |
-| `loop_v1c_r2.json` | `f4b935c`, v1n r1's commit | `f7f9fd4f564355b9` | true, false |
-| `loop_v1n_r2.json` | `7ab48eb`, v1c r2's commit | `f7f9fd4f564355b9` | true, false |
-| `loop_v1c_r3.json` | `7aaea62`, v1n r2's commit | `f7f9fd4f564355b9` | true, false |
-| `loop_v1n_r3.json` | `f6ca1e0`, v1c r3's commit | `f7f9fd4f564355b9` | true, false |
-| `score.json` | `b2bbbe4`, v1n r3's commit | `f7f9fd4f564355b9` | true, false |
+Every record names in its `_env` the commit it was written from. All were
+written on #314's branch. The rebase merge gave each of those commits a new hash
+on `main`. Each pair has the same subject, the same tree and the same
+`git patch-id --stable`: the branch sat on `main` throughout, so the rebase
+moved nothing under it.
+
+| record | written from, on #314's branch | the same commit on `main` | code digest | `git_dirty`, `code_dirty` |
+|---|---|---|---|---|
+| `sample.json` | `adbc977`, the signature | `a2bbc49` | `f7f9fd4f564355b9` | true, false |
+| `loop_smoke.json` | `13f3e96`, Stage A's commit | `a39624b` | `f7f9fd4f564355b9` | true, false |
+| `loop_v1c_r1.json` | `955fbb4`, the smoke run's commit | `bc1f979` | `f7f9fd4f564355b9` | true, false |
+| `loop_v1n_r1.json` | `d1f81aa`, v1c r1's commit | `d1d642c` | `f7f9fd4f564355b9` | true, false |
+| `loop_v1c_r2.json` | `f4b935c`, v1n r1's commit | `858c0b5` | `f7f9fd4f564355b9` | true, false |
+| `loop_v1n_r2.json` | `7ab48eb`, v1c r2's commit | `43e2dd8` | `f7f9fd4f564355b9` | true, false |
+| `loop_v1c_r3.json` | `7aaea62`, v1n r2's commit | `814e8c3` | `f7f9fd4f564355b9` | true, false |
+| `loop_v1n_r3.json` | `f6ca1e0`, v1c r3's commit | `6b512b3` | `f7f9fd4f564355b9` | true, false |
+| `score.json` | `b2bbbe4`, v1n r3's commit | `779a3da` | `f7f9fd4f564355b9` | true, false |
 
 **`code_dirty` is false in every record, and every record carries one code
-digest**, which the branch computes at `d6549c1`, Stage C's commit, with
+digest**, which `main` computes at `a2bbc49`, the signature, at `2f00ebb`,
+Stage C's commit, and still at the merge of #314, `bb58750`, with
 `harness.provenance.code_digest`. The package's code did not change between the
-signature and Stage C.
+signature and Stage C, and no later commit of #314 changed code the digest
+reads.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -133,7 +139,8 @@ draws of `PLAN_CHANNEL.md`'s c r`k`.
 ## Stage A — the checks and the references
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m impasse.sample`, on 2026-11-28,
-from `adbc977`, the signature's commit. It wrote its record at 13:53 UTC. The
+from `adbc977`, the signature's commit, which is `a2bbc49` on `main`. It wrote
+its record at 13:53 UTC. The
 record is [`sample.json`](sample.json).
 
 **The blocking checks passed before anything was written.**
@@ -337,9 +344,11 @@ their medians were 70.6, 45.7, 38.3, 34.3, 39.3 and 35.6 seconds.
 ## Stage C — the six adjudications
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m impasse.score`, from `b2bbbe4`,
-the head of #314 after the sixth run, on a tree whose code was clean.
+the head of #314 after the sixth run, which is `779a3da` on `main`, on a tree
+whose code was clean.
 - **When.** It wrote its record on 2026-11-28 at 23:47 UTC. Its commit,
-  `d6549c1`, carries the next day's date, because the machine's clock is CET.
+  `d6549c1`, which is `2f00ebb` on `main`, carries the next day's date, because
+  the machine's clock is CET.
 - **The checks.** Its dry run ran first. In both, `IM-g1` to `IM-g4` passed
   again, with the suite green, before anything was written.
 - **The runs.** All six were read, and none is missing. Every run's rebuilt base

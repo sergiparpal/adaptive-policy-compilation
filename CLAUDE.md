@@ -2008,7 +2008,7 @@ so Stage C's record is dated a day before its commit.
 **Its runs were launched by the agent, as §2.5 let Sergi choose.** A
 supervisor ran them one at a time, committed each record alone and pushed it to
 one pull request. No run met a refusal for the rate or an outage. It never
-merged: the merge is Sergi's.
+merged: the merge waited for Sergi's word.
 
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
