@@ -3236,6 +3236,28 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      it.
 
    [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md), *Four things Stage C left free*.
+   **[NOTE 2026-11-29, last] How wide one prompt's draw is, read POST-RUN.**
+   It read every first call and ask that five plans' records sent under this
+   request, each held to its prompt's bytes: 3,726 draws, 1,676 of them under
+   `v`.
+   - **The ticket decides part of the kind, and the draw the rest.** Under
+     `v`, κ was 0.4368 in the early window and 0.3378 in the late one. Two
+     draws of one prompt drew the same kind three times in four, where a coin
+     at the mean share would agree a little over half the time.
+   - **The draw did not move between the windows**, on the mean over prompts,
+     and the early window's loops drew what the early asks drew, as D4 found in
+     the late one.
+   - **`H01`'s first ticket was whole in 4 of its 16 draws under `v`**, and in 3
+     of 3 under the notice.
+   - **Under the empty base the draw is close to a coin** at every ticket. The
+     texts that hide the base make some tickets cut every time.
+   - **What is open now** is unchanged in kind: a review notice that says what
+     the base decided, and a first-call text that gets a missing default
+     written whole. Both take calls. Two things are free on the records: why
+     the same bytes drew a frozen code's words at different rates in the two
+     arms' runs, and what the width does to a run's share whole.
+
+   [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md), *One thing the four readings left free*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`

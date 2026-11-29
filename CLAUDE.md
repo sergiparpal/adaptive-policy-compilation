@@ -1974,6 +1974,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m impasse.score                           # Stage C, free, from the runs
     PYTHONHASHSEED=0 python3 -m impasse.lost                            # POST-RUN: what two of v1n's bases lost, and through what
     PYTHONHASHSEED=0 python3 -m impasse.notice                          # POST-RUN: the notice's first calls, prompt by prompt
+    PYTHONHASHSEED=0 python3 -m impasse.draws                           # POST-RUN: how wide one prompt's draw is, over every record that sent it
     PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --arm v1c --rep 1  # then §2.3's order, never side by side
 
@@ -2029,6 +2030,17 @@ where both arms sent the same messages, a frozen code read the arms apart,
 ticket by ticket and run by run, mostly in words a listed rule's conditions
 also carry. A control that compares a code across arms reads the arms' runs,
 not only their texts.
+
+**Read POST-RUN, one prompt's draw is wide, and the ticket decides part of it.**
+Five plans' records held draws of the same prompts under the same request, and
+the draw did not move between the windows they span. Two draws of one prompt
+agreed on the queue far more often than on whether the region was whole, and
+on that more often than a coin would. A plan that reads one draft a ticket
+reads one draw: before it bands a statistic one ticket can carry, it should
+pool the draws the records hold of that ticket's prompt, and say in §0 what
+that ticket's share does to its medians. **And under the empty base the draw is
+close to a coin**: the texts that hide the base are the ones that make some
+tickets cut every time.
 
 **Name the clock.** The records keep UTC and the machine's commits carry CET,
 so Stage C's record is dated a day before its commit.
