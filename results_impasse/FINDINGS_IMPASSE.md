@@ -9,6 +9,8 @@ its own: `a2bbc49` on `main`.
   on 2026-11-29 at Sergi's word.
 - **The POST-RUN reading of four things Stage C left free** reached it in
   #316, merged on 2026-11-29 at Sergi's word.
+- **The POST-RUN reading of how wide one prompt's draw is** reached it in
+  #318, merged on 2026-11-29 at Sergi's word.
 
 Every record names in its `_env` the commit it was written from. All were
 written on #314's branch. The rebase merge gave each of those commits a new hash
@@ -56,13 +58,15 @@ left free.
 **[NOTE 2026-11-29, last] And one more POST-RUN record.** [`draws.json`](draws.json)
 is the POST-RUN reading of how wide one prompt's draw is, which the four
 readings left free.
-- **It was written from `d5487e0`**, on the branch of #318: the commit that
-  adds the part the reading read after its first run. The first run's
-  record, from `cfba441`, went in as `5583b74`.
+- **It was written from `d5487e0`**, on the branch of #318, which is
+  `587a976` on `main`: the commit that adds the part the reading read after
+  its first run. The first run's record, from `cfba441`, `18ef60d` on
+  `main`, went in as `cadcd0f` on `main`.
 - **Its code digest is `0687ae71e825525e`**, because `impasse/draws.py` was
-  added after the four readings. Its `_env` says `git_dirty`, for the same
-  files, and `code_dirty` is false. The modules Stage C and the four readings
-  ran did not change.
+  added after the four readings. `main` computes it at `587a976`, and still
+  at the merge of #318. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C and the four readings ran did not
+  change.
 
 **This record owns every figure in it.**
 
@@ -1536,16 +1540,20 @@ item. This reading answers it on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m impasse.draws`, on 2026-11-29,
 on the branch of #318.
-- **The expectation came first.** `cfba441` carries `impasse/draws.py` and its
-  five clauses, written and committed before the reading ran.
-- **It ran first from `cfba441`**, and printed the verdicts below. Its record
-  was committed alone, as `5583b74`.
-- **The module then gained a part read after that run**, in `d5487e0`: the
-  counts behind the tables below. It carries no expectation, and no clause was
+- **The expectation came first.** `18ef60d` on `main` carries `impasse/draws.py`
+  and its five clauses, written and committed before the reading ran.
+- **It ran first from `cfba441`**, `18ef60d` on `main`, and printed the
+  verdicts below. Its record was committed alone, as `cadcd0f` on `main`.
+- **The module then gained a part read after that run**, in `d5487e0`,
+  `587a976` on `main`: the counts behind the tables below. It carries no expectation, and no clause was
   changed. The reading ran again from `d5487e0` and printed the same verdicts.
   Apart from `_env` and that part, the two records are the same, key for key.
-- **The second record was committed alone**, as `1c30f37`, and this section reads
-  it.
+- **The second record was committed alone**, as `3bfdf27` on `main`, and this
+  section reads it.
+- **On #318's branch the six commits were `cfba441`, `5583b74`, `d5487e0`,
+  `1c30f37`, `c787553` and `65deec9`.** Each pair has the same subject, the
+  same tree and the same `git patch-id --stable`, and the GitHub API names
+  #318 behind the six `main` commits.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `0687ae71e825525e`.
@@ -1690,7 +1698,7 @@ say, and those that call it empty do not.**
 ### The expectation
 
 Written in the module's docstring before the reading ran, and committed before
-it, in `cfba441`. It is not signed, and it is on no scoreboard.
+it, in `18ef60d` on `main`. It is not signed, and it is on no scoreboard.
 
 | clause | reading | |
 |---|---|---|
