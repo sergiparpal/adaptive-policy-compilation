@@ -14,6 +14,9 @@ What is pinned:
 - the prompts drawn twice or more, and how many drew one kind every time;
 - C1 to C4 and D1 to D4 at their edges, and clauses without value failing;
 - the five gates, each failing on its own;
+- added after the first run: the words of absence of an `ABSENT` span, of a
+  condition or of the base; the reported errors ticket by ticket, a ticket one
+  arm alone reported left out, and run by run; and the spans by arm and cause;
 - that the record is POST-RUN, and the writer refuses unsigned before it reads
   or writes.
 """
@@ -241,6 +244,48 @@ class TestTheGates(unittest.TestCase):
             with self.subTest(fact=k):
                 got = NO.gates({**{x: True for x in self.KEYS}, k: False})
                 self.assertEqual([x["gate"] for x in got if not x["passes"]], [g])
+
+
+class TestTheAddedPart(unittest.TestCase):
+    """ADDED AFTER THE FIRST RUN: the reported errors, and what ABSENT matched."""
+
+    def test_the_words_of_absence(self):
+        for span, want in (("H18 does not have", NO.OF_A_CONDITION_NAME),
+                           ("H03 doesn't include", NO.OF_A_CONDITION_NAME),
+                           ("H13 lacks", NO.OF_A_CONDITION_NAME),
+                           ("H29 is not present", NO.OF_THE_BASE),
+                           ("H08 is missing", NO.OF_THE_BASE),
+                           ("H28 is not in the base", NO.OF_THE_BASE),
+                           (None, None)):
+            with self.subTest(span=span):
+                self.assertEqual(NO.absent_words(span), want)
+
+    def test_the_errors_ticket_by_ticket(self):
+        def err(arm, t, where, absent):
+            x = ans(arm=arm, cause=plan.ERROR, ticket=t, gov="H18", absent=absent)
+            x["where"] = where
+            return x
+        loop = [err("v1c", 5, "v1c_r1", False), err("v1c", 5, "v1c_r2", True),
+                err("v1n", 5, "v1n_r1", True),
+                err("v1c", 9, "v1c_r1", True), err("v1n", 9, "v1n_r1", True),
+                err("v1n", 11, "v1n_r1", True)]                 # reported by v1n alone
+        got = NO.errors_by_ticket(loop)
+        self.assertEqual(got["tickets"], 2)
+        a = got["ABSENT"]
+        self.assertEqual(a["mean_v1n_less_v1c"], Fraction(1, 4))     # (1 - 1/2 + 0) / 2
+        self.assertEqual((a["v1n_above"], a["v1n_below"], a["level"]), (1, 0, 1))
+        self.assertEqual(a["answers"], {"v1c": [2, 3], "v1n": [2, 2]})
+        self.assertEqual(got["by_run"]["v1n_r1"]["ABSENT"], [3, 3])
+        self.assertEqual(got["by_run"]["v1c_r1"]["ABSENT"], [1, 2])
+
+    def test_absent_by_words(self):
+        x = ans(gov="H18", absent=True)
+        x["absent_span"] = "H18 does not have"
+        y = ans(gov="H29", absent=True)
+        y["absent_span"] = "H29 is not present"
+        got = NO.absent_by_words([x, y, ans(gov="H29")])
+        self.assertEqual(got["v1n"][plan.IMPASSE],
+                         {"answers": 3, NO.OF_A_CONDITION_NAME: 1, NO.OF_THE_BASE: 1})
 
 
 class TestTheRecord(unittest.TestCase):

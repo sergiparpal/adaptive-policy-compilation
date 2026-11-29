@@ -15,6 +15,10 @@ What is pinned:
   counted mixed;
 - W1 to W4 and Q1 to Q4 at their edges, and clauses without value failing;
 - the six gates, each failing on its own;
+- added after the first run: what stood at a ticket as it arrived, before and
+  after a rule nested in the others was born, each beaten rule with what beat it
+  and the birth that installed an edge; and the seventh gate refusing an arrival
+  whose replay is not the row's outcome;
 - the record's private keys dropped and its `_env` kept first, and that it is
   POST-RUN;
 - that the writer refuses unsigned before it reads or writes.
@@ -28,6 +32,7 @@ from pathlib import Path
 from unittest import mock
 
 from fidelity.replay import rule_from
+from harness.domain import Case
 from impasse import lost as LO
 from impasse import plan
 from impasse import references as R
@@ -279,6 +284,60 @@ class TestTheGates(unittest.TestCase):
             with self.subTest(fact=k):
                 got = self.run_gates(**{k: True})
                 self.assertEqual({key for key, v in got.items() if not v}, {("v1n_r1", g)})
+
+
+PRIOR5 = ENT + [cond("prior_tickets_30d", "gte", 5)]
+ONCALL_CUT = SEV1 + PRIOR5
+
+
+class TestTheArrival(unittest.TestCase):
+    """ADDED AFTER THE FIRST RUN: what stood at a ticket as it arrived."""
+
+    def record(self, outcome="ACTION"):
+        rules = [rule("R0001", "ACCOUNT_MANAGER", PRIOR5, 0),
+                 rule("R0002", "T2_TECHNICAL", SEV1, 5),
+                 rule("R0003", "ONCALL_ESCALATION", ONCALL_CUT, 9)]
+        return {"rules": rules, "notice_at": [0],
+                "records": [{"idx": 0, "edge_reasons": []},
+                            {"idx": 5, "edge_reasons": ["ok"]},
+                            {"idx": 7, "edge_reasons": [], "outcome": outcome},
+                            {"idx": 9, "edge_reasons": []},
+                            {"idx": 10, "edge_reasons": [], "outcome": "ACTION"}],
+                "edge_log": [["R0001", "R0002", "ok"]],
+                "escalations": [{"idx": 0, "kind": plan.IMPASSE}, {"idx": 5, "kind": plan.ERROR},
+                                {"idx": 9, "kind": plan.CONFLICT}]}
+
+    def case(self):
+        return Case(has_security_keyword=False, severity=1, customer_tier="enterprise",
+                    product="mobile", channel="portal", prior_tickets_30d=6, off_hours=False,
+                    language="en")
+
+    def test_before_and_after_a_nested_rule_is_born(self):
+        cases = {7: self.case(), 10: self.case()}
+        got = LO.at_arrival(self.record(), 7, SPACE, cases)
+        self.assertEqual((got["outcome"], got["stood_queues"]), ("ACTION", ["ACCOUNT_MANAGER"]))
+        by = {r["rule_id"]: r for r in got["matched"]}
+        self.assertEqual(sorted(by), ["R0001", "R0002"])
+        self.assertTrue(by["R0001"]["stood"] and by["R0001"]["birth_carried_the_notice"])
+        self.assertEqual([(b["rule_id"], b["by"], b["installed_at"], b["birth_cause"])
+                          for b in by["R0002"]["beaten_by"]],
+                         [("R0001", "edge", 5, plan.IMPASSE)])
+        got = LO.at_arrival(self.record(), 10, SPACE, cases)
+        by = {r["rule_id"]: r for r in got["matched"]}
+        self.assertEqual(got["stood_queues"], ["ONCALL_ESCALATION"])
+        self.assertEqual([(b["rule_id"], b["by"]) for b in by["R0001"]["beaten_by"]],
+                         [("R0003", "containment")])
+        self.assertEqual(sorted((b["rule_id"], b["by"]) for b in by["R0002"]["beaten_by"]),
+                         [("R0001", "edge"), ("R0003", "containment")])
+
+    def test_the_seventh_gate(self):
+        arrivals = {"v1n_r1": [{"idx": 7, "outcome": "ACTION"}]}
+        self.assertTrue(LO.arrivals_gate({"v1n_r1": self.record()},
+                                         {"arrivals": arrivals})[0]["passes"])
+        self.assertFalse(LO.arrivals_gate({"v1n_r1": self.record("CONFLICT")},
+                                          {"arrivals": arrivals})[0]["passes"])
+        self.assertFalse(LO.arrivals_gate({"v1n_r1": self.record()},
+                                          {"arrivals": {"v1n_r1": []}})[0]["passes"])
 
 
 class TestTheRecord(unittest.TestCase):

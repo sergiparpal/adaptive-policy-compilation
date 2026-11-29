@@ -161,6 +161,27 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN: THE REPORTED ERRORS, AND WHAT `ABSENT` MATCHED
+--------------------------------------------------------------------------
+The first run found D3 failing on `ABSENT`: at the reported errors, where both
+arms send the same bytes, it was in more of v1n's first calls than of v1c's.
+Read by hand, some of its matches there set a listed rule's conditions against
+the ticket, *H18 does not have*, and do not say the rule is missing from the
+base. So this part reads:
+- **the reported errors ticket by ticket**: at every ticket both arms reported,
+  each arm's share of `ABSENT` and of `BETWEEN` among its first calls there;
+  their mean difference over those tickets; and how many tickets put v1n's share
+  above v1c's, below it, or level;
+- **each run's shares** of the two codes at its reported errors;
+- **every `ABSENT` span** of the loop's right-queue first calls, by the words
+  of absence it matched: *a condition*, when they are *does not have*, *contain*
+  or *include*, their contractions, or *lacks*, which can say a rule does not
+  hold a condition; and *the base*, every other alternative of the pattern.
+
+It was written after the eight clauses above had been read. It carries no
+expectation and moves no clause.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-11-29, after Stage C. The expectation
@@ -175,6 +196,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from fractions import Fraction
@@ -219,6 +241,14 @@ PROVENANCE = (
     "POST-RUN: asked for by Sergi on 2026-11-29, after Stage C. The expectation in the "
     "module's docstring was written and committed before the reading ran. Not a signed row; "
     "no verdict moves.")
+ADDED = (
+    "Added after the first run, after its eight clauses were read: the reported errors ticket "
+    "by ticket and run by run, and every ABSENT span by the words of absence it matched. No "
+    "expectation; no clause moves.")
+# ADDED AFTER THE FIRST RUN: the words of absence that can say a rule does not hold a condition.
+OF_A_CONDITION = re.compile(r"\b(?:does\s+not|doesn'?t)\s+(?:have|contain|include)\b|\blacks?\b",
+                            re.I)
+OF_A_CONDITION_NAME, OF_THE_BASE = "a_condition", "the_base"
 
 
 def record_path():
@@ -301,6 +331,7 @@ def read(source: str, where: str, text: str, ticket: int, payload: dict | None,
             "governing": gov, "default": gov in plan.DEFAULTS, "class": cls,
             "kind": kind(cls),
             "codes": codes_of(reasoning, payload.get("note"), payload, gov, world),
+            "absent_span": CG.absent(reasoning, gov),
             "note": str(payload.get("note") or ""), **extra}
 
 
@@ -500,6 +531,57 @@ def expectation(loop: list[dict], asks: list[dict]) -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
+# ADDED AFTER THE FIRST RUN: the reported errors, and what ABSENT matched
+# ---------------------------------------------------------------------------
+
+def errors_by_ticket(loop: list[dict]) -> dict[str, Any]:
+    """At every ticket both arms reported, each arm's share of `ABSENT` and of
+    `BETWEEN` among its first calls there; and each run's shares at its reported
+    errors."""
+    by: dict[int, dict[str, list[dict]]] = {}
+    for x in of(loop, LOOP, cause=plan.ERROR):
+        by.setdefault(x["ticket"], {}).setdefault(x["arm"], []).append(x)
+    common = sorted(t for t, d in by.items() if set(d) == set(plan.ARMS))
+    out: dict[str, Any] = {"tickets": len(common)}
+    for c in ("ABSENT", "BETWEEN"):
+        diffs = [share(by[t]["v1n"], code(c)) - share(by[t]["v1c"], code(c)) for t in common]
+        out[c] = {"mean_v1n_less_v1c": sum(diffs, F(0)) / len(diffs) if diffs else None,
+                  "v1n_above": sum(1 for d in diffs if d > 0),
+                  "v1n_below": sum(1 for d in diffs if d < 0),
+                  "level": sum(1 for d in diffs if d == 0),
+                  "answers": {a: [sum(1 for t in common for x in by[t][a] if x["codes"][c]),
+                                  sum(len(by[t][a]) for t in common)] for a in plan.ARMS}}
+    runs = sorted({x["where"] for x in loop if x["source"] == LOOP})
+    out["by_run"] = {w: {c: [sum(1 for x in of(loop, LOOP, cause=plan.ERROR)
+                                 if x["where"] == w and x["codes"][c]),
+                             sum(1 for x in of(loop, LOOP, cause=plan.ERROR) if x["where"] == w)]
+                         for c in ("ABSENT", "BETWEEN")} for w in runs}
+    return out
+
+
+def absent_words(span: str | None) -> str | None:
+    """An `ABSENT` span's words of absence: of a condition, or of the base."""
+    if span is None:
+        return None
+    return OF_A_CONDITION_NAME if OF_A_CONDITION.search(span) else OF_THE_BASE
+
+
+def absent_by_words(loop: list[dict]) -> dict[str, Any]:
+    """Every `ABSENT` span of the loop's right-queue first calls, by arm and
+    cause, as the words of absence it matched."""
+    out: dict[str, Any] = {}
+    for arm in plan.ARMS:
+        out[arm] = {}
+        for cause in plan.CAUSES:
+            xs = of(loop, LOOP, arm=arm, cause=cause)
+            words = Counter(absent_words(x["absent_span"]) for x in xs if x["codes"]["ABSENT"])
+            out[arm][cause] = {"answers": len(xs),
+                               OF_A_CONDITION_NAME: words.get(OF_A_CONDITION_NAME, 0),
+                               OF_THE_BASE: words.get(OF_THE_BASE, 0)}
+    return out
+
+
+# ---------------------------------------------------------------------------
 # The gates
 # ---------------------------------------------------------------------------
 
@@ -622,6 +704,9 @@ def main(argv: list[str] | None = None) -> int:
         "prompts": ps,
         "agreement": agreement(ps),
         "expectation": clauses,
+        "added_after_the_first_run": {"note": ADDED,
+                                      "errors_by_ticket": errors_by_ticket(loop),
+                                      "absent_by_words": absent_by_words(loop)},
         "loop_answers": loop,
     })}), indent=2, default=str, ensure_ascii=False) + "\n")
     for c in clauses:
