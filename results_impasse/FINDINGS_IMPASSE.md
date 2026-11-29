@@ -39,6 +39,16 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 `PLAN_CORRECTIONS.md`'s and `PLAN_CAUSE.md`'s records. No module reads them, and
 no commit staged one.
 
+**[NOTE 2026-11-29, later] And two POST-RUN records.** [`lost.json`](lost.json)
+and [`notice.json`](notice.json) are the POST-RUN reading of four things Stage C
+left free.
+- **They were written from `66fea4b`**, on the branch `impasse-readings`: the
+  commit that adds the part each reading read after its first run.
+- **Their code digest is `7eef62b0b5f9a8d0`**, because `impasse/lost.py` and
+  `impasse/notice.py` were added after Stage C. Their `_env` says `git_dirty`,
+  for the same files, and `code_dirty` is false. The modules Stage C ran did
+  not change.
+
 **This record owns every figure in it.**
 
 **All three stages ran on 2026-11-28, and the six rows are adjudicated. `IM-b`
@@ -1102,24 +1112,393 @@ whose rule was not born, unplaced or refused.
    narrower rule of another queue lies inside one of them, and the right edges
    refused for a cycle leave 2,120 points open in that base. Which rules took
    the points, and through which edges, would take a reading of that base.
+
+   **[NOTE 2026-11-29, later] Read POST-RUN: through one newborn's refused
+   losses, and two edges pointed wrong.** 2,120 of the 3,600 points are left
+   open where `R0039`, born at case 1818, declared itself below `R0001` and
+   `R0023`. The engine refused both losses, because its own win, installed
+   first, already reached them through rules no point of the pairs sees. Two
+   newborns declared above a whole birth, wrongly, took the other 1,480. *Four
+   things Stage C left free*, A, below.
 2. **Why v1n r1 lost the rarest queue**, under draws that let v1c r1 recall
    19/21 of it. Every first call at the queue's tickets carried v1c's text in
    both arms. v1c r1 wrote `H05`'s region whole at case 257 and v1n r1 cut it.
    Whether the base the notice had built changed what those calls met, or the
    draw did, is not read.
+
+   **[NOTE 2026-11-29, later] Read POST-RUN: a draw, and then a side declared
+   under the notice.** `H05`'s part is case 257's draw: the same messages drew
+   the region whole in v1c r1 and a cut in v1n r1. `H04`'s is the rule v1c r1
+   bore at case 954, where its base met a conflict. v1n r1 met that ticket as a
+   wrong decision by the rule both runs drew at case 0: a draw at case 85 had
+   left case 658 an impasse, and the notice's first call there declared
+   `H08`'s whole rule below it. *Four things Stage C left free*, B, below.
 3. **Whether a pair's verdict turns on one ticket's draw.** Under run 3's draws
    the same messages at case 44 drew a cut in one arm and the region whole in
    the other, and that one difference is most of the pair's 0.1359.
+
+   **[NOTE 2026-11-29, later] Read in part POST-RUN.** Case 44's prompt under
+   `v` was drawn five times in this plan's runs and in `PLAN_CAUSE.md`'s asks,
+   and was whole twice. Of the prompts the loop sent drawn twice or more, about
+   half drew both kinds. *Four things Stage C left free*, D, below.
 4. **Why the notice wrote `H08` and `H28` whole and never `H29`.** Reading C's
    account of a missing default narrowed holds at `H29`. At `H08` and `H28` the
    notice wrote the region whole in 4 of 10 drafts, on few drafts.
+
+   **[NOTE 2026-11-29, later] Read POST-RUN: it is four prompts'.** `H29`'s eight
+   drafts came from four tickets, and asked alone in `PLAN_CAUSE.md` those
+   prompts were whole once in eight. *Four things Stage C left free*, C, below.
 5. **Why the notice works in the loop.** The notes and the reasoning are
    recorded whole, and no stage codes them.
+
+   **[NOTE 2026-11-29, later] Read POST-RUN: the loop asks the prompt that works
+   alone.** v1n's first call at an impasse is `PLAN_CAUSE.md`'s arm `i`'s
+   prompt, byte for byte, and at its impasses it wrote the region whole as often
+   as the same prompts' asks. *Four things Stage C left free*, D, below.
 6. **What §13 of the plan names**: the review notice that says what the base
    decided, a text for the defaults, the conflict notice, the rarest queue, a
    right edge refused for a cycle, the list's length against the text, and one
    model, one provider, one manual, one arrival order, one coverage, and three
    runs an arm.
+
+---
+
+## Four things Stage C left free — POST-RUN
+
+**Asked for by Sergi on 2026-11-29, after Stage C.** *What Stage C does not
+settle*, above, names four things the records can answer without a call: its
+first, second, fourth and fifth items. These two readings answer them on the
+records alone. They spend nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m impasse.lost` and
+`PYTHONHASHSEED=0 python3 -m impasse.notice`, on 2026-11-29, on the branch
+`impasse-readings`.
+- **The expectations came first.** `e390eba` carries `impasse/lost.py` and its
+  eight clauses, and `6d53a3c` carries `impasse/notice.py` and its eight. Each
+  was written and committed before its reading ran.
+- **Each ran first from `6d53a3c`**, and printed the verdicts below. Each module
+  then gained a part read after that run, in `66fea4b`. Neither part carries an
+  expectation, and no clause was changed. Both readings ran again from
+  `66fea4b` and printed the same verdicts.
+- **The records were committed alone after it**, as `666c61f` and `34288c9`.
+- **Their `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `7eef62b0b5f9a8d0`.
+- **The records are [`lost.json`](lost.json) and [`notice.json`](notice.json).**
+  - `lost.json`'s seven gates passed in every run they read. The base replayed
+    is the run's, and its lost points by governing rule are Stage C's. The ways
+    partition every part read. Every whole birth read holds its part. Every
+    refused edge it analyses was refused at its first try by a path. The rarest
+    queue's reading is Stage C's. The notice was sent where the record says.
+    Every arrival, replayed, gives its row's outcome.
+  - `notice.json`'s five gates passed. Every ticket `PLAN_CAUSE.md` asked has its
+    `i` ask's messages equal to v1n's first call's at an impasse, and its `v`
+    ask's equal to v1c's, byte for byte, under one request. The classes are both
+    plans' Stage C's. Every answer keeps its reasoning and its payload. The three
+    codebooks' development counts come back. The notice was sent where the
+    record says.
+
+**The same prompt, asked twice.** A first call reads its ticket alone. At an
+impasse v1n's first call is `PLAN_CAUSE.md`'s arm `i`'s prompt, and every other
+first call of both arms is its arm `v`'s. `PLAN_CAUSE.md` asked both at its 136
+tickets, once a pass, on 2026-11-25 and 2026-11-26, with the model, the
+temperature, the reasoning, the budget and the pin this plan's runs used. So
+each first call of the loop is one more draw of a prompt already drawn, wherever
+its ticket is one of the 136. v1n's impasses were at such a ticket in 51 of its
+54 right-queue first calls there.
+
+### A. Why v1n r2's whole births lost points under their own rules
+
+**What it reads.** In every run, every listed rule whose part lost points in the
+final base and at whose tickets a whole first-call draft was born. In v1n r2
+they are Stage C's three.
+- **Each part's lost points** are read by `channel/lost.py`'s ways.
+- **Beside them** are the pairs standing on its contested points, and the edges
+  by which another queue takes its points.
+- **Every refused edge on them** is read at its first try, by
+  `ranked/refusals.py`'s `replay`.
+
+| part | its whole birth | points | lost | in a conflict | taken by an edge | by containment |
+|---|---|---|---|---|---|---|
+| `H13`, to `ACCOUNT_MANAGER` | `R0001`, case 0 | 7,680 | 2,560 | 1,920 | 640 | 0 |
+| `H01`, to `SECURITY_INCIDENT` | `R0015`, case 44 | 33,600 | 840 | 0 | 840 | 0 |
+| `H17`, to `T3_ENGINEERING` | `R0023`, case 141 | 2,200 | 200 | 200 | 0 | 0 |
+
+- **Most were left open** (W1 holds): 2,120 of the 3,600 points in a conflict.
+- **Every point left open stands where a refused edge would decide it**
+  (W2 holds). Both rules of a refused edge whose winner is the part's queue's
+  stand on all 2,120, and the policy's queue there is the winner's.
+- **Both refused edges were one newborn's losses** (W3 holds, the bet).
+  - **The newborn.** `R0039`, a rule of `T2_TECHNICAL`, was born at case 1818,
+    a reported error at a ticket of `H18`. It reads enterprise accounts and the
+    integrations product.
+  - **Its losses.** Its answer declared it below `R0001` and below `R0023`, as
+    the policy orders them.
+  - **The refusal.** The engine refused both for closing a cycle.
+- **Each cycle closed through `R0039`'s own win, installed before its losses**
+  (W4 holds: `own answer`, both).
+  - **The win.** Its answer declared it above `R0031`, a rule of
+    `SELF_SERVICE_DEFLECT` born at case 527, with severity 4 and no prior
+    tickets.
+  - **The path.** From `R0031` the base already reached `R0001`, by declared
+    wins through `R0022`, an account manager's rule of the billing product, and
+    `R0012` or `R0006`, billing's own.
+  - **The cycle.** So once `R0039` beat `R0031`, `R0001` beating `R0039` would
+    have closed a cycle. `R0023` stood one step below `R0001`, by `R0001`'s
+    declared win.
+  - **No point the pairs share sees the cycle.** Its rules miss every point
+    `R0039` shares with `R0001`, and with `R0023`.
+- **The other 1,480 points were taken by two edges pointed wrong.** Each was a
+  newborn declaring itself above an older whole birth.
+  - **`R0004`**, of `T2_TECHNICAL`, born at case 3 (mobile, severity 2), above
+    `R0001`, on 640 points.
+  - **`R0030`**, of `T3_ENGINEERING`, born at case 513, a reported error
+    (severity 1, business, billing), above `R0015`, on 840.
+  - **On the points each pair shares**, the policy sides with the whole birth's
+    rule.
+
+Beside it, every run's whole births that lost points:
+
+| run | parts | lost | in a conflict | by an edge | by containment | refused edges on them |
+|---|---|---|---|---|---|---|
+| `v1c r1` | `H08` | 210 | 210 | 0 | 0 | 1, a newborn's loss |
+| `v1n r1` | `H03`, `H09`, `H13`, `H14` | 2,520 | 0 | 1,620 | 900 | none |
+| `v1c r2` | `H12`, `H13`, `H14`, `H26` | 1,895 | 0 | 1,815 | 80 | none |
+| `v1n r2` | `H01`, `H13`, `H17` | 3,600 | 2,120 | 1,480 | 0 | 2, a newborn's losses |
+| `v1c r3` | `H03`, `H12`, `H13`, `H16`, `H18` | 1,289 | 20 | 1,269 | 0 | 1, a newborn's win |
+| `v1n r3` | `H01`, `H05`, `H14` | 4,420 | 1,300 | 3,120 | 0 | 1, a newborn's loss |
+
+- **Over the six runs, the edges that take a whole birth's points are pointed
+  wrong**: 44 of 45, and 34 of them were installed at their winner's birth.
+- **The edges refused on those points are right**: 5 of 5. Four were a
+  newborn's loss closed by its own answer, and one a newborn's win closed by
+  containment.
+- **So a whole birth loses its points to the rules born after it.** Their
+  answers declare them above it, and the engine keeps it; or below it, and the
+  engine refuses it, because their own wins went in first.
+
+### B. Why v1n r1 lost the rarest queue
+
+**What it reads.** In every run, `channel/lost.py`'s reading of
+`ONCALL_ESCALATION`, split by `H04`'s part and `H05`'s.
+- **Every ticket of the queue**, as it met the base.
+- **The gap under each pair of draws**: the queue's points v1c's base decides
+  right and v1n's does not. Each point is read by the births of the rules of the
+  queue that stand on it in v1c's base.
+
+The queue's seven tickets under run 1's draws:
+
+| ticket | rule | `v1c r1` | `v1n r1` |
+|---|---|---|---|
+| 257 | `H05` | a reported error; the region whole, born | a reported error; cut by `H20`'s dashboard, born |
+| 710 | `H05` | decided right, by 257's rule | decided wrongly, by a rule of `T3_ENGINEERING`; not reported |
+| 954 | `H04` | a conflict; cut by `H13`, born | decided wrongly, by `R0001`, `ACCOUNT_MANAGER`; not reported |
+| 982 | `H04` | decided wrongly, by a rule of `ACCOUNT_MANAGER`; not reported | the same |
+| 1432 | `H04` | a reported error; cut by the api product, born | the same draft, born |
+| 1783 | `H05` | decided right, by 257's rule | decided right, by 257's rule |
+| 1951 | `H04` | a reported error; cut by the integrations product, born | the same draft, born |
+
+- **The first calls both runs made were sent the same messages**, at 257, 1432
+  and 1951, by the rebuilt digests. At 1432 and 1951 they drew the same draft.
+  At 257 one drew `H05`'s region whole and the other a cut.
+- **The gap is 3,600 points, and nothing goes the other way.**
+  - **`H05`'s part, 1,680 points, is case 257's draw** (Q1 holds). Every one
+    lies inside v1c r1's rule born there.
+  - **`H04`'s part, 1,920, is the base** (Q2 holds). Every one lies under v1c r1's
+    rule born at case 954, a ticket v1n r1 never escalated.
+- **Case 954 met v1n r1's base as a decision by `R0001`**, born at case 0, an
+  impasse whose first call carried the notice (Q3 holds, the bet).
+- **v1n r1's 4,200 lost points of the queue are all unwritten** (Q4 holds). No
+  rule of the queue matches them. `ACCOUNT_MANAGER` decides 2,380 of them,
+  `T2_TECHNICAL` 980 and `T3_ENGINEERING` 840.
+- **Under run 2's draws the two bases decide the same points of the queue.**
+  Under run 3's, v1n r3's decides 1,840 that v1c r3's does not, and none the
+  other way.
+
+**Read after the first run: Q3 held by its letter.**
+- **Case 0 drew the same rule in both runs.** v1c r1's first call there, without
+  the notice, drew the same region as v1n r1's: enterprise accounts with five
+  prior tickets or more, to `ACCOUNT_MANAGER`. So the notice is not what parts
+  the runs at case 954.
+- **What parts them is the rule of severity 1 that stood beside it.** The
+  base, replayed to the moment before case 954, shows it.
+  - **In v1c r1 that rule was `R0021`**, `H08`'s region whole, drafted at case
+    85, a reported error. Its answer declared it above `R0001`. At 954 it stood
+    beside `R0036`, a copy of `R0001`'s region born at case 530, so the base met
+    a conflict there. The escalation bore 954's cut, and the cut takes the
+    slice of `H04` it holds by containment.
+  - **In v1n r1 the first call at case 85**, sent the same messages, drew a cut
+    by billing. So case 658, a ticket of `H08` that v1c r1's `R0021` decided
+    right, met an impasse.
+  - **Under the notice its first call wrote `H08`'s region whole**, `R0040`, and
+    its answer declared it below `R0001`, among eight rules.
+  - **At 954 `R0001` stood alone**, and decided the ticket wrongly. Its draw,
+    0.531, left it unreported.
+- **So at case 954 the base was a draw's first, at case 85, and a side declared
+  under the notice after it, at case 658.** Neither alone parts the runs. The
+  conflict v1c r1 met is what asked about the ticket.
+
+### C. Why the notice wrote `H08` and `H28` whole and never `H29`
+
+**What it reads.** v1n's 18 right-queue first calls at the defaults' impasses,
+and the same prompts asked alone under `i` in `PLAN_CAUSE.md`'s two passes.
+
+| ticket | rule | the loop's draws | asked alone |
+|---|---|---|---|
+| 1 | `H29` | other, other, other | other, other |
+| 50 | `H29` | other, other | other, other |
+| 64 | `H29` | other | other, whole |
+| 162 | `H29` | other, other | other, other |
+| 105 | `H28` | other, whole, other | other, other |
+| 106 | `H28` | other | other, whole |
+| 120 | `H28` | other | whole, other |
+| 178 | `H28` | whole | never asked |
+| 658 | `H08` | whole, whole, other | whole, whole |
+| 85 | `H08` | other | never asked |
+
+- **`H29`'s eight drafts are four prompts, and asked alone those prompts
+  narrowed too** (C1 holds, the bet). One of their eight asks was whole, at
+  ticket 64.
+- **The loop drew at the defaults what their prompts drew alone** (C2 holds). 3
+  of its 16 draws whose prompts were asked were whole. The same prompts' asks,
+  weighed in the loop's proportions, give 9/32.
+- **`H08`'s whole drafts are one prompt's.** Ticket 658 was whole in two of its
+  three draws in the loop, and in both asks. `H28`'s are ticket 105's, once in
+  three, and 178's, which was never asked alone.
+- **So the *never* at `H29` is these four prompts', on eight draws.** On pass 2,
+  `H29`'s tickets were written whole in 2 of 12 (`FINDINGS_CAUSE.md`, B), and
+  the loop met four of them at an impasse.
+- **Where the notice narrowed at the defaults, it wrote a particular case of the
+  missing default** (C3 holds). `INSIDE` was in 11 of the 14 first calls not
+  whole, and all 14 held no rule of another queue (C4 holds).
+
+### D. Why the notice works in the loop
+
+**What it reads.** Every right-queue first call of the six runs, by arm and
+cause, with two codes frozen on other plans' development sets, and every prompt
+the loop sent beside the same prompt's asks.
+- **`ABSENT`**, `cause/general.py`'s: the reasoning says the governing rule is not
+  in the base.
+- **`BETWEEN`**, `halves/hidden.py`'s, the code `CA-f` reads: the reasoning names
+  a conflict between two listed rules.
+
+| | v1n, impasses | v1c, impasses | v1n, reported errors | v1c, reported errors |
+|---|---|---|---|---|
+| right-queue first calls | 54 | 83 | 82 | 87 |
+| whole | 35 | 31 | 29 | 26 |
+| `ABSENT` | 52 | 49 | 47 | 31 |
+| of them, its words of the base | 47 | 19 | 11 | 9 |
+| of them, its words of a condition | 5 | 30 | 36 | 22 |
+| `BETWEEN` | 5 | 44 | 55 | 67 |
+
+*Of a condition* is a match whose words of absence are *does not have*,
+*contain* or *include*, or *lacks*. It can say that a listed rule does not hold a
+condition of the ticket, *H18 does not have*, and not that the rule is missing.
+That split was added after the first run.
+
+- **The loop's first call under the notice is the prompt asked alone, and it draws
+  what that prompt drew** (D4 holds, the bet).
+  - **v1n.** At its impasses it wrote 33 of the 51 first calls whose prompts
+    were asked whole. The same prompts' asks, weighed in the loop's proportions,
+    give the same share, 11/17.
+  - **v1c.** It wrote 30 of its 75 whole, against 0.3933 for the asks.
+- **The notice is read as the governing rule missing** (D1 holds). `ABSENT` was
+  in 52 of v1n's 54 first calls at its impasses, and in 49 of v1c's 83.
+  - **By its words**, 47 of v1n's say the base lacks the rule, and 19 of v1c's.
+  - **Most of v1c's matches** set a listed rule's conditions against the ticket.
+- **And not as a conflict between two listed rules** (D2 holds). `BETWEEN` was in
+  5 of v1n's 54, and in 44 of v1c's 83.
+- **At the reported errors the arms read `ABSENT` apart** (D3 fails). There both
+  arms send `v`'s bytes. `ABSENT` was in 47 of v1n's 82 first calls and in 31 of
+  v1c's 87. `BETWEEN` differed within the line: 55 of 82, against 67 of 87.
+  - **Read after the verdict, the difference is in the words of a condition**:
+    36 against 22. In words of the base it is 11 against 9.
+  - **It holds ticket by ticket.** At the 38 tickets both arms reported, v1n's
+    share of `ABSENT` was above v1c's at 18, below at 4, and level at 16.
+  - **And run by run.** Every v1n run's share is above every v1c run's: 19 of
+    32, 12 of 25 and 16 of 25, against 14 of 31, 9 of 26 and 8 of 30.
+  - **The notice is not sent there.** The same bytes drew a phrasing at different
+    rates in the two arms' runs, and nothing here says why.
+- **One prompt's draw is wide.** Count the prompts the loop sent with two
+  right-queue draws or more, the asks included. Under `v`, 49 of 94 drew one kind
+  every time, and under `i` 13 of 24.
+- **Case 44, `H01`'s first ticket, under `v`, was drawn five times.** It was whole
+  at v1c r2's impasse and at v1n r3's reported error. It was a cut at v1c r3's
+  impasse and in both asks.
+
+### The expectation
+
+Written in the two modules' docstrings before either reading ran, and committed
+before them, in `e390eba` and `6d53a3c`. It is not signed, and it is on no
+scoreboard.
+
+| clause | reading | |
+|---|---|---|
+| W1, at least half of v1n r2's lost points under the three whole births in a conflict | 2,120 of 3,600 | **holds** |
+| W2, at least half where both rules of a refused edge with its winner the part's queue's stand | 2,120 of 3,600 | **holds** |
+| W3, every such refused edge tried at its loser's birth | 2 of 2 | **holds** |
+| W4, at least half of them closed through the newborn's own edges | 2 of 2 | **holds** |
+| Q1, the gap holds points of `H05`'s part, every one inside v1c r1's rule born at case 257 | 1,680, all inside it | **holds** |
+| Q2, at least half of the gap's points in `H04`'s part this run alone's | 1,920 of 1,920 | **holds** |
+| Q3, every ticket of the queue that escalated in v1c r1 and met v1n r1's base as a decision decided by a rule born at an impasse under the notice | 1 of 1, case 954 | **holds** |
+| Q4, at least half of v1n r1's lost points of the queue unwritten | 4,200 of 4,200 | **holds** |
+| C1, at `H29`'s loop tickets at least four `i` asks of the right queue, and at most one whole | 1 of 8 | **holds** |
+| C2, at the defaults, v1n's share whole within 1/5 of the asks' at its tickets | 3 of 16, against 9/32 | **holds** |
+| C3, `INSIDE` in at least half of v1n's first calls not whole at the defaults | 11 of 14 | **holds** |
+| C4, at least 17/20 of them holding no rule of another queue | 14 of 14 | **holds** |
+| D1, `ABSENT` in at least 9/10 of v1n's first calls at its impasses, and in at most 13/20 of v1c's | 52 of 54, and 49 of 83 | **holds** |
+| D2, `BETWEEN`'s share at the impasses at least 1/5 higher under v1c | 44 of 83, against 5 of 54 | **holds** |
+| D3, at the reported errors, the arms' shares of `ABSENT` within 1/10, and of `BETWEEN` | 31 of 87 against 47 of 82, and 67 of 87 against 55 of 82 | fails |
+| D4, at the impasses, each arm's share whole within 3/20 of its text's asks at its tickets | v1n 33 of 51, against 11/17; v1c 30 of 75, against 0.3933 | **holds** |
+
+**Fifteen clauses hold, and D3 fails.**
+- **All four bets held**: W3, Q3, C1 and D4.
+- **Q3 held by its letter.** The part read after the first run shows v1c r1
+  drawing the same rule at case 0 without the notice, so the clause did not
+  measure what its account said it would.
+- **D3, a control, failed** on a code that reads words a listed rule's
+  conditions also carry.
+
+### What it says
+
+- **A whole birth loses its points to the rules born after it.** Over the six
+  runs, 44 of the 45 edges that took its points were pointed wrong, mostly by a
+  newborn declaring itself above it. Where a newborn declared itself below it, as the policy
+  orders them, the engine refused the side if the newborn's own wins, installed
+  first, already reached it. In v1n r2 one newborn's two refused losses left 2,120
+  points open, through rules no point of the pairs sees.
+- **The draw and the base are not two causes of the rarest queue's loss.**
+  Under run 1's draws one draw, at case 257, decided `H05`'s part. At case 954 a
+  draw at case 85 decided whether a later ticket of `H08` met an impasse, and
+  the side the notice's first call declared there let a wrong rule decide 954
+  alone. In v1c r1 a conflict asked about the ticket instead.
+- **The *never* at `H29` is four prompts'.** Asked alone they narrowed seven
+  times in eight. Where the notice narrows a default, it writes a particular case
+  of it, as asked alone.
+- **The notice works in the loop because the loop asks the prompt that works
+  alone.** The first call at an impasse is the same bytes under the same
+  request, and the loop drew the share whole the asks drew, prompt for prompt.
+  What the notice moves is read where it is sent: the governing rule read as
+  missing, and no conflict named between two listed rules.
+- **But the same bytes can read apart in two arms.** At the reported errors a
+  phrasing a frozen code matches came at different rates in the two arms' runs,
+  ticket by ticket and run by run, with nothing of the notice in those calls. A
+  control that compares codes across arms on the same bytes reads the arms'
+  runs too.
+
+### What it does not settle
+
+1. **Why the same bytes drew `ABSENT`'s words of a condition more often in v1n's
+   runs.** The runs alternated in one period, and DeepInfra served every call.
+   The reasoning is kept whole. Free on the records.
+2. **How wide one prompt's draw is over every record that sent it.**
+   `PLAN_HALVES.md`'s arm `v`, and `PLAN_PLACEMENT.md`'s and `PLAN_WHOLE.md`'s v1c
+   runs, sent `v`'s bytes too, pinned to the same provider. Case 44's prompt was
+   drawn in some of them. Free on the records, once each record's request is
+   held to this one.
+3. **The review notice that says what the base decided, and a first-call text
+   that gets a missing default written whole**, are still Stage C's sixth item.
+   Calls.
 
 ---
 
@@ -1140,6 +1519,15 @@ results_impasse/loop_{v1c,v1n}_r{1,2,3}.json
                                    v1c's round left out and why, its calls, attempts, seconds
                                    and reasoning, and rung 2's metrics
 results_impasse/score.json         Stage C: the six verdicts with their runs, and IM-g
+results_impasse/lost.json          POST-RUN: what two of v1n's bases lost, and through what: every
+                                   whole birth's lost points by way, pair and edge, each refused edge
+                                   read at its first try, the rarest queue's tickets and gap run by
+                                   run, and what stood at its tickets as they arrived under run 1's
+                                   draws
+results_impasse/notice.json        POST-RUN: the notice's first calls, prompt by prompt: every first
+                                   call of the six runs with its prompt, kind and five codes, beside
+                                   PLAN_CAUSE.md's asks of the same prompts, and the reported errors
+                                   ticket by ticket and run by run
 ```
 
 What OpenRouter billed was read by generation id, and is kept outside git.
