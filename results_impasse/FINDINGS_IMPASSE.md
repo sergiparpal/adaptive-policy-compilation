@@ -53,6 +53,17 @@ left free.
   `git_dirty`, for the same files, and `code_dirty` is false. The modules
   Stage C ran did not change.
 
+**[NOTE 2026-11-29, last] And one more POST-RUN record.** [`draws.json`](draws.json)
+is the POST-RUN reading of how wide one prompt's draw is, which the four
+readings left free.
+- **It was written from `d5487e0`**, on the branch of #318: the commit that
+  adds the part the reading read after its first run. The first run's
+  record, from `cfba441`, went in as `5583b74`.
+- **Its code digest is `0687ae71e825525e`**, because `impasse/draws.py` was
+  added after the four readings. Its `_env` says `git_dirty`, for the same
+  files, and `code_dirty` is false. The modules Stage C and the four readings
+  ran did not change.
+
 **This record owns every figure in it.**
 
 **All three stages ran on 2026-11-28, and the six rows are adjudicated. `IM-b`
@@ -1506,7 +1517,231 @@ is on no scoreboard.
    runs, sent `v`'s bytes too, pinned to the same provider. Case 44's prompt was
    drawn in some of them. Free on the records, once each record's request is
    held to this one.
+   **[NOTE 2026-11-29, last] Read POST-RUN: the ticket decides part of the
+   kind, and the draw the rest.** Over five plans' records, under `v`, κ was
+   0.4368 in the early window and 0.3378 in the late one, and case 44 was whole
+   in 4 of its 16 draws. *One thing the four readings left free*, E, below.
 3. **The review notice that says what the base decided, and a first-call text
+   that gets a missing default written whole**, are still Stage C's sixth item.
+   Calls.
+
+---
+
+## One thing the four readings left free — POST-RUN
+
+**Asked for by Sergi on 2026-11-29, after the four readings.** Their *What it
+does not settle*, above, names one more thing the records can answer without a
+call: how wide one prompt's draw is over every record that sent it, its second
+item. This reading answers it on the records alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m impasse.draws`, on 2026-11-29,
+on the branch of #318.
+- **The expectation came first.** `cfba441` carries `impasse/draws.py` and its
+  five clauses, written and committed before the reading ran.
+- **It ran first from `cfba441`**, and printed the verdicts below. Its record
+  was committed alone, as `5583b74`.
+- **The module then gained a part read after that run**, in `d5487e0`: the
+  counts behind the tables below. It carries no expectation, and no clause was
+  changed. The reading ran again from `d5487e0` and printed the same verdicts.
+  Apart from `_env` and that part, the two records are the same, key for key.
+- **The second record was committed alone**, as `1c30f37`, and this section reads
+  it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `0687ae71e825525e`.
+- **The record is [`draws.json`](draws.json).** Its five gates passed:
+  - every draw's messages are its text's for its ticket, byte for byte. The
+    asks are held to it by their digests, the loops by the system prompt,
+    paragraphs and fingerprint each record keeps, and the bridge's DeepInfra
+    half by its digests;
+  - every record kept this plan's request;
+  - no answer in them was served by another provider, and every loop draw is
+    an escalation's first call;
+  - the classes are the records'. The first calls' are this plan's and
+    `PLAN_WHOLE.md`'s Stage C's run by run, and `PLAN_PLACEMENT.md`'s as
+    `placement/cost.py` recorded them. The passes' are `PLAN_HALVES.md`'s and
+    `PLAN_CAUSE.md`'s Stage C's arm by arm, and the bridge's half answered and
+    named the right queue as `PLAN_PLACEMENT.md`'s Stage C counts;
+  - every record was asked inside its window.
+
+### E. How wide one prompt's draw is, over every record that sent it
+
+**What it reads.** A draw is one answer to one prompt: level 3's system prompt
+and one user message, a paragraph and a ticket. Every draw read was asked under
+this plan's request, pinned to DeepInfra, and a loop's draw is an escalation's
+first call. 3,726 draws were read. The two kept after a retry for a failed parse
+were left out, because v1's retry message had been sent after the model's first
+answer.
+
+| records | dates, UTC | `v` | `i` | `d` | `e` | `h` | `o` | `r` |
+|---|---|---|---|---|---|---|---|---|
+| `PLAN_PLACEMENT.md`'s smoke run, six runs and the bridge's DeepInfra half | 2026-11-07 and 08 | 555 | — | — | — | — | — | — |
+| `PLAN_WHOLE.md`'s smoke run and six runs | 2026-11-09 and 10 | 244 | — | 175 | — | — | — | — |
+| `PLAN_HALVES.md`'s four sessions | 2026-11-10 and 11 | 302 | — | — | 302 | 301 | 302 | — |
+| `PLAN_CAUSE.md`'s four sessions | 2026-11-25 and 26 | 302 | 302 | — | 302 | — | — | 302 |
+| this plan's smoke run and six runs | 2026-11-28 | 273 | 64 | — | — | — | — | — |
+
+- **The texts.** `v` is v2b's paragraph: every first call of v1b and v1c,
+  v1n's away from its impasses, the bridge's, and arm `v`. `i` adds the impasse
+  notice. `d` is `PLAN_WHOLE.md`'s T1, and `e` the empty base. `h`, `o` and `r`
+  are the sessions' other arms.
+- **A draw's kind** is whole or not whole, for a draft of the right queue, as
+  Stage C classes a first call. 1,597 of `v`'s draws have one.
+- **A text's width** is read over its prompts with two right-queue draws or
+  more, each prompt weighed alike.
+  - *p* is the mean of their shares whole.
+  - *Agreement* is the mean share of a prompt's pairs of draws that drew the
+    same kind, and *chance* the agreement a coin at *p* would give.
+  - κ is the agreement above chance, over what chance leaves: the share of one
+    draw's spread that lies between tickets.
+
+| text | window | prompts | draws | *p* | agreement | chance | κ | one kind every time | if a coin |
+|---|---|---|---|---|---|---|---|---|---|
+| `v` | early | 196 | 895 | 0.3782 | 0.7351 | 0.5297 | 0.4368 | 104 | 52.6 |
+| `v` | late | 155 | 509 | 0.3320 | 0.7062 | 0.5564 | 0.3378 | 90 | 58.5 |
+| `v` | both | 225 | 1,466 | 0.3429 | 0.7523 | 0.5494 | 0.4504 | 109 | 46.1 |
+| `i` | late | 119 | 326 | 0.7650 | 0.7877 | 0.6404 | 0.4095 | 86 | 65.3 |
+| `d` | early | 39 | 100 | 0.5043 | 0.6752 | 0.5000 | 0.3504 | 25 | 14.9 |
+| `h` | early | 120 | 268 | 0.3206 | 0.7361 | 0.5644 | 0.3942 | 84 | 64.1 |
+| `e` | early | 125 | 277 | 0.7837 | 0.6592 | 0.6610 | −0.0053 | 80 | 79.5 |
+| `e` | late | 131 | 292 | 0.7494 | 0.6555 | 0.6244 | 0.0828 | 82 | 78.3 |
+| `e` | both | 136 | 585 | 0.7546 | 0.6652 | 0.6297 | 0.0961 | 54 | 44.1 |
+| `o` | early | 125 | 278 | 0.6283 | 0.5904 | 0.5329 | 0.1231 | 70 | 62.9 |
+
+- **`r` has no width to read.** It named the right queue in 15 of its 302
+  draws, and only two prompts drew it twice.
+- **Under `v`, over both windows, 81 of the 225 prompts were never whole and
+  28 always.** The other 116 drew both kinds.
+- **At the defaults' 40 prompts there is little to spread**: *p* is 0.0638 and
+  κ 0.0576. At the other 185, *p* is 0.4032 and κ 0.4247.
+- **The loops and the asks draw alike.** κ is 0.4230 over the 170 prompts the
+  loops drew twice or more, and 0.3816 over the asks' 136.
+
+**The two windows.** `PLAN_HALVES.md` and `PLAN_CAUSE.md` asked `v` and `e`
+alone at the same tickets, a window apart.
+
+| text | prompts | early, whole | late, whole | late less early, the mean by prompt | late above | late below | level |
+|---|---|---|---|---|---|---|---|
+| `v` | 135 | 104 of 278 | 97 of 292 | −0.0237 | 28 | 31 | 76 |
+| `e` | 136 | 225 of 288 | 219 of 297 | −0.0353 | 29 | 37 | 70 |
+
+- **The early window's loops drew what the early asks drew.** At the prompts
+  `PLAN_HALVES.md` asked, `PLAN_PLACEMENT.md`'s and `PLAN_WHOLE.md`'s first
+  calls under `v` were whole in 148 of 392, 0.3776. The asks' share at the same
+  tickets, weighed in the loops' proportions as D4 weighs it, is 0.4098. 329 of
+  the loops' 721 right-queue first calls were at prompts with no right-queue ask
+  of `PLAN_HALVES.md`.
+- **Prompt by prompt, the windows part both ways.** Of the 51 prompts of `v`
+  with four right-queue draws or more in each window, 4 moved down by 2/5 or
+  more and 3 up, and their mean moved −0.0128. At four to fourteen draws a
+  window a coin moves that far often, so no single prompt is read here as
+  having moved.
+
+**Case 44, `H01`'s first ticket.** Its prompt under `v` was drawn 16 times, and
+named `SECURITY_INCIDENT` every time.
+
+| record | window | how it was asked | class |
+|---|---|---|---|
+| `PLAN_PLACEMENT.md`'s v1c r1 | early | an impasse | cut by one |
+| its v1b r1 | early | an impasse | cut by one |
+| its v1c r2 | early | a reported error | cut by one |
+| its v1b r2 | early | a reported error | **whole** |
+| its v1c r3 | early | an impasse | cut by one |
+| its v1b r3 | early | a reported error | cut by one |
+| its bridge | early | alone | cut by one |
+| `PLAN_WHOLE.md`'s v1c r2 | early | a reported error | cut by one |
+| its v1c r3 | early | an impasse | cut by one |
+| `PLAN_HALVES.md`'s pass 1 | early | alone | cut by one |
+| its pass 2 | early | alone | **whole** |
+| `PLAN_CAUSE.md`'s pass 1 | late | alone | cut by one |
+| its pass 2 | late | alone | cut by one |
+| this plan's v1c r2 | late | an impasse | **whole** |
+| its v1c r3 | late | an impasse | cut by one |
+| its v1n r3 | late | a reported error | **whole** |
+
+- **4 of 16 were whole**: 2 of 11 in the early window, and 2 of 5 in the late
+  one. The other 12 were cut by one listed rule, and the 16 drew four rules.
+- **Under `i` it was whole all three times**: at v1n r2's impasse, and in both
+  of `PLAN_CAUSE.md`'s asks.
+- **For a §0 that reads three runs an arm.** If every run sends this prompt
+  once, at 1/4 a median of three gets `H01`'s region whole with probability
+  5/32. Two arms' medians then part on this ticket alone with probability
+  135/512, about a quarter.
+- **Not every run sends it.** Of the 18 runs, 14 sent case 44 a first call: 11
+  under `v`, 2 under T1 and 1 under `i`. In the other 4 the base decided it,
+  and no report came.
+
+**The queue and the rule.** Under `v`, two draws of one prompt named the same
+queue in 0.9353 of their pairs, over 229 prompts, 198 of which named one queue
+every time. They drew the same rule, the same queue over the same points, in
+0.4670 of their pairs, over 225 prompts, 47 of which drew one rule every time.
+
+**Read after the verdicts: the texts that hide the base give the ticket a
+say, and those that call it empty do not.**
+- **Hidden.** κ was 0.34 to 0.45 under `v`, `h`, `i` and T1. Each tells the
+  model the base is not shown.
+- **Empty.** Under `e` and `o`, which say the base is empty, κ was at most
+  0.13: −0.0053 and 0.0828 under `e` in each window, and 0.1231 under `o`.
+- **So under the empty base** whether a draft is whole is close to a coin at
+  about three in four, whatever the ticket: 1 of `e`'s 136 prompts was never
+  whole. Under the hidden base some tickets are cut every time, and others
+  written whole.
+
+### The expectation
+
+Written in the module's docstring before the reading ran, and committed before
+it, in `cfba441`. It is not signed, and it is on no scoreboard.
+
+| clause | reading | |
+|---|---|---|
+| E1, at the prompts both plans asked with a right-queue ask in each window, the mean of the late window's share whole less the early window's within 1/10 of zero, under `v` and under `e` | −0.0237 over 135 prompts under `v`, −0.0353 over 136 under `e` | **holds** |
+| E2, the early window's loops' share whole under `v` at the prompts `PLAN_HALVES.md` asked within 3/20 of those asks' share at their tickets | 148 of 392, 0.3776, against 0.4098 | **holds** |
+| E3, in each window, κ under `v` between 1/5 and 1/2 | 0.4368 over 196 prompts early, 0.3378 over 155 late | **holds** |
+| E4, case 44's prompt under `v` with ten right-queue draws or more, and its share whole between 1/5 and 3/5 | 4 of 16 | **holds** |
+| E5, under `v`, the agreement on the queue above the agreement on the kind | 0.9353 against 0.7523 | **holds** |
+
+**All five hold, the bet among them (E3).**
+- **The drafter expected κ near 0.37 in each window.** It came out 0.4368 in
+  the early window and 0.3378 in the late one, on either side of it.
+- **E4 holds by one draw.** Had one of the four whole draws been cut, 3 of 16
+  would fall under its line.
+
+### What it says
+
+- **One prompt's draw is wide, and the ticket decides part of it.** Under `v`,
+  between a third and nearly a half of one draw's spread in kind lies between
+  tickets, and the rest is the draw. Two draws of one prompt drew the same kind
+  three times in four, where a coin at the mean share would agree a little over
+  half the time. They named the same queue more than nine times in ten, and drew
+  the same rule fewer than half the time.
+- **The draw did not move between the windows.** On the mean over prompts, `v`
+  and `e` were drawn whole alone as often on 2026-11-25 and 26 as on 2026-11-10
+  and 11, within 0.04. The early window's loops drew what the early asks drew, as D4
+  found in the late window. So a loop's first call is a draw of an asked prompt
+  in both windows, and every record's draws of one prompt can be read together.
+- **`H01`'s first ticket is a coin weighted against the region.** Under `v` it
+  was whole in 4 of 16 draws, in both windows. Three runs an arm that each send
+  it once get its region whole in a median with probability 5/32, and two arms'
+  medians part on it about one time in four. Under the impasse notice it was
+  whole every time.
+- **Under the empty base the draw is close to a coin.** It is the texts that
+  hide the base that make some tickets cut every time.
+
+### What it does not settle
+
+1. **What the width does to a run's own figures.** A run's first calls are
+   draws, so its share whole at its impasses can be redrawn prompt by prompt at
+   the records' shares, its tickets held. Free on the records. What a base
+   decides cannot be redrawn so: another draft changes which tickets escalate
+   after it.
+2. **Whether the width is the provider's.** Baidu's records sent `v`'s bytes
+   under another request, and are left out here. Free on the records.
+3. **Why the hidden base makes the cut a ticket's.** `FINDINGS_HALVES.md` read
+   the hidden half as making the model read the impasse as a conflict between
+   two listed rules, settled by a cut. Which tickets offer it such a conflict
+   every time is not read here. The reasoning is kept whole. Free on the
+   records.
+4. **The review notice that says what the base decided, and a first-call text
    that gets a missing default written whole**, are still Stage C's sixth item.
    Calls.
 
@@ -1538,6 +1773,12 @@ results_impasse/notice.json        POST-RUN: the notice's first calls, prompt by
                                    call of the six runs with its prompt, kind and five codes, beside
                                    PLAN_CAUSE.md's asks of the same prompts, and the reported errors
                                    ticket by ticket and run by run
+results_impasse/draws.json         POST-RUN: how wide one prompt's draw is: every draw of five
+                                   plans' records under this plan's request, held to its prompt's
+                                   bytes, with its class, kind, queue and rule; each text's width
+                                   by window; the drift between the windows on the asks; the
+                                   early loops beside the asks; case 44's draws; and, added after
+                                   the first run, the counts behind the tables
 ```
 
 What OpenRouter billed was read by generation id, and is kept outside git.
