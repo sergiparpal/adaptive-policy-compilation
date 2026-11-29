@@ -1,5 +1,32 @@
 # PLAN_IMPASSE — the loop whose first call is told, at an impasse, that no rule of the base matches, beside v1c, under half the errors reported
 
+> **[CLOSED 2026-11-29] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-11-28, before any figure of the plan existed. The six rows were
+> adjudicated the same day.
+> - **`IM-b` and `IM-f` hold.**
+> - **`IM-a`, `IM-d` and `IM-e` hold, thin.**
+> - **`IM-c` is refuted, thin**, as the drafter bet.
+> - `IM-g` is reported.
+>
+> **The figures are owned by
+> [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Three things went otherwise than this file says.** The findings give each.
+> - **§0 found v1c's bases within two hundredths of each other in a period.** In
+>   this period they spread far wider, because one base lost a third of
+>   `SECURITY_INCIDENT`.
+> - **§1 said v1n's calls would fall between `PLAN_WHOLE.md`'s v1c and v1d
+>   runs'.** Two of v1n's three runs made fewer than v1d's.
+> - **The runs took less time than §1 priced**: under seven hours, summed,
+>   against 15 to 30. §1's money, under a dollar, held.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-11-28. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-11-28, completed against its package the
 same day, unsigned.** Under hard rule 2 of `CLAUDE.md` a model may draft a band
 and may not sign it. **Nothing runs and no record is written until Sergi has
