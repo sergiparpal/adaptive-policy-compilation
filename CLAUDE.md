@@ -182,8 +182,8 @@ the FINDINGS.
 2026-11-05 `channel/run.py`, since 2026-11-07 `placement/run.py`, since
 2026-11-09 `whole/run.py`, since 2026-11-10 `halves/ask.py`, and since
 2026-11-12 `corrections/run.py` and `corrections/ask.py`, and since 2026-11-18
-`ranked/run.py` and `ranked/ask.py`, and since 2026-11-25 `cause/ask.py`, all
-twenty-three below. It
+`ranked/run.py` and `ranked/ask.py`, and since 2026-11-25 `cause/ask.py`, and
+since 2026-11-28 `impasse/run.py`, all twenty-four below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -1935,6 +1935,81 @@ supervisor ran them one at a time, committed each record alone and pushed it to
 one pull request. The merge waited for Sergi's word, and went in by auto-merge
 once CI was green.
 
+**`PLAN_IMPASSE.md` closed on 2026-11-29: the loop whose first call is told, at
+an impasse, that no rule of the base matches.** Seven signed rows: six
+adjudicated, five held and one refuted, and one reported. Sergi signed §0 on
+2026-11-28, before any figure it governs existed.
+- **What it asked.** It ran `PLAN_PLACEMENT.md`'s v1c arm again with level 3's
+  manual and reasoning on, three runs an arm, the arms alternating, under
+  `PLAN_CHANNEL.md`'s channel at coverage 1/2, run `k` of each under the draws
+  of that plan's c r`k`.
+  - **v1c** is that plan's arm, called and not changed.
+  - **v1n** is v1c with `PLAN_CAUSE.md`'s impasse notice, arm `i`'s paragraph,
+    at the first call of each escalation whose cause is an IMPASSE, and nowhere
+    else. The placement call repeats the conversation, so it carries the notice
+    too.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_impasse/FINDINGS_IMPASSE.md`, and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same rules back, so a paid run does not start
+  without Sergi asking for it.
+- **The gate.** Every writer in `impasse/` refuses while the plan carries a
+  blank signature line. The gate reads `PLAN_IMPASSE.md` and no other plan, and
+  counts every such line.
+- **What it calls.** `placement/`, `whole/`, `channel/`, `reasoned_loop/`,
+  `cause/`, `manual/`, `blind/`, `authorship/`, `escalations/`, `reuse/` and
+  `rung2/` are called by it and not edited. Its proposer and its asker are
+  `placement/`'s, with that plan's pin. The notice reaches the proposer as a
+  flag the loop sets from the escalation's cause, and from nothing else.
+- **It sends the manual's texts again**, so its proposer-path modules are
+  watched as the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m impasse.run --dry-run                                    # IM-g1..IM-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m impasse.sample                          # Stage A, free
+    PYTHONHASHSEED=0 python3 -m impasse.score                           # Stage C, free, from the runs
+    PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --smoke            # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --arm v1c --rep 1  # then §2.3's order, never side by side
+
+**Told at an impasse that no rule of the base matches, the loop's first call
+writes the governing region whole more often** (`IM-a` holds, thin), **the
+round lets those drafts be born** (`IM-f` holds), **and they take impasses
+away** (`IM-e` holds, thin). **And the base decides no more of the function for
+it** (`IM-c` refuted, thin; `IM-d` holds, thin). A text that works asked alone
+can carry into the loop and compile nothing more. The loop chooses which
+tickets a text meets, and what a base loses may lie where the text is never
+sent. A plan that moves a text into a loop should read where the bases lose
+before it bets on the function.
+
+**At the defaults it still narrows** (`IM-b` holds), as `PLAN_CAUSE.md`'s
+reading found it asked alone. A first-call text that gets a missing default
+written whole is still to be asked.
+
+**A text sent at one cause changes which cause later tickets meet.** A whole
+draft at an earlier impasse covers a later ticket, which then meets the base as
+a decision, and the channel reports it at half the draws. The one pair the
+notice's arm gained turned on such a ticket, answered under v1c's text. A plan
+that sends a text at one cause should count the tickets whose cause the arm
+changed.
+
+**One ticket's draw can carry a pair.** The same messages at the security
+keyword's first ticket drew a cut in one arm and the region whole in the other,
+and the bet's verdict turned on it. A plan that reads three runs an arm should
+say in §0 what one ticket whose rule governs a large share of the space does to
+its medians.
+
+**Name the clock.** The records keep UTC and the machine's commits carry CET,
+so Stage C's record is dated a day before its commit.
+
+**Its runs were launched by the agent, as §2.5 let Sergi choose.** A
+supervisor ran them one at a time, committed each record alone and pushed it to
+one pull request. No run met a refusal for the rate or an outage. It never
+merged: the merge is Sergi's.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -1947,7 +2022,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py` and `impasse/run.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -2042,7 +2117,7 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 2026-11-09, `whole/run.py`, since 2026-11-10, `halves/ask.py`, and since
 2026-11-12, `corrections/run.py` and `corrections/ask.py`, and since
 2026-11-18, `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25,
-`cause/ask.py`.
+`cause/ask.py`, and since 2026-11-28, `impasse/run.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

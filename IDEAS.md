@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of November 26, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of November 29, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -153,7 +153,10 @@ seven signed rows, four held, one refuted, one with no value and one reported,
 written up in `results_cause/`. **Two things its Stage C left free were read
 POST-RUN the same day**, and the two items they answer are struck in place.
 **One thing those two left free was read POST-RUN the same day too**, and the
-item it answers is struck in place.
+item it answers is struck in place. **The loop whose first call is told, at an
+impasse, that no rule of the base matches closed on November 29, 2026**:
+`PLAN_IMPASSE.md`, seven signed rows, five held, one refuted and one reported,
+written up in `results_impasse/`. The item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -165,6 +168,20 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The loop that sends the impasse notice at its impasses.** November 29,
+  2026, `PLAN_IMPASSE.md`, forty-nine cents. `PLAN_PLACEMENT.md`'s v1c ran at
+  level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage
+  1/2, beside v1n: v1c with `PLAN_CAUSE.md`'s impasse notice at the first call
+  of each impasse, and nowhere else. Three runs an arm, alternating, in one
+  period.
+  - **The first call wrote the governing region whole about twice as often**
+    at the impasses, and still narrowed at the defaults.
+  - **The round let every whole draft it drew be born**, and they took
+    impasses away.
+  - **The base decided no more of the function for it.** The one pair v1n
+    gained turned on `H01`'s first ticket, which the notice never reached.
+
+  What it leaves is in its own section below. `results_impasse/`.
 - **The loop's first call, told why its ticket escalated.** November 26, 2026,
   `PLAN_CAUSE.md`, a dollar and nine cents. The loop's first call was asked
   alone, with level 3's manual and reasoning on, pinned to DeepInfra, at
@@ -568,6 +585,11 @@ against, a threshold a next run would have to clear.
   asked for the governing rule's region whole cut at the queue's tickets six
   times in eight, and its bases recall less of the queue than v1c's, run for run
   (`WR-f` refuted). See *What `PLAN_WHOLE.md` opens*.
+  **[NOTE 2026-11-29] Nor the impasse notice in the loop.** Under
+  `PLAN_IMPASSE.md` every escalation at the queue's tickets was a reported
+  error or a conflict, so the notice reached none of them. Both arms' median
+  recall of the queue over the space is 32/63. See *What `PLAN_IMPASSE.md`
+  opens*.
 - **Online ordering.** It was Step B of rung 4 and it was decided not to run it:
   the asymmetry already answers the question and online ordering would only
   degrade things further. It is noted that it is a different problem from Step A
@@ -577,6 +599,67 @@ against, a threshold a next run would have to clear.
   feedback recovers far more of what full supervision does than rung 4 credited
   (see the erratum in `FINDINGS4.md` §1), so "it would only degrade things
   further" now rests on a smaller margin than when it was written.
+
+---
+
+## What `PLAN_IMPASSE.md` opens and does not resolve
+
+Closed November 29, 2026. It ran `PLAN_PLACEMENT.md`'s v1c at level 3 with
+reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside
+v1n: v1c with `PLAN_CAUSE.md`'s impasse notice at the first call of each
+impasse, and nowhere else. Three runs an arm, alternating, in one period.
+
+At its impasses the first call wrote the governing region whole about twice as
+often, and still narrowed at the defaults. The round let every whole draft be
+born, and they took impasses away. The base decided no more of the function for
+it. The one pair v1n gained turned on `H01`'s first ticket, which the notice
+never reached: a whole draft at an earlier impasse had made it a reported
+error, answered under v1c's text. What that leaves:
+
+- **Why v1n r2's whole births lost points under their own rules.** A whole
+  draft was born at an impasse for `H13`, `H01` and `H17`, no narrower rule of
+  another queue lies inside one of them, and 3,600 of their points were lost.
+  The right edges refused for a cycle leave 2,120 points open in that base.
+  Which rules took the points, and through which edges, is free on the records.
+- **Why v1n r1 lost the rarest queue**, under draws that let v1c r1 recall
+  19/21 of it. Every first call at the queue's tickets carried v1c's text in
+  both arms, and at case 257 v1c wrote `H05`'s region whole where v1n cut it.
+  Whether the base the notice built changed what those calls met, or the draw
+  did, is free on the records.
+- **How often one first call draws `H01`'s region whole.** The same messages at
+  case 44 drew a cut in v1c r3 and the region whole in v1n r3, and the pair's
+  verdict turned on it. Asking that first call several times would say how much
+  of a loop's spread one ticket's draw is. Calls, few.
+- **Why the notice wrote `H08` and `H28` whole and never `H29`.** It wrote 4 of
+  10 drafts whole at the first two, and none of 8 at the catch-all. On few
+  drafts, and the notes and the reasoning are kept whole. Free on the records.
+- **Why the notice works in the loop.** No stage codes the notes or the
+  reasoning. Free on the records.
+- **The review notice that says what the base decided**, and **a first-call
+  text that gets a missing default written whole**, are still
+  *What `PLAN_CAUSE.md` opens*'s. In four runs of six most of what a base lost
+  lay under rules whose tickets met no impasse, so the first is where the loss
+  is. Calls.
+
+Lessons it leaves:
+
+- **A text that works asked alone can carry into the loop and compile nothing
+  more.** The loop chooses which tickets a text meets, and what a base loses
+  may lie where the text is never sent. A plan that moves a text into a loop
+  should read where the bases lose before it bets that the text's gain reaches
+  the function. This one did, and its bet held.
+- **A text sent at one cause changes which cause later tickets meet.** A whole
+  draft at an earlier impasse covers a later ticket, which then meets the base
+  as a decision, right or wrong, and is reported at half the draws. In v1n r3
+  the ticket the pair turned on was such a report. A plan that sends a text at
+  one cause should count the tickets whose cause the arm changed.
+- **One ticket's draw can carry a pair, and so a median.** Four of the six
+  verdicts are thin, each by one v1c run, and the bet's verdict turned on case
+  44's draft. A plan that reads three runs an arm should say in §0 what one
+  ticket whose rule governs a quarter of the space does to its medians.
+- **Name the clock.** The records keep UTC, and the machine's commits carry
+  CET, so Stage C's record is dated a day before its commit. A findings record
+  should say which clock a date is read on.
 
 ---
 
@@ -598,10 +681,12 @@ under the empty base, and stopped reading a conflict between two of the
 manual's rules. Told of the review, it named another queue in nearly every
 answer. What that leaves:
 
-- **The loop that sends the impasse notice at its impasses**, beside v1c as it
-  is, at level 3 with reasoning on. §12 of `PLAN_CAUSE.md` names it. The open
-  questions are whether whole first calls at the impasses compile more of the
-  policy, and what the placement round then does with them. Calls.
+- ~~**The loop that sends the impasse notice at its impasses**, beside v1c as it
+  is, at level 3 with reasoning on.~~ **Run by `PLAN_IMPASSE.md`, closed on
+  2026-11-29.** §12 of `PLAN_CAUSE.md` named it. Whole first calls at the
+  impasses doubled, the round let every one be born, and the base decided no
+  more of the function for them (`IM-a` holds, thin; `IM-f` holds; `IM-c`
+  refuted, thin). See *What `PLAN_IMPASSE.md` opens*.
   **[NOTE 2026-11-26, later] Read POST-RUN, expect narrowings at the defaults.**
   At the tickets of `H08`, `H28` and `H29` the notice is read as the default
   missing from the base, and the first call writes its ticket's own
@@ -612,6 +697,9 @@ answer. What that leaves:
   writes it where the default's region holds many. A plan for the loop should
   say in §0 what it reads where the first call writes such a rule.
   `FINDINGS_CAUSE.md`, *One thing the two readings left free*, C.
+  **[NOTE 2026-11-29] In the loop it still narrowed there** (`IM-b` holds): 4
+  of 18 right-queue drafts at the defaults' impasses whole, and none of the 8 at
+  `H29`'s. `FINDINGS_IMPASSE.md`, *The first-call drafts*.
 - ~~**Which queue the review notice names, and why.**~~ **Read POST-RUN on
   2026-11-26** (`FINDINGS_CAUSE.md`, *Two things Stage C left free*, A). The
   model takes the decision for the manual's first match, rules that queue out,
@@ -648,6 +736,9 @@ answer. What that leaves:
   notice could say that the rules nested in the missing rule stand, and win
   inside it without a declaration. Or the system prompt could say what a rule
   that holds others does under level 1. Calls.
+  **[NOTE 2026-11-29] Still open after the loop.** Sent inside the loop, the
+  notice narrowed at the defaults as it did alone (`IM-b` holds). See *What
+  `PLAN_IMPASSE.md` opens*.
 - **Why the empty base writes the few whole less often than the three.** Under
   `e`, the rules whose regions hold one to three rules of another queue were
   written whole less often than the three, on both passes. Free on the
@@ -656,6 +747,9 @@ answer. What that leaves:
   every escalation on record there was a reported error or a conflict. What
   reaches those tickets is the review notice's text, so the route there is a
   report that keeps the queue. Calls.
+  **[NOTE 2026-11-29] The loop that sends it confirms it.** In
+  `PLAN_IMPASSE.md`'s six runs the notice reached none of the queue's tickets.
+  `FINDINGS_IMPASSE.md`, *The rarest queue's first calls*.
 
 Lessons it leaves:
 
