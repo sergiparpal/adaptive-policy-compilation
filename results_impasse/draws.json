@@ -1,14 +1,14 @@
 {
   "_env": {
-    "recorded_at": "2026-11-29T18:27:48Z",
+    "recorded_at": "2026-11-29T18:45:55Z",
     "python": "3.12.3",
     "openai": null,
     "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
     "pythonhashseed": "0",
-    "git_commit": "cfba441cc08690785211056011c93b8358aebf9f",
+    "git_commit": "d5487e0779764917ab205c1dc4830c9faf4ba4bb",
     "git_dirty": true,
     "code_dirty": false,
-    "code_digest": "0c4ed1f63fe0395c"
+    "code_digest": "0687ae71e825525e"
   },
   "plan": "PLAN_IMPASSE.md",
   "signature": {
@@ -2040,6 +2040,1074 @@
           "cause": "ERROR"
         }
       ]
+    }
+  },
+  "added_after_the_first_run": {
+    "note": "Added after the first run, after its five clauses were read: the counts behind the tables, by plan, source and text, by prompt, and by window. No expectation; no clause moves.",
+    "constants": {
+      "MOVED": "2/5",
+      "AT_LEAST_EACH": 4
+    },
+    "structure": [
+      {
+        "plan": "cause",
+        "source": "ask",
+        "text": "e",
+        "draws": 302,
+        "right_queue": 297,
+        "whole": 219
+      },
+      {
+        "plan": "cause",
+        "source": "ask",
+        "text": "i",
+        "draws": 302,
+        "right_queue": 276,
+        "whole": 217
+      },
+      {
+        "plan": "cause",
+        "source": "ask",
+        "text": "r",
+        "draws": 302,
+        "right_queue": 15,
+        "whole": 9
+      },
+      {
+        "plan": "cause",
+        "source": "ask",
+        "text": "v",
+        "draws": 302,
+        "right_queue": 294,
+        "whole": 98
+      },
+      {
+        "plan": "halves",
+        "source": "ask",
+        "text": "e",
+        "draws": 302,
+        "right_queue": 288,
+        "whole": 225
+      },
+      {
+        "plan": "halves",
+        "source": "ask",
+        "text": "h",
+        "draws": 301,
+        "right_queue": 284,
+        "whole": 92
+      },
+      {
+        "plan": "halves",
+        "source": "ask",
+        "text": "o",
+        "draws": 302,
+        "right_queue": 287,
+        "whole": 184
+      },
+      {
+        "plan": "halves",
+        "source": "ask",
+        "text": "v",
+        "draws": 302,
+        "right_queue": 278,
+        "whole": 104
+      },
+      {
+        "plan": "impasse",
+        "source": "loop",
+        "text": "i",
+        "draws": 64,
+        "right_queue": 63,
+        "whole": 42
+      },
+      {
+        "plan": "impasse",
+        "source": "loop",
+        "text": "v",
+        "draws": 273,
+        "right_queue": 265,
+        "whole": 88
+      },
+      {
+        "plan": "placement",
+        "source": "bridge",
+        "text": "v",
+        "draws": 40,
+        "right_queue": 39,
+        "whole": 13
+      },
+      {
+        "plan": "placement",
+        "source": "loop",
+        "text": "v",
+        "draws": 515,
+        "right_queue": 490,
+        "whole": 198
+      },
+      {
+        "plan": "whole",
+        "source": "loop",
+        "text": "d",
+        "draws": 175,
+        "right_queue": 167,
+        "whole": 92
+      },
+      {
+        "plan": "whole",
+        "source": "loop",
+        "text": "v",
+        "draws": 244,
+        "right_queue": 231,
+        "whole": 102
+      }
+    ],
+    "kinds_by_prompt": {
+      "v": {
+        "both": {
+          "prompts": 225,
+          "never_whole": 81,
+          "always_whole": 28,
+          "both_kinds": 116
+        },
+        "early": {
+          "prompts": 196,
+          "never_whole": 71,
+          "always_whole": 33,
+          "both_kinds": 92
+        },
+        "late": {
+          "prompts": 155,
+          "never_whole": 68,
+          "always_whole": 22,
+          "both_kinds": 65
+        }
+      },
+      "i": {
+        "both": {
+          "prompts": 119,
+          "never_whole": 13,
+          "always_whole": 73,
+          "both_kinds": 33
+        },
+        "early": {
+          "prompts": 0,
+          "never_whole": 0,
+          "always_whole": 0,
+          "both_kinds": 0
+        },
+        "late": {
+          "prompts": 119,
+          "never_whole": 13,
+          "always_whole": 73,
+          "both_kinds": 33
+        }
+      },
+      "d": {
+        "both": {
+          "prompts": 39,
+          "never_whole": 12,
+          "always_whole": 13,
+          "both_kinds": 14
+        },
+        "early": {
+          "prompts": 39,
+          "never_whole": 12,
+          "always_whole": 13,
+          "both_kinds": 14
+        },
+        "late": {
+          "prompts": 0,
+          "never_whole": 0,
+          "always_whole": 0,
+          "both_kinds": 0
+        }
+      },
+      "e": {
+        "both": {
+          "prompts": 136,
+          "never_whole": 1,
+          "always_whole": 53,
+          "both_kinds": 82
+        },
+        "early": {
+          "prompts": 125,
+          "never_whole": 5,
+          "always_whole": 75,
+          "both_kinds": 45
+        },
+        "late": {
+          "prompts": 131,
+          "never_whole": 9,
+          "always_whole": 73,
+          "both_kinds": 49
+        }
+      },
+      "h": {
+        "both": {
+          "prompts": 120,
+          "never_whole": 63,
+          "always_whole": 21,
+          "both_kinds": 36
+        },
+        "early": {
+          "prompts": 120,
+          "never_whole": 63,
+          "always_whole": 21,
+          "both_kinds": 36
+        },
+        "late": {
+          "prompts": 0,
+          "never_whole": 0,
+          "always_whole": 0,
+          "both_kinds": 0
+        }
+      },
+      "o": {
+        "both": {
+          "prompts": 125,
+          "never_whole": 20,
+          "always_whole": 50,
+          "both_kinds": 55
+        },
+        "early": {
+          "prompts": 125,
+          "never_whole": 20,
+          "always_whole": 50,
+          "both_kinds": 55
+        },
+        "late": {
+          "prompts": 0,
+          "never_whole": 0,
+          "always_whole": 0,
+          "both_kinds": 0
+        }
+      },
+      "r": {
+        "both": {
+          "prompts": 2,
+          "never_whole": 0,
+          "always_whole": 1,
+          "both_kinds": 1
+        },
+        "early": {
+          "prompts": 0,
+          "never_whole": 0,
+          "always_whole": 0,
+          "both_kinds": 0
+        },
+        "late": {
+          "prompts": 2,
+          "never_whole": 0,
+          "always_whole": 1,
+          "both_kinds": 1
+        }
+      }
+    },
+    "windows_by_prompt": {
+      "prompts": 51,
+      "mean_moved": {
+        "fraction": "-403/31416",
+        "value": -0.012828
+      },
+      "moved_down": 4,
+      "moved_up": 3,
+      "rows": [
+        {
+          "ticket": 68,
+          "early": [
+            4,
+            5
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "-4/5",
+            "value": -0.8
+          }
+        },
+        {
+          "ticket": 941,
+          "early": [
+            3,
+            6
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "-1/2",
+            "value": -0.5
+          }
+        },
+        {
+          "ticket": 1951,
+          "early": [
+            7,
+            14
+          ],
+          "late": [
+            0,
+            12
+          ],
+          "moved": {
+            "fraction": "-1/2",
+            "value": -0.5
+          }
+        },
+        {
+          "ticket": 954,
+          "early": [
+            6,
+            9
+          ],
+          "late": [
+            2,
+            9
+          ],
+          "moved": {
+            "fraction": "-4/9",
+            "value": -0.444444
+          }
+        },
+        {
+          "ticket": 58,
+          "early": [
+            7,
+            9
+          ],
+          "late": [
+            3,
+            7
+          ],
+          "moved": {
+            "fraction": "-22/63",
+            "value": -0.349206
+          }
+        },
+        {
+          "ticket": 13,
+          "early": [
+            8,
+            12
+          ],
+          "late": [
+            2,
+            5
+          ],
+          "moved": {
+            "fraction": "-4/15",
+            "value": -0.266667
+          }
+        },
+        {
+          "ticket": 55,
+          "early": [
+            6,
+            7
+          ],
+          "late": [
+            3,
+            5
+          ],
+          "moved": {
+            "fraction": "-9/35",
+            "value": -0.257143
+          }
+        },
+        {
+          "ticket": 155,
+          "early": [
+            4,
+            8
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "-1/4",
+            "value": -0.25
+          }
+        },
+        {
+          "ticket": 851,
+          "early": [
+            2,
+            4
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "-1/4",
+            "value": -0.25
+          }
+        },
+        {
+          "ticket": 1229,
+          "early": [
+            2,
+            8
+          ],
+          "late": [
+            0,
+            7
+          ],
+          "moved": {
+            "fraction": "-1/4",
+            "value": -0.25
+          }
+        },
+        {
+          "ticket": 35,
+          "early": [
+            2,
+            11
+          ],
+          "late": [
+            0,
+            5
+          ],
+          "moved": {
+            "fraction": "-2/11",
+            "value": -0.181818
+          }
+        },
+        {
+          "ticket": 227,
+          "early": [
+            3,
+            7
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "-5/28",
+            "value": -0.178571
+          }
+        },
+        {
+          "ticket": 257,
+          "early": [
+            8,
+            10
+          ],
+          "late": [
+            5,
+            8
+          ],
+          "moved": {
+            "fraction": "-7/40",
+            "value": -0.175
+          }
+        },
+        {
+          "ticket": 135,
+          "early": [
+            7,
+            7
+          ],
+          "late": [
+            5,
+            6
+          ],
+          "moved": {
+            "fraction": "-1/6",
+            "value": -0.166667
+          }
+        },
+        {
+          "ticket": 1063,
+          "early": [
+            3,
+            4
+          ],
+          "late": [
+            3,
+            5
+          ],
+          "moved": {
+            "fraction": "-3/20",
+            "value": -0.15
+          }
+        },
+        {
+          "ticket": 34,
+          "early": [
+            1,
+            7
+          ],
+          "late": [
+            0,
+            6
+          ],
+          "moved": {
+            "fraction": "-1/7",
+            "value": -0.142857
+          }
+        },
+        {
+          "ticket": 369,
+          "early": [
+            1,
+            8
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "-1/8",
+            "value": -0.125
+          }
+        },
+        {
+          "ticket": 16,
+          "early": [
+            1,
+            9
+          ],
+          "late": [
+            0,
+            5
+          ],
+          "moved": {
+            "fraction": "-1/9",
+            "value": -0.111111
+          }
+        },
+        {
+          "ticket": 10,
+          "early": [
+            1,
+            12
+          ],
+          "late": [
+            0,
+            5
+          ],
+          "moved": {
+            "fraction": "-1/12",
+            "value": -0.083333
+          }
+        },
+        {
+          "ticket": 1264,
+          "early": [
+            2,
+            6
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "-1/12",
+            "value": -0.083333
+          }
+        },
+        {
+          "ticket": 1432,
+          "early": [
+            2,
+            12
+          ],
+          "late": [
+            1,
+            10
+          ],
+          "moved": {
+            "fraction": "-1/15",
+            "value": -0.066667
+          }
+        },
+        {
+          "ticket": 180,
+          "early": [
+            6,
+            7
+          ],
+          "late": [
+            5,
+            6
+          ],
+          "moved": {
+            "fraction": "-1/42",
+            "value": -0.02381
+          }
+        },
+        {
+          "ticket": 1,
+          "early": [
+            0,
+            12
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 3,
+          "early": [
+            12,
+            12
+          ],
+          "late": [
+            5,
+            5
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 5,
+          "early": [
+            0,
+            9
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 19,
+          "early": [
+            0,
+            11
+          ],
+          "late": [
+            0,
+            7
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 25,
+          "early": [
+            8,
+            8
+          ],
+          "late": [
+            4,
+            4
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 105,
+          "early": [
+            0,
+            8
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 138,
+          "early": [
+            0,
+            7
+          ],
+          "late": [
+            0,
+            4
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 141,
+          "early": [
+            9,
+            9
+          ],
+          "late": [
+            5,
+            5
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 339,
+          "early": [
+            1,
+            4
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 658,
+          "early": [
+            2,
+            10
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "1/20",
+            "value": 0.05
+          }
+        },
+        {
+          "ticket": 50,
+          "early": [
+            1,
+            7
+          ],
+          "late": [
+            1,
+            5
+          ],
+          "moved": {
+            "fraction": "2/35",
+            "value": 0.057143
+          }
+        },
+        {
+          "ticket": 49,
+          "early": [
+            1,
+            8
+          ],
+          "late": [
+            1,
+            5
+          ],
+          "moved": {
+            "fraction": "3/40",
+            "value": 0.075
+          }
+        },
+        {
+          "ticket": 0,
+          "early": [
+            11,
+            12
+          ],
+          "late": [
+            5,
+            5
+          ],
+          "moved": {
+            "fraction": "1/12",
+            "value": 0.083333
+          }
+        },
+        {
+          "ticket": 6,
+          "early": [
+            11,
+            12
+          ],
+          "late": [
+            5,
+            5
+          ],
+          "moved": {
+            "fraction": "1/12",
+            "value": 0.083333
+          }
+        },
+        {
+          "ticket": 64,
+          "early": [
+            1,
+            10
+          ],
+          "late": [
+            1,
+            5
+          ],
+          "moved": {
+            "fraction": "1/10",
+            "value": 0.1
+          }
+        },
+        {
+          "ticket": 530,
+          "early": [
+            1,
+            8
+          ],
+          "late": [
+            1,
+            4
+          ],
+          "moved": {
+            "fraction": "1/8",
+            "value": 0.125
+          }
+        },
+        {
+          "ticket": 982,
+          "early": [
+            0,
+            7
+          ],
+          "late": [
+            1,
+            6
+          ],
+          "moved": {
+            "fraction": "1/6",
+            "value": 0.166667
+          }
+        },
+        {
+          "ticket": 2,
+          "early": [
+            0,
+            12
+          ],
+          "late": [
+            1,
+            5
+          ],
+          "moved": {
+            "fraction": "1/5",
+            "value": 0.2
+          }
+        },
+        {
+          "ticket": 85,
+          "early": [
+            0,
+            9
+          ],
+          "late": [
+            1,
+            5
+          ],
+          "moved": {
+            "fraction": "1/5",
+            "value": 0.2
+          }
+        },
+        {
+          "ticket": 44,
+          "early": [
+            2,
+            11
+          ],
+          "late": [
+            2,
+            5
+          ],
+          "moved": {
+            "fraction": "12/55",
+            "value": 0.218182
+          }
+        },
+        {
+          "ticket": 17,
+          "early": [
+            9,
+            12
+          ],
+          "late": [
+            6,
+            6
+          ],
+          "moved": {
+            "fraction": "1/4",
+            "value": 0.25
+          }
+        },
+        {
+          "ticket": 228,
+          "early": [
+            3,
+            4
+          ],
+          "late": [
+            5,
+            5
+          ],
+          "moved": {
+            "fraction": "1/4",
+            "value": 0.25
+          }
+        },
+        {
+          "ticket": 710,
+          "early": [
+            1,
+            10
+          ],
+          "late": [
+            3,
+            8
+          ],
+          "moved": {
+            "fraction": "11/40",
+            "value": 0.275
+          }
+        },
+        {
+          "ticket": 1783,
+          "early": [
+            5,
+            7
+          ],
+          "late": [
+            6,
+            6
+          ],
+          "moved": {
+            "fraction": "2/7",
+            "value": 0.285714
+          }
+        },
+        {
+          "ticket": 4,
+          "early": [
+            3,
+            7
+          ],
+          "late": [
+            3,
+            4
+          ],
+          "moved": {
+            "fraction": "9/28",
+            "value": 0.321429
+          }
+        },
+        {
+          "ticket": 26,
+          "early": [
+            2,
+            5
+          ],
+          "late": [
+            3,
+            4
+          ],
+          "moved": {
+            "fraction": "7/20",
+            "value": 0.35
+          }
+        },
+        {
+          "ticket": 342,
+          "early": [
+            0,
+            9
+          ],
+          "late": [
+            2,
+            4
+          ],
+          "moved": {
+            "fraction": "1/2",
+            "value": 0.5
+          }
+        },
+        {
+          "ticket": 42,
+          "early": [
+            3,
+            11
+          ],
+          "late": [
+            4,
+            5
+          ],
+          "moved": {
+            "fraction": "29/55",
+            "value": 0.527273
+          }
+        },
+        {
+          "ticket": 265,
+          "early": [
+            1,
+            6
+          ],
+          "late": [
+            3,
+            4
+          ],
+          "moved": {
+            "fraction": "7/12",
+            "value": 0.583333
+          }
+        }
+      ]
+    },
+    "counted": {
+      "E1_v": {
+        "early": [
+          104,
+          278
+        ],
+        "late": [
+          97,
+          292
+        ]
+      },
+      "E1_e": {
+        "early": [
+          225,
+          288
+        ],
+        "late": [
+          219,
+          297
+        ]
+      },
+      "E2_loops": {
+        "at_asked_prompts": [
+          148,
+          392
+        ],
+        "right_queue": 721
+      }
     }
   },
   "draws": [
