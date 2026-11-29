@@ -7,6 +7,8 @@ its own: `a2bbc49` on `main`.
   Stage C, this record, the banner that closes the plan and the indexes**
   reached `main` in #314, the pull request this record was opened in, merged
   on 2026-11-29 at Sergi's word.
+- **The POST-RUN reading of four things Stage C left free** reaches it in
+  #316.
 
 Every record names in its `_env` the commit it was written from. All were
 written on #314's branch. The rebase merge gave each of those commits a new hash
@@ -42,8 +44,8 @@ no commit staged one.
 **[NOTE 2026-11-29, later] And two POST-RUN records.** [`lost.json`](lost.json)
 and [`notice.json`](notice.json) are the POST-RUN reading of four things Stage C
 left free.
-- **They were written from `66fea4b`**, on the branch `impasse-readings`: the
-  commit that adds the part each reading read after its first run.
+- **They were written from `66fea4b`**, on the branch of #316: the commit that
+  adds the part each reading read after its first run.
 - **Their code digest is `7eef62b0b5f9a8d0`**, because `impasse/lost.py` and
   `impasse/notice.py` were added after Stage C. Their `_env` says `git_dirty`,
   for the same files, and `code_dirty` is false. The modules Stage C ran did
@@ -1172,7 +1174,7 @@ records alone. They spend nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m impasse.lost` and
 `PYTHONHASHSEED=0 python3 -m impasse.notice`, on 2026-11-29, on the branch
-`impasse-readings`.
+of #316.
 - **The expectations came first.** `e390eba` carries `impasse/lost.py` and its
   eight clauses, and `6d53a3c` carries `impasse/notice.py` and its eight. Each
   was written and committed before its reading ran.
