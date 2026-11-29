@@ -7,8 +7,8 @@ its own: `a2bbc49` on `main`.
   Stage C, this record, the banner that closes the plan and the indexes**
   reached `main` in #314, the pull request this record was opened in, merged
   on 2026-11-29 at Sergi's word.
-- **The POST-RUN reading of four things Stage C left free** reaches it in
-  #316.
+- **The POST-RUN reading of four things Stage C left free** reached it in
+  #316, merged on 2026-11-29 at Sergi's word.
 
 Every record names in its `_env` the commit it was written from. All were
 written on #314's branch. The rebase merge gave each of those commits a new hash
@@ -44,12 +44,14 @@ no commit staged one.
 **[NOTE 2026-11-29, later] And two POST-RUN records.** [`lost.json`](lost.json)
 and [`notice.json`](notice.json) are the POST-RUN reading of four things Stage C
 left free.
-- **They were written from `66fea4b`**, on the branch of #316: the commit that
-  adds the part each reading read after its first run.
+- **They were written from `66fea4b`**, on the branch of #316, which is
+  `46771c1` on `main`: the commit that adds the part each reading read
+  after its first run.
 - **Their code digest is `7eef62b0b5f9a8d0`**, because `impasse/lost.py` and
-  `impasse/notice.py` were added after Stage C. Their `_env` says `git_dirty`,
-  for the same files, and `code_dirty` is false. The modules Stage C ran did
-  not change.
+  `impasse/notice.py` were added after Stage C. `main` computes it at
+  `46771c1`, and still at the merge of #316. Their `_env` says
+  `git_dirty`, for the same files, and `code_dirty` is false. The modules
+  Stage C ran did not change.
 
 **This record owns every figure in it.**
 
@@ -1175,14 +1177,20 @@ records alone. They spend nothing.
 **What was run.** `PYTHONHASHSEED=0 python3 -m impasse.lost` and
 `PYTHONHASHSEED=0 python3 -m impasse.notice`, on 2026-11-29, on the branch
 of #316.
-- **The expectations came first.** `e390eba` carries `impasse/lost.py` and its
-  eight clauses, and `6d53a3c` carries `impasse/notice.py` and its eight. Each
-  was written and committed before its reading ran.
-- **Each ran first from `6d53a3c`**, and printed the verdicts below. Each module
-  then gained a part read after that run, in `66fea4b`. Neither part carries an
-  expectation, and no clause was changed. Both readings ran again from
-  `66fea4b` and printed the same verdicts.
-- **The records were committed alone after it**, as `666c61f` and `34288c9`.
+- **The expectations came first.** `d66e76a` on `main` carries `impasse/lost.py`
+  and its eight clauses, and `2f21b11` carries `impasse/notice.py` and its
+  eight. Each was written and committed before its reading ran.
+- **Each ran first from `6d53a3c`**, `2f21b11` on `main`, and printed the
+  verdicts below. Each module then gained a part read after that run, in
+  `66fea4b`, `46771c1` on `main`. Neither part carries an expectation, and no
+  clause was changed. Both readings ran again from `66fea4b` and printed the
+  same verdicts.
+- **The records were committed alone after it**, as `2a91311` and `e4b6184` on
+  `main`.
+- **On #316's branch the eight commits were `e390eba`, `6d53a3c`, `66fea4b`,
+  `666c61f`, `34288c9`, `40de8c0`, `8ad52cb` and `0fd48ec`.** Each pair has
+  the same subject, the same tree and the same `git patch-id --stable`, and
+  the GitHub API names #316 behind the eight `main` commits.
 - **Their `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `7eef62b0b5f9a8d0`.
@@ -1431,8 +1439,8 @@ That split was added after the first run.
 ### The expectation
 
 Written in the two modules' docstrings before either reading ran, and committed
-before them, in `e390eba` and `6d53a3c`. It is not signed, and it is on no
-scoreboard.
+before them, in `d66e76a` and `2f21b11` on `main`. It is not signed, and it
+is on no scoreboard.
 
 | clause | reading | |
 |---|---|---|
