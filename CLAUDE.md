@@ -1972,6 +1972,8 @@ The first command is blocking and writes nothing:
     python3 -m impasse.run --dry-run                                    # IM-g1..IM-g4; must pass first
     PYTHONHASHSEED=0 python3 -m impasse.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m impasse.score                           # Stage C, free, from the runs
+    PYTHONHASHSEED=0 python3 -m impasse.lost                            # POST-RUN: what two of v1n's bases lost, and through what
+    PYTHONHASHSEED=0 python3 -m impasse.notice                          # POST-RUN: the notice's first calls, prompt by prompt
     PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --arm v1c --rep 1  # then §2.3's order, never side by side
 
@@ -2001,6 +2003,32 @@ keyword's first ticket drew a cut in one arm and the region whole in the other,
 and the bet's verdict turned on it. A plan that reads three runs an arm should
 say in §0 what one ticket whose rule governs a large share of the space does to
 its medians.
+
+**Read POST-RUN, a whole birth loses its points to the rules born after it.**
+Their answers declare them above it, wrongly, and the engine keeps the side; or
+below it, as the policy orders them, and the engine refuses the side when the
+newborn's own wins, installed first, already reach it, through rules no point
+of the pair sees. A loop that installs a newborn's wins first should say in §0
+what a right loss refused so costs the rule it should lose to.
+
+**Read POST-RUN, a loop's first call is a prompt asked elsewhere.** v1n's first
+call at an impasse was `PLAN_CAUSE.md`'s arm `i`'s prompt, byte for byte under
+the same request, and the loop drew the share whole the asks drew. So the
+notice works in the loop for the reason it works alone. Before reading a
+loop's first calls, look for the same bytes asked alone: they are free draws of
+the same prompt. **And a rare queue can be lost to a draw and a side
+together.** Under one set of draws a draw at one ticket decided a part, and a
+draw at another left a later ticket an impasse, where the notice's first call
+declared a side that let a wrong rule decide one of the queue's tickets
+unreported. **A clause can hold by its letter and miss its account**: the rule
+that decided that ticket was born under the notice, and the other arm had drawn
+the same rule without it.
+
+**And the same bytes can read apart in two arms.** At the reported errors,
+where both arms sent the same messages, a frozen code read the arms apart,
+ticket by ticket and run by run, mostly in words a listed rule's conditions
+also carry. A control that compares a code across arms reads the arms' runs,
+not only their texts.
 
 **Name the clock.** The records keep UTC and the machine's commits carry CET,
 so Stage C's record is dated a day before its commit.
