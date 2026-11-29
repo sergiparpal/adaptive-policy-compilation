@@ -158,7 +158,9 @@ impasse, that no rule of the base matches closed on November 29, 2026**:
 `PLAN_IMPASSE.md`, seven signed rows, five held, one refuted and one reported,
 written up in `results_impasse/`. The item it answers is struck in place.
 **Four things its Stage C left free were read POST-RUN the same day**, and the
-four items they answer are struck in place.
+four items they answer are struck in place. **One thing those four left free
+was read POST-RUN the same day too**, and the item it answers is struck in
+place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -639,10 +641,15 @@ error, answered under v1c's text. What that leaves:
   954 as a wrong decision by it, because a draw at case 85 left case 658 an
   impasse, and the notice's first call there declared `H08`'s whole rule below
   it. A draw first, then a side declared under the notice.
-- **How often one first call draws `H01`'s region whole.** The same messages at
-  case 44 drew a cut in v1c r3 and the region whole in v1n r3, and the pair's
-  verdict turned on it. Asking that first call several times would say how much
-  of a loop's spread one ticket's draw is. Calls, few.
+- ~~**How often one first call draws `H01`'s region whole.**~~ **Read POST-RUN on
+  2026-11-29, and free** (`FINDINGS_IMPASSE.md`, *One thing the four readings
+  left free*, E). The records held 16 draws of case 44's first call under `v`,
+  over five plans and two windows, and 4 were whole: 2 of 11 in the early
+  window, 2 of 5 in the late one. Under the notice it was whole in 3 of 3. Over
+  every prompt drawn twice or more under `v`, κ was 0.4368 in the early window
+  and 0.3378 in the late one: the ticket decides part of the kind, and the
+  draw the rest. The calls this item proposed are not needed: the records hold
+  more draws of that prompt than a few calls would add.
   **[NOTE 2026-11-29, later] Read in part POST-RUN, and free.** The records
   already hold five draws of case 44's first call under `v`, in this plan's runs
   and in `PLAN_CAUSE.md`'s asks, and two were whole. Of the prompts the loop sent
@@ -666,6 +673,21 @@ error, answered under v1c's text. What that leaves:
   words a listed rule's conditions also carry (the same section, D3). The runs
   alternated in one period, and one provider served every call. Free on the
   records.
+- **What one prompt's width does to a run's share whole.** A run's first calls
+  are draws, so its share whole at its impasses can be redrawn prompt by prompt
+  at the records' shares, its tickets held, and set beside the spread between
+  the runs of an arm. What a base decides cannot be redrawn so: another draft
+  changes which tickets escalate after it. Free on the records.
+  `FINDINGS_IMPASSE.md`, *One thing the four readings left free*.
+- **Whether the width is the provider's.** Baidu's records,
+  `PLAN_REASONED_LOOP.md`'s and `PLAN_CHANNEL.md`'s runs and the bridge's other
+  half, sent `v`'s bytes under another request, and that reading left them out.
+  Free on the records.
+- **Why the hidden base makes the cut a ticket's.** Under the empty base
+  whether a draft is whole was close to a coin at every ticket. Under every
+  text that hides the base some tickets were cut every time, and others written
+  whole. Which tickets offer the model a conflict between two listed rules every
+  time is not read. The reasoning is kept whole. Free on the records.
 - **The review notice that says what the base decided**, and **a first-call
   text that gets a missing default written whole**, are still
   *What `PLAN_CAUSE.md` opens*'s. In four runs of six most of what a base lost
@@ -703,6 +725,14 @@ Lessons it leaves:
   `impasse/notice.py`'s D3 failed at the reported errors, where nothing of the
   notice was sent. A plan that bands a code across arms should say in §0 what a
   difference between the arms' runs on the same bytes means.
+- **One ask a ticket reads a draw.** Under `v` between a third and nearly a half
+  of one draw's spread in kind lay between tickets, and the rest was the draw.
+  A plan that reads one draft a ticket should pool the draws the records
+  already hold of that ticket's prompt before it bands a statistic one ticket
+  can carry, and say in §0 what that ticket's share does to its medians.
+- **Read the drift before pooling draws across records.** `impasse/draws.py`
+  read the asks made in both windows prompt by prompt, and only then read the
+  windows' draws together.
 
 ---
 
