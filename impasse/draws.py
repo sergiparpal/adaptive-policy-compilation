@@ -199,6 +199,24 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN: THE COUNTS BEHIND THE TABLES
+--------------------------------------------------------------------------
+The first run's record carries its shares as fractions, which a reader would
+recount by hand to write a table. So this part writes the counts down:
+- **every plan, source and text**: its draws, those of the right queue, and
+  those whole;
+- **every text's prompts with two right-queue draws or more**, over both
+  windows and in each: how many were never whole, how many always, how many
+  drew both kinds;
+- **the prompts of `v` with four right-queue draws or more in each window**:
+  the late window's share whole less the early window's, prompt by prompt, how
+  many moved by 2/5 or more either way, and the mean move;
+- **E1's and E2's shares as counts**.
+
+It was written after the five clauses above had been read. It carries no
+expectation and moves no clause.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-11-29, after the four readings of
@@ -269,6 +287,14 @@ PROVENANCE = (
     "POST-RUN: asked for by Sergi on 2026-11-29, after the four readings of "
     "FINDINGS_IMPASSE.md. The expectation in the module's docstring was written and "
     "committed before the reading ran. Not a signed row; no verdict moves.")
+ADDED = (
+    "Added after the first run, after its five clauses were read: the counts behind the "
+    "tables, by plan, source and text, by prompt, and by window. No expectation; no clause "
+    "moves.")
+# ADDED AFTER THE FIRST RUN: how far a prompt's share moves between the windows to be
+# counted, and how many right-queue draws it has in each window to be read so.
+MOVED = F(2, 5)
+AT_LEAST_EACH = 4
 
 
 def record_path() -> Path:
@@ -598,6 +624,82 @@ def for_a_section_0(draws: list[dict], loops: dict[str, tuple[str, dict]]) -> di
 
 
 # ---------------------------------------------------------------------------
+# ADDED AFTER THE FIRST RUN: the counts behind the tables
+# ---------------------------------------------------------------------------
+
+def structure(draws: list[dict]) -> list[dict[str, Any]]:
+    """Every plan, source and text: its draws, those of the right queue, and
+    those whole."""
+    by: dict[tuple[str, str, str], list[int]] = {}
+    for x in draws:
+        c = by.setdefault((x["plan"], x["source"], x["text"]), [0, 0, 0])
+        c[0] += 1
+        c[1] += x["kind"] is not None
+        c[2] += x["kind"] == WHOLE
+    return [{"plan": p, "source": s, "text": t, "draws": c[0], "right_queue": c[1],
+             "whole": c[2]} for (p, s, t), c in sorted(by.items())]
+
+
+def kinds_by_prompt(draws: list[dict]) -> dict[str, Any]:
+    """Every text's prompts with two right-queue draws or more, over both
+    windows and in each: how many were never whole, how many always, and how
+    many drew both kinds."""
+    out: dict[str, Any] = {}
+    for t in TEXTS:
+        out[t] = {}
+        for win in (None, EARLY, LATE):
+            rows = [[x["kind"] for x in xs if x["kind"] is not None]
+                    for xs in by_prompt(draws, t, win).values()]
+            rows = [ks for ks in rows if len(ks) >= 2]
+            out[t][win or "both"] = {
+                "prompts": len(rows),
+                "never_whole": sum(1 for ks in rows if WHOLE not in ks),
+                "always_whole": sum(1 for ks in rows if set(ks) == {WHOLE}),
+                "both_kinds": sum(1 for ks in rows if len(set(ks)) == 2)}
+    return out
+
+
+def windows_by_prompt(draws: list[dict], text: str = V) -> dict[str, Any]:
+    """The prompts of `text` with four right-queue draws or more in each window:
+    the late window's share whole less the early window's, prompt by prompt."""
+    rows = []
+    for t, xs in by_prompt(draws, text).items():
+        e = [x["kind"] for x in xs if x["window"] == EARLY and x["kind"] is not None]
+        la = [x["kind"] for x in xs if x["window"] == LATE and x["kind"] is not None]
+        if len(e) >= AT_LEAST_EACH and len(la) >= AT_LEAST_EACH:
+            rows.append({"ticket": t, "early": [e.count(WHOLE), len(e)],
+                         "late": [la.count(WHOLE), len(la)],
+                         "moved": F(la.count(WHOLE), len(la)) - F(e.count(WHOLE), len(e))})
+    moved = [r["moved"] for r in rows]
+    return {"prompts": len(rows),
+            "mean_moved": sum(moved, F(0)) / len(moved) if moved else None,
+            "moved_down": sum(1 for m in moved if m <= -MOVED),
+            "moved_up": sum(1 for m in moved if m >= MOVED),
+            "rows": sorted(rows, key=lambda r: (r["moved"], r["ticket"]))}
+
+
+def counted(draws: list[dict]) -> dict[str, Any]:
+    """E1's and E2's shares as counts: whole and right-queue draws."""
+    out: dict[str, Any] = {}
+    for text in (V, E):
+        by: dict[int, dict[str, list[str]]] = {}
+        for x in draws:
+            if x["source"] == ASK and x["text"] == text and x["kind"] is not None:
+                by.setdefault(x["ticket"], {}).setdefault(x["window"], []).append(x["kind"])
+        both = [d for d in by.values() if EARLY in d and LATE in d]
+        out[f"E1_{text}"] = {w: [sum(d[w].count(WHOLE) for d in both),
+                                 sum(len(d[w]) for d in both)] for w in (EARLY, LATE)}
+    loops = [x for x in draws if x["source"] == LOOP and x["plan"] in EARLY_LOOPS
+             and x["text"] == V and x["kind"] is not None]
+    asked = {x["ticket"] for x in draws if x["source"] == ASK and x["plan"] == "halves"
+             and x["text"] == V and x["kind"] is not None}
+    at = [x for x in loops if x["ticket"] in asked]
+    out["E2_loops"] = {"at_asked_prompts": [sum(1 for x in at if x["kind"] == WHOLE), len(at)],
+                       "right_queue": len(loops)}
+    return out
+
+
+# ---------------------------------------------------------------------------
 # The gates
 # ---------------------------------------------------------------------------
 
@@ -842,6 +944,13 @@ def main(argv: list[str] | None = None) -> int:
         "case_44": case_44(draws),
         "most_drawn": most_drawn(draws),
         "for_a_section_0": for_a_section_0(draws, loops),
+        "added_after_the_first_run": {"note": ADDED,
+                                      "constants": {"MOVED": str(MOVED),
+                                                    "AT_LEAST_EACH": AT_LEAST_EACH},
+                                      "structure": structure(draws),
+                                      "kinds_by_prompt": kinds_by_prompt(draws),
+                                      "windows_by_prompt": windows_by_prompt(draws),
+                                      "counted": counted(draws)},
         "draws": draws,
     })}), indent=2, default=str, ensure_ascii=False) + "\n")
     for c in clauses:

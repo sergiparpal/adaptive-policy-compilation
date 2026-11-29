@@ -19,6 +19,11 @@ What is pinned:
 - case 44's draws, and what its share does to medians of three;
 - E1 to E5 at their edges, and clauses without value failing;
 - the gates' parts on records built by hand, and each gate failing on its own;
+- added after the first run, the counts behind the tables: draws by plan,
+  source and text; each text's prompts never whole, always whole and of both
+  kinds; the prompts read in each window, a move of 2/5 counted at its edge and
+  a prompt with fewer than four draws in a window left out; and E1's and E2's
+  counts;
 - that the record is POST-RUN, that the dry run writes nothing, and that the
   writer refuses unsigned before it reads or writes.
 """
@@ -438,6 +443,61 @@ class TestTheGates(unittest.TestCase):
             with self.subTest(fact=k):
                 got = DR.gates({**{x: True for x in self.KEYS}, k: False})
                 self.assertEqual([x["gate"] for x in got if not x["passes"]], [g])
+
+
+class TestTheAddedPart(unittest.TestCase):
+    """ADDED AFTER THE FIRST RUN: the counts behind the tables."""
+
+    def test_structure(self):
+        xs = [dr("v", 1, "w", "halves"), dr("v", 1, None, "halves"), dr("v", 2, "n", "placement")]
+        self.assertEqual(DR.structure(xs), [
+            {"plan": "halves", "source": DR.ASK, "text": "v", "draws": 2, "right_queue": 1,
+             "whole": 1},
+            {"plan": "placement", "source": DR.LOOP, "text": "v", "draws": 1, "right_queue": 1,
+             "whole": 0}])
+
+    def test_kinds_by_prompt(self):
+        xs = [dr("v", 1, "w", "halves"), dr("v", 1, "w", "cause"),          # always, across
+              dr("v", 2, "n", "placement"), dr("v", 2, "n", "placement"),  # never, early
+              dr("v", 3, "w", "placement"), dr("v", 3, "n", "impasse"),    # both, across
+              dr("v", 4, "w", "placement")]                                # one draw
+        got = DR.kinds_by_prompt(xs)[DR.V]
+        self.assertEqual(got["both"], {"prompts": 3, "never_whole": 1, "always_whole": 1,
+                                       "both_kinds": 1})
+        self.assertEqual(got[DR.EARLY], {"prompts": 1, "never_whole": 1, "always_whole": 0,
+                                         "both_kinds": 0})
+        self.assertEqual(got[DR.LATE]["prompts"], 0)
+
+    def test_windows_by_prompt(self):
+        xs = [dr("v", 1, k, "placement") for k in "wwnn"] + [dr("v", 1, k, "impasse")
+                                                            for k in "nnnn"]      # -1/2
+        xs += [dr("v", 2, k, "placement") for k in "wnnn"] + [dr("v", 2, k, "cause")
+                                                             for k in "wwnn"]     # +1/4
+        xs += [dr("v", 3, k, "placement") for k in "www"] + [dr("v", 3, k, "cause")
+                                                            for k in "nnnn"]      # three early
+        got = DR.windows_by_prompt(xs)
+        self.assertEqual((got["prompts"], got["moved_down"], got["moved_up"]), (2, 1, 0))
+        self.assertEqual(got["mean_moved"], F(-1, 8))
+        self.assertEqual([r["ticket"] for r in got["rows"]], [1, 2])
+        xs = [dr("v", 1, k, "placement") for k in "nnnnn"] + [dr("v", 1, k, "impasse")
+                                                             for k in "wwnnn"]    # +2/5
+        self.assertEqual(DR.windows_by_prompt(xs)["moved_up"], 1)
+        self.assertIsNone(DR.windows_by_prompt([])["mean_moved"])
+
+    def test_counted(self):
+        xs = [dr("v", 1, "w", "halves"), dr("v", 1, "n", "halves"), dr("v", 1, "w", "cause"),
+              dr("v", 2, "w", "halves"),                                   # one window only
+              dr("v", 1, "w", "placement"), dr("v", 9, "n", "whole"),
+              dr("v", 1, None, "placement")]
+        got = DR.counted(xs)
+        self.assertEqual(got["E1_v"], {DR.EARLY: [1, 2], DR.LATE: [1, 1]})
+        self.assertEqual(got["E1_e"], {DR.EARLY: [0, 0], DR.LATE: [0, 0]})
+        self.assertEqual(got["E2_loops"], {"at_asked_prompts": [1, 1], "right_queue": 2})
+
+    def test_its_lines(self):
+        self.assertEqual((DR.MOVED, DR.AT_LEAST_EACH), (F(2, 5), 4))
+        self.assertIn("after the first run", DR.ADDED)
+        self.assertIn("No expectation", DR.ADDED)
 
 
 class TestTheRecord(unittest.TestCase):
