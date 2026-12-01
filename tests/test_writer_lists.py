@@ -175,7 +175,7 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
         self.assertEqual(guarded(), marked)
 
     def test_the_guarded_writers_are_the_ones_that_spend(self):
-        """Twenty-eight modules, and each of them costs API calls: the rung 1 run,
+        """Twenty-nine modules, and each of them costs API calls: the rung 1 run,
         the rung 2 runs, the pairwise judgement, `PLAN_REUSE.md`'s Stage B since
         2026-09-29, `PLAN_FIDELITY.md`'s since 2026-10-02,
         `PLAN_AUTHORSHIP.md`'s since 2026-10-05, `PLAN_OVERLAP.md`'s since
@@ -189,8 +189,9 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
         since 2026-11-09, `PLAN_HALVES.md`'s since 2026-11-10,
         `PLAN_CORRECTIONS.md`'s two since 2026-11-12, `PLAN_RANKED.md`'s two
         since 2026-11-18, `PLAN_CAUSE.md`'s since 2026-11-25,
-        `PLAN_IMPASSE.md`'s since 2026-11-28, and `PLAN_DECIDED.md`'s since
-        2026-11-30. The last twenty-five refuse while their plan is unsigned."""
+        `PLAN_IMPASSE.md`'s since 2026-11-28, `PLAN_DECIDED.md`'s since
+        2026-11-30, and `PLAN_REPORTED.md`'s since 2026-12-01. The last twenty-six
+        refuse while their plan is unsigned."""
         self.assertEqual(guarded(), {"run_experiment.py", "rung2/run2.py",
                                      "rung2/pair_judgement.py", "reuse/run.py",
                                      "fidelity/ask.py", "authorship/run.py",
@@ -204,7 +205,8 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
                                      "halves/ask.py", "corrections/run.py",
                                      "corrections/ask.py", "ranked/run.py",
                                      "ranked/ask.py", "cause/ask.py",
-                                     "impasse/run.py", "decided/ask.py"})
+                                     "impasse/run.py", "decided/ask.py",
+                                     "reported/run.py"})
 
     def test_no_free_writer_imports_the_guard(self):
         for module in sorted(writers() - guarded()):
