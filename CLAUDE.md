@@ -183,7 +183,8 @@ the FINDINGS.
 2026-11-09 `whole/run.py`, since 2026-11-10 `halves/ask.py`, and since
 2026-11-12 `corrections/run.py` and `corrections/ask.py`, and since 2026-11-18
 `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25 `cause/ask.py`, and
-since 2026-11-28 `impasse/run.py`, all twenty-four below. It
+since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, all
+twenty-five below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -2050,6 +2051,82 @@ supervisor ran them one at a time, committed each record alone and pushed it to
 one pull request. No run met a refusal for the rate or an outage. It never
 merged: the merge waited for Sergi's word.
 
+**`PLAN_DECIDED.md` closed on 2026-12-01: the loop's first call at a reported
+error, told what the base decided.** Eight signed rows: seven adjudicated, five
+held and two refuted, and one reported. Sergi signed §0 on 2026-11-30, before
+any figure it governs existed.
+- **What it asked.** It asked the loop's first call alone, with level 3's
+  manual and reasoning on, at the tickets of `PLAN_HALVES.md`'s design that a
+  reasoning loop at level 3 reported, each with one of its reported errors
+  drawn from the loops' records: two passes, then a session of the rarest
+  queue's tickets. Four arms differ in the paragraph that stands where the base
+  would be.
+  - **`v`** is v2b's paragraph, and **`r`** `PLAN_CAUSE.md`'s review notice,
+    which names nothing.
+  - **`q`** is `r` with the queue the base decided, and **`d`** is `q` with the
+    rule that decided it, written as the loop writes a rule.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_decided/FINDINGS_DECIDED.md`, and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same answers back, so a paid session does not
+  start without Sergi asking for it.
+- **The gate.** Every writer in `decided/` refuses while the plan carries a
+  blank signature line. The gate reads `PLAN_DECIDED.md` and no other plan, and
+  counts every such line.
+- **What it calls.** `cause/`, `halves/`, `corrections/`, `whole/`,
+  `placement/`, `reasoned_loop/`, `impasse/`, `first_match/`, `authorship/`,
+  `reuse/` and `rung2/` are called by it and not edited. Its asker is the
+  loop's, with `placement/`'s pin. **The errors it names are frozen** in
+  `decided/errors.py`, without the truth, and its first check rebuilds them
+  from the loop records.
+- **It sends the manual's texts again**, so its proposer-path modules are
+  watched as the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m decided.ask --dry-run                                  # DE-g1..DE-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m decided.sample                        # Stage A, free
+    PYTHONHASHSEED=0 python3 -m decided.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m decided.ask --session smoke  # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m decided.ask --session pass1  # then pass2 and oncall, never side by side
+
+**Told at a reported error what the base decided, the first call names the
+right queue again** (`DE-c` and `DE-d` hold), **where the notice that names
+nothing moves it** (`DE-b` holds), mostly to the queue the base had decided
+wrongly. A protocol that tells the proposer its base erred should name what the
+base decided.
+
+**Told the queue, it writes the governing region whole more often, and not
+much** (`DE-e` refuted, the drafter's bet). **Shown the rule, more often still**
+(`DE-f` refuted). The model nests its draft in the rule it is shown, which is
+the region whole where that rule holds the governing region and a cut where it
+lies inside it. A row that bands what a shown rule does to the region should
+split, in §0, by how the rule lies against it.
+
+**At the rarest queue's tickets the rule notice gives the region back, with the
+queue** (`DE-g` holds). Those are the tickets the impasse notice never reached
+in a loop. Whether a loop that sends the rule notice compiles the queue is still
+to run.
+
+**At the defaults no notice wrote the region whole.** A first-call text that
+gets a missing default written whole is still to be asked.
+
+**A console that prints answers is read.** The asker's progress line prints each
+answer's queue, and reading a log to see where a session stopped showed some
+before Stage C. The FINDINGS declares them. An asker should print counts.
+
+**WSL shut down under the rarest queue's session.** The supervisor died with it,
+and the agent relaunched it. It skipped the sessions with records, and resumed
+the session from its partial file.
+
+**Its sessions were launched by the agent, as §2.5 let Sergi choose.** A
+supervisor ran them one at a time, committed each record alone and pushed it to
+one pull request. The merge waited for Sergi's word, and went in by auto-merge
+once CI was green.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -2062,7 +2139,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py` and `impasse/run.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py` and `decided/ask.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -2157,7 +2234,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 2026-11-09, `whole/run.py`, since 2026-11-10, `halves/ask.py`, and since
 2026-11-12, `corrections/run.py` and `corrections/ask.py`, and since
 2026-11-18, `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25,
-`cause/ask.py`, and since 2026-11-28, `impasse/run.py`.
+`cause/ask.py`, and since 2026-11-28, `impasse/run.py`, and since 2026-11-30,
+`decided/ask.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

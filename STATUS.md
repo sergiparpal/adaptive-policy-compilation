@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of November 29, 2026. **Not a history** — that is the four
+What is known, as of December 1, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -33,8 +33,9 @@ What is known, as of November 29, 2026. **Not a history** — that is the four
 [`results_halves/FINDINGS_HALVES.md`](results_halves/FINDINGS_HALVES.md),
 [`results_corrections/FINDINGS_CORRECTIONS.md`](results_corrections/FINDINGS_CORRECTIONS.md),
 [`results_ranked/FINDINGS_RANKED.md`](results_ranked/FINDINGS_RANKED.md),
-[`results_cause/FINDINGS_CAUSE.md`](results_cause/FINDINGS_CAUSE.md) and
-[`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md),
+[`results_cause/FINDINGS_CAUSE.md`](results_cause/FINDINGS_CAUSE.md),
+[`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md) and
+[`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -94,7 +95,9 @@ votes choose, beside the same loop, which asks, in `PLAN_RANKED.md`**: seven
 more, closed on 2026-11-20 — plus **the loop's first call, told why its ticket
 escalated, in `PLAN_CAUSE.md`**: seven more, closed on 2026-11-26 — plus **the
 loop whose first call is told, at an impasse, that no rule of the base matches,
-beside v1c, in `PLAN_IMPASSE.md`**: seven more, closed on 2026-11-29.
+beside v1c, in `PLAN_IMPASSE.md`**: seven more, closed on 2026-11-29 — plus
+**the loop's first call at a reported error, told what the base decided, in
+`PLAN_DECIDED.md`**: eight more, closed on 2026-12-01.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -565,6 +568,32 @@ third recovers 61% of what full supervision buys, on corpus test.
 > decides. In four runs of six, most of what a base lost lay under rules whose
 > tickets met no impasse.
 > [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md).
+>
+> **[NOTE 2026-12-01] Told at a reported error what the base decided, the first
+> call names the right queue again, and writes the region whole a little more
+> often.** [`PLAN_DECIDED.md`](PLAN_DECIDED.md) asked the loop's first call alone,
+> on DeepInfra with level 3's manual and reasoning on, at the 110 tickets of
+> `PLAN_HALVES.md`'s design that a reasoning loop reported. Four arms differ in
+> one paragraph: v2b's, the review notice that names nothing, that notice with
+> the queue the base decided, and with the rule that decided it.
+> - **The notice that names nothing still moves the queue** (`DE-b` holds): the
+>   right queue in 13 of 220 answers, and at most of its errors the queue the
+>   base had already decided wrongly.
+> - **Named, the decision gives the queue back** (`DE-c` and `DE-d` hold): 219 of
+>   220 answers under the queue, 220 of 220 under the rule.
+> - **Told the queue, the first call writes the region whole more often, and
+>   not a fifth more** (`DE-e` refuted, the drafter's bet): 0.4886 of its
+>   right-queue answers, against v2b's 0.3791.
+> - **Shown the rule, more often still** (`DE-f` refuted): 0.5773. It nests its
+>   draft in the rule it is shown, which is the region whole where that rule
+>   holds the governing region.
+> - **At the rarest queue's tickets the rule notice gives the region back, with
+>   the queue** (`DE-g` holds): 33 of 42 answers, against v2b's 20.
+>
+> So the review notice that says what the base decided keeps the queue, and a
+> loop that sends it has reason to expect the rarest queue's region at its
+> reported errors. At the defaults no notice wrote the region whole.
+> [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md).
 
 ---
 
@@ -613,7 +642,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and sixteen rows have been signed before the figures they name existed. This
+**Two hundred and twenty-four rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -678,7 +707,8 @@ a count behind it.
 | **RK** · the conflicts settled by the loop's own ranking (§0 of `PLAN_RANKED.md`) | 7 | 6 | **1** | 0 | 5 | 1 |
 | **CA** · the first call told why its ticket escalated (§0 of `PLAN_CAUSE.md`) | 7 | 5 | **1** | 0 | 4 | 1 |
 | **IM** · the impasse notice in the loop (§0 of `PLAN_IMPASSE.md`) — *one row replicates a POST-RUN reading* | 7 | 6 | **1** | 0 | 5 | 1 |
-| **total** | **216** | **181** | **68** | **2** | **111** | **32** |
+| **DE** · the first call told what the base decided (§0 of `PLAN_DECIDED.md`) — *one row replicates a closed thread's figure* | 8 | 7 | **2** | 0 | 5 | 1 |
+| **total** | **224** | **188** | **70** | **2** | **116** | **33** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -687,7 +717,7 @@ a count behind it.
 `N-c`, `N-d`, `Z-a`, `Z-b`, `Z-d`, `G-b`, `G-e`, `G-f`, `X-c`, `QA-c`,
 `QA-d`, `QA-e`, `FM-b`, `RR-d`, `RL-b`, `RL-e`, `RL-f`, `CH-c`, `PL-e`,
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
-`CA-d`, `IM-c`.
+`CA-d`, `IM-c`, `DE-e`, `DE-f`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -699,11 +729,11 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `CH-d`, `CH-e`, `CH-f`, `PL-a`, `PL-b`, `PL-c`, `PL-d`, `WR-c`, `WR-d`,
 `WR-e`, `HV-a`, `HV-b`, `HV-d`, `HV-e`, `CR-a`, `CR-c`, `CR-d`, `RK-a`, `RK-b`,
 `RK-c`, `RK-d`, `RK-e`, `CA-a`, `CA-b`, `CA-c`, `CA-f`, `IM-a`, `IM-b`, `IM-d`,
-`IM-e`, `IM-f`.
+`IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
-`IM-g`.
+`IM-g`, `DE-h`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -731,16 +761,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 68 of 181 = **37.6%**
-refuted; without them, 66 of 175 = **37.7%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 70 of 188 = **37.2%**
+refuted; without them, 68 of 182 = **37.4%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
-0.1 points the flattering way, which is exactly why saying so is not optional.
+0.2 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 68 of 174 = **39.1%** and 66
-of 168 = **39.3%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 70 of 181 = **38.7%** and 68
+of 175 = **38.9%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -985,6 +1015,23 @@ of 168 = **39.3%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is now 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-01] Recomputed with the `DE` thread, in the same commit as its
+> row.** Eight rows were signed and seven adjudicated: two refuted and five
+> held, none of them thinly. One was reported. None of its bands was set on a
+> development set.
+> - **One of its rows is a replication.** `DE-b` replicates a figure
+>   `PLAN_CAUSE.md` reported in `CA-g`, that the review notice names another
+>   queue, at a subset of that plan's tickets and in a new period. Its line was
+>   drawn after that figure had been seen, as §0 of `PLAN_DECIDED.md` says, and
+>   the row's mark says so.
+> - **It stays in every ratio.** It was signed before its own figures existed.
+> - **One row, `DE-a`, reads the same paragraph `PLAN_CAUSE.md` asked**, as that
+>   plan's `CA-a` read `PLAN_HALVES.md`'s.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is now 0.2 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1054,7 +1101,9 @@ which owns all seven; and `CA` from
 [`results_cause/FINDINGS_CAUSE.md`](results_cause/FINDINGS_CAUSE.md),
 which owns all seven; and `IM` from
 [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md),
-which owns all seven.
+which owns all seven; and `DE` from
+[`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md),
+which owns all eight.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
 > closed after it, from `H` on 2026-10-17 to `Z` on 2026-10-20, each moved the
@@ -3258,6 +3307,25 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      arms' runs, and what the width does to a run's share whole.
 
    [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md), *One thing the four readings left free*.
+   **[NOTE 2026-12-01] Measured by `PLAN_DECIDED.md`: told what the base decided,
+   the first call keeps the queue.** It asked the first call alone, in one
+   period on DeepInfra, at the 110 of `PLAN_HALVES.md`'s tickets a reasoning loop
+   reported, each with one of its reported errors drawn.
+   - **The notice that names nothing moved the queue again** (`DE-b` holds),
+     mostly to the queue the base had already decided.
+   - **Named, the queue or the rule kept it** (`DE-c` and `DE-d` hold).
+   - **The queue named raised the whole share, short of a fifth** (`DE-e`
+     refuted), and only where the base held no rule of the ticket's queue.
+   - **The rule shown raised it more** (`DE-f` refuted). The model nests its
+     draft in the rule, which is the region whole where the rule holds the
+     governing region.
+   - **What is open now** is the loop that sends the rule notice at its reported
+     errors, beside v1c, and a first-call text that gets a missing default
+     written whole: no notice wrote one at `T1_GENERAL`'s tickets. Both take
+     calls. Why the model nests in the rule it is shown, and which part of a
+     nested draft is wrong, are free on the records.
+
+   [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md).
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`
@@ -3448,6 +3516,14 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    Both arms' median recall of the queue over the space is 32/63. Under run 1's
    draws v1n r1 recalled 1/3 of it, where v1c r1 recalled 19/21.
    [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md), *The rarest queue's first calls*.
+   **[NOTE 2026-12-01] Told what the base decided, the first call writes the
+   region there.** `PLAN_DECIDED.md` asked it at the queue's seven tickets, each
+   with its drawn error. The rule notice wrote the region whole, with the queue,
+   in 33 of 42 answers, against v2b's paragraph's 20 (`DE-g` holds), and the
+   queue notice in 32. It is the text a loop would send there, where every
+   escalation on record was a reported error or a conflict. Whether the loop then
+   compiles the queue is the loop plan's.
+   [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md), *The rarest queue's tickets*.
    **[NOTE 2026-11-14] Matched on labels for the first time, by
    `PLAN_CORRECTIONS.md`.** At level 1, the inducer and the students were handed
    the labels the loop's proposer was handed, and not the catalogue. The best of
