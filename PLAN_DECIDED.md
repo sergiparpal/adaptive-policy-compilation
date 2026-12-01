@@ -1,5 +1,34 @@
 # PLAN_DECIDED — the loop's first call at a reported error, told what the base decided
 
+> **[CLOSED 2026-12-01] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-11-30, before any figure of the plan existed. Its seven adjudicated rows
+> were read on 2026-12-01.
+> - **`DE-a`, `DE-b`, `DE-c`, `DE-d` and `DE-g` hold.**
+> - **`DE-e` and `DE-f` are refuted**, `DE-e` as the drafter bet.
+> - **No verdict is thin**, and `DE-h` is reported.
+>
+> **The figures are owned by
+> [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Three things went otherwise than this file says.** The findings give each.
+> - **§0's reading of `DE-f` refuted does not fit what the rule did.** It read a
+>   refutation as the rule being one to place against. The model nested its
+>   drafts in the rule, as the row asked, and the nest was the region whole
+>   where the rule holds the governing region.
+> - **WSL shut down under the rarest queue's session**, after 92 of its 112
+>   asks. The agent relaunched the supervisor, and the session resumed from its
+>   partial file, as §8 sets.
+> - **The asker's console line printed answers' queues**, and some were seen
+>   before Stage C: five of the smoke run's, and six of the rarest queue's
+>   session's. §0's lines had been signed, and nothing moved.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-11-30. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-11-29, unsigned.** Under hard rule 2 of
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
 record is written until Sergi has signed §0.** The signature has to land before
