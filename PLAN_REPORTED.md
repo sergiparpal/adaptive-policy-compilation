@@ -1,13 +1,17 @@
 # PLAN_REPORTED — the loop whose first call is told, at a reported error, what the base decided, beside v1c, under half the errors reported
 
-**Status: drafted by Claude on 2026-12-01, unsigned.** Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
-record is written until Sergi has signed §0.** The signature has to land before
-any figure named here exists, in its own commit, staged by name. That includes
-Stage A, which spends nothing: §11 says why. **§2's choices are Sergi's.** Each
-carries the drafter's recommendation, but §2.5, which carries none. §§5 to 11
-describe the package, `reported/`, as it is to be written. It is not written
-yet, and §0 will say what writing it showed, dated in place.
+**Status: drafted by Claude on 2026-12-01, completed against its package the
+same day, unsigned.** Under hard rule 2 of `CLAUDE.md` a model may draft a band
+and may not sign it. **Nothing runs and no record is written until Sergi has
+signed §0.** The signature has to land before any figure named here exists, in
+its own commit, staged by name. That includes Stage A, which spends nothing: §11
+says why.
+- **Sergi accepted §2's recommendations on 2026-12-01**, as drafted: §2.1 to
+  §2.4, §2.6 and §2.7. Each stays his to overrule at signature. **§2.5, which
+  carries none, is still his to choose.**
+- **§§5 to 11 are written against the package, `reported/`**, and §0 says what
+  writing it showed, in a dated addition. Each later correction is dated in
+  place.
 
 **Asked for by Sergi on 2026-12-01**, the day the drafter proposed it, after a
 reading of what the project leaves open, in which the drafter named this plan as
@@ -84,10 +88,11 @@ their provenance, and sets `PLAN_WHOLE.md`'s three v1d runs beside them.
 - **The rule that decided mostly crosses the ticket's governing region**: at 257
   of the 345, against 47 where it holds it and 41 where it lies inside it
   (figure 2). In `PLAN_IMPASSE.md`'s period it crossed at 74 of 90.
-- **v1c's first call already names the right queue there**, in 332 of 340
-  first calls that came back. **Where the rule crosses the region it writes the
-  region whole about one time in three**: 83 of 247 right-queue drafts, and 20
-  of 72 in `PLAN_IMPASSE.md`'s period (figure 3).
+- **v1c's first call already names the right queue there**, in 332 of its 345
+  first calls, every one of which came back; five were empty objects. **Where
+  the rule crosses the region it writes the region whole about one time in
+  three**: 83 of 247 right-queue drafts, and 20 of 72 in `PLAN_IMPASSE.md`'s
+  period (figure 3).
 - **A birth at a reported error mostly wins its own ticket already, and how its
   draft lies against the rule that decided says which do** (figures 4 and 5).
   Of the nine runs' 298 births there, 245 decided their own ticket right just
@@ -245,6 +250,46 @@ one provider.
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
+
+**[Added before signature, 2026-12-01] What writing the package showed.** Sergi
+accepted §2's recommendations on 2026-12-01, and the package was written the
+same day. Its checks were run before the signature, as §7 asks.
+
+- **`RP-g1` to `RP-g3` pass**, with the suite green, in `python3 -m reported.run
+  --dry-run`. They print pass or fail, and no figure.
+- **v1r is v1c but for the notice, on the closed runs' own answers.** Served
+  each of the twelve closed runs' answers by `placement`'s replay, this plan's
+  v1c gives back every run's rules and causes, case for case: the nine v1c runs
+  §7 names, and `PLAN_IMPASSE.md`'s three v1n runs too.
+  - **Handed nothing**, v1r's proposer sends v1c's messages at every one of the
+    1,537 calls of the twelve runs, byte for byte, and leaves the same record.
+  - **Handed the decision**, it sends the same but for the one paragraph at the
+    836 calls of the runs' 429 reported errors, and v1c's messages at the other
+    701.
+  - **The notice was sent at exactly the records' reported errors.** Each named
+    the queue and the rule the record keeps for its case, `engine_action` and
+    `engine_rule`, and showed the rule as the record writes it.
+- **Filled at each of `PLAN_DECIDED.md`'s 110 frozen errors**, v1r's paragraph
+  is that plan's `d` paragraph, byte for byte.
+- **§0's figures came back as declared**: figures 1 to 7 from the records, and
+  figure 8 from the seed. Stage A's reading was run in memory, and nothing was
+  written.
+- **One figure of §0 was corrected, and no line.** Figure 3 had counted the
+  right queue over the first calls that came back with a payload that was not
+  empty. §6.15 counts an empty object as a first call that came back, and the
+  package counts it so.
+  - **What moved.** Six denominators of figure 3, `PLAN_PLACEMENT.md`'s three
+    v1c runs' and `PLAN_WHOLE.md`'s three v1d runs'. The drafting reading's
+    "332 of 340" became "332 of 345", five of them empty objects.
+  - **What did not.** No median, no line and no other figure. `whole_X` and
+    `A_O` read the same drafts as drafted.
+- **Stage C's scorer was run in memory, to test the code**, and nothing was
+  written. `PLAN_IMPASSE.md`'s three v1c runs stood in for v1c, and its three
+  v1n runs for v1r.
+  - **Its six rows gave back figures §0 already declares**, from figures 3, 5
+    and 7, and only whether each agreed was printed.
+  - **Its reported row was computed and not printed.**
+- **No rule of §0 changed.**
 
 **The runs.** `R = 3` runs per arm. Each run is `PLAN_REUSE.md`'s loop over the
 2,000 cases of `generate_corpus(2000, seed=17)`, with a fresh rung 2 engine. Its
@@ -558,6 +603,17 @@ but what the repository and the agent's notes hold, and in it the drafter read:
     signature constants; and `decided/plan.py`'s seeds.
   - **`PLAN_DECIDED.md`'s drafting kit**, `scratch/decided-2026-11/`: its
     `README.txt`, `figures2.py` and `material.py`.
+  - **[Added before signature, 2026-12-01] While writing the package**:
+    `impasse/plan.py`, `gates.py`, `run.py`, `sample.py` and `score.py`, whole;
+    `tests/test_impasse.py`, whole; `whole/protocol.py`'s `messages_for`,
+    `one_paragraph_apart` and `names_nothing`; `placement/run.py`'s `Stamped`
+    and `protocol_header`; `channel/gates.py`'s `replay_is_the_run` and
+    `trigger_kept`; `decided/errors.py`'s header and its table's first entries;
+    `decided/score.py`'s `by_ticket` and its record's keys;
+    `rung2/engine2.py`'s `Rule2`; `escalations/gates.py`'s `TRUTH_NAMES`; and
+    the registries `PLAN_DECIDED.md`'s package touched. One of the closed runs'
+    `edge_log` entries and one reported error's escalation were printed, its
+    payload included.
 - **The three analytical documents `CLAUDE.md` asks a new one to read first.** A
   subagent of the drafter read `ARBITRATION_REPORT.md`, `CHAT_SUMMARY.md` and
   `EXTERNAL_REVIEW.md` whole for this plan on 2026-12-01, with every dated
@@ -626,15 +682,16 @@ eight were seen before §0's lines were drawn.**
      those by containment.
 
 3. **The first calls at the reported errors.** The right queue is counted over
-   the first calls that came back with a payload. *Whole* is counted over the
-   drafts of the right queue that name a valid rule, as in `whole_X`, over all
-   reported errors and over those whose rule crosses the region.
+   the first calls that came back with a payload; an empty object came back, and
+   names no queue. *Whole* is counted over the drafts of the right queue that
+   name a valid rule, as in `whole_X`, over all reported errors and over those
+   whose rule crosses the region.
 
    | run | right queue | whole | whole where the rule crosses the region |
    |---|---|---|---|
-   | `PLAN_PLACEMENT.md`'s v1c r1 | 39 of 40 | 18 of 39 | 12 of 30 |
-   | `PLAN_PLACEMENT.md`'s v1c r2 | 31 of 32 | 9 of 31 | 8 of 26 |
-   | `PLAN_PLACEMENT.md`'s v1c r3 | 52 of 52 | 22 of 52 | 12 of 35 |
+   | `PLAN_PLACEMENT.md`'s v1c r1 | 39 of 43 | 18 of 39 | 12 of 30 |
+   | `PLAN_PLACEMENT.md`'s v1c r2 | 31 of 33 | 9 of 31 | 8 of 26 |
+   | `PLAN_PLACEMENT.md`'s v1c r3 | 52 of 53 | 22 of 52 | 12 of 35 |
    | `PLAN_WHOLE.md`'s v1c r1 | 57 of 58 | 35 of 57 | 4 of 21 |
    | `PLAN_WHOLE.md`'s v1c r2 | 26 of 27 | 7 of 26 | 6 of 25 |
    | `PLAN_WHOLE.md`'s v1c r3 | 40 of 41 | 23 of 40 | 21 of 38 |
@@ -644,9 +701,9 @@ eight were seen before §0's lines were drawn.**
    | `PLAN_IMPASSE.md`'s v1n r1 | 32 of 34 | 11 of 32 | 6 of 25 |
    | `PLAN_IMPASSE.md`'s v1n r2 | 25 of 25 | 9 of 25 | 7 of 20 |
    | `PLAN_IMPASSE.md`'s v1n r3 | 25 of 25 | 9 of 25 | 4 of 16 |
-   | `PLAN_WHOLE.md`'s v1d r1 | 26 of 26 | 13 of 26 | 10 of 21 |
-   | `PLAN_WHOLE.md`'s v1d r2 | 35 of 35 | 20 of 35 | 11 of 22 |
-   | `PLAN_WHOLE.md`'s v1d r3 | 33 of 33 | 16 of 33 | 6 of 19 |
+   | `PLAN_WHOLE.md`'s v1d r1 | 26 of 27 | 13 of 26 | 10 of 21 |
+   | `PLAN_WHOLE.md`'s v1d r2 | 35 of 37 | 20 of 35 | 11 of 22 |
+   | `PLAN_WHOLE.md`'s v1d r3 | 33 of 36 | 16 of 33 | 6 of 19 |
 
    - **The medians of `whole_X`** are 6/23 for v1c in `PLAN_IMPASSE.md`'s period,
      4/13 over v1c's nine runs, and 1/4 for v1n.
@@ -1114,7 +1171,7 @@ Each is the drafter's recommendation, or Sergi's own choice where none is made,
 and each is his to overrule at signature. A choice that changes a row is a
 change to §0, and belongs in the same signed commit.
 
-### 2.1 The text — the drafter recommends `PLAN_DECIDED.md`'s rule notice, filled by the loop
+### 2.1 The text — Sergi chose `PLAN_DECIDED.md`'s rule notice, filled by the loop, on 2026-12-01
 
 - **N1, the rule notice, `PLAN_DECIDED.md`'s arm `d` — recommended.** v2b's
   paragraph, the review notice, the queue line and the rule lines. §5.2 quotes
@@ -1142,7 +1199,7 @@ change to §0, and belongs in the same signed commit.
   ticket and an error `PLAN_DECIDED.md` asked, its first call is that plan's `d`
   prompt, byte for byte. Free draws of the same prompt exist (§6.20).
 
-### 2.2 Where the notice is sent — the drafter recommends the reported errors alone
+### 2.2 Where the notice is sent — Sergi chose the reported errors alone on 2026-12-01
 
 - **At the reported errors alone — recommended.** The notice is true there, and
   nowhere else is there a decision to name.
@@ -1157,7 +1214,7 @@ change to §0, and belongs in the same signed commit.
 - **And a conflict notice at the conflicts — not recommended.** It has never been
   asked. Conflicts were 0 to 18 of the twelve runs' escalations (figure 1).
 
-### 2.3 Three runs an arm, the arms alternating, and the cap — the drafter recommends it
+### 2.3 Three runs an arm, the arms alternating, and the cap — Sergi chose it on 2026-12-01
 
 - **Three runs** of each arm, as `PLAN_PLACEMENT.md`'s, `PLAN_WHOLE.md`'s and
   `PLAN_IMPASSE.md`'s.
@@ -1173,7 +1230,7 @@ change to §0, and belongs in the same signed commit.
   three, and the runs under them have no earlier run to be set beside. The
   drafter recommends three, with every row called a band reading in §0.
 
-### 2.4 The smoke run is 60 cases under v1r, on DeepInfra — the drafter recommends it
+### 2.4 The smoke run is 60 cases under v1r, on DeepInfra — Sergi chose it on 2026-12-01
 
 The notice is this plan's one new path in a loop, and the smoke run must send
 it. The smoke run reads `PLAN_CHANNEL.md`'s smoke draws.
@@ -1312,8 +1369,9 @@ A. **Called and not edited:** `placement/`, `decided/`, `cause/`, `impasse/`,
    - **The trigger and the draws** are `channel/`'s, called through
      `placement/`.
    - **The references** are `placement/references.py`'s, `placement/cost.py`'s,
-     `whole/references.py`'s and `impasse/references.py`'s, and
-     `corrections/forgotten.py`'s `replay` and `why_not`, called.
+     `whole/references.py`'s and `channel/score.py`'s, and
+     `corrections/forgotten.py`'s `replay` and `why_not`, called. `RP-g1` calls
+     `impasse/`'s scorer and checks.
 
 B. **No label reaches a prompt, but one bit, by one route.**
    - **The trigger reads the corpus labels, handed in**, as `PLAN_PLACEMENT.md`'s
@@ -1572,6 +1630,27 @@ ticket and an error `PLAN_DECIDED.md` asked, its first call is that plan's `d`
 prompt, byte for byte, as `PLAN_IMPASSE.md` found of its notice
 (`FINDINGS_IMPASSE.md`, *Four things Stage C left free*, D). `RP-g` sets them
 side by side, across dates.
+
+**[Added before signature, 2026-12-01] Found writing the package.**
+
+- **The decision is read off the engine again, at the escalation.**
+  `placement/loop.py`'s loop consults `decide` before it calls the escalation,
+  and hands the escalation the cause alone. So `propose_v1r` asks `decide` once
+  more, on the same base, before the draft exists: the winner is the one the
+  loop recorded, and `RP-g1` holds it so at all 429 reported errors of the
+  twelve replays.
+- **The decision must not outlive its escalation.** `propose_v1r` clears it in a
+  `finally`, so an escalation that raises, an outage among them, cannot leave
+  the next one told a decision. A test pins it.
+- **A resumed run rebuilds `notice_at` as it was.** The answers a resume serves
+  from the partial file pass through the same first call, on the same base, so
+  the cases at which the notice was sent, and what it named, come back the same.
+  A test pins it on a run built by hand.
+- **The rule is written from the engine's own rule.** Its conditions are the
+  ones the base holds; `RP-g1` holds each notice's rule to the record's
+  rendering of the same rule, and the smoke check does so too.
+- **An empty object came back**, and figure 3 was corrected to count it so (§0,
+  *What writing the package showed*).
 
 ---
 
