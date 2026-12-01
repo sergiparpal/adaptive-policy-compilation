@@ -66,6 +66,7 @@ up in four places at once.
 | **RK** · the conflicts settled by the loop's own ranking | `PLAN_CORRECTIONS.md`'s arm L on an engine that decides each CONFLICT by the ranking of the queues its own placement votes choose, beside the same loop on rung 2's engine, which asks, in one period, with each run's labels compiled at once and handed to the inducer and the students — closed 2026-11-20 | [`results_ranked/FINDINGS_RANKED.md`](results_ranked/FINDINGS_RANKED.md) |
 | **CA** · the first call told why its ticket escalated | the loop's first call asked alone at `PLAN_HALVES.md`'s 136 tickets, with level 3's manual and reasoning on, pinned to DeepInfra, under four paragraphs where the base would be — the empty base, v2b's paragraph, and v2b's paragraph with a notice that no rule of the base matches the ticket or that a reviewer marked the engine's decision wrong — in two passes and a session of the rarest queue's tickets, to see whether telling the first call why the engine stopped gives the governing region back — closed 2026-11-26 | [`results_cause/FINDINGS_CAUSE.md`](results_cause/FINDINGS_CAUSE.md) |
 | **IM** · the impasse notice in the loop | `PLAN_PLACEMENT.md`'s v1c at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1n, which is v1c with `PLAN_CAUSE.md`'s impasse notice at the first call of each impasse and nowhere else, three runs an arm, alternating, to see whether a loop that tells its first call why the engine stopped compiles more of the function — closed 2026-11-29 | [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md) |
+| **DE** · the first call told what the base decided | the loop's first call asked alone at the 110 of `PLAN_HALVES.md`'s tickets a reasoning loop reported, with level 3's manual and reasoning on, pinned to DeepInfra, each ticket with one of its reported errors drawn, under four paragraphs where the base would be — v2b's, the review notice that names nothing, that notice with the queue the base decided, and with the rule that decided it — in two passes and a session of the rarest queue's tickets, to see whether naming the decision keeps the queue and gives the governing region back — closed 2026-12-01 | [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1140,6 +1141,45 @@ PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --smoke            # Stage B ·
 PYTHONHASHSEED=0 .venv/bin/python -m impasse.run --arm v1c --rep 1  # then §2.3's order, one run at a time
 ```
 
+**[`PLAN_DECIDED.md`](PLAN_DECIDED.md) closed on 2026-12-01**: the loop's first
+call at a reported error, told what the base decided. Sergi signed §0 on
+2026-11-30, before any of its figures existed.
+- **What it asked.** It asked the loop's first call alone, with level 3's manual
+  and reasoning on, every call pinned to DeepInfra's fp8 endpoint, at the 110 of
+  `PLAN_HALVES.md`'s tickets that a reasoning loop at level 3 reported, each with
+  one of its reported errors drawn from the 30 runs. Four arms differ in the
+  paragraph where the base would be:
+  - **`v`**, v2b's paragraph, as the loops send it;
+  - **`r`**, `PLAN_CAUSE.md`'s review notice, which names nothing;
+  - **`q`**, that notice with the queue the base decided;
+  - **`d`**, that notice with the queue and the rule that decided it.
+- **Why.** Told only that a reviewer marked the decision wrong, the first call
+  had named another queue, and the loops' losses lay at their reported errors.
+
+Its record is [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its three writers. `cause/`, `halves/`, `corrections/`, `whole/`, `placement/`,
+`reasoned_loop/`, `impasse/`, `first_match/`, `authorship/`, `reuse/` and
+`rung2/` are called by it and not edited; its asker is the loop's, with
+`placement/`'s pin. The 110 errors it names are frozen in `decided/errors.py`,
+rebuilt from the loop records by its first check.
+
+Stages A and C are free, and each reproduces from the committed records in a
+few minutes, most of it the suite inside its first check. **Stage B spent**:
+its records are guarded, and a re-run neither overwrites them nor gives the
+same answers back. A paid session does not start without Sergi asking for it.
+The three sessions took 15 hours 42 minutes of asks on DeepInfra, which refused
+no call for the rate. A session stopped by an outage resumes from its partial
+file with the same command, as the rarest queue's did after WSL shut down.
+
+```bash
+python3 -m decided.ask --dry-run                                  # DE-g1..DE-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m decided.sample                        # Stage A · the design and the references
+PYTHONHASHSEED=0 python3 -m decided.score                         # Stage C · DE-a to DE-g, and DE-h
+PYTHONHASHSEED=0 .venv/bin/python -m decided.ask --session smoke  # Stage B · spends · only on Sergi's say
+PYTHONHASHSEED=0 .venv/bin/python -m decided.ask --session pass1  # then pass2 and oncall, one session at a time
+```
+
 What each of them should produce is in the record it belongs to; the corrected
 figures are indexed in [`STATUS.md`](STATUS.md). And before touching anything,
 the test suite — **no API calls and no writes to `results*/`**:
@@ -1440,7 +1480,8 @@ the change is in [`results2/CHANGELOG.md`](results2/CHANGELOG.md).
 > `PLAN_HALVES.md`'s, and the four of `corrections/`, which run
 > `PLAN_CORRECTIONS.md`'s, and the four of `ranked/`, which run
 > `PLAN_RANKED.md`'s, and the three of `cause/`, which run `PLAN_CAUSE.md`'s,
-> and the three of `impasse/`, which run `PLAN_IMPASSE.md`'s.
+> and the three of `impasse/`, which run `PLAN_IMPASSE.md`'s, and the three of
+> `decided/`, which run `PLAN_DECIDED.md`'s.
 >
 > **Since August 8, 2026 the two paid commands refuse to overwrite.** The guard
 > is in [`harness/record_guard.py`](harness/record_guard.py) and it distinguishes
@@ -2521,6 +2562,16 @@ adaptive-policy-compilation/
 │   ├── notice.py            POST-RUN · the notice's first calls, prompt by prompt: each first call a draw of a prompt PLAN_CAUSE.md asked alone, its kind beside the asks', and five codes frozen on other plans' development sets
 │   └── draws.py             POST-RUN · how wide one prompt's draw is, over every record that sent it: five plans' draws under one request, held to the bytes, the kind's agreement within a prompt against a coin, by text and by window, and case 44's draws
 │
+├── decided/              DE · the loop's first call at a reported error, told what the base decided
+│   ├── plan.py              the gate, §2's constants and seeds, §0's lines and validity, the paths
+│   ├── errors.py            the 110 drawn errors, frozen: run, rule and queue · the proposer's path
+│   ├── prompts.py           the four arms' paragraphs, the queue line and the rule lines · the proposer's path
+│   ├── population.py        the design: 440 prompts and the four sessions · the proposer's path
+│   ├── gates.py             DE-g1..DE-g4 · blocking; the draw rebuilt from the 30 loop records
+│   ├── sample.py            Stage A · the design, the references and §0's five figures
+│   ├── ask.py               Stage B · the smoke run, the passes and the rarest queue's session · spends · resumes
+│   └── score.py             Stage C · DE-a to DE-g and DE-h, gated on PLAN_DECIDED.md
+│
 ├── edges/                W · what the edges declared at write time bought
 │   ├── plan.py              the gate and §8's constants; §0's three lines
 │   ├── rebuild.py           a Stage B run rebuilt, each edge declared, flipped or absent
@@ -2609,6 +2660,7 @@ adaptive-policy-compilation/
     results_queue_alone/  results_first_match/  results_reasoned_rule/
     results_reasoned_loop/  results_channel/  results_placement/  results_whole/  results_halves/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
+    results_decided/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

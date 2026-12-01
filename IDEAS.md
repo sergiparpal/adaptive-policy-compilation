@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of November 29, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 1, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -160,7 +160,10 @@ written up in `results_impasse/`. The item it answers is struck in place.
 **Four things its Stage C left free were read POST-RUN the same day**, and the
 four items they answer are struck in place. **One thing those four left free
 was read POST-RUN the same day too**, and the item it answers is struck in
-place.
+place. **The loop's first call at a reported error, told what the base decided,
+closed on December 1, 2026**: `PLAN_DECIDED.md`, eight signed rows, five held,
+two refuted and one reported, written up in `results_decided/`. The item it
+answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -172,6 +175,23 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A review notice that says what the base decided.** December 1, 2026,
+  `PLAN_DECIDED.md`, ninety-five cents. The loop's first call was asked alone,
+  with level 3's manual and reasoning on, pinned to DeepInfra, at the 110 of
+  `PLAN_HALVES.md`'s tickets a reasoning loop reported, each with one of its
+  reported errors drawn. Four paragraphs stood where the base would be: v2b's,
+  the review notice that names nothing, that notice with the queue the base
+  decided, and with the rule that decided it.
+  - **The notice that names nothing moved the queue again**, mostly to the queue
+    the base had already decided.
+  - **Named, the queue or the rule gave the queue back**, at every answer but
+    one.
+  - **The queue named raised the whole share, short of a fifth.** The rule shown
+    raised it more: the model nests its draft in the rule it is shown.
+  - **At the rarest queue's tickets the rule notice gave the region back, with
+    the queue.**
+
+  What it leaves is in its own section below. `results_decided/`.
 - **The loop that sends the impasse notice at its impasses.** November 29,
   2026, `PLAN_IMPASSE.md`, forty-nine cents. `PLAN_PLACEMENT.md`'s v1c ran at
   level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage
@@ -599,6 +619,11 @@ against, a threshold a next run would have to clear.
   messages in both arms. It lost `H04`'s to a side the notice's first call
   declared at a later impasse, which let a wrong rule decide one of the queue's
   tickets unreported. See *What `PLAN_IMPASSE.md` opens*.
+  **[NOTE 2026-12-01] The notice that says what the base decided writes the
+  region there.** Asked alone at the queue's seven tickets, each with a reported
+  error drawn from the loops, the rule notice wrote the region whole, with the
+  queue, in 33 of 42 answers, against v2b's paragraph's 20 (`DE-g` holds). It is
+  the text a loop would send there. See *What `PLAN_DECIDED.md` opens*.
 - **Online ordering.** It was Step B of rung 4 and it was decided not to run it:
   the asymmetry already answers the question and online ordering would only
   degrade things further. It is noted that it is a different problem from Step A
@@ -608,6 +633,70 @@ against, a threshold a next run would have to clear.
   feedback recovers far more of what full supervision does than rung 4 credited
   (see the erratum in `FINDINGS4.md` §1), so "it would only degrade things
   further" now rests on a smaller margin than when it was written.
+
+---
+
+## What `PLAN_DECIDED.md` opens and does not resolve
+
+Closed December 1, 2026. It asked the loop's first call alone, with level 3's
+manual and reasoning on, pinned to DeepInfra, at the 110 of `PLAN_HALVES.md`'s
+tickets a reasoning loop reported, each with one of its reported errors drawn
+from the 30 runs. Four paragraphs stood where the base would be: v2b's, the
+review notice that names nothing, that notice with the queue the base decided,
+and with the rule that decided it, written as the loop writes a rule. Two
+passes, then a session of the rarest queue's tickets.
+
+Told what the base decided, the first call named the right queue again, at
+every answer but one. The notice that names nothing moved it again, mostly to
+the queue the base had decided. The queue named raised the whole share by about
+a tenth, and the rule shown by about a fifth, because the model nests its draft
+in the rule it is shown. At the rarest queue's tickets the rule notice gave the
+region back, with the queue. What that leaves:
+
+- **The loop that sends the rule notice at its reported errors**, beside v1c,
+  and perhaps the impasse notice at its impasses. Three questions are open:
+  - whether a draft nested in the rule that erred wins its ticket;
+  - what the round does with the sides the answers declare against that rule;
+  - whether the base then compiles the rarest queue.
+  
+  Calls.
+- **Why the model nests in the rule it is shown.** 118 of the rule notice's 220
+  drafts are exactly the governing region cut by the rule. The notes and the
+  reasoning are recorded whole. Free on the records.
+- **Whether a nested draft is right where it nests.** About half of every arm's
+  draft points are right over the space. Which part of a draft nested in the
+  rule that erred is wrong, and whether it lies outside the governing rule's
+  part, is free on the records.
+- **Why the queue named gives nothing back where the base held a rule of the
+  ticket's queue.** The queue notice's gain in whole drafts lies at the 77
+  tickets whose base held none. Free on the records.
+- **Why the notice that names nothing names the base's own queue.** 181 of its
+  232 wrong-queue answers did. `PLAN_CAUSE.md`'s reading A gives the account,
+  that the model rules out the manual's first match and names the next, and
+  this record counts the outcome. Free on the records.
+- **A first-call text that gets a missing default written whole** is still
+  *What `PLAN_CAUSE.md` opens*'s. No notice wrote the region whole at
+  `T1_GENERAL`'s tickets. Calls.
+
+Lessons it leaves:
+
+- **A notice that names the decision leaves nothing to guess.** Told only that
+  the base erred, the model named the very queue the base had decided wrongly,
+  at most of its errors. Told the queue, it named the right one. A protocol that
+  tells the proposer its base erred should name what the base decided.
+- **What a rule shown does to the region depends on how the rule lies against
+  it.** The model nests its draft in the rule shown, which is the region whole
+  where the rule holds the governing region, and a cut where the rule lies
+  inside it. A row that bands what a shown rule does to the region should split
+  by that relation in §0, since the verdict follows the mix.
+- **A console that prints answers is read.** The asker's progress line prints
+  each answer's queue. Reading a log to see where a session stopped showed six
+  answers' queues before Stage C. An asker should print counts, and a reading
+  of where a session stopped should read the partial file's length.
+- **WSL shut down under a session again, and the resume held.** The session's
+  92 kept answers came back from its partial file, each with its own seconds,
+  and the supervisor skipped the sessions with records. A supervisor that runs
+  overnight should expect it, as `PLAN_HALVES.md`'s did.
 
 ---
 
@@ -693,6 +782,10 @@ error, answered under v1c's text. What that leaves:
   *What `PLAN_CAUSE.md` opens*'s. In four runs of six most of what a base lost
   lay under rules whose tickets met no impasse, so the first is where the loss
   is. Calls.
+  **[NOTE 2026-12-01] The first was asked alone by `PLAN_DECIDED.md`**, and it
+  keeps the queue (`DE-c` and `DE-d` hold). The loop that sends it is still to
+  run. The second is still open: no notice wrote a missing default whole at
+  `T1_GENERAL`'s tickets. See *What `PLAN_DECIDED.md` opens*.
 
 Lessons it leaves:
 
@@ -780,15 +873,20 @@ answer. What that leaves:
   governing rule's region. Where only `T1_GENERAL`'s rules match, it climbs to
   `T2_TECHNICAL`. Where the next rule closes a block of the list, as `H08`
   closes severity 1's, it mostly names the one after.
-- **A review notice that does not move the queue.** This one names no
-  decision, so the model was left to guess which one erred. At a reported error
-  the loop knows the queue its base decided and the rule that decided it. A
-  notice that names them is the next text. Calls.
+- ~~**A review notice that does not move the queue.**~~ **Run by
+  `PLAN_DECIDED.md`, closed on 2026-12-01.** This one names no decision, so the
+  model was left to guess which one erred. A notice that names the queue the
+  base decided, or that queue and the rule that decided it, kept the queue at
+  every answer but one (`DE-c` and `DE-d` hold), and the notice that names
+  nothing moved it again (`DE-b` holds). See *What `PLAN_DECIDED.md` opens*.
   **[NOTE 2026-11-26, later] Read POST-RUN, the queue moved on a guess.** The
   model took the decision for the manual's first match, which is the queue
   that is right, and ruled it out. A notice that names the decision leaves
   nothing to guess. Whether the model then still passes over a block's default
   is the same text's question.
+  **[NOTE 2026-12-01] It does not.** Under both notices that name the decision,
+  every answer at the rarest queue's tickets named the queue, those whose next
+  rule is `H08` included. `FINDINGS_DECIDED.md`, *The rarest queue's tickets*.
 - ~~**Why the impasse notice cuts at `T1_GENERAL`'s tickets.**~~ **Read
   POST-RUN on 2026-11-26** (the same section, B). The model reads the governing
   rule as missing from the base, and writes it back, but at the defaults `H08`,
@@ -823,6 +921,10 @@ answer. What that leaves:
   **[NOTE 2026-11-29] The loop that sends it confirms it.** In
   `PLAN_IMPASSE.md`'s six runs the notice reached none of the queue's tickets.
   `FINDINGS_IMPASSE.md`, *The rarest queue's first calls*.
+  **[NOTE 2026-12-01] A report that keeps the queue writes the region there.**
+  `PLAN_DECIDED.md`'s rule notice wrote it whole, with the queue, in 33 of 42
+  answers at those tickets (`DE-g` holds), and the queue notice in 32. Whether a
+  loop that sends it compiles the queue is still to run.
 
 Lessons it leaves:
 
