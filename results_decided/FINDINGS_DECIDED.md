@@ -6,7 +6,7 @@ its own: `7ddf983` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke run and the three
   sessions** reached `main` in #320, merged by auto-merge on 2026-12-01.
 - **Stage C, this record, the banner that closes the plan and the indexes**
-  reach it in a pull request of their own.
+  reached it in #321, merged on 2026-12-01 at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -29,7 +29,9 @@ commits.
 **`code_dirty` is false in every record, and every record carries one code
 digest.** No file of the code changed between the package's commit, `e40bc42`
 on `main`, and `03a0c0f`, so `main` computes that digest at the signature and
-after it. The package's code did not change between the signature and Stage C.
+after it. It computes it still at the merge of #321, `c6202a7`, with
+`harness.provenance`. The package's code did not change between the signature
+and Stage C, and no commit of #321 changed code the digest reads.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -177,7 +179,8 @@ prints each answer's queue as it comes.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m decided.score`, on 2026-12-01.
 It ran from `main` at `03a0c0f`, after #320 had merged, and wrote its record at
-08:03.
+08:03. Its commit, `41c598c` on the branch of #321, is `2c85112` on `main`, with
+the same subject, tree and `git patch-id --stable`.
 - **Its dry run ran first.** In both, `DE-g1` to `DE-g4` passed again, with the
   suite green.
 - **The record** is [`score.json`](score.json).
