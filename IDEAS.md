@@ -1692,6 +1692,9 @@ learner of the labels alone matched the loop. What that leaves:
   POST-RUN. The ranking they choose falls short of the best mostly on the
   queues of the billing tickets. `FINDINGS_CORRECTIONS.md`, *The ranking the
   loop declared*.
+  **[NOTE 2026-12-02] Chosen questions are proposed for it**, with the hidden
+  policy answering, under *What the outside reading of December 2026
+  proposes*, below.
 - **What the best ranking leaves outside the keyword half.** Which pairs of
   queues it orders against the order with the truth, and on how many points.
   Free on the records.
@@ -1723,6 +1726,9 @@ learner of the labels alone matched the loop. What that leaves:
   exception and set aside the broad rule that took a queue's points. Its line
   must be set before it is read, with an expectation, or it is tuning. Free on
   the records.
+  **[NOTE 2026-12-02] With a few chosen bits of truth instead**, a guard could
+  ask where a nested rule and its container disagree: *What the outside reading
+  of December 2026 proposes*, below.
 - **What the rules the guard set aside outside the keyword decided.** The
   largest group was `T1_GENERAL`'s. Free on the records.
 - ~~**Why the declarations put `BILLING_SPECIALIST` low.**~~ **Read POST-RUN on
@@ -3695,6 +3701,160 @@ annotated in place in the rung 2 list below: `EDGE_CONTRADICTS` still measuring
 nothing, and subsumption-versus-declaration never being put to the test.
 **[NOTE 2026-10-06]** Both moved with `PLAN_AUTHORSHIP.md`, and the rung 2 list
 says how.
+
+---
+
+## What the outside reading of December 2026 proposes and nothing has run
+
+*Added 2026-12-02.* Sergi brought a conversation about the project, held with an
+AI chatbot outside it. It named `PLAN_DECIDED.md` the most recent thread, so it
+had read the tree before `PLAN_REPORTED.md` reached `main` on 2026-12-02. It was
+adjudicated against the records the same day, at `021d2d6`, and is not kept in
+the tree. This section carries what is left of it, in English, as entries and
+not as a translation.
+
+**Its citations reproduce.**
+- `PLAN_CORRECTIONS.md`'s three L bases are right on 128 of 252, 128 of 249 and
+  115 of 263 of the arrivals that are labelled tickets or their repeats.
+- The space has 134,400 points, and rung 2's engine settles priority as it
+  says.
+- The most crowded escalations bought almost nothing where tickets arrive
+  (`J-d` refuted). Fifty audited decisions beside the escalations bought a few
+  cases there (`N-a` holds, thin), and over the space their orders fell below
+  the escalations alone (`N-d` refuted, thin).
+
+**Four of its readings do not hold.**
+- **It took as open what a first call told the decision does in the loop.**
+  `PLAN_REPORTED.md` ran it. Told the rule that decided, the first call mostly
+  nests its draft in that rule, the births win their tickets more often
+  (`RP-b` holds, thin), and the base decides more of the function
+  (`RP-c` holds, thin). Its notice already carries the reviewer's *no*: one bit
+  of the label.
+- **It said some corrections never decided their own ticket.** About half did
+  not, and why constrains any repair. A rule nested inside the correction,
+  usually the one that had erred, kept the ticket by containment
+  (`FINDINGS_CORRECTIONS.md`, *Why the final base forgets its corrections*).
+  Rung 2's engine lets no declaration override containment, so a repair
+  broader than the rule that erred loses wherever that rule lies inside it.
+- **It read the most crowded escalations as of little use.** Only on the
+  arrivals. Over the space they were the best sets of escalations at 50 and
+  251 labels (`FINDINGS_ESCALATIONS.md`, its third point).
+- **It read the queue notice as helping the model name the right queue.** It
+  helps against the notice that names nothing, which moves the queue
+  (`DE-b` holds). With no notice at all, v2b's paragraph named it nearly as
+  often.
+
+**What it proposed.** A deterministic repair of the loop's base, from a
+reviewer's yes or no:
+- at a decision the reviewer marks wrong, generate repairs in the DSL that fix
+  it;
+- ask *is queue X right for ticket T?* where the repaired bases, each run whole
+  on rung 2's engine, decide differently, choosing `T` to split the candidates
+  evenly, and keep the repairs the answers allow;
+- start from `PLAN_CORRECTIONS.md`'s three L bases with the hidden policy
+  answering, beside random questions from the same pool, at 50 questions, read
+  on held-out arrivals and over the space.
+
+Asked whether the model could answer instead, it proposed two reviewers: the
+model with level 1's catalogue, as the bases were written, and with the whole
+manual.
+
+**What this file already carried.**
+- *Which escalations to label first* and *An audit aimed at the rare queues*,
+  under *What `PLAN_ESCALATIONS.md` opens* and *What `PLAN_SPOTCHECK.md`
+  opens*, above. Selections that read a student's uncertainty, the margin
+  between the matching rules or the proposer's disagreement with the rules are
+  untried, and both sections leave a reviewer who errs.
+- *Where a deployment would get the ranking* and *A guard that tells an
+  exception from an error without the truth*, under *What
+  `PLAN_CORRECTIONS.md` opens*, above.
+- The directed audit of *What the outside reading of November 2026 proposes*,
+  below, which chooses which decisions to audit.
+- *Diagnosis under ambiguity* and *Promotion by directed test-case
+  generation*, under *Prior to the four rungs*, below.
+
+**The frame has names.** A yes or no on the system's own decision is bandit
+feedback, and `PLAN_CHANNEL.md`'s channel already feeds it to the loop. A
+question about a queue the system did not choose is a membership query. Asking
+it where a committee of candidates disagrees most is query by committee (Seung,
+Opper and Sompolinsky, COLT 1992). A correction entered as an exception to the
+rule that erred, in the context of its case, is a ripple-down rule (Compton and
+Jansen), and `PLAN_REPORTED.md`'s nested births wrote such corrections unasked.
+
+**What is new, and is left here: questions chosen to split the orders the
+records point at.** Free, on records already kept.
+- **The candidates are the levers the records name, not free rewrites.**
+  - **The ranking of the queues**, under the pulled construction.
+    `corrections/hierarchy.py` reads all 40,320 on each L base. Ordered by its
+    best ranking, chosen with the truth, an L base beats at once in two runs of
+    three. The rankings that fit the run's own labels best do not, at their
+    median (`FINDINGS_CORRECTIONS.md`, *A ranking of the queues as the order*).
+  - **Each rule nested in a rule of another queue, kept or set aside.** The
+    replayed guard could not tell the loop's exceptions from its errors
+    without the truth. An answer where the nested rule and its container
+    disagree can.
+- **Why the question matters there.** One pair carries most of what the loop's
+  declared ranking lacks, `T3_ENGINEERING` against `ACCOUNT_MANAGER`. Most
+  strict votes for the first named the worse rule, its votes outnumbered the
+  second's, and a count that reads no truth cannot tell a wrong vote from a
+  right one (`FINDINGS_CORRECTIONS.md`, *What the rest of what the declared
+  ranking lacks is*). An answer at a ticket of the churn layer that a rule of
+  `T3_ENGINEERING` also matches points the pair the policy's way there.
+- **The question** is *is queue X right for ticket T?*, answered by the hidden
+  policy. Zero calls.
+- **Against what**, at the same count of questions:
+  - random questions from the same pool;
+  - the rankings that fit the run's own labels best, as
+    `corrections/hierarchy.py` reads them;
+  - the ranking the loop declared, and `PLAN_RANKED.md`'s;
+  - at once on the run's labels (`CR-d` holds), the catalogue at once, and the
+    best learner;
+  - the best ranking with the truth, as the ceiling.
+- **Where containment is what is left**, as in `PLAN_RANKED.md`'s K bases
+  (`RK-c` holds, thin), only the second lever can move the figure.
+
+**What it leaves for the model as reviewer.**
+- **With the manual it is the oracle, at a price.** Shown the 29 rules, one
+  answer writes them (`G-a` holds), and asked ticket by ticket with reasoning
+  on it is right on every escalated decision (`FM-e` holds). A noisy reviewer
+  is free as well: flip the oracle's answers at a fixed rate.
+- **With the catalogue, one ask is the bar.** Compiled at once without a label,
+  the catalogue decides more of the space than any L base
+  (`FINDINGS_CORRECTIONS.md`, *At once, and the learners, on the same labels*).
+  On its rules' decisions, the model asked afresh was not right more often
+  (`F-c` refuted, thin), under prompt v1, without the manual and with reasoning
+  off. Self-review pays only if it beats that one ask.
+- **A yes or no saves a model nothing.** A call costs the same whether it
+  answers a bit or a queue. And the question names a queue: this tree's
+  answers move with what a prompt puts before them (`FINDINGS_PRIMACY.md`,
+  `FINDINGS_CAUSE.md`, `FINDINGS_DECIDED.md`). A plan that asks yes or no
+  should ask the open question beside it, or the other candidate's queue.
+
+**What a plan for it would have to settle**, from the adjudication:
+- **No candidate will fit every answer.** The policy's own rules, ordered by
+  their best ranking, do not decide the whole space. The policy orders some
+  pairs of queues one way in one layer and the other way in another:
+  `T3_ENGINEERING` before `ACCOUNT_MANAGER` at severity 1 (`H06` before
+  `H14`), after it in the churn layer (`H13` before `H15`). Halving the
+  candidates by each answer drops the best one at the first answer it misses.
+  Score by agreement, weighted by the surface, and say so in §0.
+- **What a question counts.** A *yes* gives the queue; a *no* rules out one of
+  eight. Set the count beside the audit's label budgets, and say in §0 how a
+  question and a label are compared.
+- **Where questions come from.** If any point of the space can be asked, the
+  keyword half, half the space and 3% of the arrivals, will carry the space
+  figure. Say which pool, and why.
+- **Which surface.** L's runs read all 2,000 arrivals, and their labels lie
+  there, so no arrival is new to those bases. The space is the surface out of
+  sample. Arrivals held out are held out by ticket, not by arrival.
+- **The generator before the selector.** Choosing well among wrong candidates
+  keeps a wrong one, and the conversation's own example does. Of its two
+  repairs at an API ticket, technical support at high severity is wrong
+  wherever it applies. The question it chose keeps `T2_TECHNICAL` for every
+  API ticket, and the policy sends none of severity 1 or 2 there (`H07`, `H15`
+  and the layers above them).
+- **Count what the selector selects in §1**, as `J-d`'s lesson says, and keep
+  the selection blind to the truth, as `N-g2` checks.
 
 ---
 
