@@ -1,5 +1,31 @@
 # PLAN_REPORTED — the loop whose first call is told, at a reported error, what the base decided, beside v1c, under half the errors reported
 
+> **[CLOSED 2026-12-02] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-02, before any figure of the plan existed. Its six adjudicated rows
+> were read the same day.
+> - **`RP-d` and `RP-e` hold.**
+> - **`RP-b` and `RP-c` hold, thinly, and `RP-a` and `RP-f` are refuted,
+>   thinly**, `RP-f` against the drafter's bet.
+> - **`RP-g` is reported.**
+>
+> **The figures are owned by
+> [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Two things went otherwise than this file says.** The findings give each.
+> - **§0's reading of a held `RP-b` does not fit what moved.** It read a hold as
+>   births moved from holding the rule that decided to nesting in it. Under the
+>   notice fewer births crossed the rule and more lay inside it, and every one
+>   inside it won its ticket.
+> - **The smoke run was not launched directly**, as §9 says. A script detached
+>   from the agent's harness committed Stage A's record and then launched it.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-02. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-01, completed against its package the
 same day, unsigned.** Under hard rule 2 of `CLAUDE.md` a model may draft a band
 and may not sign it. **Nothing runs and no record is written until Sergi has
