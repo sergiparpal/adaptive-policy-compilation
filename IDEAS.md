@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 1, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 2, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -163,7 +163,10 @@ was read POST-RUN the same day too**, and the item it answers is struck in
 place. **The loop's first call at a reported error, told what the base decided,
 closed on December 1, 2026**: `PLAN_DECIDED.md`, eight signed rows, five held,
 two refuted and one reported, written up in `results_decided/`. The item it
-answers is struck in place.
+answers is struck in place. **The loop that sends the rule notice at its
+reported errors closed on December 2, 2026**: `PLAN_REPORTED.md`, seven signed
+rows, four held, two refuted and one reported, written up in
+`results_reported/`. The item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -175,6 +178,20 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The loop that sends the rule notice at its reported errors.** December 2,
+  2026, `PLAN_REPORTED.md`, fifty-four cents. `PLAN_PLACEMENT.md`'s v1c ran at
+  level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage
+  1/2, beside v1r: v1c with `PLAN_DECIDED.md`'s rule notice at the first call of
+  each reported error, filled by the loop with the queue and the rule that
+  decided. Three runs an arm, alternating.
+  - **Where the rule that decided crosses the region, the first call nested its
+    draft in the rule**, and wrote the region whole no more often.
+  - **Its births won their tickets more often, and its base decided more of the
+    function**, both thinly.
+  - **At the rarest queue's reported errors it wrote the region whole in five of
+    six**, and the base did not recall the queue better.
+
+  What it leaves is in its own section below. `results_reported/`.
 - **A review notice that says what the base decided.** December 1, 2026,
   `PLAN_DECIDED.md`, ninety-five cents. The loop's first call was asked alone,
   with level 3's manual and reasoning on, pinned to DeepInfra, at the 110 of
@@ -624,6 +641,13 @@ against, a threshold a next run would have to clear.
   error drawn from the loops, the rule notice wrote the region whole, with the
   queue, in 33 of 42 answers, against v2b's paragraph's 20 (`DE-g` holds). It is
   the text a loop would send there. See *What `PLAN_DECIDED.md` opens*.
+  **[NOTE 2026-12-02] Sent by a loop, it wrote the region, and the base did not
+  keep the queue better.** Under `PLAN_REPORTED.md`, v1r's first calls at the
+  queue's reported errors were whole in 5 of 6 (`RP-e` holds), and its median
+  base recalled 2/3 of the queue, against v1c's 11/15 (`RP-f` refuted, thin). The
+  round refused one whole draft for a rule of another queue left without a
+  side, and under run 2's draws no ticket of `H05` escalates. See *What
+  `PLAN_REPORTED.md` opens*.
 - **Online ordering.** It was Step B of rung 4 and it was decided not to run it:
   the asymmetry already answers the question and online ordering would only
   degrade things further. It is noted that it is a different problem from Step A
@@ -633,6 +657,69 @@ against, a threshold a next run would have to clear.
   feedback recovers far more of what full supervision does than rung 4 credited
   (see the erratum in `FINDINGS4.md` §1), so "it would only degrade things
   further" now rests on a smaller margin than when it was written.
+
+---
+
+## What `PLAN_REPORTED.md` opens and does not resolve
+
+Closed December 2, 2026. It ran `PLAN_PLACEMENT.md`'s v1c at level 3 with
+reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside
+v1r: v1c with `PLAN_DECIDED.md`'s rule notice at the first call of each reported
+error, the queue and the rule filled by the loop from the engine's decision.
+Three runs an arm, alternating, run `k` of each under `PLAN_CHANNEL.md`'s draws
+of c r`k`.
+
+Told the decision, the loop's first call nested its draft in the rule that
+decided, and wrote the governing region whole no more often where that rule
+crosses it. The nested births won their tickets, every one, and the base
+decided more of the function under every draw, thinly. At the rarest queue's
+reported errors the first call wrote the region whole in five of six, and the
+base did not keep the queue better: the round refused one whole draft, and
+under run 2's draws the queue's third under `H05` never escalates. What that
+leaves:
+
+- **Why the loop's first call nests in a crossing rule.** Asked alone at
+  `PLAN_DECIDED.md`'s tickets, the rule notice wrote the region whole more often
+  where the rule crosses it. In the loop it wrote the part of the region the
+  rule covers. The notes and the reasoning are recorded whole. Free on the
+  records.
+- **Whether the gain in the function is the notice's or the draws'.** It rests
+  on two v1c runs that lost large regions, `H01`'s in one and four rules' in the
+  other. Pooling the draws the records hold of the same prompts would say how
+  often each arm cuts where those losses lie. Free on the records.
+- **What took the points the rarest queue's whole births lost** in v1r r3, and
+  `SECURITY_INCIDENT`'s in v1c r3, after their regions were written. Free on
+  the records, as `impasse/lost.py` read such losses.
+- **The round that refuses a whole draft for one side left out.** In v1r r1 the
+  answer left a crossing rule of `T2_TECHNICAL` without a side, and the round
+  refused the draft that would have kept `H05`'s third of the rarest queue.
+  Whether a round should ask again instead is a protocol's question. Calls.
+- **The rarest queue's supply.** Under run 2's draws no ticket of `H05`
+  escalates, so no text sent at an escalation writes that third. A trigger that
+  reads more of the truth would. Calls.
+- **The impasse notice and the rule notice together**, each at its own cause.
+  `PLAN_IMPASSE.md`'s moved the whole share at the impasses and not the
+  function, and this one the function and not the whole share. Calls.
+- **A first-call text that gets a missing default written whole** is still
+  *What `PLAN_CAUSE.md` opens*'s. Calls.
+
+Lessons it leaves:
+
+- **A text that worked asked alone can work in the loop by another road.** The
+  rule notice wrote the region whole more often asked alone. In the loop it
+  nested drafts in the rule, and the births won their tickets by containment. A
+  plan that moves a text into a loop should band the mechanism it expects beside
+  the outcome, and say in §0 what it reads if the outcome comes another way.
+- **Thin both ways.** Two of the thin verdicts here would turn with a run of
+  either arm in place of its median. A plan that reads medians of three runs
+  should say in §0 what it reads when both arms' runs straddle a line.
+- **A whole draft can be refused for one side left out.** v1c's round refuses
+  an answer that leaves a listed rule without a side, and one such answer cost
+  the rarest queue a third in one run. A loop that relies on whole drafts should
+  say in §0 what a refused one costs.
+- **Read the supply before betting on a queue.** Under one set of draws of three
+  a third of the rarest queue never escalates, so a bet on the queue is a bet on
+  the other two.
 
 ---
 
@@ -653,16 +740,27 @@ a tenth, and the rule shown by about a fifth, because the model nests its draft
 in the rule it is shown. At the rarest queue's tickets the rule notice gave the
 region back, with the queue. What that leaves:
 
-- **The loop that sends the rule notice at its reported errors**, beside v1c,
-  and perhaps the impasse notice at its impasses. Three questions are open:
-  - whether a draft nested in the rule that erred wins its ticket;
-  - what the round does with the sides the answers declare against that rule;
-  - whether the base then compiles the rarest queue.
-  
-  Calls.
+- ~~**The loop that sends the rule notice at its reported errors**~~, beside
+  v1c, and perhaps the impasse notice at its impasses. **Run by
+  `PLAN_REPORTED.md`, closed on 2026-12-02, without the impasse notice.** Its
+  three questions came out so:
+  - **whether a draft nested in the rule that erred wins its ticket**: every one
+    did, in both arms, and the births won more often (`RP-b` holds, thin);
+  - **what the round does with the sides the answers declare against that
+    rule**: it listed the rule less often, since a draft nested in it needs no
+    side, and every answer that declared a side put the draft above it;
+  - **whether the base then compiles the rarest queue**: no better than v1c's
+    (`RP-f` refuted, thin).
+
+  See *What `PLAN_REPORTED.md` opens*.
 - **Why the model nests in the rule it is shown.** 118 of the rule notice's 220
   drafts are exactly the governing region cut by the rule. The notes and the
   reasoning are recorded whole. Free on the records.
+  **[NOTE 2026-12-02] In the loop too, and where it matters.** Under
+  `PLAN_REPORTED.md`'s v1r, 40 of the 78 first-call drafts at the reported
+  errors were the governing region cut by the rule. Where the rule crosses the
+  region that kept the whole share where v1c's was (`RP-a` refuted, thin). See
+  *What `PLAN_REPORTED.md` opens*.
 - **Whether a nested draft is right where it nests.** About half of every arm's
   draft points are right over the space. Which part of a draft nested in the
   rule that erred is wrong, and whether it lies outside the governing rule's
@@ -786,6 +884,9 @@ error, answered under v1c's text. What that leaves:
   keeps the queue (`DE-c` and `DE-d` hold). The loop that sends it is still to
   run. The second is still open: no notice wrote a missing default whole at
   `T1_GENERAL`'s tickets. See *What `PLAN_DECIDED.md` opens*.
+  **[NOTE 2026-12-02] And the loop that sends it ran**, in `PLAN_REPORTED.md`.
+  Its base decided more of the function than v1c's (`RP-c` holds, thin). See
+  *What `PLAN_REPORTED.md` opens*.
 
 Lessons it leaves:
 
@@ -925,6 +1026,10 @@ answer. What that leaves:
   `PLAN_DECIDED.md`'s rule notice wrote it whole, with the queue, in 33 of 42
   answers at those tickets (`DE-g` holds), and the queue notice in 32. Whether a
   loop that sends it compiles the queue is still to run.
+  **[NOTE 2026-12-02] It does not compile it better.** `PLAN_REPORTED.md`'s loop
+  sent it, and wrote the region whole at the queue's reported errors (`RP-e`
+  holds), and its median base recalled the queue no better than v1c's (`RP-f`
+  refuted, thin). See *What `PLAN_REPORTED.md` opens*.
 
 Lessons it leaves:
 
