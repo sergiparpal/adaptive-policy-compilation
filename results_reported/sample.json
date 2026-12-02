@@ -1,0 +1,1969 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-02T07:24:12Z",
+    "python": "3.12.3",
+    "openai": null,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "f5341e2923a29c5688e997dbf53a3434d93b5f8c",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "dc3fd5d62faa7e79"
+  },
+  "plan": "PLAN_REPORTED.md",
+  "stage": "A",
+  "provenance": "Figures 1 to 8 were computed while drafting, on 2026-12-01, from PLAN_PLACEMENT.md's, PLAN_WHOLE.md's and PLAN_IMPASSE.md's records and from the seed, and seen before \u00a70's lines were drawn. This record recomputes all eight and owns them. None of them is a figure of the runs this plan buys.",
+  "signature": {
+    "what": "every line starting `**Signed by Sergi:` in PLAN_REPORTED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+    "source": "PLAN_REPORTED.md",
+    "found": 1,
+    "unsigned": 0,
+    "passes": true
+  },
+  "gates": {
+    "RP-g1": {
+      "what": "PLAN_IMPASSE.md's verdicts come back from its runs and its blocking checks pass, with PLAN_WHOLE.md's and PLAN_PLACEMENT.md's; this plan's v1c is those plans' v1c on their nine v1c runs' answers; on the twelve runs that send v1c's text at their reported errors, v1r handed nothing is v1c, and v1r is v1c but for the notice, at the reported errors alone and at every one of them, naming the record's decision; the suite green",
+      "impasse_verdicts": {
+        "rows": 6,
+        "missing_runs": [],
+        "departing": [],
+        "passes": true
+      },
+      "impasse_checks": {
+        "IM-g1": true,
+        "IM-g2": true,
+        "IM-g3": true,
+        "placement_verdicts": true,
+        "whole_verdicts": true,
+        "whole_checks": true,
+        "passes": true
+      },
+      "replays": {
+        "pl_v1c_r1": {
+          "calls": 186,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 43,
+          "first_calls": 98,
+          "placement_calls": 88,
+          "calls_with_the_notice": 83,
+          "passes": true
+        },
+        "pl_v1c_r2": {
+          "calls": 126,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 33,
+          "first_calls": 68,
+          "placement_calls": 58,
+          "calls_with_the_notice": 64,
+          "passes": true
+        },
+        "pl_v1c_r3": {
+          "calls": 167,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 53,
+          "first_calls": 87,
+          "placement_calls": 80,
+          "calls_with_the_notice": 104,
+          "passes": true
+        },
+        "wh_v1c_r1": {
+          "calls": 168,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 58,
+          "first_calls": 88,
+          "placement_calls": 80,
+          "calls_with_the_notice": 114,
+          "passes": true
+        },
+        "wh_v1c_r2": {
+          "calls": 132,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 27,
+          "first_calls": 72,
+          "placement_calls": 60,
+          "calls_with_the_notice": 54,
+          "passes": true
+        },
+        "wh_v1c_r3": {
+          "calls": 157,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 41,
+          "first_calls": 84,
+          "placement_calls": 73,
+          "calls_with_the_notice": 81,
+          "passes": true
+        },
+        "im_v1c_r1": {
+          "calls": 92,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 32,
+          "first_calls": 51,
+          "placement_calls": 41,
+          "calls_with_the_notice": 62,
+          "passes": true
+        },
+        "im_v1c_r2": {
+          "calls": 111,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 27,
+          "first_calls": 59,
+          "placement_calls": 52,
+          "calls_with_the_notice": 52,
+          "passes": true
+        },
+        "im_v1c_r3": {
+          "calls": 132,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 31,
+          "first_calls": 73,
+          "placement_calls": 59,
+          "calls_with_the_notice": 60,
+          "passes": true
+        },
+        "im_v1n_r1": {
+          "calls": 103,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 34,
+          "first_calls": 53,
+          "placement_calls": 50,
+          "calls_with_the_notice": 67,
+          "passes": true
+        },
+        "im_v1n_r2": {
+          "calls": 79,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 25,
+          "first_calls": 44,
+          "placement_calls": 35,
+          "calls_with_the_notice": 47,
+          "passes": true
+        },
+        "im_v1n_r3": {
+          "calls": 84,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "handed_nothing_is_v1c": true,
+          "apart_at_the_reported_errors_alone": true,
+          "notice_at_the_reported_errors": true,
+          "naming_the_records_decision": true,
+          "the_rule_as_the_record_keeps_it": true,
+          "reported_errors": 25,
+          "first_calls": 45,
+          "placement_calls": 39,
+          "calls_with_the_notice": 48,
+          "passes": true
+        }
+      },
+      "v1c_runs": [
+        "pl_v1c_r1",
+        "pl_v1c_r2",
+        "pl_v1c_r3",
+        "wh_v1c_r1",
+        "wh_v1c_r2",
+        "wh_v1c_r3",
+        "im_v1c_r1",
+        "im_v1c_r2",
+        "im_v1c_r3"
+      ],
+      "suite": {
+        "ran": true,
+        "tests": 4095,
+        "result": "OK (skipped=5)",
+        "seconds": 247.0,
+        "passes": true
+      },
+      "passes": true
+    },
+    "RP-g2": {
+      "what": "v1c's texts are the ones the nine v1c runs sent, and v1r's are v1c's and PLAN_DECIDED.md's notice, its d paragraph at every frozen error, quoted in the plan; both arms send PLAN_PLACEMENT.md's request with its pin; the proposer's path names no label; ONCALL_RULES is the text's; \u00a70's figures come back",
+      "texts": {
+        "v1c_is_reasoned_loops": true,
+        "sent_by_the_v1c_runs": {
+          "pl_v1c_r1": true,
+          "pl_v1c_r2": true,
+          "pl_v1c_r3": true,
+          "wh_v1c_r1": true,
+          "wh_v1c_r2": true,
+          "wh_v1c_r3": true,
+          "im_v1c_r1": true,
+          "im_v1c_r2": true,
+          "im_v1c_r3": true,
+          "pl_smoke": true
+        },
+        "system_prompt_digest": true,
+        "v1r_shares_v1cs_four": true,
+        "v1r_keys": true,
+        "the_parts_digests": true,
+        "frozen_by_plan_decided": true,
+        "blind_base_digest": true,
+        "decideds_d_paragraphs": true,
+        "opens_with_v2bs_paragraph": true,
+        "names_nothing_but_its_slots": true,
+        "two_slots": true,
+        "ascii": true,
+        "quoted_in_the_plan": true,
+        "fingerprints_differ": true,
+        "passes": true
+      },
+      "requests": {
+        "same_for_both_arms_0": true,
+        "placements_but_for_the_pin_0": true,
+        "same_for_both_arms_1": true,
+        "placements_but_for_the_pin_1": true,
+        "pin": true,
+        "asker": true,
+        "passes": true
+      },
+      "no_label_on_the_proposers_path": {
+        "modules": [
+          "reported/plan.py",
+          "reported/protocol.py",
+          "reported/run.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "oncall_rules": {
+        "rules": [
+          "H04",
+          "H05"
+        ],
+        "passes": true
+      },
+      "drafting": {
+        "as_declared": {
+          "escalations": true,
+          "decided_rule": true,
+          "first_calls": true,
+          "drafts_vs_rule": true,
+          "births_by_relation": true,
+          "births": true,
+          "lost": true,
+          "oncall": true,
+          "schedule": true,
+          "schedule_from_the_seed": true,
+          "replay_gates": true
+        },
+        "passes": true
+      },
+      "passes": true
+    },
+    "RP-g3": {
+      "what": "the six runs alternate from the arm the seed draws; the smoke run is 60 cases under v1r with PLAN_CHANNEL.md's smoke draws; the coverage is 1/2; the cap is 400 escalations; run k of both arms reads PLAN_PLACEMENT.md's draws of run k; the partial files are ignored by git",
+      "schedule": [
+        [
+          "v1r",
+          1
+        ],
+        [
+          "v1c",
+          1
+        ],
+        [
+          "v1r",
+          2
+        ],
+        [
+          "v1c",
+          2
+        ],
+        [
+          "v1r",
+          3
+        ],
+        [
+          "v1c",
+          3
+        ]
+      ],
+      "as_declared": true,
+      "six_runs_three_an_arm": true,
+      "the_arms_alternate": true,
+      "each_repetition_in_order": true,
+      "smoke": true,
+      "coverage": true,
+      "cap": true,
+      "draws_are_placements": true,
+      "the_partial_files_are_ignored": true,
+      "passes": true
+    },
+    "RP-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_REPORTED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_REPORTED.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "references": {
+    "drafting": {
+      "escalations": {
+        "pl_v1c_r1": [
+          98,
+          37,
+          18,
+          43
+        ],
+        "pl_v1c_r2": [
+          68,
+          32,
+          3,
+          33
+        ],
+        "pl_v1c_r3": [
+          87,
+          28,
+          6,
+          53
+        ],
+        "wh_v1c_r1": [
+          88,
+          26,
+          4,
+          58
+        ],
+        "wh_v1c_r2": [
+          72,
+          35,
+          10,
+          27
+        ],
+        "wh_v1c_r3": [
+          84,
+          39,
+          4,
+          41
+        ],
+        "wh_v1d_r1": [
+          48,
+          17,
+          4,
+          27
+        ],
+        "wh_v1d_r2": [
+          58,
+          14,
+          7,
+          37
+        ],
+        "wh_v1d_r3": [
+          55,
+          17,
+          2,
+          36
+        ],
+        "im_v1c_r1": [
+          51,
+          17,
+          2,
+          32
+        ],
+        "im_v1c_r2": [
+          59,
+          29,
+          3,
+          27
+        ],
+        "im_v1c_r3": [
+          73,
+          38,
+          4,
+          31
+        ],
+        "im_v1n_r1": [
+          53,
+          17,
+          2,
+          34
+        ],
+        "im_v1n_r2": [
+          44,
+          19,
+          0,
+          25
+        ],
+        "im_v1n_r3": [
+          45,
+          18,
+          2,
+          25
+        ]
+      },
+      "decided_rule": {
+        "pl_v1c_r1": [
+          43,
+          6,
+          33,
+          4,
+          36
+        ],
+        "pl_v1c_r2": [
+          33,
+          4,
+          28,
+          1,
+          31
+        ],
+        "pl_v1c_r3": [
+          53,
+          9,
+          36,
+          8,
+          44
+        ],
+        "wh_v1c_r1": [
+          58,
+          14,
+          21,
+          23,
+          41
+        ],
+        "wh_v1c_r2": [
+          27,
+          1,
+          26,
+          0,
+          24
+        ],
+        "wh_v1c_r3": [
+          41,
+          2,
+          39,
+          0,
+          37
+        ],
+        "wh_v1d_r1": [
+          27,
+          5,
+          22,
+          0,
+          24
+        ],
+        "wh_v1d_r2": [
+          37,
+          13,
+          24,
+          0,
+          33
+        ],
+        "wh_v1d_r3": [
+          36,
+          14,
+          22,
+          0,
+          34
+        ],
+        "im_v1c_r1": [
+          32,
+          8,
+          22,
+          2,
+          29
+        ],
+        "im_v1c_r2": [
+          27,
+          1,
+          24,
+          2,
+          25
+        ],
+        "im_v1c_r3": [
+          31,
+          2,
+          28,
+          1,
+          29
+        ],
+        "im_v1n_r1": [
+          34,
+          6,
+          27,
+          1,
+          29
+        ],
+        "im_v1n_r2": [
+          25,
+          5,
+          20,
+          0,
+          23
+        ],
+        "im_v1n_r3": [
+          25,
+          9,
+          16,
+          0,
+          24
+        ]
+      },
+      "first_calls": {
+        "pl_v1c_r1": [
+          39,
+          43,
+          18,
+          39,
+          12,
+          30
+        ],
+        "pl_v1c_r2": [
+          31,
+          33,
+          9,
+          31,
+          8,
+          26
+        ],
+        "pl_v1c_r3": [
+          52,
+          53,
+          22,
+          52,
+          12,
+          35
+        ],
+        "wh_v1c_r1": [
+          57,
+          58,
+          35,
+          57,
+          4,
+          21
+        ],
+        "wh_v1c_r2": [
+          26,
+          27,
+          7,
+          26,
+          6,
+          25
+        ],
+        "wh_v1c_r3": [
+          40,
+          41,
+          23,
+          40,
+          21,
+          38
+        ],
+        "wh_v1d_r1": [
+          26,
+          27,
+          13,
+          26,
+          10,
+          21
+        ],
+        "wh_v1d_r2": [
+          35,
+          37,
+          20,
+          35,
+          11,
+          22
+        ],
+        "wh_v1d_r3": [
+          33,
+          36,
+          16,
+          33,
+          6,
+          19
+        ],
+        "im_v1c_r1": [
+          31,
+          32,
+          14,
+          31,
+          10,
+          22
+        ],
+        "im_v1c_r2": [
+          26,
+          27,
+          7,
+          26,
+          6,
+          23
+        ],
+        "im_v1c_r3": [
+          30,
+          31,
+          5,
+          30,
+          4,
+          27
+        ],
+        "im_v1n_r1": [
+          32,
+          34,
+          11,
+          32,
+          6,
+          25
+        ],
+        "im_v1n_r2": [
+          25,
+          25,
+          9,
+          25,
+          7,
+          20
+        ],
+        "im_v1n_r3": [
+          25,
+          25,
+          9,
+          25,
+          4,
+          16
+        ]
+      },
+      "drafts_vs_rule": {
+        "pl_v1c_r1": [
+          39,
+          14,
+          22,
+          2,
+          1
+        ],
+        "pl_v1c_r2": [
+          31,
+          12,
+          18,
+          0,
+          1
+        ],
+        "pl_v1c_r3": [
+          52,
+          21,
+          24,
+          6,
+          1
+        ],
+        "wh_v1c_r1": [
+          57,
+          23,
+          13,
+          20,
+          1
+        ],
+        "wh_v1c_r2": [
+          26,
+          10,
+          16,
+          0,
+          0
+        ],
+        "wh_v1c_r3": [
+          40,
+          13,
+          27,
+          0,
+          0
+        ],
+        "wh_v1d_r1": [
+          26,
+          12,
+          14,
+          0,
+          0
+        ],
+        "wh_v1d_r2": [
+          35,
+          20,
+          15,
+          0,
+          0
+        ],
+        "wh_v1d_r3": [
+          33,
+          25,
+          8,
+          0,
+          0
+        ],
+        "im_v1c_r1": [
+          31,
+          16,
+          14,
+          0,
+          1
+        ],
+        "im_v1c_r2": [
+          26,
+          11,
+          13,
+          1,
+          1
+        ],
+        "im_v1c_r3": [
+          30,
+          12,
+          17,
+          0,
+          1
+        ],
+        "im_v1n_r1": [
+          32,
+          17,
+          14,
+          0,
+          1
+        ],
+        "im_v1n_r2": [
+          25,
+          15,
+          10,
+          0,
+          0
+        ],
+        "im_v1n_r3": [
+          25,
+          19,
+          6,
+          0,
+          0
+        ]
+      },
+      "births": {
+        "pl_v1c_r1": [
+          35,
+          29,
+          3,
+          2,
+          0,
+          1,
+          2,
+          43,
+          42
+        ],
+        "pl_v1c_r2": [
+          27,
+          25,
+          1,
+          0,
+          1,
+          0,
+          0,
+          32,
+          29
+        ],
+        "pl_v1c_r3": [
+          44,
+          36,
+          6,
+          5,
+          0,
+          0,
+          2,
+          53,
+          50
+        ],
+        "wh_v1c_r1": [
+          52,
+          33,
+          18,
+          18,
+          1,
+          0,
+          0,
+          58,
+          37
+        ],
+        "wh_v1c_r2": [
+          24,
+          21,
+          0,
+          0,
+          1,
+          2,
+          0,
+          27,
+          25
+        ],
+        "wh_v1c_r3": [
+          32,
+          24,
+          6,
+          0,
+          1,
+          1,
+          0,
+          41,
+          28
+        ],
+        "wh_v1d_r1": [
+          22,
+          20,
+          0,
+          0,
+          0,
+          1,
+          1,
+          27,
+          25
+        ],
+        "wh_v1d_r2": [
+          28,
+          26,
+          0,
+          0,
+          0,
+          1,
+          1,
+          37,
+          37
+        ],
+        "wh_v1d_r3": [
+          25,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          36,
+          33
+        ],
+        "im_v1c_r1": [
+          31,
+          30,
+          0,
+          0,
+          1,
+          0,
+          0,
+          32,
+          32
+        ],
+        "im_v1c_r2": [
+          26,
+          23,
+          2,
+          1,
+          1,
+          0,
+          0,
+          27,
+          25
+        ],
+        "im_v1c_r3": [
+          27,
+          24,
+          1,
+          0,
+          1,
+          1,
+          0,
+          31,
+          29
+        ],
+        "im_v1n_r1": [
+          32,
+          28,
+          1,
+          0,
+          2,
+          0,
+          1,
+          34,
+          31
+        ],
+        "im_v1n_r2": [
+          20,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          25,
+          23
+        ],
+        "im_v1n_r3": [
+          22,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0,
+          25,
+          25
+        ]
+      },
+      "lost": {
+        "pl_v1c_r1": [
+          4375,
+          4205,
+          170,
+          0
+        ],
+        "pl_v1c_r2": [
+          4260,
+          2140,
+          0,
+          2120
+        ],
+        "pl_v1c_r3": [
+          6580,
+          6560,
+          20,
+          0
+        ],
+        "wh_v1c_r1": [
+          10860,
+          10840,
+          0,
+          20
+        ],
+        "wh_v1c_r2": [
+          11288,
+          9168,
+          0,
+          2120
+        ],
+        "wh_v1c_r3": [
+          10450,
+          10345,
+          105,
+          0
+        ],
+        "wh_v1d_r1": [
+          5720,
+          5700,
+          0,
+          20
+        ],
+        "wh_v1d_r2": [
+          2640,
+          520,
+          2100,
+          20
+        ],
+        "wh_v1d_r3": [
+          6960,
+          5680,
+          1260,
+          20
+        ],
+        "im_v1c_r1": [
+          1930,
+          1910,
+          0,
+          20
+        ],
+        "im_v1c_r2": [
+          5645,
+          3360,
+          175,
+          2110
+        ],
+        "im_v1c_r3": [
+          24179,
+          24169,
+          0,
+          10
+        ],
+        "im_v1n_r1": [
+          8160,
+          7980,
+          160,
+          20
+        ],
+        "im_v1n_r2": [
+          7320,
+          1600,
+          3600,
+          2120
+        ],
+        "im_v1n_r3": [
+          5920,
+          5900,
+          0,
+          20
+        ]
+      },
+      "oncall": {
+        "pl_v1c_r1": {
+          "escalations": [
+            [
+              257,
+              "H05",
+              "ERROR",
+              "T2_TECHNICAL",
+              "whole",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ]
+          ],
+          "recall": "8/15",
+          "space": "743/768"
+        },
+        "pl_v1c_r2": {
+          "escalations": [
+            [
+              954,
+              "H04",
+              "ERROR",
+              "ACCOUNT_MANAGER",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "sin_situar"
+            ]
+          ],
+          "recall": "128/315",
+          "space": "2169/2240"
+        },
+        "pl_v1c_r3": {
+          "escalations": [
+            [
+              710,
+              "H05",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "rechazada"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "other",
+              "sin_situar"
+            ]
+          ],
+          "recall": "1/15",
+          "space": "913/960"
+        },
+        "wh_v1c_r1": {
+          "escalations": [
+            [
+              257,
+              "H05",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "whole",
+              "nacida"
+            ]
+          ],
+          "recall": "11/15",
+          "space": "2059/2240"
+        },
+        "wh_v1c_r2": {
+          "escalations": [
+            [
+              954,
+              "H04",
+              "ERROR",
+              "ACCOUNT_MANAGER",
+              "whole",
+              "nacida"
+            ]
+          ],
+          "recall": "2/3",
+          "space": "15389/16800"
+        },
+        "wh_v1c_r3": {
+          "escalations": [
+            [
+              710,
+              "H05",
+              "ERROR",
+              "T3_ENGINEERING",
+              "whole",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "whole",
+              "nacida"
+            ]
+          ],
+          "recall": "1",
+          "space": "2479/2688"
+        },
+        "wh_v1d_r1": {
+          "escalations": [
+            [
+              257,
+              "H05",
+              "ERROR",
+              "T2_TECHNICAL",
+              "whole",
+              "sin_situar"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "sin_situar"
+            ]
+          ],
+          "recall": "2/15",
+          "space": "3217/3360"
+        },
+        "wh_v1d_r2": {
+          "escalations": [
+            [
+              710,
+              "H05",
+              "CONFLICT",
+              null,
+              "cut_by_one",
+              "sin_situar"
+            ],
+            [
+              954,
+              "H04",
+              "ERROR",
+              "ACCOUNT_MANAGER",
+              "whole",
+              "nacida"
+            ]
+          ],
+          "recall": "2/3",
+          "space": "549/560"
+        },
+        "wh_v1d_r3": {
+          "escalations": [
+            [
+              710,
+              "H05",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ]
+          ],
+          "recall": "1/3",
+          "space": "531/560"
+        },
+        "im_v1c_r1": {
+          "escalations": [
+            [
+              257,
+              "H05",
+              "ERROR",
+              "T2_TECHNICAL",
+              "whole",
+              "nacida"
+            ],
+            [
+              954,
+              "H04",
+              "CONFLICT",
+              null,
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ]
+          ],
+          "recall": "19/21",
+          "space": "13247/13440"
+        },
+        "im_v1c_r2": {
+          "escalations": [
+            [
+              954,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "sin_situar"
+            ]
+          ],
+          "recall": "32/63",
+          "space": "25751/26880"
+        },
+        "im_v1c_r3": {
+          "escalations": [
+            [
+              710,
+              "H05",
+              "ERROR",
+              "T3_ENGINEERING",
+              "other",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "other",
+              "nacida"
+            ]
+          ],
+          "recall": "116/315",
+          "space": "110221/134400"
+        },
+        "im_v1n_r1": {
+          "escalations": [
+            [
+              257,
+              "H05",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ]
+          ],
+          "recall": "1/3",
+          "space": "263/280"
+        },
+        "im_v1n_r2": {
+          "escalations": [
+            [
+              954,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "nacida"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "cut_by_one",
+              "sin_situar"
+            ]
+          ],
+          "recall": "32/63",
+          "space": "1059/1120"
+        },
+        "im_v1n_r3": {
+          "escalations": [
+            [
+              710,
+              "H05",
+              "ERROR",
+              "T3_ENGINEERING",
+              "whole",
+              "nacida"
+            ],
+            [
+              1432,
+              "H04",
+              "ERROR",
+              "T3_ENGINEERING",
+              "whole",
+              "sin_situar"
+            ],
+            [
+              1951,
+              "H04",
+              "ERROR",
+              "T2_TECHNICAL",
+              "other",
+              "nacida"
+            ]
+          ],
+          "recall": "208/315",
+          "space": "803/840"
+        }
+      },
+      "births_by_relation": {
+        "v1c": {
+          "crossing": [
+            119,
+            139
+          ],
+          "equal": [
+            7,
+            7
+          ],
+          "holding": [
+            0,
+            26
+          ],
+          "inside": [
+            119,
+            119
+          ],
+          "left_out": [
+            0,
+            7
+          ]
+        },
+        "v1n": {
+          "crossing": [
+            23,
+            25
+          ],
+          "equal": [
+            1,
+            1
+          ],
+          "inside": [
+            46,
+            46
+          ],
+          "left_out": [
+            0,
+            2
+          ]
+        }
+      },
+      "replay_gates": true,
+      "schedule": [
+        [
+          "v1r",
+          1
+        ],
+        [
+          "v1c",
+          1
+        ],
+        [
+          "v1r",
+          2
+        ],
+        [
+          "v1c",
+          2
+        ],
+        [
+          "v1r",
+          3
+        ],
+        [
+          "v1c",
+          3
+        ]
+      ],
+      "as_declared": {
+        "escalations": true,
+        "decided_rule": true,
+        "first_calls": true,
+        "drafts_vs_rule": true,
+        "births_by_relation": true,
+        "births": true,
+        "lost": true,
+        "oncall": true,
+        "schedule": true,
+        "schedule_from_the_seed": true,
+        "replay_gates": true
+      }
+    },
+    "transcriber": {
+      "v1c_r1": {
+        "escalations": 23,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 21,
+        "calls": 42,
+        "rules": [
+          "H13",
+          "H29",
+          "H19",
+          "H24",
+          "H16",
+          "H20",
+          "H11",
+          "H10",
+          "H18",
+          "H07",
+          "H12",
+          "H08",
+          "H14",
+          "H09",
+          "H26",
+          "H17",
+          "H01",
+          "H15",
+          "H03",
+          "H05",
+          "H02",
+          "H06",
+          "H04"
+        ],
+        "space_right": 134380,
+        "space_points": 134400,
+        "corpus_right": 1999,
+        "corpus_cases": 2000,
+        "recall_oncall": "1",
+        "recall_space": {
+          "T1_GENERAL": [
+            5200,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            36720,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            8180,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            50400,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            16440,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            6300,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            4300,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 22,
+        "listed_v1b": 148,
+        "listed_v1c": 108,
+        "not_sent": 3,
+        "left_out": {
+          "inside": 6,
+          "containing": 29,
+          "governed": 5
+        }
+      },
+      "v1c_r2": {
+        "escalations": 22,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 20,
+        "calls": 40,
+        "rules": [
+          "H13",
+          "H29",
+          "H24",
+          "H18",
+          "H11",
+          "H20",
+          "H16",
+          "H12",
+          "H03",
+          "H10",
+          "H01",
+          "H19",
+          "H14",
+          "H07",
+          "H08",
+          "H09",
+          "H26",
+          "H17",
+          "H15",
+          "H02",
+          "H06",
+          "H04"
+        ],
+        "space_right": 132280,
+        "space_points": 134400,
+        "corpus_right": 1996,
+        "corpus_cases": 2000,
+        "recall_oncall": "2/3",
+        "recall_space": {
+          "T1_GENERAL": [
+            5200,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            36720,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            8180,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            50400,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            16440,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            4200,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            4300,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 21,
+        "listed_v1b": 132,
+        "listed_v1c": 98,
+        "not_sent": 3,
+        "left_out": {
+          "inside": 3,
+          "containing": 29,
+          "governed": 2
+        }
+      },
+      "v1c_r3": {
+        "escalations": 23,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 21,
+        "calls": 42,
+        "rules": [
+          "H13",
+          "H29",
+          "H19",
+          "H24",
+          "H18",
+          "H11",
+          "H20",
+          "H12",
+          "H03",
+          "H16",
+          "H14",
+          "H01",
+          "H10",
+          "H08",
+          "H09",
+          "H26",
+          "H07",
+          "H17",
+          "H15",
+          "H02",
+          "H05",
+          "H06",
+          "H04"
+        ],
+        "space_right": 134380,
+        "space_points": 134400,
+        "corpus_right": 1999,
+        "corpus_cases": 2000,
+        "recall_oncall": "1",
+        "recall_space": {
+          "T1_GENERAL": [
+            5200,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            36720,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            8180,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            50400,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            16440,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            6300,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            4300,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 22,
+        "listed_v1b": 148,
+        "listed_v1c": 111,
+        "not_sent": 3,
+        "left_out": {
+          "inside": 3,
+          "containing": 32,
+          "governed": 2
+        }
+      },
+      "v1c_smoke": {
+        "escalations": 9,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 7,
+        "calls": 16,
+        "rules": [
+          "H13",
+          "H29",
+          "H19",
+          "H18",
+          "H10",
+          "H20",
+          "H12",
+          "H03",
+          "H11"
+        ],
+        "space_right": 49420,
+        "space_points": 134400,
+        "corpus_right": 1107,
+        "corpus_cases": 2000,
+        "recall_oncall": "0",
+        "recall_space": {
+          "T1_GENERAL": [
+            5220,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            28960,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            0,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            0,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            7680,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            0,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            720,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 8,
+        "listed_v1b": 20,
+        "listed_v1c": 10,
+        "not_sent": 1,
+        "left_out": {
+          "inside": 2,
+          "containing": 8
+        }
+      }
+    },
+    "schedule": [
+      [
+        "v1r",
+        1
+      ],
+      [
+        "v1c",
+        1
+      ],
+      [
+        "v1r",
+        2
+      ],
+      [
+        "v1c",
+        2
+      ],
+      [
+        "v1r",
+        3
+      ],
+      [
+        "v1c",
+        3
+      ]
+    ],
+    "schedule_as_declared": true,
+    "channels": {
+      "v1r_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "v1c_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "v1r_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "v1c_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "v1r_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      },
+      "v1c_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      }
+    },
+    "streams": {
+      "r1": {
+        "seed": "PLAN_CHANNEL/channel/97/r1",
+        "sha16": "1347b9525a1e06a3"
+      },
+      "r2": {
+        "seed": "PLAN_CHANNEL/channel/97/r2",
+        "sha16": "e81548d721b99577"
+      },
+      "r3": {
+        "seed": "PLAN_CHANNEL/channel/97/r3",
+        "sha16": "1f60e3d5e68553d4"
+      },
+      "smoke": {
+        "seed": "PLAN_CHANNEL/channel/97/smoke",
+        "sha16": "029047351ae2d471"
+      }
+    },
+    "texts_sha16": {
+      "v1c": {
+        "system_prompt": "7b883f03a863d647",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd"
+      },
+      "v1r": {
+        "system_prompt": "7b883f03a863d647",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd",
+        "review_paragraph": "58f4614d2a3d123e",
+        "queue_line": "57b2e67173e05d2c",
+        "rule_lines": "4a804548dc1acac4"
+      }
+    },
+    "fingerprints": {
+      "v1c": "8dc358cab48635e6",
+      "v1r": "e142c4d6d6b8abed"
+    },
+    "base_text": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n",
+    "notice_template": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n\nAVISO DE REVISION: este ticket no es un impasse. El motor lo decidio, y un\nrevisor ha marcado esa decision como erronea.\nEl motor lo envio a la cola {cola}.\nLo decidio esta regla de la base:\n  {regla}\n"
+  }
+}
