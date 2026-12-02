@@ -7,7 +7,7 @@ its own: `7030562` on `main`.
   runs** reached `main` in #323, merged by auto-merge on 2026-12-02 once CI was
   green, at Sergi's word.
 - **Stage C, this record, the banner that closes the plan and the indexes**
-  reach it in the pull request this record was opened in.
+  reached it in #324, merged on 2026-12-02 at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -34,8 +34,9 @@ thirteen `main` commits.
 digest.** No file of the code changed between the package's commit, `da7c4ee`
 on `main`, and `7313777`: the commits between them touch the plan and
 `results_reported/` alone. So `main` computes that digest at the signature and
-after it, with `harness.provenance`. The package's code did not change between
-the signature and Stage C.
+after it, with `harness.provenance`. It computes it still at the merge of #324,
+`def77fb`. The package's code did not change between the signature and Stage C,
+and no commit of #324 changed code the digest reads.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -364,8 +365,9 @@ stage codes it.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reported.score`, from `7313777`,
 v1c r3's commit on `main` after #323 merged, on a tree whose code was clean.
-- **When.** It wrote its record on 2026-12-02 at 15:18, on the branch of this
-  record's pull request, cut from that commit. Its commit is `fc8a76d` there.
+- **When.** It wrote its record on 2026-12-02 at 15:18, on the branch of #324,
+  cut from that commit. Its commit, `fc8a76d` there, is `f85b9e3` on `main`,
+  with the same subject, tree and `git patch-id --stable`.
 - **The checks.** Its dry run ran first. In both, `RP-g1` to `RP-g4` passed
   again, with the suite green, before anything was written.
 - **The runs.** All six were read, and none is missing. Every run's rebuilt base
