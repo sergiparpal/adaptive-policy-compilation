@@ -8,6 +8,8 @@ its own: `7030562` on `main`.
   green, at Sergi's word.
 - **Stage C, this record, the banner that closes the plan and the indexes**
   reached it in #324, merged on 2026-12-02 at Sergi's word.
+- **The POST-RUN reading of whether the gain in the function is the notice's or
+  the draws'** reaches it in #327.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -46,8 +48,8 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 **[NOTE 2026-12-03] And one POST-RUN record.** [`gain.json`](gain.json) is the
 POST-RUN reading of whether the gain in the function is the notice's or the
 draws', which Stage C left free.
-- **It was written from `8ed166d`**, on the branch `reported-gain`: the commit
-  that adds the part the reading read after its first run. The first run's
+- **It was written from `8ed166d`**, on the branch of #327: the commit that adds
+  the part the reading read after its first run. The first run's
   record, from `77c7a93`, went in as `bf1ca66`.
 - **Its code digest is `f7694ed3ae6d3bc4`**, because `reported/gain.py` was added
   after Stage C. Its `_env` says `git_dirty`, for the same files, and
@@ -872,7 +874,7 @@ function is the notice's or the draws', its fourth item. This reading answers it
 on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reported.gain`, on 2026-12-03,
-on the branch `reported-gain`.
+on the branch of #327.
 - **The expectation came first.** `77c7a93` carries `reported/gain.py` and its
   five clauses, written and committed before the reading ran.
 - **It ran first from `77c7a93`**, and printed the verdicts below. Its record
