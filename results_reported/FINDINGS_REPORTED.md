@@ -11,7 +11,8 @@ its own: `7030562` on `main`.
 - **The POST-RUN reading of whether the gain in the function is the notice's or
   the draws'** reached it in #327, merged on 2026-12-03 at Sergi's word.
 - **The POST-RUN reading of why the loop's first call nests in a crossing rule**
-  reaches it in #329.
+  reached it in #329, merged by auto-merge on 2026-12-03 once CI was green, at
+  Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -62,12 +63,14 @@ draws', which Stage C left free.
 **[NOTE 2026-12-03, later] And a second.** [`nest.json`](nest.json) is the
 POST-RUN reading of why the loop's first call nests in a crossing rule, which
 Stage C left free too.
-- **It was written from `a2a9045`**, on the branch of #329: the commit that
-  adds the part the reading read after its first run. The first run's
-  record, from `f4f4e43`, went in as `4a0652c`.
+- **It was written from `a2a9045`**, on the branch of #329, which is `deef9ae` on
+  `main`: the commit that adds the part the reading read after its first run.
+  The first run's record, from `f4f4e43`, `0fff5f5` on `main`, went in as
+  `b34bc4d` on `main`.
 - **Its code digest is `48edf9d9a57329dc`**, because `reported/nest.py` was added
-  after Stage C. Its `_env` says `git_dirty`, for the same files, and
-  `code_dirty` is false. The modules Stage C ran did not change.
+  after Stage C. `main` computes it at `deef9ae`, and still at the merge of #329.
+  Its `_env` says `git_dirty`, for the same files, and `code_dirty` is false. The
+  modules Stage C ran did not change.
 
 **This record owns every figure in it.**
 
@@ -1174,17 +1177,21 @@ alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reported.nest`, on 2026-12-03,
 on the branch of #329.
-- **The expectation came first.** `f4f4e43` carries `reported/nest.py` and its
-  five clauses, written and committed before the reading ran.
-- **It ran first from `f4f4e43`**, and printed the verdicts below. Its record was
-  committed alone, as `4a0652c`.
-- **The module then gained a part read after that run**, in `a2a9045`: the same
-  prompts, the notice at the ticket, and how much of the part the rule covers.
-  It carries no expectation, and no clause was changed. The reading ran again
-  from `a2a9045` and printed the same verdicts. Apart from `_env` and that part,
-  the two records are the same, key for key.
-- **The second record was committed alone**, as `8d422f1`, and this section
-  reads it.
+- **The expectation came first.** `0fff5f5` on `main` carries `reported/nest.py`
+  and its five clauses, written and committed before the reading ran.
+- **It ran first from `f4f4e43`**, `0fff5f5` on `main`, and printed the verdicts
+  below. Its record was committed alone, as `b34bc4d` on `main`.
+- **The module then gained a part read after that run**, in `a2a9045`, `deef9ae`
+  on `main`: the same prompts, the notice at the ticket, and how much of the
+  part the rule covers. It carries no expectation, and no clause was changed.
+  The reading ran again from `a2a9045` and printed the same verdicts. Apart from
+  `_env` and that part, the two records are the same, key for key.
+- **The second record was committed alone**, as `4e5269d` on `main`, and this
+  section reads it.
+- **On #329's branch the seven commits were `f4f4e43`, `4a0652c`, `a2a9045`,
+  `8d422f1`, `d9743da`, `8d1ca5f` and `2e97bad`.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`, and the GitHub
+  API names #329 behind the seven `main` commits.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `48edf9d9a57329dc`.
