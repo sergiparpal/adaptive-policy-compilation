@@ -224,6 +224,42 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN: WHERE THE NOTICE PARTED THE RUNS, AND THE TWO PROMPTS THERE
+--------------------------------------------------------------------------
+The first run found the notice among the parting births on nearly every point
+of the gain under run 2's and run 3's draws, and no parting birth drawn. A birth
+of the notice says that the two runs' first calls at its ticket were sent
+different messages, not that the notice made them draw differently: one
+prompt's draw is wide (`impasse/draws.py`). Read after the run, at case 19 both
+runs of run 3's pair met a reported error. v1c's first call drew
+`T2_TECHNICAL` for the keyword's free tier at severity 3 or more, and v1r's,
+told the decision, drew it for the whole keyword. Case 394 then escalated in v1c
+r3 alone, and its draft is the taker that stands on `H01`'s points. So this part
+reads:
+- **each birth of the notice, split**: whether the other run's first call at its
+  ticket drew the same queue and extension, *the notice, drawn alike*, or not,
+  *the notice, another draft*; and every pair's gain and loss recounted with a
+  birth of the notice drawn alike parting nothing, as a birth drawn alike does;
+- **the two prompts where the notice parted the runs**: at the ticket of every
+  parting birth of the notice that stands on at least a tenth of its pair's gain
+  or loss, and at every ticket one step up whose decider is a birth of the
+  notice that decided its case right, each run's draft and two pools. One is every draw of `v`'s bytes at the
+  ticket, which v1c sent; the other every draw of the notice at the ticket, which
+  v1r sent, with the draws of v1r's own bytes beside. For each pool: its draws,
+  those of the right queue and those whole; those that drew v1c's draft and those
+  that drew v1r's; and, for each parting birth at the ticket, those of its queue
+  holding every point it stands on, and for a ticket one step up, those of the
+  stepped-up case's true queue holding that case's point;
+- **the conflicts the gap's points stand in**: for every part holding at least a
+  tenth of a pair's gain or loss, in the run that loses its points, every pair of
+  a rule of the part's queue and a rule of another queue undefeated together on
+  them, with every edge between them in the run's log and its verdict; for a pair
+  no edge names, the later rule's round (`impasse/lost.py`'s `why_untried`).
+
+It was written after the five clauses above had been read. It carries no
+expectation and moves no clause.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-12-03, after Stage C. The expectation
@@ -255,12 +291,14 @@ from decided import plan as decided_plan
 from decided import prompts as DPR
 from halves import prompts as HPR
 from impasse import draws as ID
+from impasse import lost as IL
 from impasse import notice as NO
 from impasse import protocol as im_protocol
 from manual import instrument as MI
 from placement import cost as PC
 from placement import oncall as PO
 from placement import plan as pl_plan
+from reasoned_loop import governed as gv
 from reasoned_loop import protocol as LP
 from reuse import structure as st
 from whole import paragraph as WP
@@ -302,6 +340,11 @@ PROVENANCE = (
     "POST-RUN: asked for by Sergi on 2026-12-03, after Stage C. The expectation in the "
     "module's docstring was written and committed before the reading ran. Not a signed row; "
     "no verdict moves.")
+ADDED = (
+    "Added after the first run, after its five clauses were read: each birth of the notice split "
+    "by whether the other run drew the same draft, the gap recounted so, the two prompts' draws "
+    "where the notice parted the runs, and the conflicts the gap's points stand in. No "
+    "expectation; no clause moves.")
 
 jsonable = NO.jsonable
 
@@ -1023,6 +1066,179 @@ def gates(facts: dict[str, bool]) -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
+# ADDED AFTER THE FIRST RUN: where the notice parted the runs, and the two prompts there
+# ---------------------------------------------------------------------------
+
+NOTICE_ALIKE, NOTICE_OTHER = "the_notice_drawn_alike", "the_notice_another_draft"
+SPLIT_CLASSES = (NOTICE_OTHER, NOTICE_ALIKE, DRAWN, ALIKE, ALONE)
+
+
+def split_of(rid: str, cls: str, mine: dict[str, Any], other: dict[str, Any]) -> str:
+    """A birth's class with the notice split by whether the other run's first
+    call at its ticket drew the same queue and extension."""
+    if cls != NOTICE:
+        return cls
+    b = mine["born"][rid]
+    return NOTICE_ALIKE if mine["drafts"][b] == other["drafts"][b] else NOTICE_OTHER
+
+
+def sides_of(c: dict[str, Any], r: dict[str, Any]) -> tuple:
+    """Each side of a pair's gap, with its winning and its losing run."""
+    return (("gain", r, c), ("loss", c, r))
+
+
+def owner(rule: dict[str, Any], win: dict[str, Any], lose: dict[str, Any]) -> tuple:
+    """A parting birth's run, and the other run of its pair."""
+    return (win, lose) if rule["side"] == HOLDER else (lose, win)
+
+
+def resplit(side: dict[str, Any], gap: int, win: dict[str, Any], lose: dict[str, Any],
+            masks: dict[str, int]) -> dict[str, Any]:
+    """A side's points by their parting births, recounted with a birth of the
+    notice whose other run drew the same draft parting nothing."""
+    by = {c: 0 for c in SPLIT_CLASSES}
+    births = {c: 0 for c in SPLIT_CLASSES}
+    for rule in side["_rules"]:
+        mine, other = owner(rule, win, lose)
+        k = split_of(rule["rule_id"], rule["class"], mine, other)
+        by[k] |= rule["_m"]
+        births[k] += 1
+    pts = point_classes(gap, {NOTICE: by[NOTICE_OTHER], DRAWN: by[DRAWN], ALONE: by[ALONE],
+                              ALIKE: by[ALIKE] | by[NOTICE_ALIKE]})
+    return {"parting_births": births, "by_class": counted(pts),
+            "mixes": mixes(gap, {NOTICE: by[NOTICE_OTHER], DRAWN: by[DRAWN],
+                                 ALONE: by[ALONE]}),
+            "by_class_by_part": {g: counted(pts, m) for g, m in masks.items() if gap & m}}
+
+
+def draft_row(run: dict[str, Any], t: int) -> dict[str, Any]:
+    esc = run["escalations"][t]
+    payload = ((esc.get("calls") or [{}])[0].get("payload")) or {}
+    return {"cause": esc["kind"], "action": payload.get("action"),
+            "conditions": payload.get("conditions"), "class": WP.classed(t, payload),
+            "verdict": esc.get("verdict"), "rule_id": esc.get("rule_id"),
+            "notice": t in run["notice"]}
+
+
+def pool_counts(pool: list[dict], d_c: tuple, d_r: tuple,
+                wants: dict[str, tuple[str, int]]) -> dict[str, Any]:
+    """A pool's draws: of the right queue and whole; those that drew each run's
+    draft; and, for each thing wanted, those of its queue holding its points."""
+    shapes = [shape(x) for x in pool]
+    right = [s for s in shapes if s["kind"] is not None]
+    return {"draws": len(pool), "right_queue": len(right),
+            "whole": sum(1 for s in right if s["kind"] == WHOLE),
+            "drew_v1c_s_draft": sum(1 for s in shapes if (s["action"], s["ext"]) == d_c),
+            "drew_v1r_s_draft": sum(1 for s in shapes if (s["action"], s["ext"]) == d_r),
+            "holding": {name: sum(1 for s in shapes if s["action"] == q and s["ext"] is not None
+                                  and m & s["ext"] == m)
+                        for name, (q, m) in wants.items()}}
+
+
+def two_prompts(t: int, c: dict[str, Any], r: dict[str, Any], pools: dict[str, list[dict]],
+                notices: dict[int, list[dict]],
+                wants: dict[str, tuple[str, int]]) -> dict[str, Any]:
+    """At a ticket where the runs' first calls were sent different messages:
+    each run's draft, and the draws of `v`'s bytes and of the notice there."""
+    d_c, d_r = c["drafts"][t], r["drafts"][t]
+    return {"ticket": t, "drafts": {"v1c": draft_row(c, t), "v1r": draft_row(r, t)},
+            "same_draft": d_c == d_r,
+            "wants": {name: {"queue": q, "points": m.bit_count()}
+                      for name, (q, m) in wants.items()},
+            "v": pool_counts(pools.get(c["digests"][t], []), d_c, d_r, wants),
+            "n": pool_counts(notices.get(t, []), d_c, d_r, wants),
+            "n_own_bytes": pool_counts(pools.get(r["digests"][t], []), d_c, d_r, wants)}
+
+
+def wanted_at(pair: dict[str, Any], c: dict[str, Any],
+              r: dict[str, Any]) -> dict[int, dict[str, tuple[str, int]]]:
+    """The tickets to read: every parting birth of the notice on a tenth of its
+    side, and every ticket one step up whose decider is a birth of the notice
+    that decided its case right."""
+    space, cases = MI.space(), MI.corpus()
+    out: dict[int, dict[str, tuple[str, int]]] = {}
+    for name, win, lose in sides_of(c, r):
+        side = pair[name]
+        total = side["points"]
+        for rule in side["_rules"]:
+            if (rule["class"] != NOTICE or not total
+                    or F(rule["_m"].bit_count(), total) < STEP_UP_SHARE):
+                continue
+            mine, _ = owner(rule, win, lose)
+            run = "v1r" if mine is r else "v1c"
+            out.setdefault(rule["born_at"], {})[
+                f"{name}: {rule['side']} {rule['rule_id']} of {run}"] = (rule["action"],
+                                                                        rule["_m"])
+        for row in side["rules"]:
+            up = row.get("step_up")
+            if not up or up["decider_class"] != NOTICE or not up["other_correct"]:
+                continue
+            s = up["born_at"]
+            mine, _ = owner(row, win, lose)
+            truth = mine["rows"][s]["truth"]
+            out.setdefault(up["decider_born_at"], {})[
+                f"{name}: case {s}, its true queue, which {up['other_decided_by']} decided "
+                f"right"] = (truth, gv.point_of(cases[s], space))
+    return out
+
+
+def conflicts_on(run: dict[str, Any], gap: int, part: int, queue: str) -> list[dict[str, Any]]:
+    """Every pair of a rule of the part's queue and a rule of another queue
+    undefeated together on the gap's points the run leaves in a conflict, with
+    every edge between them in the run's log; for a pair no edge names, the
+    later rule's round."""
+    w = L.ways(run["engine"], part, queue)
+    conf = w["conflict"] & gap
+    if not conf:
+        return []
+    und, action, born = run["und"], run["action"], run["born"]
+    log = [tuple(e) for e in run["record"].get("edge_log") or []]
+    out = []
+    for q, mq in und.items():
+        if action[q] != queue or not mq & conf:
+            continue
+        for x, mx in und.items():
+            if action[x] == queue:
+                continue
+            pts = conf & mq & mx
+            if not pts:
+                continue
+            edges = [{"winner": a, "loser": b, "verdict": v} for a, b, v in log
+                     if {a, b} == {q, x}]
+            row = {"queue_rule": q, "queue_rule_born_at": born[q], "other_rule": x,
+                   "other_action": action[x], "other_born_at": born[x],
+                   "points": pts.bit_count(), "edges": edges}
+            if not edges:
+                row["untried"] = IL.why_untried(run["record"], q, x, born)
+            out.append(row)
+    return sorted(out, key=lambda p: (-p["points"], p["other_born_at"], p["queue_rule_born_at"]))
+
+
+def added(pairs: dict[int, dict[str, Any]], runs: dict[str, dict[str, Any]],
+          masks: dict[str, int], pools, notices) -> dict[str, Any]:
+    queues = world()[4]
+    out: dict[str, Any] = {"note": ADDED, "resplit": {}, "two_prompts": {}, "conflicts": {}}
+    for k, pair in pairs.items():
+        c, r = runs[plan.tag("v1c", k)], runs[plan.tag("v1r", k)]
+        out["resplit"][str(k)] = {name: resplit(pair[name], pair[f"_{name}"], win, lose, masks)
+                                  for name, win, lose in sides_of(c, r)}
+        out["two_prompts"][str(k)] = [two_prompts(t, c, r, pools, notices, wants)
+                                      for t, wants in sorted(wanted_at(pair, c, r).items())]
+        conflicts = {}
+        for name, win, lose in sides_of(c, r):
+            gap, total = pair[f"_{name}"], pair[name]["points"]
+            for g, m in masks.items():
+                pts = (gap & m).bit_count()
+                if not total or F(pts, total) < PART_SHARE:
+                    continue
+                rows = conflicts_on(lose, gap, m, queues[g])
+                if rows:
+                    conflicts[f"{name}: {g}"] = rows
+        out["conflicts"][str(k)] = conflicts
+    return out
+
+
+# ---------------------------------------------------------------------------
 # The record
 # ---------------------------------------------------------------------------
 
@@ -1056,7 +1272,8 @@ def read_everything(runs: dict[str, dict[str, Any]], draws: list[dict]) -> dict[
                 named[g] = {**part_row(g, (p["_gain"] & masks[g]).bit_count(), c, r, pools,
                                        notices), "a_tenth_of_the_gain": False}
         parts[k] = {"read": read, "by_name": named}
-    return {"masks": masks, "pairs": pairs, "drawn": drawn, "parts": parts}
+    return {"masks": masks, "pairs": pairs, "drawn": drawn, "parts": parts,
+            "added": added(pairs, runs, masks, pools, notices)}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -1102,6 +1319,7 @@ def main(argv: list[str] | None = None) -> int:
         "pairs": {str(k): p for k, p in got["pairs"].items()},
         "drawn": {str(k): v for k, v in got["drawn"].items()},
         "parts": {str(k): v["by_name"] for k, v in got["parts"].items()},
+        "added_after_the_first_run": got["added"],
     }))}), indent=2, default=str, ensure_ascii=False) + "\n")
     for c in clauses:
         print(f"  {c['clause']}: {'holds' if c['holds'] else 'fails'}")

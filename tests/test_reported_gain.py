@@ -19,6 +19,11 @@ What is pinned:
 - G1 to G5 at their edges, and clauses without value failing;
 - the gates' parts on records built by hand, each failing on its own, and the
   gates' refusal of empty sets;
+- added after the first run: a birth of the notice split by whether the other
+  run drew the same draft, a side recounted with such a birth parting nothing,
+  a pool's draws counted against each run's draft and each thing wanted, and
+  the conflicts a gap's points stand in, with their edges and an untried pair's
+  round;
 - the record's private keys dropped, and that it is POST-RUN;
 - that the writer refuses unsigned before it reads or writes.
 """
@@ -323,6 +328,61 @@ class TestTheSpace(unittest.TestCase):
             union |= m
             total += m.bit_count()
         self.assertEqual(total, G.TOTAL)
+
+
+class TestAddedAfterTheFirstRun(unittest.TestCase):
+    """The part added after the first run: the notice split, the two prompts,
+    and the conflicts."""
+
+    def runs(self):
+        mine = a_run([esc(1, "ERROR"), esc(2, "ERROR"), esc(3)], {1: "n1", 2: "n2", 3: "a"},
+                     {1: ("Q", 1), 2: ("Q", 2), 3: ("Q", 3)}, born={"A": 1, "B": 2, "C": 3})
+        other = a_run([esc(1, "ERROR"), esc(2, "ERROR"), esc(3)], {1: "v1", 2: "v2", 3: "a"},
+                      {1: ("Q", 1), 2: ("Q", 9), 3: ("Q", 3)})
+        return mine, other
+
+    def test_the_notice_split(self):
+        mine, other = self.runs()
+        self.assertEqual(G.split_of("A", G.NOTICE, mine, other), G.NOTICE_ALIKE)
+        self.assertEqual(G.split_of("B", G.NOTICE, mine, other), G.NOTICE_OTHER)
+        self.assertEqual(G.split_of("C", G.ALIKE, mine, other), G.ALIKE)
+
+    def test_resplit_parts_nothing_where_the_notice_drew_alike(self):
+        win, lose = self.runs()
+        side = {"_rules": [{"side": G.HOLDER, "rule_id": "A", "class": G.NOTICE, "_m": 0b0011},
+                           {"side": G.HOLDER, "rule_id": "B", "class": G.NOTICE, "_m": 0b0100},
+                           {"side": G.HOLDER, "rule_id": "C", "class": G.ALIKE, "_m": 0b1000}]}
+        got = G.resplit(side, 0b1111, win, lose, {"H": 0b1111})
+        self.assertEqual(got["by_class"][G.P_NOTICE], 1)
+        self.assertEqual(got["by_class"][G.DOWNSTREAM], 3)
+        self.assertEqual(got["parting_births"][G.NOTICE_ALIKE], 1)
+        self.assertEqual(got["parting_births"][G.NOTICE_OTHER], 1)
+
+    def test_pool_counts(self):
+        shapes = iter([{"action": "Q", "ext": 0b111, "kind": "whole"},
+                       {"action": "Q", "ext": 0b001, "kind": "not_whole"},
+                       {"action": "P", "ext": 0b111, "kind": None}])
+        with mock.patch.object(G, "shape", side_effect=lambda x: next(shapes)):
+            got = G.pool_counts([{}, {}, {}], ("Q", 0b001), ("Q", 0b111),
+                                {"w": ("Q", 0b011), "p": ("P", 0b100)})
+        self.assertEqual((got["draws"], got["right_queue"], got["whole"]), (3, 2, 1))
+        self.assertEqual((got["drew_v1c_s_draft"], got["drew_v1r_s_draft"]), (1, 1))
+        self.assertEqual(got["holding"], {"w": 1, "p": 1})
+
+    def test_conflicts_name_their_edges_and_untried_pairs(self):
+        run = {"engine": None, "und": {"q1": 0b11, "x1": 0b01, "x2": 0b10},
+               "action": {"q1": "Q", "x1": "P", "x2": "P"},
+               "born": {"q1": 5, "x1": 2, "x2": 3},
+               "record": {"edge_log": [["q1", "x1", "ciclo"]]}}
+        with mock.patch.object(G.L, "ways", return_value={"conflict": 0b11}), \
+                mock.patch.object(G.IL, "why_untried", return_value={"later": "q1"}):
+            got = G.conflicts_on(run, 0b11, 0b11, "Q")
+        self.assertEqual([(p["other_rule"], p["points"]) for p in got], [("x1", 1), ("x2", 1)])
+        self.assertEqual(got[0]["edges"], [{"winner": "q1", "loser": "x1", "verdict": "ciclo"}])
+        self.assertNotIn("untried", got[0])
+        self.assertEqual(got[1]["untried"], {"later": "q1"})
+        with mock.patch.object(G.L, "ways", return_value={"conflict": 0}):
+            self.assertEqual(G.conflicts_on(run, 0b11, 0b11, "Q"), [])
 
 
 if __name__ == "__main__":
