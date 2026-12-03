@@ -57,6 +57,16 @@ draws', which Stage C left free.
   Its `_env` says `git_dirty`, for the same files, and `code_dirty` is false. The
   modules Stage C ran did not change.
 
+**[NOTE 2026-12-03, later] And a second.** [`nest.json`](nest.json) is the
+POST-RUN reading of why the loop's first call nests in a crossing rule, which
+Stage C left free too.
+- **It was written from `a2a9045`**, on the branch `reported-nest`: the commit
+  that adds the part the reading read after its first run. The first run's
+  record, from `f4f4e43`, went in as `4a0652c`.
+- **Its code digest is `48edf9d9a57329dc`**, because `reported/nest.py` was added
+  after Stage C. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **All three stages ran on 2026-12-02, and the six rows are adjudicated. `RP-d`
@@ -824,6 +834,12 @@ byte for byte. The loop's first calls there were whole at 23 of the 37, and
     wrote the part of the region the rule covers, and not the region.
   - **The draws are as wide as the effect.** Pair by pair the gap ran from −0.0957
     to 0.2629, and pooled it was 0.0274.
+  - **[NOTE 2026-12-03, later] Read POST-RUN, the arms' tickets differ, and at
+    its own the notice beat v2b's paragraph.** At v1r's crossing tickets the
+    notice wrote the part whole a tenth more often than v2b's paragraph draws
+    there, and v1c's crossing errors fell at tickets where v2b's paragraph writes
+    it whole more often. *Why the loop's first call nests in a crossing rule*,
+    below.
 - **`RP-b` holds: the notice moved births into the rule that decided, and they
   won their tickets.** §0 had read a hold as births moved from holding the rule
   to nesting in it. What moved was the births that crossed it: under v1r 27 of
@@ -836,6 +852,14 @@ byte for byte. The loop's first calls there were whole at 23 of the 37, and
   where the rule crosses it. In the loop it wrote the part of the region the
   rule covers. The notes and the reasoning are recorded whole, and no stage codes
   them. Free on the records.
+
+  **[NOTE 2026-12-03, later] Read POST-RUN: as asked alone, but at narrow
+  rules.** No rule that crosses the region holds the governing rule's part, so
+  every nest in one is a cut. Where the rule covers a quarter of the part or
+  more, the loop's first call nested and wrote the part whole as the asks did.
+  Where it covers less, it nested more and wrote the part whole less, and so it
+  did at the same tickets and at the five prompts the asks sent byte for byte.
+  *Why the loop's first call nests in a crossing rule*, below.
 - **Why v1r r1's answer at case 257 left `R0038` without a side.** The notice had
   named another rule of `T2_TECHNICAL`. The answer's reasoning is in the record.
   Free.
@@ -1139,6 +1163,210 @@ wrote the region whole far more often. G5 failed on a conflict v1r r2 met at
 
 ---
 
+## Why the loop's first call nests in a crossing rule — POST-RUN
+
+**Asked for by Sergi on 2026-12-03, after he was told what the project leaves
+open.** *What Stage C does not settle*, above, names why the loop's first call
+nests in a crossing rule, its first item. This reading answers it on the records
+alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m reported.nest`, on 2026-12-03,
+on the branch `reported-nest`.
+- **The expectation came first.** `f4f4e43` carries `reported/nest.py` and its
+  five clauses, written and committed before the reading ran.
+- **It ran first from `f4f4e43`**, and printed the verdicts below. Its record was
+  committed alone, as `4a0652c`.
+- **The module then gained a part read after that run**, in `a2a9045`: the same
+  prompts, the notice at the ticket, and how much of the part the rule covers.
+  It carries no expectation, and no clause was changed. The reading ran again
+  from `a2a9045` and printed the same verdicts. Apart from `_env` and that part,
+  the two records are the same, key for key.
+- **The second record was committed alone**, as `8d422f1`, and this section
+  reads it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `48edf9d9a57329dc`.
+- **The record is [`nest.json`](nest.json).** Its five gates passed:
+  - every first call at a reported error of the six runs, rebuilt, is Stage C's,
+    and each run's crossing counts are its `whole_X` counts;
+  - every frozen rule of `PLAN_DECIDED.md` stands against its region as that
+    plan's Stage A says, and its arms `d` and `v`, at the crossing tickets and
+    against the rule, are its Stage C's;
+  - the notice is where the records say, arm `d` is the notice filled with its
+    frozen error, `v`'s bytes are one under every builder, and the asks' digests
+    are their builders';
+  - every record pooled kept this plan's request, no answer pooled was served by
+    another provider, and every first call of the six runs is its escalation's
+    round 0, asked once;
+  - the parts partition the space, every ticket read lies in its governing
+    rule's part, every rule that decided meets that part, and no whole draft
+    lies inside a rule that cuts it.
+
+### N. Why the loop's first call nests in a crossing rule
+
+**What it reads.** v1r's first call at a reported error is arm `d`'s prompt
+with the loop's decision in place of the frozen one, under one model, request
+and provider. What can part the loop from the asks is the ticket, the rule the
+notice names, and the draw.
+- **A crossing first call** is a right-queue first-call draft at a reported
+  error whose rule that decided crosses the governing region: `whole_X`'s 66
+  under v1r and 74 under v1c. **A crossing answer** is a right-queue answer of
+  `PLAN_DECIDED.md`'s two passes at a ticket whose frozen rule crosses the
+  region: `DE-f`'s 124 under arm `d` and 121 under arm `v`.
+- **The part** is the governing rule's region less every earlier listed rule's,
+  and a draft is whole when it names the rule's queue and holds the part.
+- **A nest** is a draft strictly inside the rule that decided. It holds no point
+  the rule lacks, so it is whole only where the rule holds the part.
+- **v2b's paragraph's pool at a ticket** is every draw of its bytes there, in the
+  records `reported/gain.py` pools. It hides the base, so its bytes at a ticket
+  are one under every base.
+
+**No rule that crosses the region holds the part**, in any of the four
+populations: every one cuts it. So every nest in a crossing rule is a cut, and
+no nest was whole. Every draft at a crossing rule lay inside the rule or crossed
+it, and every whole draft crossed it.
+
+| population | crossing | whole | nest | exactly the region cut by the rule | cross the rule | of them whole |
+|---|---|---|---|---|---|---|
+| v1r's first calls | 66 | 25, 0.3788 | 34, 0.5152 | 30 | 32 | 25 |
+| v1c's first calls | 74 | 26, 0.3514 | 20, 0.2703 | 17 | 54 | 26 |
+| arm `d`'s answers | 124 | 63, 0.5081 | 54, 0.4355 | 47 | 70 | 63 |
+| arm `v`'s answers | 121 | 41, 0.3388 | 31, 0.2562 | 22 | 90 | 41 |
+
+- **Told the rule, the loop nested about as often as asked alone**: 34 of 66
+  against 54 of 124 (N1 holds). Run by run, v1r's nested 12 of 23, 9 of 21 and
+  13 of 22, and v1c's 7 of 30, 6 of 23 and 7 of 21.
+- **Told the rule, a draft that leaves it mostly writes the part whole**: 25 of
+  32 in the loop, 63 of 70 asked alone. v2b's paragraph, which is not shown the
+  rule, wrote the part whole in about half of its drafts that cross it, 26 of 54
+  and 41 of 90.
+- **So the loop's lower share has two parts**: it nested a little more, and its
+  drafts that left the rule were whole less often.
+
+**Where the rule covers less than a quarter of the part, and only there.** By the
+share of the part's points the rule that decided holds:
+
+| the rule covers of the part | v1r: first calls | nest | whole | arm `d`: answers | nest | whole |
+|---|---|---|---|---|---|---|
+| below 1/4 | 39 | 19 | 14 | 68 | 23 | 40 |
+| 1/4 to 1/2 | 15 | 9 | 5 | 30 | 18 | 10 |
+| 1/2 to 3/4 | 9 | 4 | 5 | 18 | 10 | 8 |
+| 3/4 or more | 3 | 2 | 1 | 8 | 3 | 5 |
+
+- **Where the rule covers a quarter of the part or more, the loop and the asks
+  are one.** They nested at 15 of 27 and 31 of 56, and wrote the part whole at 11
+  of 27 and 23 of 56.
+- **Where it covers less, they part.** The loop nested at 19 of 39 and the asks
+  at 23 of 68; the loop wrote the part whole at 14 of 39, and the asks at 40 of
+  68.
+- **On the mean, the rules cover about a quarter of the part in both**: 0.2607
+  in the loop, 0.2756 asked alone.
+
+**By whether the base held, at the error, a rule of the ticket's queue that
+matched it** (`PLAN_DECIDED.md`'s figure 5):
+
+| the base | v1r: first calls | whole | nest | arm `d`: answers | whole | nest |
+|---|---|---|---|---|---|---|
+| held one | 21 | 8 | 11 | 46 | 14 | 27 |
+| held none | 45 | 17 | 23 | 78 | 49 | 27 |
+
+Where the base held one, the loop wrote the part whole a little more often
+than the asks. Where it held none, which is where the notice gave the region back asked
+alone (`DE-e`, within), the loop wrote it whole at 17 of 45 and the asks at 49
+of 78.
+
+**Not the tickets.** v2b's paragraph's pools at v1r's crossing tickets are whole
+at 0.2721 on the mean, over the 61 of the 66 whose pool holds a right-queue
+draw, and at arm `d`'s 124 at 0.2934. The loop's tickets are no harder for v2b's
+paragraph than the asks'.
+
+**At its own tickets, the notice beat v2b's paragraph in the loop, by half what
+it did asked alone.** Each population's own share whole beside its pools' mean,
+over the rows whose pool holds a right-queue draw:
+
+| population | rows with a pool | own share whole | the pools' mean share | own less the pools |
+|---|---|---|---|---|
+| v1r's first calls | 61 of 66 | 23 of 61, 0.3770 | 0.2721 | 0.1049 |
+| v1c's first calls | 74 of 74 | 26 of 74, 0.3514 | 0.3494 | 0.0020 |
+| arm `d`'s answers | 124 of 124 | 63 of 124, 0.5081 | 0.2934 | 0.2147 |
+| arm `v`'s answers | 121 of 121 | 41 of 121, 0.3388 | 0.3006 | 0.0382 |
+
+- **At v1r's own crossing tickets the notice wrote the part whole more often than
+  v2b's paragraph draws there, by a tenth** (N4 fails). Asked alone, at arm `d`'s
+  tickets, it did so by a fifth.
+- **v1c's first calls drew as v2b's paragraph draws at their tickets**, and their
+  tickets favour it more than v1r's: 0.3494 against 0.2721 (N5 holds, within a
+  tenth).
+- **So `RP-a`'s comparison set the notice beside tickets easier for v2b's
+  paragraph.** Pooled, v1r's 25 of 66 stood 0.0274 above v1c's 26 of 74: about
+  the notice's tenth at its own tickets, less what the two arms' tickets differ
+  by.
+
+**The same tickets, and the same bytes.** The notice's other draws at the loop's
+tickets wrote the part whole more often than the loop did.
+- **At the ticket, whatever decision the notice named.** 40 of v1r's crossing
+  first calls had other draws of the notice at their ticket, 108 in all, from the
+  other runs, the smoke run and `PLAN_DECIDED.md`'s sessions. Their mean share
+  whole was 0.5137, and the 40 first calls' own 16 of 40.
+- **At the same bytes.** Five of v1r's crossing first calls sent a prompt arm `d`
+  also asked, byte for byte, at cases 34, 44, 257, 342 and 954. The loop wrote the
+  part whole once and nested three times. The 19 other draws of those prompts, 18
+  of them asks, wrote it whole 15 times and nested 4. At case 954, v1r r2 nested,
+  and the six asks of the same prompt wrote the part whole five times.
+- **Six more first calls share their bytes with other loop runs alone.** At case
+  5 v1r r2 and r3 both nested, at case 19 both wrote the part whole, as the smoke
+  run did, and at case 1318 one nested and one wrote it whole.
+
+### The expectation
+
+| clause | what it says | the reading | verdict |
+|---|---|---|---|
+| N1 | v1r's crossing first calls nest as often as arm `d`'s crossing answers, within 1/10 | 34 of 66 against 54 of 124, 0.0797 | **holds** |
+| N2 | the share whose rule holds the part lower in the loop by 1/10 or more | 0 of 66 against 0 of 124, 0 | **fails** |
+| N3 | where the rule cuts the part, the loop's share whole within 1/10 of the asks' | 25 of 66 against 63 of 124, −0.1293 | **fails** |
+| N4 | at v1r's own crossing tickets, its share whole less the pools' mean below 1/10 | 23 of 61 against 0.2721, 0.1049 | **fails** |
+| N5 | the pools' mean at v1r's crossing tickets within 1/10 of v1c's | 0.2721 against 0.3494, −0.0772 | **holds** |
+
+**The drafter expected all five to hold, and two did**, the two it trusted most:
+N5, then N1. Its bet was N2, and N2 failed on a stratum that was empty: no rule
+that crosses the region holds the part, in the loop or in the asks. So N3 read
+every crossing first call, and failed by the gap the reading set out to explain.
+N4 failed just over its line: at its own tickets the notice beat v2b's paragraph
+by a tenth.
+
+### What it says
+
+- **The loop's first call nests no more than asked alone, except where the rule
+  it is shown covers little of the part.** Where the rule covers a quarter of the
+  part or more, the loop and the asks nested alike and wrote the part whole
+  alike. Where it covers less, the loop nested about half the time and the asks
+  a third, and the asks wrote the part whole far more often. No rule that crosses
+  the region holds the part, so every such nest is a cut.
+- **It is not the tickets.** v2b's paragraph writes the loop's tickets whole
+  about as rarely as the asks'. At the same tickets, the notice's other draws
+  wrote the part whole more often than the loop's first calls. At the five
+  prompts the loop and the asks sent byte for byte, the loop nested where the
+  asks mostly wrote the part whole. What parted them there was the draw, or the
+  day: the records hold too few draws of the same prompts to tell the two apart.
+- **`RP-a`'s comparison hid half of what the notice did in the loop.** At v1r's
+  own tickets the notice wrote the part whole more often than v2b's paragraph
+  draws there, by a tenth; asked alone it did so by a fifth. v1c's crossing
+  errors fell at tickets where v2b's paragraph writes the part whole more often.
+  The row stays as signed.
+
+### What it does not settle
+
+- **Why the model nests at a narrow rule.** The notes and the reasoning of every
+  first call and answer are recorded whole, and no stage codes them. Free on the
+  records.
+- **The draw or the day.** Telling the loop's draws at narrow rules from a drift
+  between the asks' day and the runs' needs the same prompts asked again in one
+  period, beside each other. Calls.
+- **Whether a nest is right where it nests**, as *What `PLAN_DECIDED.md` opens*
+  still asks. Free on the records.
+
+---
+
 ## Files
 
 | file | what it is |
@@ -1148,15 +1376,18 @@ wrote the region whole far more often. G5 failed on a conflict v1r r2 met at
 | [`loop_v1r_r1.json`](loop_v1r_r1.json) to [`loop_v1c_r3.json`](loop_v1c_r3.json) | the six runs, in §2.3's order |
 | [`score.json`](score.json) | Stage C: the six verdicts and `RP-g` |
 | [`gain.json`](gain.json) | POST-RUN: whether the gain in the function is the notice's or the draws': each pair's gain and loss by part, by the way the losing run loses them and by the births that parted the runs, every parting birth with its class, the prompts' draws where a draw parted them, each arm's share whole at the parts that carry the gain, and, added after the first run, the notice split by draft, the two prompts where it parted the runs and the conflicts the gap's points stand in |
+| [`nest.json`](nest.json) | POST-RUN: why the loop's first call nests in a crossing rule: the crossing first calls of the six runs and the crossing answers of `PLAN_DECIDED.md`'s arms `d` and `v`, by the rule against the governing rule's part, how many nest and how many are whole, by run, by the ticket's queue, by the rule's queue and by whether the base held a right rule, v2b's paragraph's pools at the same tickets, the tickets the loop and the asks share, and, added after the first run, the same prompts' other draws, the notice's other draws at each ticket, and how much of the part each rule covers |
 | `FINDINGS_REPORTED.md` | this record |
 
 The code is `reported/`: `plan.py`, `protocol.py`, `references.py`, `gates.py`,
 `run.py`, `sample.py` and `score.py`, with `tests/test_reported.py`; and the
-POST-RUN reading `gain.py`, with `tests/test_reported_gain.py`.
+POST-RUN readings `gain.py`, with `tests/test_reported_gain.py`, and `nest.py`,
+with `tests/test_reported_nest.py`.
 
     python3 -m reported.run --dry-run                                    # RP-g1..RP-g3; must pass first
     PYTHONHASHSEED=0 python3 -m reported.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m reported.score                           # Stage C, free, from the runs
     PYTHONHASHSEED=0 python3 -m reported.gain                            # POST-RUN: whether the gain is the notice's or the draws'
+    PYTHONHASHSEED=0 python3 -m reported.nest                            # POST-RUN: why the loop's first call nests in a crossing rule
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --arm v1r --rep 1  # then §2.3's order, never side by side
