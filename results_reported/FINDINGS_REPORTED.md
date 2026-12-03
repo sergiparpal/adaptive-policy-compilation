@@ -9,7 +9,7 @@ its own: `7030562` on `main`.
 - **Stage C, this record, the banner that closes the plan and the indexes**
   reached it in #324, merged on 2026-12-02 at Sergi's word.
 - **The POST-RUN reading of whether the gain in the function is the notice's or
-  the draws'** reaches it in #327.
+  the draws'** reached it in #327, merged on 2026-12-03 at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -48,12 +48,14 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 **[NOTE 2026-12-03] And one POST-RUN record.** [`gain.json`](gain.json) is the
 POST-RUN reading of whether the gain in the function is the notice's or the
 draws', which Stage C left free.
-- **It was written from `8ed166d`**, on the branch of #327: the commit that adds
-  the part the reading read after its first run. The first run's
-  record, from `77c7a93`, went in as `bf1ca66`.
+- **It was written from `8ed166d`**, on the branch of #327, which is `e057c3e` on
+  `main`: the commit that adds the part the reading read after its first run.
+  The first run's record, from `77c7a93`, `1313865` on `main`, went in as
+  `115fe01` on `main`.
 - **Its code digest is `f7694ed3ae6d3bc4`**, because `reported/gain.py` was added
-  after Stage C. Its `_env` says `git_dirty`, for the same files, and
-  `code_dirty` is false. The modules Stage C ran did not change.
+  after Stage C. `main` computes it at `e057c3e`, and still at the merge of #327.
+  Its `_env` says `git_dirty`, for the same files, and `code_dirty` is false. The
+  modules Stage C ran did not change.
 
 **This record owns every figure in it.**
 
@@ -875,17 +877,21 @@ on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reported.gain`, on 2026-12-03,
 on the branch of #327.
-- **The expectation came first.** `77c7a93` carries `reported/gain.py` and its
-  five clauses, written and committed before the reading ran.
-- **It ran first from `77c7a93`**, and printed the verdicts below. Its record
-  was committed alone, as `bf1ca66`.
-- **The module then gained a part read after that run**, in `8ed166d`: where the
-  notice parted the runs, and the two prompts there. It carries no expectation,
-  and no clause was changed. The reading ran again from `8ed166d` and printed
-  the same verdicts. Apart from `_env` and that part, the two records are the
-  same, key for key.
-- **The second record was committed alone**, as `c7c16ef`, and this section
-  reads it.
+- **The expectation came first.** `1313865` on `main` carries `reported/gain.py`
+  and its five clauses, written and committed before the reading ran.
+- **It ran first from `77c7a93`**, `1313865` on `main`, and printed the verdicts
+  below. Its record was committed alone, as `115fe01` on `main`.
+- **The module then gained a part read after that run**, in `8ed166d`, `e057c3e`
+  on `main`: where the notice parted the runs, and the two prompts there. It
+  carries no expectation, and no clause was changed. The reading ran again from
+  `8ed166d` and printed the same verdicts. Apart from `_env` and that part, the
+  two records are the same, key for key.
+- **The second record was committed alone**, as `c341052` on `main`, and this
+  section reads it.
+- **On #327's branch the seven commits were `77c7a93`, `bf1ca66`, `8ed166d`,
+  `c7c16ef`, `0cd23e0`, `aaa9159` and `918ef91`.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`, and the GitHub
+  API names #327 behind the seven `main` commits.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `f7694ed3ae6d3bc4`.
