@@ -1,0 +1,2825 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-03T07:40:18Z",
+    "python": "3.12.3",
+    "openai": null,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "77c7a93fb094908b8a2c8cb047219a866f76c18b",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "b438122f6a1acc93"
+  },
+  "plan": "PLAN_REPORTED.md",
+  "signature": {
+    "what": "every line starting `**Signed by Sergi:` in PLAN_REPORTED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+    "source": "PLAN_REPORTED.md",
+    "found": 1,
+    "unsigned": 0,
+    "passes": true
+  },
+  "provenance": "POST-RUN: asked for by Sergi on 2026-12-03, after Stage C. The expectation in the module's docstring was written and committed before the reading ran. Not a signed row; no verdict moves.",
+  "source": {
+    "runs": {
+      "v1r_r1": "results_reported/loop_v1r_r1.json",
+      "v1c_r1": "results_reported/loop_v1c_r1.json",
+      "v1r_r2": "results_reported/loop_v1r_r2.json",
+      "v1c_r2": "results_reported/loop_v1c_r2.json",
+      "v1r_r3": "results_reported/loop_v1r_r3.json",
+      "v1c_r3": "results_reported/loop_v1c_r3.json"
+    },
+    "stage_c": "results_reported/score.json",
+    "draws": {
+      "loops": {
+        "placement/smoke": "placement",
+        "placement/v1c_r1": "placement",
+        "placement/v1b_r1": "placement",
+        "placement/v1c_r2": "placement",
+        "placement/v1b_r2": "placement",
+        "placement/v1c_r3": "placement",
+        "placement/v1b_r3": "placement",
+        "whole/smoke": "whole",
+        "whole/v1c_r1": "whole",
+        "whole/v1d_r1": "whole",
+        "whole/v1c_r2": "whole",
+        "whole/v1d_r2": "whole",
+        "whole/v1c_r3": "whole",
+        "whole/v1d_r3": "whole",
+        "impasse/smoke": "impasse",
+        "impasse/v1c_r1": "impasse",
+        "impasse/v1n_r1": "impasse",
+        "impasse/v1c_r2": "impasse",
+        "impasse/v1n_r2": "impasse",
+        "impasse/v1c_r3": "impasse",
+        "impasse/v1n_r3": "impasse",
+        "reported/smoke": "reported",
+        "reported/v1r_r1": "reported",
+        "reported/v1c_r1": "reported",
+        "reported/v1r_r2": "reported",
+        "reported/v1c_r2": "reported",
+        "reported/v1r_r3": "reported",
+        "reported/v1c_r3": "reported"
+      },
+      "asks": {
+        "halves/smoke": "halves",
+        "halves/pass1": "halves",
+        "halves/pass2": "halves",
+        "halves/oncall": "halves",
+        "cause/smoke": "cause",
+        "cause/pass1": "cause",
+        "cause/pass2": "cause",
+        "cause/oncall": "cause",
+        "decided/smoke": "decided",
+        "decided/pass1": "decided",
+        "decided/pass2": "decided",
+        "decided/oncall": "decided"
+      },
+      "bridge": "results_placement/bridge.json"
+    }
+  },
+  "surface": "the exhaustive space of 134,400 points; the corpus's tickets for the first calls",
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "temperature": 0,
+    "settings": {
+      "reasoning": {
+        "effort": "high"
+      },
+      "max_tokens": 16000
+    },
+    "provider": {
+      "order": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false
+    }
+  },
+  "constants": {
+    "HALF": "1/2",
+    "TENTH": "1/10",
+    "PART_SHARE": "1/10",
+    "STEP_UP_SHARE": "1/10"
+  },
+  "gates": [
+    {
+      "gate": 1,
+      "what": "every run's base decides Stage C's space(B), every rule born of its escalation's first-call draft",
+      "passes": true
+    },
+    {
+      "gate": 2,
+      "what": "every pair's gain less its loss is Stage C's difference, and the ways partition every queue's points",
+      "passes": true
+    },
+    {
+      "gate": 3,
+      "what": "the notice where the records say, v's bytes one under every builder, the asks' and the bridge's digests, and PLAN_DECIDED.md's arm d the notice filled",
+      "passes": true
+    },
+    {
+      "gate": 4,
+      "what": "PLAN_REPORTED.md's request, no other provider, every first call round 0 and asked once",
+      "passes": true
+    },
+    {
+      "gate": 5,
+      "what": "the six runs' first-call classes are Stage C's",
+      "passes": true
+    }
+  ],
+  "left_out": {
+    "parse_retry": 3
+  },
+  "draws_by_text": {
+    "v": 2205,
+    "n": 333
+  },
+  "expectation": [
+    {
+      "clause": "G1",
+      "what": "under run 2's draws, the notice is among the parting births on at least half of the gain's points in H04's part",
+      "reading": {
+        "points": 3160,
+        "among": 3160,
+        "share": {
+          "fraction": "1",
+          "value": 1.0
+        }
+      },
+      "holds": true
+    },
+    {
+      "clause": "G2",
+      "what": "under run 3's draws, the notice is among the parting births on less than half of the gain's points in H01's part",
+      "reading": {
+        "points": 8400,
+        "among": 8400,
+        "share": {
+          "fraction": "1",
+          "value": 1.0
+        }
+      },
+      "holds": false
+    },
+    {
+      "clause": "G3",
+      "what": "under each of run 2's and run 3's draws, a birth of one run alone is among the parting births on at least half of the gain's points",
+      "reading": {
+        "2": {
+          "points": 6600,
+          "among": 3440,
+          "share": {
+            "fraction": "86/165",
+            "value": 0.521212
+          }
+        },
+        "3": {
+          "points": 10755,
+          "among": 9755,
+          "share": {
+            "fraction": "1951/2151",
+            "value": 0.90702
+          }
+        }
+      },
+      "holds": true
+    },
+    {
+      "clause": "G4",
+      "what": "under run 3's draws, v1r r3's mean share whole at H01's tickets less v1c r3's is below 1/10",
+      "reading": {
+        "v1c": {
+          "fraction": "1161/2600",
+          "value": 0.446538
+        },
+        "v1r": {
+          "fraction": "7/8",
+          "value": 0.875
+        },
+        "difference": {
+          "fraction": "557/1300",
+          "value": 0.428462
+        }
+      },
+      "holds": false
+    },
+    {
+      "clause": "G5",
+      "what": "under run 2's draws, v1r r2's mean share whole at H04's tickets less v1c r2's is at least 1/10",
+      "reading": {
+        "v1c": {
+          "fraction": "66/175",
+          "value": 0.377143
+        },
+        "v1r": {
+          "fraction": "29/70",
+          "value": 0.414286
+        },
+        "difference": {
+          "fraction": "13/350",
+          "value": 0.037143
+        }
+      },
+      "holds": false
+    }
+  ],
+  "pairs": {
+    "1": {
+      "pair": 1,
+      "gain": {
+        "points": 2780,
+        "by_part": {
+          "H01": 1480,
+          "H06": 1260,
+          "H16": 40
+        },
+        "ways_in_the_losing_run": {
+          "impasse": 160,
+          "conflict": 840,
+          "unwritten": 680,
+          "by_edge": 940,
+          "by_containment": 160,
+          "right": 0
+        },
+        "by_class": {
+          "the_notice": 740,
+          "drawn": 0,
+          "the_path": 640,
+          "downstream": 0,
+          "mixed": 1400,
+          "notice_among": 2140,
+          "drawn_among": 40,
+          "alone_among": 2000
+        },
+        "mixes": {
+          "notice+drawn": 40,
+          "notice+alone": 1360,
+          "drawn+alone": 0,
+          "all three": 0
+        },
+        "by_class_by_part": {
+          "H01": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 640,
+            "downstream": 0,
+            "mixed": 840,
+            "notice_among": 840,
+            "drawn_among": 0,
+            "alone_among": 1480
+          },
+          "H06": {
+            "the_notice": 740,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 520,
+            "notice_among": 1260,
+            "drawn_among": 0,
+            "alone_among": 520
+          },
+          "H16": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 40,
+            "notice_among": 40,
+            "drawn_among": 40,
+            "alone_among": 0
+          }
+        },
+        "rules": [
+          {
+            "side": "holder",
+            "rule_id": "R0045",
+            "action": "SECURITY_INCIDENT",
+            "born_at": 739,
+            "class": "one_run_alone",
+            "points": 1480,
+            "points_by_part": {
+              "H01": 1480
+            },
+            "step_up": {
+              "rule_id": "R0045",
+              "side": "holder",
+              "born_at": 739,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "SECURITY_INCIDENT",
+              "other_correct": true,
+              "other_decided_by": "R0024",
+              "decider_born_at": 155,
+              "decider_class": "the_notice",
+              "decider_birth_cause": "ERROR",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0051",
+            "action": "T3_ENGINEERING",
+            "born_at": 1773,
+            "class": "the_notice",
+            "points": 1260,
+            "points_by_part": {
+              "H06": 1260
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0055",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 1432,
+            "class": "the_notice",
+            "points": 840,
+            "points_by_part": {
+              "H01": 840
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0041",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 530,
+            "class": "one_run_alone",
+            "points": 640,
+            "points_by_part": {
+              "H01": 640
+            },
+            "step_up": {
+              "rule_id": "R0041",
+              "side": "taker",
+              "born_at": 530,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "ACCOUNT_MANAGER",
+              "other_correct": true,
+              "other_decided_by": "R0001",
+              "decider_born_at": 0,
+              "decider_class": "drawn_alike",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0025",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 158,
+            "class": "one_run_alone",
+            "points": 520,
+            "points_by_part": {
+              "H06": 520
+            },
+            "step_up": {
+              "rule_id": "R0025",
+              "side": "taker",
+              "born_at": 158,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "ACCOUNT_MANAGER",
+              "other_correct": true,
+              "other_decided_by": "R0015",
+              "decider_born_at": 32,
+              "decider_class": "one_run_alone",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0047",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 671,
+            "class": "the_notice",
+            "points": 520,
+            "points_by_part": {
+              "H06": 520
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0051",
+            "action": "T2_TECHNICAL",
+            "born_at": 851,
+            "class": "the_notice",
+            "points": 420,
+            "points_by_part": {
+              "H06": 420
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0007",
+            "action": "T2_TECHNICAL",
+            "born_at": 13,
+            "class": "drawn_alike",
+            "points": 160,
+            "points_by_part": {
+              "H06": 160
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0009",
+            "action": "T2_TECHNICAL",
+            "born_at": 16,
+            "class": "drawn",
+            "points": 40,
+            "points_by_part": {
+              "H16": 40
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0017",
+            "action": "T2_TECHNICAL",
+            "born_at": 49,
+            "class": "drawn_alike",
+            "points": 40,
+            "points_by_part": {
+              "H16": 40
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0020",
+            "action": "SELF_SERVICE_DEFLECT",
+            "born_at": 138,
+            "class": "the_notice",
+            "points": 40,
+            "points_by_part": {
+              "H16": 40
+            }
+          }
+        ]
+      },
+      "loss": {
+        "points": 2620,
+        "by_part": {
+          "H05": 2100,
+          "H14": 520
+        },
+        "ways_in_the_losing_run": {
+          "impasse": 0,
+          "conflict": 0,
+          "unwritten": 2100,
+          "by_edge": 520,
+          "by_containment": 0,
+          "right": 0
+        },
+        "by_class": {
+          "the_notice": 2100,
+          "drawn": 0,
+          "the_path": 0,
+          "downstream": 0,
+          "mixed": 520,
+          "notice_among": 2620,
+          "drawn_among": 0,
+          "alone_among": 520
+        },
+        "mixes": {
+          "notice+drawn": 0,
+          "notice+alone": 520,
+          "drawn+alone": 0,
+          "all three": 0
+        },
+        "by_class_by_part": {
+          "H05": {
+            "the_notice": 2100,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 2100,
+            "drawn_among": 0,
+            "alone_among": 0
+          },
+          "H14": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 520,
+            "notice_among": 520,
+            "drawn_among": 0,
+            "alone_among": 520
+          }
+        },
+        "rules": [
+          {
+            "side": "holder",
+            "rule_id": "R0031",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 257,
+            "class": "the_notice",
+            "points": 2100,
+            "points_by_part": {
+              "H05": 2100
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0051",
+            "action": "T3_ENGINEERING",
+            "born_at": 1773,
+            "class": "the_notice",
+            "points": 1680,
+            "points_by_part": {
+              "H05": 1680
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0031",
+            "action": "T3_ENGINEERING",
+            "born_at": 141,
+            "class": "drawn_alike",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0025",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 158,
+            "class": "one_run_alone",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            },
+            "step_up": {
+              "rule_id": "R0025",
+              "side": "holder",
+              "born_at": 158,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "ACCOUNT_MANAGER",
+              "other_correct": true,
+              "other_decided_by": "R0015",
+              "decider_born_at": 32,
+              "decider_class": "one_run_alone",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0047",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 671,
+            "class": "the_notice",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0047",
+            "action": "T3_ENGINEERING",
+            "born_at": 941,
+            "class": "the_notice",
+            "points": 420,
+            "points_by_part": {
+              "H05": 420
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0020",
+            "action": "T3_ENGINEERING",
+            "born_at": 58,
+            "class": "drawn_alike",
+            "points": 160,
+            "points_by_part": {
+              "H05": 160
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0036",
+            "action": "T3_ENGINEERING",
+            "born_at": 227,
+            "class": "the_notice",
+            "points": 160,
+            "points_by_part": {
+              "H05": 160
+            }
+          }
+        ]
+      },
+      "net": 160,
+      "classes": {
+        "v1c": {
+          "drawn": 7,
+          "drawn_alike": 11,
+          "one_run_alone": 25,
+          "the_notice": 13
+        },
+        "v1r": {
+          "drawn": 6,
+          "drawn_alike": 11,
+          "one_run_alone": 22,
+          "the_notice": 12
+        }
+      }
+    },
+    "2": {
+      "pair": 2,
+      "gain": {
+        "points": 6600,
+        "by_part": {
+          "H04": 3160,
+          "H08": 1680,
+          "H13": 1280,
+          "H18": 480
+        },
+        "ways_in_the_losing_run": {
+          "impasse": 0,
+          "conflict": 480,
+          "unwritten": 3160,
+          "by_edge": 1560,
+          "by_containment": 1400,
+          "right": 0
+        },
+        "by_class": {
+          "the_notice": 3160,
+          "drawn": 0,
+          "the_path": 480,
+          "downstream": 0,
+          "mixed": 2960,
+          "notice_among": 6120,
+          "drawn_among": 0,
+          "alone_among": 3440
+        },
+        "mixes": {
+          "notice+drawn": 0,
+          "notice+alone": 2960,
+          "drawn+alone": 0,
+          "all three": 0
+        },
+        "by_class_by_part": {
+          "H04": {
+            "the_notice": 1480,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 1680,
+            "notice_among": 3160,
+            "drawn_among": 0,
+            "alone_among": 1680
+          },
+          "H08": {
+            "the_notice": 1680,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 1680,
+            "drawn_among": 0,
+            "alone_among": 0
+          },
+          "H13": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 1280,
+            "notice_among": 1280,
+            "drawn_among": 0,
+            "alone_among": 1280
+          },
+          "H18": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 480,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 0,
+            "drawn_among": 0,
+            "alone_among": 480
+          }
+        },
+        "rules": [
+          {
+            "side": "holder",
+            "rule_id": "R0045",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 954,
+            "class": "the_notice",
+            "points": 2560,
+            "points_by_part": {
+              "H04": 2560
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0049",
+            "action": "T2_TECHNICAL",
+            "born_at": 1318,
+            "class": "the_notice",
+            "points": 1680,
+            "points_by_part": {
+              "H08": 1680
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0050",
+            "action": "T3_ENGINEERING",
+            "born_at": 1318,
+            "class": "the_notice",
+            "points": 1680,
+            "points_by_part": {
+              "H08": 1680
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0052",
+            "action": "T2_TECHNICAL",
+            "born_at": 1487,
+            "class": "one_run_alone",
+            "points": 1280,
+            "points_by_part": {
+              "H13": 1280
+            },
+            "step_up": {
+              "rule_id": "R0052",
+              "side": "taker",
+              "born_at": 1487,
+              "cause_here": "CONFLICT",
+              "other_outcome": "ACTION",
+              "other_predicted": "T2_TECHNICAL",
+              "other_correct": true,
+              "other_decided_by": "R0021",
+              "decider_born_at": 77,
+              "decider_class": "drawn_alike",
+              "decider_birth_cause": "CONFLICT",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0053",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 1964,
+            "class": "the_notice",
+            "points": 1280,
+            "points_by_part": {
+              "H13": 1280
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0020",
+            "action": "T2_TECHNICAL",
+            "born_at": 74,
+            "class": "one_run_alone",
+            "points": 840,
+            "points_by_part": {
+              "H04": 840
+            },
+            "step_up": {
+              "rule_id": "R0020",
+              "side": "taker",
+              "born_at": 74,
+              "cause_here": "IMPASSE",
+              "other_outcome": "ACTION",
+              "other_predicted": "T2_TECHNICAL",
+              "other_correct": true,
+              "other_decided_by": "R0010",
+              "decider_born_at": 15,
+              "decider_class": "one_run_alone",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0022",
+            "action": "T2_TECHNICAL",
+            "born_at": 85,
+            "class": "the_notice",
+            "points": 840,
+            "points_by_part": {
+              "H04": 840
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0042",
+            "action": "T2_TECHNICAL",
+            "born_at": 658,
+            "class": "drawn_alike",
+            "points": 840,
+            "points_by_part": {
+              "H04": 840
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0046",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 982,
+            "class": "one_run_alone",
+            "points": 840,
+            "points_by_part": {
+              "H04": 840
+            },
+            "step_up": {
+              "rule_id": "R0046",
+              "side": "holder",
+              "born_at": 982,
+              "cause_here": "CONFLICT",
+              "other_outcome": "ACTION",
+              "other_predicted": "T2_TECHNICAL",
+              "other_correct": false,
+              "other_decided_by": "R0022",
+              "decider_born_at": 85,
+              "decider_class": "the_notice",
+              "decider_birth_cause": "ERROR",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0018",
+            "action": "T3_ENGINEERING",
+            "born_at": 58,
+            "class": "the_notice",
+            "points": 640,
+            "points_by_part": {
+              "H04": 640
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0031",
+            "action": "T1_GENERAL",
+            "born_at": 162,
+            "class": "one_run_alone",
+            "points": 480,
+            "points_by_part": {
+              "H18": 480
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0052",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 1951,
+            "class": "the_notice",
+            "points": 400,
+            "points_by_part": {
+              "H04": 400
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0015",
+            "action": "T2_TECHNICAL",
+            "born_at": 42,
+            "class": "drawn_alike",
+            "points": 240,
+            "points_by_part": {
+              "H18": 240
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0029",
+            "action": "T2_TECHNICAL",
+            "born_at": 123,
+            "class": "one_run_alone",
+            "points": 240,
+            "points_by_part": {
+              "H18": 240
+            }
+          }
+        ]
+      },
+      "loss": {
+        "points": 1820,
+        "by_part": {
+          "H01": 840,
+          "H03": 80,
+          "H06": 780,
+          "H18": 120
+        },
+        "ways_in_the_losing_run": {
+          "impasse": 0,
+          "conflict": 0,
+          "unwritten": 520,
+          "by_edge": 1300,
+          "by_containment": 0,
+          "right": 0
+        },
+        "by_class": {
+          "the_notice": 900,
+          "drawn": 0,
+          "the_path": 840,
+          "downstream": 0,
+          "mixed": 80,
+          "notice_among": 980,
+          "drawn_among": 0,
+          "alone_among": 920
+        },
+        "mixes": {
+          "notice+drawn": 0,
+          "notice+alone": 80,
+          "drawn+alone": 0,
+          "all three": 0
+        },
+        "by_class_by_part": {
+          "H01": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 840,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 0,
+            "drawn_among": 0,
+            "alone_among": 840
+          },
+          "H03": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 80,
+            "notice_among": 80,
+            "drawn_among": 0,
+            "alone_among": 80
+          },
+          "H06": {
+            "the_notice": 780,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 780,
+            "drawn_among": 0,
+            "alone_among": 0
+          },
+          "H18": {
+            "the_notice": 120,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 120,
+            "drawn_among": 0,
+            "alone_among": 0
+          }
+        },
+        "rules": [
+          {
+            "side": "holder",
+            "rule_id": "R0047",
+            "action": "SECURITY_INCIDENT",
+            "born_at": 1063,
+            "class": "one_run_alone",
+            "points": 840,
+            "points_by_part": {
+              "H01": 840
+            },
+            "step_up": {
+              "rule_id": "R0047",
+              "side": "holder",
+              "born_at": 1063,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "SECURITY_INCIDENT",
+              "other_correct": true,
+              "other_decided_by": "R0016",
+              "decider_born_at": 44,
+              "decider_class": "the_notice",
+              "decider_birth_cause": "ERROR",
+              "decider_birth_carried_the_notice": true
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0048",
+            "action": "T3_ENGINEERING",
+            "born_at": 1113,
+            "class": "the_notice",
+            "points": 780,
+            "points_by_part": {
+              "H06": 780
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0038",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 355,
+            "class": "one_run_alone",
+            "points": 640,
+            "points_by_part": {
+              "H01": 640
+            },
+            "step_up": {
+              "rule_id": "R0038",
+              "side": "taker",
+              "born_at": 355,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "ACCOUNT_MANAGER",
+              "other_correct": true,
+              "other_decided_by": "R0001",
+              "decider_born_at": 0,
+              "decider_class": "drawn",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0049",
+            "action": "T2_TECHNICAL",
+            "born_at": 1318,
+            "class": "the_notice",
+            "points": 520,
+            "points_by_part": {
+              "H06": 520
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0042",
+            "action": "T2_TECHNICAL",
+            "born_at": 658,
+            "class": "drawn_alike",
+            "points": 260,
+            "points_by_part": {
+              "H06": 260
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0032",
+            "action": "T1_GENERAL",
+            "born_at": 178,
+            "class": "one_run_alone",
+            "points": 200,
+            "points_by_part": {
+              "H01": 200
+            },
+            "step_up": {
+              "rule_id": "R0032",
+              "side": "taker",
+              "born_at": 178,
+              "cause_here": "IMPASSE",
+              "other_outcome": "ACTION",
+              "other_predicted": "T1_GENERAL",
+              "other_correct": true,
+              "other_decided_by": "R0017",
+              "decider_born_at": 50,
+              "decider_class": "drawn",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0049",
+            "action": "T2_TECHNICAL",
+            "born_at": 1229,
+            "class": "the_notice",
+            "points": 140,
+            "points_by_part": {
+              "H03": 20,
+              "H18": 120
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0040",
+            "action": "SELF_SERVICE_DEFLECT",
+            "born_at": 527,
+            "class": "the_notice",
+            "points": 100,
+            "points_by_part": {
+              "H03": 80,
+              "H18": 20
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0041",
+            "action": "SELF_SERVICE_DEFLECT",
+            "born_at": 651,
+            "class": "the_notice",
+            "points": 100,
+            "points_by_part": {
+              "H18": 100
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0044",
+            "action": "T2_TECHNICAL",
+            "born_at": 754,
+            "class": "one_run_alone",
+            "points": 60,
+            "points_by_part": {
+              "H03": 60
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0029",
+            "action": "T2_TECHNICAL",
+            "born_at": 154,
+            "class": "one_run_alone",
+            "points": 20,
+            "points_by_part": {
+              "H03": 20
+            }
+          }
+        ]
+      },
+      "net": 4780,
+      "classes": {
+        "v1c": {
+          "drawn": 10,
+          "drawn_alike": 9,
+          "one_run_alone": 18,
+          "the_notice": 17
+        },
+        "v1r": {
+          "drawn": 11,
+          "drawn_alike": 10,
+          "one_run_alone": 15,
+          "the_notice": 17
+        }
+      }
+    },
+    "3": {
+      "pair": 3,
+      "gain": {
+        "points": 10755,
+        "by_part": {
+          "H01": 8400,
+          "H04": 1680,
+          "H06": 640,
+          "H26": 35
+        },
+        "ways_in_the_losing_run": {
+          "impasse": 0,
+          "conflict": 9240,
+          "unwritten": 1320,
+          "by_edge": 35,
+          "by_containment": 160,
+          "right": 0
+        },
+        "by_class": {
+          "the_notice": 1000,
+          "drawn": 0,
+          "the_path": 35,
+          "downstream": 0,
+          "mixed": 9720,
+          "notice_among": 10720,
+          "drawn_among": 0,
+          "alone_among": 9755
+        },
+        "mixes": {
+          "notice+drawn": 0,
+          "notice+alone": 9720,
+          "drawn+alone": 0,
+          "all three": 0
+        },
+        "by_class_by_part": {
+          "H01": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 8400,
+            "notice_among": 8400,
+            "drawn_among": 0,
+            "alone_among": 8400
+          },
+          "H04": {
+            "the_notice": 840,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 840,
+            "notice_among": 1680,
+            "drawn_among": 0,
+            "alone_among": 840
+          },
+          "H06": {
+            "the_notice": 160,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 480,
+            "notice_among": 640,
+            "drawn_among": 0,
+            "alone_among": 480
+          },
+          "H26": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 35,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 0,
+            "drawn_among": 0,
+            "alone_among": 35
+          }
+        },
+        "rules": [
+          {
+            "side": "taker",
+            "rule_id": "R0037",
+            "action": "T2_TECHNICAL",
+            "born_at": 394,
+            "class": "one_run_alone",
+            "points": 8400,
+            "points_by_part": {
+              "H01": 8400
+            },
+            "step_up": {
+              "rule_id": "R0037",
+              "side": "taker",
+              "born_at": 394,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "T2_TECHNICAL",
+              "other_correct": true,
+              "other_decided_by": "R0010",
+              "decider_born_at": 19,
+              "decider_class": "the_notice",
+              "decider_birth_cause": "ERROR",
+              "decider_birth_carried_the_notice": true
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0040",
+            "action": "SECURITY_INCIDENT",
+            "born_at": 1264,
+            "class": "the_notice",
+            "points": 8400,
+            "points_by_part": {
+              "H01": 8400
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0041",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 1432,
+            "class": "the_notice",
+            "points": 1680,
+            "points_by_part": {
+              "H04": 1680
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0045",
+            "action": "T2_TECHNICAL",
+            "born_at": 851,
+            "class": "the_notice",
+            "points": 1000,
+            "points_by_part": {
+              "H04": 840,
+              "H06": 160
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0001",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 0,
+            "class": "drawn_alike",
+            "points": 640,
+            "points_by_part": {
+              "H04": 640
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0015",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 31,
+            "class": "one_run_alone",
+            "points": 640,
+            "points_by_part": {
+              "H04": 640
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0050",
+            "action": "T2_TECHNICAL",
+            "born_at": 1461,
+            "class": "one_run_alone",
+            "points": 520,
+            "points_by_part": {
+              "H04": 200,
+              "H06": 320
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0039",
+            "action": "T3_ENGINEERING",
+            "born_at": 1113,
+            "class": "the_notice",
+            "points": 480,
+            "points_by_part": {
+              "H06": 480
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0011",
+            "action": "T2_TECHNICAL",
+            "born_at": 13,
+            "class": "drawn_alike",
+            "points": 160,
+            "points_by_part": {
+              "H06": 160
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0039",
+            "action": "BILLING_SPECIALIST",
+            "born_at": 432,
+            "class": "one_run_alone",
+            "points": 160,
+            "points_by_part": {
+              "H06": 160
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0038",
+            "action": "T3_ENGINEERING",
+            "born_at": 941,
+            "class": "the_notice",
+            "points": 160,
+            "points_by_part": {
+              "H06": 160
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0026",
+            "action": "T1_GENERAL",
+            "born_at": 105,
+            "class": "one_run_alone",
+            "points": 35,
+            "points_by_part": {
+              "H26": 35
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0034",
+            "action": "SELF_SERVICE_DEFLECT",
+            "born_at": 456,
+            "class": "one_run_alone",
+            "points": 35,
+            "points_by_part": {
+              "H26": 35
+            }
+          }
+        ]
+      },
+      "loss": {
+        "points": 1755,
+        "by_part": {
+          "H04": 105,
+          "H05": 525,
+          "H13": 80,
+          "H14": 1040,
+          "H23": 5
+        },
+        "ways_in_the_losing_run": {
+          "impasse": 0,
+          "conflict": 0,
+          "unwritten": 0,
+          "by_edge": 1750,
+          "by_containment": 5,
+          "right": 0
+        },
+        "by_class": {
+          "the_notice": 940,
+          "drawn": 0,
+          "the_path": 85,
+          "downstream": 0,
+          "mixed": 730,
+          "notice_among": 1670,
+          "drawn_among": 0,
+          "alone_among": 815
+        },
+        "mixes": {
+          "notice+drawn": 0,
+          "notice+alone": 730,
+          "drawn+alone": 0,
+          "all three": 0
+        },
+        "by_class_by_part": {
+          "H04": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 105,
+            "notice_among": 105,
+            "drawn_among": 0,
+            "alone_among": 105
+          },
+          "H05": {
+            "the_notice": 420,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 105,
+            "notice_among": 525,
+            "drawn_among": 0,
+            "alone_among": 105
+          },
+          "H13": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 80,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 0,
+            "drawn_among": 0,
+            "alone_among": 80
+          },
+          "H14": {
+            "the_notice": 520,
+            "drawn": 0,
+            "the_path": 0,
+            "downstream": 0,
+            "mixed": 520,
+            "notice_among": 1040,
+            "drawn_among": 0,
+            "alone_among": 520
+          },
+          "H23": {
+            "the_notice": 0,
+            "drawn": 0,
+            "the_path": 5,
+            "downstream": 0,
+            "mixed": 0,
+            "notice_among": 0,
+            "drawn_among": 0,
+            "alone_among": 5
+          }
+        },
+        "rules": [
+          {
+            "side": "holder",
+            "rule_id": "R0042",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 710,
+            "class": "the_notice",
+            "points": 525,
+            "points_by_part": {
+              "H05": 525
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0016",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 32,
+            "class": "the_notice",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0028",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 161,
+            "class": "the_notice",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0027",
+            "action": "T3_ENGINEERING",
+            "born_at": 227,
+            "class": "one_run_alone",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            },
+            "step_up": {
+              "rule_id": "R0027",
+              "side": "taker",
+              "born_at": 227,
+              "cause_here": "IMPASSE",
+              "other_outcome": "ACTION",
+              "other_predicted": "T1_GENERAL",
+              "other_correct": false,
+              "other_decided_by": "R0029",
+              "decider_born_at": 162,
+              "decider_class": "one_run_alone",
+              "decider_birth_cause": "IMPASSE",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0029",
+            "action": "T3_ENGINEERING",
+            "born_at": 265,
+            "class": "the_notice",
+            "points": 520,
+            "points_by_part": {
+              "H14": 520
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0038",
+            "action": "T3_ENGINEERING",
+            "born_at": 941,
+            "class": "the_notice",
+            "points": 420,
+            "points_by_part": {
+              "H05": 420
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0042",
+            "action": "T3_ENGINEERING",
+            "born_at": 1824,
+            "class": "one_run_alone",
+            "points": 355,
+            "points_by_part": {
+              "H04": 105,
+              "H05": 105,
+              "H13": 80,
+              "H14": 65
+            },
+            "step_up": {
+              "rule_id": "R0042",
+              "side": "taker",
+              "born_at": 1824,
+              "cause_here": "ERROR",
+              "other_outcome": "ACTION",
+              "other_predicted": "T3_ENGINEERING",
+              "other_correct": true,
+              "other_decided_by": "R0033",
+              "decider_born_at": 271,
+              "decider_class": "one_run_alone",
+              "decider_birth_cause": "ERROR",
+              "decider_birth_carried_the_notice": false
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0049",
+            "action": "ONCALL_ESCALATION",
+            "born_at": 1432,
+            "class": "the_notice",
+            "points": 105,
+            "points_by_part": {
+              "H04": 105
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0001",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 0,
+            "class": "drawn_alike",
+            "points": 80,
+            "points_by_part": {
+              "H13": 80
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0015",
+            "action": "ACCOUNT_MANAGER",
+            "born_at": 31,
+            "class": "one_run_alone",
+            "points": 80,
+            "points_by_part": {
+              "H13": 80
+            }
+          },
+          {
+            "side": "holder",
+            "rule_id": "R0026",
+            "action": "T1_GENERAL",
+            "born_at": 105,
+            "class": "one_run_alone",
+            "points": 5,
+            "points_by_part": {
+              "H23": 5
+            }
+          },
+          {
+            "side": "taker",
+            "rule_id": "R0034",
+            "action": "SELF_SERVICE_DEFLECT",
+            "born_at": 456,
+            "class": "one_run_alone",
+            "points": 5,
+            "points_by_part": {
+              "H23": 5
+            }
+          }
+        ]
+      },
+      "net": 9000,
+      "classes": {
+        "v1c": {
+          "drawn": 8,
+          "drawn_alike": 7,
+          "one_run_alone": 24,
+          "the_notice": 15
+        },
+        "v1r": {
+          "drawn": 7,
+          "drawn_alike": 5,
+          "one_run_alone": 14,
+          "the_notice": 16
+        }
+      }
+    }
+  },
+  "drawn": {
+    "1": {
+      "gain": [
+        {
+          "rule_id": "R0009",
+          "side": "holder",
+          "born_at": 16,
+          "action": "T2_TECHNICAL",
+          "points": 40,
+          "draws": 21,
+          "of_its_queue": 20,
+          "of_its_queue_holding_its_points": 20,
+          "its_draft_again": 6,
+          "the_other_runs_draft": {
+            "action": "T2_TECHNICAL",
+            "holds_the_points": true,
+            "drawn_again": 1
+          },
+          "records": [
+            "cause/pass1",
+            "cause/pass2",
+            "decided/pass1",
+            "decided/pass2",
+            "halves/pass1",
+            "halves/pass2",
+            "impasse/v1c_r1",
+            "impasse/v1c_r2",
+            "impasse/v1c_r3",
+            "placement/smoke",
+            "placement/v1b_r1",
+            "placement/v1b_r3",
+            "placement/v1c_r1",
+            "placement/v1c_r3",
+            "reported/v1c_r1",
+            "reported/v1c_r3",
+            "reported/v1r_r1",
+            "reported/v1r_r3",
+            "whole/v1c_r1",
+            "whole/v1c_r2",
+            "whole/v1c_r3"
+          ]
+        }
+      ],
+      "loss": []
+    },
+    "2": {
+      "gain": [],
+      "loss": []
+    },
+    "3": {
+      "gain": [],
+      "loss": []
+    }
+  },
+  "parts": {
+    "1": {
+      "H01": {
+        "gain_points": 1480,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 155,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 16,
+                "right_queue": 16,
+                "whole": 7,
+                "share": {
+                  "fraction": "7/16",
+                  "value": 0.4375
+                }
+              },
+              "own_bytes": {
+                "draws": 16,
+                "right_queue": 16,
+                "whole": 7,
+                "share": {
+                  "fraction": "7/16",
+                  "value": 0.4375
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "7/16",
+            "value": 0.4375
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 155,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "sin_situar",
+              "pool": {
+                "draws": 3,
+                "right_queue": 3,
+                "whole": 3,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            },
+            {
+              "idx": 739,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 3,
+                "right_queue": 3,
+                "whole": 3,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "9/16",
+          "value": 0.5625
+        },
+        "a_tenth_of_the_gain": true
+      },
+      "H06": {
+        "gain_points": 1260,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 941,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 12,
+                "right_queue": 12,
+                "whole": 4,
+                "share": {
+                  "fraction": "1/3",
+                  "value": 0.333333
+                }
+              },
+              "own_bytes": {
+                "draws": 12,
+                "right_queue": 12,
+                "whole": 4,
+                "share": {
+                  "fraction": "1/3",
+                  "value": 0.333333
+                }
+              }
+            },
+            {
+              "idx": 1773,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "sin_situar",
+              "pool": {
+                "draws": 5,
+                "right_queue": 5,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/5",
+                  "value": 0.2
+                }
+              },
+              "own_bytes": {
+                "draws": 5,
+                "right_queue": 5,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/5",
+                  "value": 0.2
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "4/15",
+            "value": 0.266667
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 941,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 2,
+                "right_queue": 2,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            },
+            {
+              "idx": 1773,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "1/2",
+            "value": 0.5
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "7/30",
+          "value": 0.233333
+        },
+        "a_tenth_of_the_gain": true
+      }
+    },
+    "2": {
+      "H04": {
+        "gain_points": 3160,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 954,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "sin_situar",
+              "pool": {
+                "draws": 26,
+                "right_queue": 25,
+                "whole": 11,
+                "share": {
+                  "fraction": "11/25",
+                  "value": 0.44
+                }
+              },
+              "own_bytes": {
+                "draws": 26,
+                "right_queue": 25,
+                "whole": 11,
+                "share": {
+                  "fraction": "11/25",
+                  "value": 0.44
+                }
+              }
+            },
+            {
+              "idx": 1951,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 35,
+                "right_queue": 35,
+                "whole": 11,
+                "share": {
+                  "fraction": "11/35",
+                  "value": 0.314286
+                }
+              },
+              "own_bytes": {
+                "draws": 35,
+                "right_queue": 35,
+                "whole": 11,
+                "share": {
+                  "fraction": "11/35",
+                  "value": 0.314286
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "66/175",
+            "value": 0.377143
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 954,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 7,
+                "right_queue": 7,
+                "whole": 5,
+                "share": {
+                  "fraction": "5/7",
+                  "value": 0.714286
+                }
+              },
+              "own_bytes": {
+                "draws": 7,
+                "right_queue": 7,
+                "whole": 5,
+                "share": {
+                  "fraction": "5/7",
+                  "value": 0.714286
+                }
+              }
+            },
+            {
+              "idx": 982,
+              "cause": "CONFLICT",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 20,
+                "right_queue": 20,
+                "whole": 2,
+                "share": {
+                  "fraction": "1/10",
+                  "value": 0.1
+                }
+              },
+              "own_bytes": {
+                "draws": 20,
+                "right_queue": 20,
+                "whole": 2,
+                "share": {
+                  "fraction": "1/10",
+                  "value": 0.1
+                }
+              }
+            },
+            {
+              "idx": 1951,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 7,
+                "right_queue": 7,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/7",
+                  "value": 0.428571
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "29/70",
+            "value": 0.414286
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "13/350",
+          "value": 0.037143
+        },
+        "a_tenth_of_the_gain": true
+      },
+      "H08": {
+        "gain_points": 1680,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 45,
+              "cause": "IMPASSE",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 8,
+                "right_queue": 8,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 8,
+                "right_queue": 8,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            },
+            {
+              "idx": 74,
+              "cause": "IMPASSE",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 6,
+                "right_queue": 6,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/6",
+                  "value": 0.166667
+                }
+              },
+              "own_bytes": {
+                "draws": 6,
+                "right_queue": 6,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/6",
+                  "value": 0.166667
+                }
+              }
+            },
+            {
+              "idx": 85,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 17,
+                "right_queue": 17,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/17",
+                  "value": 0.058824
+                }
+              },
+              "own_bytes": {
+                "draws": 17,
+                "right_queue": 17,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/17",
+                  "value": 0.058824
+                }
+              }
+            },
+            {
+              "idx": 658,
+              "cause": "IMPASSE",
+              "text": "v",
+              "class": "other",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 19,
+                "right_queue": 19,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/19",
+                  "value": 0.157895
+                }
+              },
+              "own_bytes": {
+                "draws": 19,
+                "right_queue": 19,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/19",
+                  "value": 0.157895
+                }
+              }
+            },
+            {
+              "idx": 1318,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "wrong_queue",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 12,
+                "right_queue": 10,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 12,
+                "right_queue": 10,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            },
+            {
+              "idx": 1357,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 2,
+                "right_queue": 2,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 2,
+                "right_queue": 2,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "743/11628",
+            "value": 0.063897
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 85,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 3,
+                "right_queue": 3,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            },
+            {
+              "idx": 658,
+              "cause": "IMPASSE",
+              "text": "v",
+              "class": "other",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 19,
+                "right_queue": 19,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/19",
+                  "value": 0.157895
+                }
+              },
+              "own_bytes": {
+                "draws": 19,
+                "right_queue": 19,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/19",
+                  "value": 0.157895
+                }
+              }
+            },
+            {
+              "idx": 1318,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 4,
+                "right_queue": 4,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/4",
+                  "value": 0.25
+                }
+              },
+              "own_bytes": {
+                "draws": 2,
+                "right_queue": 2,
+                "whole": 1,
+                "share": {
+                  "fraction": "1/2",
+                  "value": 0.5
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "31/228",
+            "value": 0.135965
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "419/5814",
+          "value": 0.072067
+        },
+        "a_tenth_of_the_gain": true
+      },
+      "H13": {
+        "gain_points": 1280,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 0,
+              "cause": "IMPASSE",
+              "text": "v",
+              "class": "other",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 24,
+                "right_queue": 24,
+                "whole": 22,
+                "share": {
+                  "fraction": "11/12",
+                  "value": 0.916667
+                }
+              },
+              "own_bytes": {
+                "draws": 24,
+                "right_queue": 24,
+                "whole": 22,
+                "share": {
+                  "fraction": "11/12",
+                  "value": 0.916667
+                }
+              }
+            },
+            {
+              "idx": 518,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            },
+            {
+              "idx": 1964,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "sin_situar",
+              "pool": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "23/36",
+            "value": 0.638889
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 0,
+              "cause": "IMPASSE",
+              "text": "v",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 24,
+                "right_queue": 24,
+                "whole": 22,
+                "share": {
+                  "fraction": "11/12",
+                  "value": 0.916667
+                }
+              },
+              "own_bytes": {
+                "draws": 24,
+                "right_queue": 24,
+                "whole": 22,
+                "share": {
+                  "fraction": "11/12",
+                  "value": 0.916667
+                }
+              }
+            },
+            {
+              "idx": 355,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "other",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 0,
+                "share": {
+                  "fraction": "0",
+                  "value": 0.0
+                }
+              }
+            },
+            {
+              "idx": 1964,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "23/36",
+            "value": 0.638889
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "a_tenth_of_the_gain": true
+      }
+    },
+    "3": {
+      "H01": {
+        "gain_points": 8400,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 44,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 20,
+                "right_queue": 20,
+                "whole": 5,
+                "share": {
+                  "fraction": "1/4",
+                  "value": 0.25
+                }
+              },
+              "own_bytes": {
+                "draws": 20,
+                "right_queue": 20,
+                "whole": 5,
+                "share": {
+                  "fraction": "1/4",
+                  "value": 0.25
+                }
+              }
+            },
+            {
+              "idx": 1264,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 13,
+                "right_queue": 13,
+                "whole": 4,
+                "share": {
+                  "fraction": "4/13",
+                  "value": 0.307692
+                }
+              },
+              "own_bytes": {
+                "draws": 13,
+                "right_queue": 13,
+                "whole": 4,
+                "share": {
+                  "fraction": "4/13",
+                  "value": 0.307692
+                }
+              }
+            },
+            {
+              "idx": 1704,
+              "cause": "CONFLICT",
+              "text": "v",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 12,
+                "right_queue": 10,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/10",
+                  "value": 0.3
+                }
+              },
+              "own_bytes": {
+                "draws": 12,
+                "right_queue": 10,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/10",
+                  "value": 0.3
+                }
+              }
+            },
+            {
+              "idx": 1802,
+              "cause": "CONFLICT",
+              "text": "v",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 10,
+                "right_queue": 10,
+                "whole": 5,
+                "share": {
+                  "fraction": "1/2",
+                  "value": 0.5
+                }
+              },
+              "own_bytes": {
+                "draws": 10,
+                "right_queue": 10,
+                "whole": 5,
+                "share": {
+                  "fraction": "1/2",
+                  "value": 0.5
+                }
+              }
+            },
+            {
+              "idx": 1998,
+              "cause": "CONFLICT",
+              "text": "v",
+              "class": "other",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 8,
+                "right_queue": 8,
+                "whole": 7,
+                "share": {
+                  "fraction": "7/8",
+                  "value": 0.875
+                }
+              },
+              "own_bytes": {
+                "draws": 8,
+                "right_queue": 8,
+                "whole": 7,
+                "share": {
+                  "fraction": "7/8",
+                  "value": 0.875
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "1161/2600",
+            "value": 0.446538
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 44,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 4,
+                "right_queue": 4,
+                "whole": 3,
+                "share": {
+                  "fraction": "3/4",
+                  "value": 0.75
+                }
+              },
+              "own_bytes": {
+                "draws": 3,
+                "right_queue": 3,
+                "whole": 2,
+                "share": {
+                  "fraction": "2/3",
+                  "value": 0.666667
+                }
+              }
+            },
+            {
+              "idx": 1264,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 3,
+                "right_queue": 3,
+                "whole": 3,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "7/8",
+            "value": 0.875
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "557/1300",
+          "value": 0.428462
+        },
+        "a_tenth_of_the_gain": true
+      },
+      "H04": {
+        "gain_points": 1680,
+        "v1c": {
+          "first_calls": [
+            {
+              "idx": 1432,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "cut_by_one",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 31,
+                "right_queue": 30,
+                "whole": 5,
+                "share": {
+                  "fraction": "1/6",
+                  "value": 0.166667
+                }
+              },
+              "own_bytes": {
+                "draws": 31,
+                "right_queue": 30,
+                "whole": 5,
+                "share": {
+                  "fraction": "1/6",
+                  "value": 0.166667
+                }
+              }
+            },
+            {
+              "idx": 1951,
+              "cause": "ERROR",
+              "text": "v",
+              "class": "other",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 35,
+                "right_queue": 35,
+                "whole": 11,
+                "share": {
+                  "fraction": "11/35",
+                  "value": 0.314286
+                }
+              },
+              "own_bytes": {
+                "draws": 35,
+                "right_queue": 35,
+                "whole": 11,
+                "share": {
+                  "fraction": "11/35",
+                  "value": 0.314286
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "101/420",
+            "value": 0.240476
+          }
+        },
+        "v1r": {
+          "first_calls": [
+            {
+              "idx": 1432,
+              "cause": "ERROR",
+              "text": "n",
+              "class": "whole",
+              "verdict": "nacida",
+              "pool": {
+                "draws": 8,
+                "right_queue": 8,
+                "whole": 7,
+                "share": {
+                  "fraction": "7/8",
+                  "value": 0.875
+                }
+              },
+              "own_bytes": {
+                "draws": 1,
+                "right_queue": 1,
+                "whole": 1,
+                "share": {
+                  "fraction": "1",
+                  "value": 1.0
+                }
+              }
+            }
+          ],
+          "mean_share_whole": {
+            "fraction": "7/8",
+            "value": 0.875
+          }
+        },
+        "v1r_less_v1c": {
+          "fraction": "533/840",
+          "value": 0.634524
+        },
+        "a_tenth_of_the_gain": true
+      }
+    }
+  }
+}
