@@ -5,9 +5,10 @@
 record is written until Sergi has signed §0.** The signature has to land before
 any figure named here exists, in its own commit, staged by name. That includes
 Stage A, which spends nothing: §10 says why. **Sergi chose §2's
-recommendations on 2026-12-03**, as drafted. §2.5, which carries none, is still
-his to choose. §§5 to 11 are written against the package, `default/`, and §0
-says what writing it showed. Each later correction is dated in place.
+recommendations on 2026-12-03**, as drafted, and the same day chose §2.5, which
+carried none: the agent launches the sessions, through a supervisor. §§5 to 11
+are written against the package, `default/`, and §0 says what writing it
+showed. Each later correction is dated in place.
 
 **Asked for by Sergi on 2026-12-03**, the day the drafter proposed it, after a
 reading of what the project leaves open. [`STATUS.md`](STATUS.md)'s *What is
@@ -359,8 +360,9 @@ scorer, which is where `PLAN_AUTHORSHIP.md`'s `E-c` lost its verdict.
 - **A row with no value is unadjudicable**, and the record writes its verdict
   `unadjudicable`, the word `tests/test_prose_tables.py` reads.
 
-**What the sessions' commits may show.** A supervisor commits each record with
-a message written from it, if Sergi chooses one at §2.5. It may give each
+**What the sessions' commits may show.** The agent launches the sessions
+(§2.5), and a supervisor commits each record with a message written from it. It
+may give each
 session's asks, failures, retries and seconds, which no row reads. No message
 gives a queue, a class, a share, a code or a row, and none is computed before
 Stage C. **The asker's console prints counts and hours only**, and never an
@@ -982,15 +984,14 @@ the pin, the texts, the records and the resume, and measures the price and the
 pace. No row reads its answers, and none falls at a ticket the rows on the
 defaults read.
 
-### 2.5 Where the sessions are launched — Sergi's choice
+### 2.5 Where the sessions are launched — Sergi chose the agent, through a supervisor, on 2026-12-03
 
-The drafter makes no recommendation. `PLAN_CAUSE.md` and `PLAN_DECIDED.md`, at
-Sergi's choice, had the agent launch theirs through a supervisor detached from
-the agent's harness, one session at a time. A pass lasts many hours, longer than
-a background command of the agent's harness survives, and a detached supervisor
-dies with WSL (`IDEAS.md`, *What `PLAN_HALVES.md` opens*). The other way is
-Sergi's terminal, with the key loaded as rule 7 says. §8 says what a supervisor
-does.
+By the agent, through a supervisor detached from the agent's harness, one
+session at a time, as `PLAN_CAUSE.md` §2.5 and `PLAN_DECIDED.md` §2.5 allowed. A
+pass lasts many hours, longer than a background command of the agent's harness
+survives, and a detached supervisor dies with WSL (`IDEAS.md`, *What
+`PLAN_HALVES.md` opens*). The drafter offered this choice with no
+recommendation. §8 says what the supervisor does.
 
 ### 2.6 The pin is DeepInfra's fp8 endpoint, with no bridge — by the rule agreed on 2026-11-06
 
@@ -1214,8 +1215,8 @@ time: the smoke run, then pass 1, pass 2 and the defaults' session.
 - **A session that dies keeps what it paid for**, in its partial file, and the
   same command resumes there. Five failed asks in a row, or a refusal for the
   rate through every wait, stop it unrecorded.
-- **Who launches them** is Sergi's choice (§2.5). If the agent launches them, it
-  does so through a supervisor detached from the agent's harness.
+- **Who launches them.** The agent, as Sergi chose (§2.5), through a supervisor
+  detached from the agent's harness.
   - **What it does.** It runs the sessions one at a time, in the order above,
     and commits each record alone, through the pre-commit hook.
   - **Pushing.** It pushes each record to one pull request, opened on Sergi's
