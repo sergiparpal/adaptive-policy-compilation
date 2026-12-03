@@ -4,9 +4,10 @@
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
 record is written until Sergi has signed §0.** The signature has to land before
 any figure named here exists, in its own commit, staged by name. That includes
-Stage A, which spends nothing: §10 says why. §2 holds the choices that are his,
-each with the drafter's recommendation but §2.5, which carries none. §§5 to 11
-describe a package, `default/`, which is not written yet.
+Stage A, which spends nothing: §10 says why. **Sergi chose §2's
+recommendations on 2026-12-03**, as drafted. §2.5, which carries none, is still
+his to choose. §§5 to 11 are written against the package, `default/`, and §0
+says what writing it showed. Each later correction is dated in place.
 
 **Asked for by Sergi on 2026-12-03**, the day the drafter proposed it, after a
 reading of what the project leaves open. [`STATUS.md`](STATUS.md)'s *What is
@@ -227,6 +228,47 @@ on, of one provider and in one period:
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
+
+**[Added before signature, 2026-12-03] What writing the package showed.** Sergi
+chose §2's recommendations on 2026-12-03, and the package was written the same
+day. Its checks were run before the signature, as §6 asks.
+
+- **`DF-g1` to `DF-g3` pass**, with the suite green, in `python3 -m default.ask
+  --dry-run`. They print whether each check passes, and no figure.
+- **§0's five figures came back as declared.** Stage A's `figures` recomputed
+  them in memory, printed only which did not come back, none, and wrote
+  nothing.
+- **The instrument came back.** `cause/score.py`, run over `PLAN_CAUSE.md`'s
+  closed records, gave back that plan's six verdicts, fraction for fraction,
+  and its classes by arm. Only whether each agreed was printed.
+- **`i` and `e` are `PLAN_CAUSE.md`'s prompts.** All 496 of their asks carry the
+  digests that plan's Stage A record froze, and its sessions asked 600 rows of
+  them under the same digests. **`i` is v1n's first call** at an impasse,
+  `impasse.protocol.messages_for`, at every ticket.
+- **The new texts are §2.1's**, byte for byte, with the digests it quotes, and a
+  test pins them. `s`'s system prompt holds its sentence once, after its anchor,
+  and with it taken out is the loop's.
+- **Stage C's scorer ran only on what nobody answered.** It read rows written by
+  hand, and one rule written by hand at every ask of every session. No answer of
+  the model was classed for this plan, and no reference class was printed.
+- **What was printed while writing it, and is read by no line.** The smoke run's
+  eight asks, drawn from `T_O`: `i:567`, `e:1432`, `s:1998`, `i:57`, `n:1998`,
+  `s:710`, `e:257` and `n:77`. And the design's counts: 992 asks, sessions of 8,
+  544, 544 and 448.
+- **`ORDER_SEED = 157` was fixed when the package was written**, before any
+  order was drawn, the prime after `PLAN_REPORTED.md`'s 151.
+- **No rule of §0 changed.** The asker's validity flag is `default/plan.py`'s
+  `valid`, which is §0's, and the scorer calls the same function. The asker's
+  console prints counts and hours, and a test pins that it prints no queue.
+- **One closed thread's test was too strict, and was corrected.**
+  `tests/test_reported.py` held that the largest seed of every package's
+  `plan.py` below 2000 was `PLAN_DECIDED.md`'s 149, so any later seed above it
+  failed it. It now reads the seeds below `PLAN_REPORTED.md`'s own, which is
+  what its name says it checks. The correction travels with the package.
+- **Three passages of the draft were corrected**, none in a row or a band:
+  §7 names the causes Stage A keeps by ticket, which `DF-g` reads; §10's list of
+  the packages the plan calls is the one the code imports; and §10 says which
+  registries the package touched.
 
 **The surface is the corpus, and the population is `PLAN_HALVES.md`'s.**
 
@@ -477,6 +519,19 @@ had not written any record of `PLAN_CAUSE.md`'s, `PLAN_IMPASSE.md`'s,
     `reuse/plan.py`'s `gate_signature`; `tests/test_prose_tables.py`'s
     `THREADS`; and the constants of `decided/plan.py` and `reported/plan.py`.
   - **Level 3's system prompt**, printed whole, its 29 rules included.
+  - **[Added before signature, 2026-12-03] While writing the package**:
+    `cause/plan.py`, `ask.py`, `gates.py`, `population.py`, `sample.py` and
+    `score.py`, whole; `tests/test_cause.py`, whole; `halves/score.py`'s
+    `selected`, `tally`, `share`, `contrast`, `invalid_share`, `verdict`,
+    `contrast_row`'s opening, `breadths` and `calls`; `decided/score.py`'s
+    `tally_q` and `tally_a`, and `tests/test_decided.py`'s test of the prose
+    test's reader; `impasse/protocol.py`'s `NOTICE_BASE` and `messages_for`;
+    `placement/protocol.py`'s `request_with`; `placement/oncall.py`'s
+    `draft_ext`; `halves/sample.py`'s `governing`; `reuse/gates.py`'s
+    `run_suite`; `escalations/gates.py`'s `TRUTH_NAMES`;
+    `reasoned_loop/score.py`'s verdict words and `frac`;
+    `tests/test_reported.py`'s test of its seed; and the registries the package
+    touched. No answer's class was printed.
 - **One closed answer's opening.** The first row of `PLAN_CAUSE.md`'s pass 1,
   every value cut to 80 characters: arm `i` at ticket 57, which is in `T_O`.
 - **The three analytical documents `CLAUDE.md` asks a new one to read first.**
@@ -782,7 +837,7 @@ Each is the drafter's recommendation, or Sergi's own choice where none is made,
 and each is his to overrule at signature. A choice that changes a row is a
 change to §0, and belongs in the same signed commit.
 
-### 2.1 The four texts — the drafter recommends them as written
+### 2.1 The four texts — Sergi chose them as written on 2026-12-03
 
 `i`'s and `e`'s paragraphs stand where the base would be, at the head of the
 first call's user message, as in `PLAN_CAUSE.md`. `rung2.proposers2.user_msg`
@@ -884,7 +939,7 @@ digits of the text's SHA-256.
   lleguen despues"* in place of *"siguen en pie"*. The drafter recommends the
   words `PLAN_IMPASSE.md` drafted and `IDEAS.md` names.
 
-### 2.2 The tickets — the drafter recommends `PLAN_HALVES.md`'s 136, `T_D` among them
+### 2.2 The tickets — Sergi chose `PLAN_HALVES.md`'s 136, `T_D` among them, on 2026-12-03
 
 - **Why these.** `i` and `e` are then `PLAN_CAUSE.md`'s prompts, byte for byte,
   at every ticket. `DF-a` reads today's `i` against them, so the instrument is
@@ -898,7 +953,7 @@ digits of the text's SHA-256.
   - **`T_D` alone**, 672 asks in all. `DF-a` would read 28 tickets, under its
     floor of 50, and no row would read the cost elsewhere.
 
-### 2.3 Two passes, then the defaults' session — the drafter recommends it
+### 2.3 Two passes, then the defaults' session — Sergi chose it on 2026-12-03
 
 Pass 1, then pass 2, each asking the 544 prompts once, in its own seeded order,
 the arms interleaved. Then the defaults' session asks the 112 prompts at `T_D`
@@ -920,7 +975,7 @@ side.
     day. No first-call plan has asked so, and `DF-a`'s comparator was asked one
     at a time. The drafter recommends against it here.
 
-### 2.4 The smoke run — the drafter recommends two tickets an arm, outside `T_D`
+### 2.4 The smoke run — Sergi chose two tickets an arm, outside `T_D`, on 2026-12-03
 
 Eight asks: for each arm two tickets, drawn at a fixed seed from `T_O`. It checks
 the pin, the texts, the records and the resume, and measures the price and the
@@ -957,7 +1012,7 @@ and `PLAN_DECIDED.md`'s sessions.
 All are `PLAN_CAUSE.md`'s, called and not changed, with `placement/plan.py`'s
 pin.
 
-### 2.8 The loop plan comes after it, as a plan of its own — the drafter recommends it
+### 2.8 The loop plan comes after it, as a plan of its own — Sergi chose it on 2026-12-03
 
 A loop that sends a sentence that worked here, beside v1n or v1c, under
 `PLAN_CHANNEL.md`'s channel, is the next question. It reads what no row here
@@ -1137,7 +1192,9 @@ records and level 3's list, and asks nothing.
     classed it.
   - **`DF-a`'s comparator**: that plan's `W` for `i` at each ticket, over its two
     passes.
-  - **`PLAN_HALVES.md`'s `e`**, the same way, for `DF-g`.
+  - **`PLAN_HALVES.md`'s `e`**, the same way, at `T_D`, for `DF-g`.
+  - **The causes the 36 reasoning loop runs met at each ticket**, by loop group,
+    which `DF-g` reads where it splits `T_D` by the impasses the loops met.
 - **§0's five figures, recomputed**, and which of them did not come back.
 
     python3 -m default.sample --dry-run
@@ -1205,8 +1262,9 @@ Stage A's record, whose design they must hold.
 ## 10. The gate, and where the code lives
 
 A package of its own, `default/`. It calls `cause/`, `halves/`, `impasse/`,
-`whole/`, `placement/`, `reasoned_loop/`, `first_match/`, `manual/`, `reuse/`
-and `rung2/`, and edits none of them.
+`reported/`, `whole/`, `placement/`, `reasoned_loop/`, `first_match/`,
+`authorship/`, `escalations/`, `reuse/` and `rung2/`, and edits none of them.
+Level 3's manual reaches it through `cause/prompts.py`, from `manual/`.
 
 | module | what it holds | on the asker's path |
 |---|---|---|
@@ -1230,7 +1288,9 @@ and `rung2/`, and edits none of them.
   and Stage C beside it. Its client is `first_match/ask.py`'s, through
   `placement/protocol.py`'s asker, a call site `tests/test_call_record.py`
   already classifies, so the package adds none. `.gitignore` ignores the
-  partial files.
+  partial files. The README's writers' table, its tests' table and its tree
+  carry the package. `tests/test_prose_tables.py`'s `THREADS` takes `DF` when
+  the thread closes, as §11 says.
 - **The order seed** is fixed when the package is written, before any order is
   drawn, as `PLAN_DECIDED.md`'s 149 and `PLAN_REPORTED.md`'s 151 were.
 
