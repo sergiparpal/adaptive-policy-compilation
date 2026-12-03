@@ -206,7 +206,7 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
                                      "corrections/ask.py", "ranked/run.py",
                                      "ranked/ask.py", "cause/ask.py",
                                      "impasse/run.py", "decided/ask.py",
-                                     "reported/run.py"})
+                                     "reported/run.py", "default/ask.py"})
 
     def test_no_free_writer_imports_the_guard(self):
         for module in sorted(writers() - guarded()):
