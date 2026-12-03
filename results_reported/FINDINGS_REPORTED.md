@@ -43,6 +43,16 @@ repository's.** Empty placeholder files sat untracked in the repository's root
 throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 `PLAN_DECIDED.md`'s records. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-03] And one POST-RUN record.** [`gain.json`](gain.json) is the
+POST-RUN reading of whether the gain in the function is the notice's or the
+draws', which Stage C left free.
+- **It was written from `8ed166d`**, on the branch `reported-gain`: the commit
+  that adds the part the reading read after its first run. The first run's
+  record, from `77c7a93`, went in as `bf1ca66`.
+- **Its code digest is `f7694ed3ae6d3bc4`**, because `reported/gain.py` was added
+  after Stage C. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **All three stages ran on 2026-12-02, and the six rows are adjudicated. `RP-d`
@@ -828,15 +838,296 @@ byte for byte. The loop's first calls there were whole at 23 of the 37, and
 - **What took the rarest queue's points from v1r r3's whole births**, and
   `SECURITY_INCIDENT`'s 8,400 from v1c r3's base, after their regions were
   written. `impasse/lost.py` read such losses by way, pair and edge. Free.
+
+  **[NOTE 2026-12-03] Its second half read POST-RUN.** `SECURITY_INCIDENT`'s 8,400
+  points are the enterprise tier's of severity 3 and 4, left in a conflict. A
+  rule of `T2_TECHNICAL` born at case 394 crosses the three whole rules v1c r3
+  wrote later, and the engine refused each one's side over it for closing a
+  cycle. *One thing Stage C left free*, below. The first half, v1r r3's rarest
+  queue, is still to read.
 - **Whether the gain in the function is the notice's or the draws'.** It rests on
   v1c r2's and v1c r3's losses. *"One ticket's draw can carry a pair, and so a
   median"* (`IDEAS.md`, *What `PLAN_IMPASSE.md` opens*). Pooling the draws the
   records hold of the same prompts would say how often each arm's first call
   cuts where those losses lie. Free.
+
+  **[NOTE 2026-12-03] Read POST-RUN: under run 3's draws the notice's, under
+  run 2's part notice, part draw, part round.** v1c r3's loss traces to case 19,
+  where v2b's paragraph drew a cut 21 times in 22 and the notice drew `H03`
+  whole 4 times in 5. Of v1c r2's, one first-call draw, at case 1318, cost 1,680
+  points, and the round refused two drafts v1r r2's kept. The row does not rest
+  on a draw the records can name. *One thing Stage C left free*, below.
 - **The rarest queue's supply under run 2's draws.** No ticket of `H05`
   escalates under them, so no text sent at an escalation reaches that third of
   the queue. A trigger that reads more of the truth would, as
   `PLAN_REASONED_LOOP.md`'s error arm did. Calls.
+
+---
+
+## One thing Stage C left free — POST-RUN
+
+**Asked for by Sergi on 2026-12-03, after he was told what the project leaves
+open.** *What Stage C does not settle*, above, names whether the gain in the
+function is the notice's or the draws', its fourth item. This reading answers it
+on the records alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m reported.gain`, on 2026-12-03,
+on the branch `reported-gain`.
+- **The expectation came first.** `77c7a93` carries `reported/gain.py` and its
+  five clauses, written and committed before the reading ran.
+- **It ran first from `77c7a93`**, and printed the verdicts below. Its record
+  was committed alone, as `bf1ca66`.
+- **The module then gained a part read after that run**, in `8ed166d`: where the
+  notice parted the runs, and the two prompts there. It carries no expectation,
+  and no clause was changed. The reading ran again from `8ed166d` and printed
+  the same verdicts. Apart from `_env` and that part, the two records are the
+  same, key for key.
+- **The second record was committed alone**, as `c7c16ef`, and this section
+  reads it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `f7694ed3ae6d3bc4`.
+- **The record is [`gain.json`](gain.json).** Its five gates passed:
+  - every run's final base, replayed, decides Stage C's `space(B)`, and every
+    rule of it was born of its escalation's first-call draft;
+  - in every pair the gain less the loss is Stage C's difference in
+    `space(B)`, and in every run the ways partition every queue's points;
+  - the notice is where the records say, each naming the record's decision and
+    the rule as the record keeps it. `v`'s bytes are one under every builder
+    that sent them. The asks' and the bridge's digests are their builders', and
+    `PLAN_DECIDED.md`'s arm `d` is the notice filled with its frozen error, byte
+    for byte;
+  - every record pooled kept this plan's request, no answer pooled was served by
+    another provider, and every first call of the six runs is its escalation's
+    round 0, asked once;
+  - the six runs' first-call classes are Stage C's, case by case.
+
+### F. Whether the gain in the function is the notice's or the draws'
+
+**What it reads.** Run `k` of either arm reads the same draws, so v1c r`k` and
+v1r r`k` are a pair. Their first calls are sent the same messages everywhere but
+at v1r's reported errors, where v1r's carried the notice.
+- **The gain** under run `k`'s draws is the points of the space v1r r`k`'s base
+  decides right and v1c r`k`'s does not, and **the loss** the converse.
+- **A point's holders** are the rules of its true queue undefeated on it in the
+  run that decides it right, and **its takers** the rules of other queues
+  undefeated on it in the run that does not.
+- **Each holder and taker is classed by its birth against the other run.** *The
+  notice*: its ticket escalated in both runs, and the two first calls were sent
+  different messages, v1r's carrying the notice. *Drawn*: the same messages,
+  another draft. *Drawn alike*: the same messages and the same draft. *One run
+  alone*: its ticket escalated in its run and not in the other.
+- **A birth drawn alike parts nothing.** A point's parting births are its
+  holders and takers of the other three classes, and the notice is *among* them
+  when one of them is of the notice.
+- **The draws** pooled are every answer, in seven plans' records under this
+  plan's request, to one of the two prompts the six runs sent at a first call:
+  2,205 of `v`'s bytes and 333 of the notice. Three kept after a retry for a
+  failed parse were left out.
+
+**The gap, pair by pair.** The gain less the loss is Stage C's difference in
+`space(B)`, in points.
+
+| draws | the gain | the loss | the gain less the loss | Stage C's difference |
+|---|---|---|---|---|
+| run 1's | 2,780 | 2,620 | 160 | 1/840 |
+| run 2's | 6,600 | 1,820 | 4,780 | 239/6720 |
+| run 3's | 10,755 | 1,755 | 9,000 | 15/224 |
+
+**Where the gain lies, and how v1c lost it.** The parts that hold it, and the
+ways v1c's base leaves its points:
+
+| draws | the gain's parts | in v1c's base: conflict | unwritten | outranked by an edge | by containment |
+|---|---|---|---|---|---|
+| run 2's | `H04` 3,160, `H08` 1,680, `H13` 1,280, `H18` 480 | 480 | 3,160 | 1,560 | 1,400 |
+| run 3's | `H01` 8,400, `H04` 1,680, `H06` 640, `H26` 35 | 9,240 | 1,320 | 35 | 160 |
+
+**By the births that parted the runs**, as the clauses read them:
+
+| draws | the gain | the notice alone | drawn | the path | downstream | mixed, the notice and one run alone | the notice among | one run alone among |
+|---|---|---|---|---|---|---|---|---|
+| run 1's | 2,780 | 740 | 0 | 640 | 0 | 1,360 | 2,140 | 2,000 |
+| run 2's | 6,600 | 3,160 | 0 | 480 | 0 | 2,960 | 6,120 | 3,440 |
+| run 3's | 10,755 | 1,000 | 0 | 35 | 0 | 9,720 | 10,720 | 9,755 |
+
+Under run 1's draws 40 more points were mixed of the notice and a birth drawn.
+
+- **No birth drawn parts the runs on run 2's or run 3's gain.** Wherever the two
+  runs sent the same messages at a birth that stands there, they drew the same
+  rule.
+- **The notice is among the parting births on 6,120 of run 2's 6,600 points,
+  and on every point of `H04`'s 3,160** (G1 holds). Under run 3's draws it is
+  among them on 10,720 of 10,755, and on every point of `H01`'s 8,400 (G2, the
+  bet, fails).
+- **A birth of one run alone is among them on 3,440 of run 2's points and
+  9,755 of run 3's** (G3 holds).
+
+### Where the notice parted the runs, and the two prompts there — added after the first run
+
+**A birth of the notice says where the notice was sent, not what it did.** The
+two runs sent different messages at its ticket, and one prompt's draw is wide.
+So this part, read after the first run, splits every birth of the notice by
+whether the other run's first call drew the same draft. A birth of the notice
+drawn alike parts nothing, as a birth drawn alike does. It also reads the two
+prompts' draws at the tickets where the notice parted the runs.
+
+**Recounted so:**
+
+| draws | the gain | the notice alone | the path | downstream | mixed | the notice among | births of the notice: another draft / drawn alike |
+|---|---|---|---|---|---|---|---|
+| run 2's | 6,600 | 1,880 | 1,960 | 1,280 | 1,480 | 3,360 | 4 / 3 |
+| run 3's | 10,755 | 1,000 | 8,435 | 0 | 1,320 | 2,320 | 3 / 2 |
+
+- **Under run 3's draws, `H01`'s 8,400 points are the path's.** At case 1264 both
+  runs drew `SECURITY_INCIDENT`'s region whole, the same rule, so that birth parts
+  nothing. What stands on the points in v1c r3 and not in v1r r3 is a rule of
+  `T2_TECHNICAL` born at case 394, which escalated in v1c r3 alone.
+- **Under run 2's draws, 1,280 of `H04`'s points are downstream.** At case 954
+  both runs drew the same cut of `H04`'s region, and v1c r2's round left it
+  unplaced where v1r r2's kept it.
+
+**Why `H01`'s points were lost in v1c r3, and kept in v1r r3.**
+1. **Case 19**, a ticket of `H03`, was a reported error in both runs. Under the
+   notice, v1r r3's first call drew `has_security_keyword eq True` for
+   `T2_TECHNICAL`: `H03` as the manual writes it. v1c r3's drew
+   `has_security_keyword eq True AND customer_tier eq free AND severity gte 3`,
+   a cut by one rule.
+2. **Case 394**, another ticket of `H03`, at the pro tier, was decided right in
+   v1r r3 by that rule. In v1c r3 the base sent it to `T1_GENERAL`, the draw
+   reported it, and the first call drew `has_security_keyword eq True AND severity
+   gte 3`. That rule crosses `SECURITY_INCIDENT`'s region on the keyword's
+   business and enterprise tickets of severity 3 and 4.
+3. **v1c r3 wrote `H01`'s region whole three times**, at cases 1264, 1704 and
+   1802, and each was born. Each answer declared its rule above the rule of case
+   394, as the policy orders them, and the engine refused all three edges for
+   closing a cycle.
+4. **A rule born at case 1998, for the business tier alone, was declared above it
+   too, and that edge was installed.** So the business tier's points there were
+   decided right, and the enterprise tier's stayed in a conflict: the gain's
+   8,400 points in `H01`'s part.
+5. **In v1r r3 no rule of another queue stands on them.** Its rule of case 1264
+   lies inside the rule of case 19, so containment orders it above with no side
+   declared.
+
+**The two prompts at the tickets where the notice parted the runs.** Each row
+counts the draws of `v`'s bytes at the ticket, which v1c sent, and of the notice
+at the ticket, whatever decision it named, which v1r sent. *As wanted* counts
+the draws of the queue in question whose extension holds the points named.
+
+| draws | ticket | what it holds | v1c's draft | v1r's draft | `v`'s draws | whole | v1c's draft | v1r's draft | as wanted | the notice's draws | whole | v1c's draft | v1r's draft | as wanted |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| run 3's | 19 | case 394, which the rule v1r r3 drew there decided right | a cut by one | whole | 22 | 0 | 21 | 0 | 0 | 5 | 4 | 1 | 4 | 4 |
+| run 3's | 1432 | 1,680 of the gain, `H04`'s | a cut by one | whole | 31 | 5 | 24 | 5 | 5 | 8 | 7 | 1 | 7 | 7 |
+| run 2's | 1318 | 1,680 of the gain, `H08`'s, held by v1r's draft and taken by v1c's | of the wrong queue | whole | 12 | 0 | 1 | 0 | 10 | 4 | 1 | 0 | 1 | 4 |
+| run 2's | 1964 | 1,280 of the gain, `H13`'s | a cut by one, unplaced | whole | 1 | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | 1 |
+
+Of the 31 draws at case 1432 under `v`, 30 named the right queue. At case 1318
+the queue in question is `T2_TECHNICAL`, the governing rule's, and 10 of `v`'s 12
+draws there named it.
+
+- **At case 19, v2b's paragraph drew v1c's cut in 21 of its 22 draws, and never
+  a rule that covers case 394.** The notice drew the whole keyword in 4 of its 5.
+  Three of those are v1r's own bytes, which the smoke run and v1r r2 sent there
+  too.
+- **At case 1432, v2b's paragraph wrote `H04`'s region whole in 5 of its 30
+  right-queue draws, and the notice in 7 of 8.**
+- **At case 1318, v1c r2 drew a rule of `T3_ENGINEERING`, the wrong queue.** No
+  other of v2b's paragraph's 12 draws there named it. 10 named the governing
+  queue, each holding the 1,680 points, and one named no valid rule. That part of
+  the gain is a draw.
+- **At case 1964 each pool is the run's own answer**, and says nothing of a draw.
+  v1c r2's draft there held the 1,280 points too, and its round left it
+  unplaced.
+
+**The conflicts the gap's points stand in.** Under run 3's draws `H04`'s 840
+points left in a conflict in v1c r3 lie between a rule of `ONCALL_ESCALATION`
+born at case 1951 and one of `T2_TECHNICAL` born at case 851. The edge the first
+declared over the second was refused for closing a cycle. Under run 1's draws the
+three conflicts on `H01`'s points were refused edges too.
+
+### The parts' own tickets
+
+`IDEAS.md`'s measure: how often each arm's first call writes the part whole
+where the losses lie. A first call's pool is every draw of its prompt, `v`'s
+bytes, or the notice at its ticket whatever decision it named. A run's mean
+weighs its first calls at the part's tickets alike.
+
+| draws | part | v1c's first calls: case, cause, pool whole | v1c's mean | v1r's first calls | v1r's mean | v1r less v1c |
+|---|---|---|---|---|---|---|
+| run 3's | `H01` | 44 error 5/20, 1264 error 4/13, 1704 conflict 3/10, 1802 conflict 5/10, 1998 conflict 7/8 | 0.4465 | 44 error 3/4, 1264 error 3/3 | 0.8750 | **0.4285** |
+| run 2's | `H04` | 954 error 11/25, 1951 error 11/35 | 0.3771 | 954 error 5/7, 982 conflict 2/20, 1951 error 3/7 | 0.4143 | **0.0371** |
+| run 3's | `H04` | 1432 error 5/30, 1951 error 11/35 | 0.2405 | 1432 error 7/8 | 0.8750 | 0.6345 |
+
+At `H08`'s and `H13`'s tickets under run 2's draws, v1r r2's mean less v1c r2's
+is 0.0721 and 0.
+
+- **At `H01`'s tickets the notice wrote the region whole far more often** (G4
+  fails). But v1c r3 wrote it whole three times there and still lost it, to the
+  rule of case 394.
+- **At `H04`'s tickets under run 2's draws, the notice's pools were more often
+  whole** (5/7 and 3/7, against 11/25 and 11/35). v1r r2's conflict at case 982,
+  sent v2b's paragraph, drew it whole in 2 of 20, and v1r r2's mean cleared v1c
+  r2's by 0.0371 (G5 fails).
+
+### The expectation
+
+| clause | what it says | the reading | verdict |
+|---|---|---|---|
+| G1 | the notice among the parting births on at least half of run 2's gain in `H04`'s part | 3,160 of 3,160 | **holds** |
+| G2 | the notice among them on less than half of run 3's gain in `H01`'s part | 8,400 of 8,400 | **fails** |
+| G3 | a birth of one run alone among them on at least half of each of run 2's and run 3's gain | 3,440 of 6,600 and 9,755 of 10,755 | **holds** |
+| G4 | v1r r3's mean share whole at `H01`'s tickets less v1c r3's below 1/10 | 0.4285 | **fails** |
+| G5 | v1r r2's mean share whole at `H04`'s tickets less v1c r2's at least 1/10 | 0.0371 | **fails** |
+
+**The drafter expected all five to hold, and two did.** It trusted G1 most, and
+G1 held. Its bet was G2, and G2 failed: the notice is among the parting births
+on every point of `H01`'s gain, and, read after the run, it is what parted
+them, two steps up, at case 19. G4 failed too: at `H01`'s tickets the notice
+wrote the region whole far more often. G5 failed on a conflict v1r r2 met at
+`H04`'s tickets, sent v2b's paragraph.
+
+### What it says
+
+- **Under run 3's draws the gain is the notice's.** Its 8,400 points of `H01`
+  trace to case 19, where v2b's paragraph drew a cut 21 times in 22 and the
+  notice drew `H03` whole 4 times in 5. Its 1,680 points of `H04` lie under the
+  region the notice wrote whole at case 1432, which v2b's paragraph wrote whole
+  5 times in 30. At case 19 v2b's paragraph never drew the notice's way, and at
+  case 1432 one time in six.
+- **Under run 2's draws it is part notice, part draw, part round.** `H08`'s 1,680
+  points, a quarter of the gain, are a draw: at case 1318 v1c r2 drew the wrong
+  queue, which v2b's paragraph drew in no other of its 12 draws there. Two parts
+  are the round's. At case 954 both runs drew the same cut of `H04`'s region,
+  and at case 1964 v1c r2's draft held the gain's points of `H13`'s part, as v1r
+  r2's did. v1c r2's round left both unplaced, and v1r r2's kept them. The
+  notice wrote `H04`'s region whole at case 1951.
+- **The row.** `RP-c` holds while v1c's median base decides at most 130,336
+  points of the space. v1c r2's decided 6,376 fewer, and v1c r3's 6,706 fewer,
+  and either one above the line would have refuted the row. v1c r3's loss is the
+  notice's. Of v1c r2's, the pools name one first-call draw, at case
+  1318, worth 1,680 points. The rounds that refused v1c r2's drafts were not
+  draws of one prompt: the two runs' rounds were sent different lists. So the
+  row does not rest on a draw the records can name. It still rests on three runs
+  an arm, and run 3's pair parted at two tickets.
+- **Where the notice wrote a default whole, the rules it should lose to nested in
+  it.** `has_security_keyword eq True` for `T2_TECHNICAL` holds every rule that
+  reads the keyword, so a rule of `SECURITY_INCIDENT` that reads it lies inside
+  it, and containment orders it above with no side declared. The cut v2b's
+  paragraph drew left the rest of `H03`'s part to a later rule that kept severity
+  and dropped the tier. That rule crossed them, and needed edges the engine
+  refused.
+
+### What it does not settle
+
+- **Why the engine refused v1c r3's three sides over the rule of case 394, and
+  kept the fourth.** Each declared the policy's order. The three whole rules
+  closed a cycle, and the business tier's rule of case 1998 did not. Through
+  which rules, as `ranked/refusals.py` reads a refused edge, is free on the
+  records.
+- **Why v1c r2's round refused at case 954 the cut v1r r2's kept.** The two
+  bases differed by then, and so did the lists their rounds sent. Free.
+- **Whether the notice at `H03`'s tickets writes the whole keyword where no loop
+  run sent it.** Its 5 draws at case 19 are all the records hold there. Calls.
 
 ---
 
@@ -848,13 +1139,16 @@ byte for byte. The loop's first calls there were whole at 23 of the 37, and
 | [`loop_smoke.json`](loop_smoke.json) | the smoke run, 60 cases under v1r |
 | [`loop_v1r_r1.json`](loop_v1r_r1.json) to [`loop_v1c_r3.json`](loop_v1c_r3.json) | the six runs, in §2.3's order |
 | [`score.json`](score.json) | Stage C: the six verdicts and `RP-g` |
+| [`gain.json`](gain.json) | POST-RUN: whether the gain in the function is the notice's or the draws': each pair's gain and loss by part, by the way the losing run loses them and by the births that parted the runs, every parting birth with its class, the prompts' draws where a draw parted them, each arm's share whole at the parts that carry the gain, and, added after the first run, the notice split by draft, the two prompts where it parted the runs and the conflicts the gap's points stand in |
 | `FINDINGS_REPORTED.md` | this record |
 
 The code is `reported/`: `plan.py`, `protocol.py`, `references.py`, `gates.py`,
-`run.py`, `sample.py` and `score.py`, with `tests/test_reported.py`.
+`run.py`, `sample.py` and `score.py`, with `tests/test_reported.py`; and the
+POST-RUN reading `gain.py`, with `tests/test_reported_gain.py`.
 
     python3 -m reported.run --dry-run                                    # RP-g1..RP-g3; must pass first
     PYTHONHASHSEED=0 python3 -m reported.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m reported.score                           # Stage C, free, from the runs
+    PYTHONHASHSEED=0 python3 -m reported.gain                            # POST-RUN: whether the gain is the notice's or the draws'
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --arm v1r --rep 1  # then §2.3's order, never side by side
