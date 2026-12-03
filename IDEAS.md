@@ -168,7 +168,8 @@ reported errors closed on December 2, 2026**: `PLAN_REPORTED.md`, seven signed
 rows, four held, two refuted and one reported, written up in
 `results_reported/`. The item it answers is struck in place. **One thing its
 Stage C left free was read POST-RUN on December 3, 2026**, and the item it
-answers is struck in place.
+answers is struck in place. **A second was read POST-RUN the same day**, and
+the item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -680,11 +681,17 @@ base did not keep the queue better: the round refused one whole draft, and
 under run 2's draws the queue's third under `H05` never escalates. What that
 leaves:
 
-- **Why the loop's first call nests in a crossing rule.** Asked alone at
-  `PLAN_DECIDED.md`'s tickets, the rule notice wrote the region whole more often
-  where the rule crosses it. In the loop it wrote the part of the region the
-  rule covers. The notes and the reasoning are recorded whole. Free on the
-  records.
+- ~~**Why the loop's first call nests in a crossing rule.**~~ **Read POST-RUN on
+  2026-12-03, and free** (`FINDINGS_REPORTED.md`, *Why the loop's first call
+  nests in a crossing rule*, N). No rule that crosses the region holds the
+  governing rule's part, in the loop or in the asks, so every nest in one is a
+  cut. The loop nested about as often as asked alone. Where the rule covers a
+  quarter of the part or more the two nested and wrote the part whole alike;
+  where it covers less the loop nested more and wrote the part whole less, and
+  so it did at the same tickets and at five prompts sent byte for byte. At its
+  own tickets the notice beat v2b's paragraph by a tenth, and asked alone by a
+  fifth: v1c's crossing errors fell at tickets where v2b's paragraph writes the
+  part whole more often, so `RP-a`'s comparison hid half of what the notice did.
 - ~~**Whether the gain in the function is the notice's or the draws'.**~~ **Read
   POST-RUN on 2026-12-03, and free** (`FINDINGS_REPORTED.md`, *One thing Stage C
   left free*, F). Under run 3's draws the gain is the notice's. `H01`'s 8,400
@@ -722,6 +729,10 @@ leaves:
 - **The impasse notice and the rule notice together**, each at its own cause.
   `PLAN_IMPASSE.md`'s moved the whole share at the impasses and not the
   function, and this one the function and not the whole share. Calls.
+- **The draw or the day, at narrow rules.** At five prompts sent byte for byte
+  the loop nested where `PLAN_DECIDED.md`'s asks mostly wrote the part whole,
+  one and two days earlier. Telling a draw from a drift between those days needs
+  the same prompts asked again in one period, beside each other. Calls.
 - **A first-call text that gets a missing default written whole** is still
   *What `PLAN_CAUSE.md` opens*'s. Calls.
   **[NOTE 2026-12-03] Read POST-RUN, one reason it would pay.** At case 19 the
@@ -759,6 +770,18 @@ Lessons it leaves:
 - **The same draft can part two runs at the round.** Twice under run 2's draws
   v1c r2's round left unplaced a draft that held what v1r r2's kept. A reading of
   what a text does in a loop should split the first call from the round.
+- **Count a stratum before betting on it.** N2 bet that the loop's crossing
+  rules hold the governing rule's part less often than the asks'. None held it,
+  in either. A count of the rules against the parts reads no draft, and would
+  have shown the stratum empty before the bet.
+- **Set a text beside the other text's pool at its own tickets.** `RP-a` set
+  v1r's first calls beside v1c's, at other tickets, and v1c's fell where v2b's
+  paragraph writes the part whole more often. At its own tickets the notice beat
+  v2b's paragraph by a tenth. A comparison across arms reads their tickets too.
+- **The same bytes can part a loop from its asks.** At five prompts sent byte for
+  byte, the loop nested where the asks mostly wrote the part whole. A plan that
+  moves a text from asks into a loop should pool the same bytes before it
+  credits the loop with a difference, and ask both on one day where it can.
 
 ---
 
@@ -800,6 +823,12 @@ region back, with the queue. What that leaves:
   errors were the governing region cut by the rule. Where the rule crosses the
   region that kept the whole share where v1c's was (`RP-a` refuted, thin). See
   *What `PLAN_REPORTED.md` opens*.
+  **[NOTE 2026-12-03, later] In the loop as asked alone, but at narrow rules.**
+  No rule that crosses the region holds the governing rule's part, so a nest in
+  one is a cut. Where the rule covers less than a quarter of the part the loop
+  nested more than the asks, and elsewhere alike (`FINDINGS_REPORTED.md`, *Why
+  the loop's first call nests in a crossing rule*). Why the model nests there is
+  still free on the records.
 - **Whether a nested draft is right where it nests.** About half of every arm's
   draft points are right over the space. Which part of a draft nested in the
   rule that erred is wrong, and whether it lies outside the governing rule's

@@ -1359,9 +1359,10 @@ by a tenth.
 - **Why the model nests at a narrow rule.** The notes and the reasoning of every
   first call and answer are recorded whole, and no stage codes them. Free on the
   records.
-- **The draw or the day.** Telling the loop's draws at narrow rules from a drift
-  between the asks' day and the runs' needs the same prompts asked again in one
-  period, beside each other. Calls.
+- **The draw or the day.** The asks were answered on 2026-11-30 and 2026-12-01,
+  and the runs on 2026-12-02. Telling the loop's draws at narrow rules from a
+  drift between those days needs the same prompts asked again in one period,
+  beside each other. Calls.
 - **Whether a nest is right where it nests**, as *What `PLAN_DECIDED.md` opens*
   still asks. Free on the records.
 

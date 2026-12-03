@@ -2169,6 +2169,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m reported.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m reported.score                           # Stage C, free, from the runs
     PYTHONHASHSEED=0 python3 -m reported.gain                            # POST-RUN: whether the gain is the notice's or the draws'
+    PYTHONHASHSEED=0 python3 -m reported.nest                            # POST-RUN: why the loop's first call nests in a crossing rule
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --arm v1r --rep 1  # then §2.3's order, never side by side
 
@@ -2204,6 +2205,17 @@ drew, pool the draws both prompts hold at the ticket. **And a default that holds
 the rules it should lose to needs no side**: written whole, the keyword's
 default let the security rules nest in it; cut, it left the rest of its part to
 a rule that crossed them and needed edges the engine refused.
+
+**Read POST-RUN, the loop's first call nests as asked alone, but at narrow
+rules.** No rule that crosses the governing region holds the governing rule's
+part, so every nest in one is a cut. Where the rule the notice names covers
+little of the part, the loop nested where the asks mostly wrote the part whole,
+at the same prompts too; elsewhere the two agree. **Count a stratum before
+betting on it**: the bet's stratum was empty in the loop and in the asks, and a
+count that reads no draft would have said so. **And set a text's draws beside
+the other text's pool at its own tickets**: v1c's crossing errors fell at
+tickets easier for v2b's paragraph, and the comparison across arms hid half of
+what the notice did.
 
 **Its runs were launched by the agent, as §2.5 let Sergi choose.** A supervisor
 ran them one at a time, committed each record alone and pushed it to one pull

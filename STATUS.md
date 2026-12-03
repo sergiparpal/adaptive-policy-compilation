@@ -640,6 +640,26 @@ third recovers 61% of what full supervision buys, on corpus test.
 >
 > The row stays as signed, and still rests on three runs an arm.
 > [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *One thing Stage C left free*.
+>
+> **[NOTE 2026-12-03, later] Read POST-RUN, the loop's first call nests as asked
+> alone, but at narrow rules.** v1r's first calls where the rule that decided
+> crosses the region were set beside `PLAN_DECIDED.md`'s arm `d`, the same text
+> with another decision in it, and split by how the rule lies against the
+> governing rule's part.
+> - **No rule that crosses the region holds the part**, in the loop or in the
+>   asks, so every nest in one is a cut.
+> - **Where the rule covers a quarter of the part or more, the two nested and
+>   wrote the part whole alike.** Where it covers less, the loop nested at 19 of
+>   39 and the asks at 23 of 68, and wrote the part whole at 14 of 39 against 40
+>   of 68. At the same tickets, and at five prompts sent byte for byte, the
+>   notice's other draws were whole more often than the loop's.
+> - **At its own tickets the notice beat v2b's paragraph by 0.1049**, and asked
+>   alone by 0.2147. v1c's crossing errors fell at tickets where v2b's paragraph
+>   writes the part whole more often, so `RP-a`'s comparison hid half of what the
+>   notice did.
+>
+> The row stays as signed.
+> [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *Why the loop's first call nests in a crossing rule*.
 
 ---
 
@@ -3426,6 +3446,27 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      missing default written whole is still to be asked.
 
    [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *One thing Stage C left free*.
+   **[NOTE 2026-12-03, later] Why the loop's first call nests in a crossing rule,
+   read POST-RUN.** v1r's first calls at crossing rules were set beside arm `d`'s
+   answers at crossing rules, split by how the rule that decided lies against the
+   governing rule's part.
+   - **No such rule holds the part**, in the loop or in the asks: every nest in a
+     crossing rule is a cut.
+   - **The loop nested about as often as asked alone**, 34 of 66 against 54 of
+     124. Only where the rule covers less than a quarter of the part did it nest
+     more and write the part whole less, and so it did at the same tickets and at
+     five identical prompts: the draw, or the day.
+   - **At its own tickets the notice beat v2b's paragraph by a tenth**, half what
+     it did asked alone. `RP-a`'s comparator sat at tickets easier for v2b's
+     paragraph.
+   - **What is open now** is why the model nests at a narrow rule, which the
+     reasoning recorded whole could say, free; and whether the loop's draws there
+     are the draw or the day, which needs the same prompts asked again in one
+     period. Why the engine refused the security rules' sides over the rule of
+     case 394 is still free on the records, and a first-call text that gets a
+     missing default written whole is still to be asked.
+
+   [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *Why the loop's first call nests in a crossing rule*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`
