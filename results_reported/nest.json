@@ -1,14 +1,14 @@
 {
   "_env": {
-    "recorded_at": "2026-12-03T11:39:50Z",
+    "recorded_at": "2026-12-03T11:50:52Z",
     "python": "3.12.3",
     "openai": null,
     "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
     "pythonhashseed": "0",
-    "git_commit": "f4f4e43a20229644b9f8ef46a1d67c1108681718",
+    "git_commit": "a2a90456585afd6d7fad93934e9055a0eb8e374a",
     "git_dirty": true,
     "code_dirty": false,
-    "code_digest": "8f431e6a611195d1"
+    "code_digest": "48edf9d9a57329dc"
   },
   "plan": "PLAN_REPORTED.md",
   "signature": {
@@ -12773,5 +12773,1851 @@
         "digest": "306bc6a59fb84f5f"
       }
     ]
+  },
+  "added_after_the_first_run": {
+    "note": "Added after the first run, after its five clauses were read: the same prompts' other draws, the notice's other draws at each ticket, and how much of the part each rule covers. No expectation; no clause moves.",
+    "same_prompts": {
+      "first_calls": 11,
+      "whole": 4,
+      "nests": 6,
+      "others": 27,
+      "others_right_queue": 27,
+      "others_whole": 20,
+      "others_nest": 7,
+      "rows": [
+        {
+          "ticket": 257,
+          "run": "v1r_r1",
+          "rule": "R0008",
+          "governing": "H05",
+          "class": "whole",
+          "nests": false,
+          "others": 6,
+          "others_right_queue": 6,
+          "others_whole": 5,
+          "others_nest": 1,
+          "by_record": {
+            "decided/oncall": 4,
+            "decided/pass1": 1,
+            "decided/pass2": 1
+          }
+        },
+        {
+          "ticket": 1318,
+          "run": "v1r_r1",
+          "rule": "R0031",
+          "governing": "H08",
+          "class": "cut_by_one",
+          "nests": true,
+          "others": 1,
+          "others_right_queue": 1,
+          "others_whole": 1,
+          "others_nest": 0,
+          "by_record": {
+            "reported/v1r_r2": 1
+          }
+        },
+        {
+          "ticket": 5,
+          "run": "v1r_r2",
+          "rule": "R0005",
+          "governing": "H18",
+          "class": "cut_by_one",
+          "nests": true,
+          "others": 1,
+          "others_right_queue": 1,
+          "others_whole": 0,
+          "others_nest": 1,
+          "by_record": {
+            "reported/v1r_r3": 1
+          }
+        },
+        {
+          "ticket": 19,
+          "run": "v1r_r2",
+          "rule": "R0005",
+          "governing": "H03",
+          "class": "whole",
+          "nests": false,
+          "others": 2,
+          "others_right_queue": 2,
+          "others_whole": 2,
+          "others_nest": 0,
+          "by_record": {
+            "reported/smoke": 1,
+            "reported/v1r_r3": 1
+          }
+        },
+        {
+          "ticket": 954,
+          "run": "v1r_r2",
+          "rule": "R0001",
+          "governing": "H04",
+          "class": "cut_by_one",
+          "nests": true,
+          "others": 6,
+          "others_right_queue": 6,
+          "others_whole": 5,
+          "others_nest": 1,
+          "by_record": {
+            "decided/oncall": 4,
+            "decided/pass1": 1,
+            "decided/pass2": 1
+          }
+        },
+        {
+          "ticket": 1318,
+          "run": "v1r_r2",
+          "rule": "R0031",
+          "governing": "H08",
+          "class": "whole",
+          "nests": false,
+          "others": 1,
+          "others_right_queue": 1,
+          "others_whole": 0,
+          "others_nest": 1,
+          "by_record": {
+            "reported/v1r_r1": 1
+          }
+        },
+        {
+          "ticket": 5,
+          "run": "v1r_r3",
+          "rule": "R0005",
+          "governing": "H18",
+          "class": "cut_by_one",
+          "nests": true,
+          "others": 1,
+          "others_right_queue": 1,
+          "others_whole": 0,
+          "others_nest": 1,
+          "by_record": {
+            "reported/v1r_r2": 1
+          }
+        },
+        {
+          "ticket": 19,
+          "run": "v1r_r3",
+          "rule": "R0005",
+          "governing": "H03",
+          "class": "whole",
+          "nests": false,
+          "others": 2,
+          "others_right_queue": 2,
+          "others_whole": 2,
+          "others_nest": 0,
+          "by_record": {
+            "reported/smoke": 1,
+            "reported/v1r_r2": 1
+          }
+        },
+        {
+          "ticket": 34,
+          "run": "v1r_r3",
+          "rule": "R0005",
+          "governing": "H16",
+          "class": "other",
+          "nests": true,
+          "others": 3,
+          "others_right_queue": 3,
+          "others_whole": 2,
+          "others_nest": 1,
+          "by_record": {
+            "decided/pass1": 1,
+            "decided/pass2": 1,
+            "reported/smoke": 1
+          }
+        },
+        {
+          "ticket": 44,
+          "run": "v1r_r3",
+          "rule": "R0008",
+          "governing": "H01",
+          "class": "cut_by_one",
+          "nests": false,
+          "others": 2,
+          "others_right_queue": 2,
+          "others_whole": 2,
+          "others_nest": 0,
+          "by_record": {
+            "decided/pass1": 1,
+            "decided/pass2": 1
+          }
+        },
+        {
+          "ticket": 342,
+          "run": "v1r_r3",
+          "rule": "R0004",
+          "governing": "H02",
+          "class": "other",
+          "nests": true,
+          "others": 2,
+          "others_right_queue": 2,
+          "others_whole": 1,
+          "others_nest": 1,
+          "by_record": {
+            "decided/pass1": 1,
+            "decided/pass2": 1
+          }
+        }
+      ]
+    },
+    "notice_at_the_ticket": {
+      "first_calls": 66,
+      "with_other_draws": 40,
+      "own_share_whole": {
+        "fraction": "2/5",
+        "value": 0.4
+      },
+      "mean_share": {
+        "fraction": "863/1680",
+        "value": 0.51369
+      },
+      "own_less_mean": {
+        "fraction": "-191/1680",
+        "value": -0.11369
+      },
+      "rows": [
+        {
+          "ticket": 85,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 109,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 110,
+          "run": "v1r_r1",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 135,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 138,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 2,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 155,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 2,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 180,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 227,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 238,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 257,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 6,
+          "right_queue": 6,
+          "whole": 5,
+          "share": {
+            "fraction": "5/6",
+            "value": 0.833333
+          }
+        },
+        {
+          "ticket": 423,
+          "run": "v1r_r1",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 448,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 470,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 506,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 593,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 603,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 671,
+          "run": "v1r_r1",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 851,
+          "run": "v1r_r1",
+          "class": "other",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 941,
+          "run": "v1r_r1",
+          "class": "cut_by_one",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 1318,
+          "run": "v1r_r1",
+          "class": "cut_by_one",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 1,
+          "share": {
+            "fraction": "1/3",
+            "value": 0.333333
+          }
+        },
+        {
+          "ticket": 1432,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 7,
+          "right_queue": 7,
+          "whole": 6,
+          "share": {
+            "fraction": "6/7",
+            "value": 0.857143
+          }
+        },
+        {
+          "ticket": 1716,
+          "run": "v1r_r1",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 1773,
+          "run": "v1r_r1",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 5,
+          "run": "v1r_r2",
+          "class": "cut_by_one",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 19,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 4,
+          "right_queue": 4,
+          "whole": 3,
+          "share": {
+            "fraction": "3/4",
+            "value": 0.75
+          }
+        },
+        {
+          "ticket": 44,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 85,
+          "run": "v1r_r2",
+          "class": "cut_by_one",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 123,
+          "run": "v1r_r2",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 135,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 320,
+          "run": "v1r_r2",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 355,
+          "run": "v1r_r2",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 513,
+          "run": "v1r_r2",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 527,
+          "run": "v1r_r2",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 651,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 729,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 732,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 954,
+          "run": "v1r_r2",
+          "class": "cut_by_one",
+          "draws": 6,
+          "right_queue": 6,
+          "whole": 5,
+          "share": {
+            "fraction": "5/6",
+            "value": 0.833333
+          }
+        },
+        {
+          "ticket": 1113,
+          "run": "v1r_r2",
+          "class": "other",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 1,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 1229,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 1,
+          "share": {
+            "fraction": "1/2",
+            "value": 0.5
+          }
+        },
+        {
+          "ticket": 1312,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 1318,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 1361,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 1818,
+          "run": "v1r_r2",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 1964,
+          "run": "v1r_r2",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 5,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 19,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 4,
+          "right_queue": 4,
+          "whole": 3,
+          "share": {
+            "fraction": "3/4",
+            "value": 0.75
+          }
+        },
+        {
+          "ticket": 32,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 1,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 34,
+          "run": "v1r_r3",
+          "class": "other",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 44,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 3,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 85,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 87,
+          "run": "v1r_r3",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 103,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 1,
+          "share": {
+            "fraction": "1/2",
+            "value": 0.5
+          }
+        },
+        {
+          "ticket": 161,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 180,
+          "run": "v1r_r3",
+          "class": "other",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 265,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 2,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 298,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        },
+        {
+          "ticket": 342,
+          "run": "v1r_r3",
+          "class": "other",
+          "draws": 3,
+          "right_queue": 3,
+          "whole": 2,
+          "share": {
+            "fraction": "2/3",
+            "value": 0.666667
+          }
+        },
+        {
+          "ticket": 456,
+          "run": "v1r_r3",
+          "class": "other",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 1,
+          "share": {
+            "fraction": "1/2",
+            "value": 0.5
+          }
+        },
+        {
+          "ticket": 530,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 2,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 710,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 6,
+          "right_queue": 6,
+          "whole": 6,
+          "share": {
+            "fraction": "1",
+            "value": 1.0
+          }
+        },
+        {
+          "ticket": 816,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 2,
+          "right_queue": 2,
+          "whole": 1,
+          "share": {
+            "fraction": "1/2",
+            "value": 0.5
+          }
+        },
+        {
+          "ticket": 851,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 941,
+          "run": "v1r_r3",
+          "class": "cut_by_one",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 1113,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 1,
+          "right_queue": 1,
+          "whole": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        {
+          "ticket": 1432,
+          "run": "v1r_r3",
+          "class": "whole",
+          "draws": 7,
+          "right_queue": 7,
+          "whole": 6,
+          "share": {
+            "fraction": "6/7",
+            "value": 0.857143
+          }
+        },
+        {
+          "ticket": 1824,
+          "run": "v1r_r3",
+          "class": "other",
+          "draws": 0,
+          "right_queue": 0,
+          "whole": 0,
+          "share": null
+        }
+      ]
+    },
+    "covers": {
+      "v1r": {
+        "mean_cover": {
+          "fraction": "715343/2744280",
+          "value": 0.260667
+        },
+        "mean_cover_where_it_nests": {
+          "fraction": "389027/1413720",
+          "value": 0.27518
+        },
+        "mean_cover_where_it_does_not": {
+          "fraction": "27193/110880",
+          "value": 0.245247
+        },
+        "by_band": {
+          "below 1/4": {
+            "n": 39,
+            "whole": 14,
+            "nests": 19,
+            "whole_nests": 0,
+            "exactly_cut": 17,
+            "share_whole": {
+              "fraction": "14/39",
+              "value": 0.358974
+            },
+            "share_nests": {
+              "fraction": "19/39",
+              "value": 0.487179
+            },
+            "by_draft_vs_rule": {
+              "crossing": 20,
+              "inside": 19
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 39,
+                "whole": 14,
+                "nests": 19,
+                "whole_nests": 0,
+                "exactly_cut": 17,
+                "share_whole": {
+                  "fraction": "14/39",
+                  "value": 0.358974
+                },
+                "share_nests": {
+                  "fraction": "19/39",
+                  "value": 0.487179
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 20,
+                  "inside": 19
+                }
+              }
+            }
+          },
+          "1/4 to 1/2": {
+            "n": 15,
+            "whole": 5,
+            "nests": 9,
+            "whole_nests": 0,
+            "exactly_cut": 8,
+            "share_whole": {
+              "fraction": "1/3",
+              "value": 0.333333
+            },
+            "share_nests": {
+              "fraction": "3/5",
+              "value": 0.6
+            },
+            "by_draft_vs_rule": {
+              "crossing": 6,
+              "inside": 9
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 15,
+                "whole": 5,
+                "nests": 9,
+                "whole_nests": 0,
+                "exactly_cut": 8,
+                "share_whole": {
+                  "fraction": "1/3",
+                  "value": 0.333333
+                },
+                "share_nests": {
+                  "fraction": "3/5",
+                  "value": 0.6
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 6,
+                  "inside": 9
+                }
+              }
+            }
+          },
+          "1/2 to 3/4": {
+            "n": 9,
+            "whole": 5,
+            "nests": 4,
+            "whole_nests": 0,
+            "exactly_cut": 3,
+            "share_whole": {
+              "fraction": "5/9",
+              "value": 0.555556
+            },
+            "share_nests": {
+              "fraction": "4/9",
+              "value": 0.444444
+            },
+            "by_draft_vs_rule": {
+              "crossing": 5,
+              "inside": 4
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 9,
+                "whole": 5,
+                "nests": 4,
+                "whole_nests": 0,
+                "exactly_cut": 3,
+                "share_whole": {
+                  "fraction": "5/9",
+                  "value": 0.555556
+                },
+                "share_nests": {
+                  "fraction": "4/9",
+                  "value": 0.444444
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 5,
+                  "inside": 4
+                }
+              }
+            }
+          },
+          "3/4 or more": {
+            "n": 3,
+            "whole": 1,
+            "nests": 2,
+            "whole_nests": 0,
+            "exactly_cut": 2,
+            "share_whole": {
+              "fraction": "1/3",
+              "value": 0.333333
+            },
+            "share_nests": {
+              "fraction": "2/3",
+              "value": 0.666667
+            },
+            "by_draft_vs_rule": {
+              "crossing": 1,
+              "inside": 2
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 3,
+                "whole": 1,
+                "nests": 2,
+                "whole_nests": 0,
+                "exactly_cut": 2,
+                "share_whole": {
+                  "fraction": "1/3",
+                  "value": 0.333333
+                },
+                "share_nests": {
+                  "fraction": "2/3",
+                  "value": 0.666667
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 1,
+                  "inside": 2
+                }
+              }
+            }
+          }
+        }
+      },
+      "v1c": {
+        "mean_cover": {
+          "fraction": "719601/3361820",
+          "value": 0.214051
+        },
+        "mean_cover_where_it_nests": {
+          "fraction": "81971/297360",
+          "value": 0.275662
+        },
+        "mean_cover_where_it_does_not": {
+          "fraction": "8444413/44157960",
+          "value": 0.191232
+        },
+        "by_band": {
+          "below 1/4": {
+            "n": 50,
+            "whole": 21,
+            "nests": 9,
+            "whole_nests": 0,
+            "exactly_cut": 8,
+            "share_whole": {
+              "fraction": "21/50",
+              "value": 0.42
+            },
+            "share_nests": {
+              "fraction": "9/50",
+              "value": 0.18
+            },
+            "by_draft_vs_rule": {
+              "crossing": 41,
+              "inside": 9
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 50,
+                "whole": 21,
+                "nests": 9,
+                "whole_nests": 0,
+                "exactly_cut": 8,
+                "share_whole": {
+                  "fraction": "21/50",
+                  "value": 0.42
+                },
+                "share_nests": {
+                  "fraction": "9/50",
+                  "value": 0.18
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 41,
+                  "inside": 9
+                }
+              }
+            }
+          },
+          "1/4 to 1/2": {
+            "n": 13,
+            "whole": 2,
+            "nests": 8,
+            "whole_nests": 0,
+            "exactly_cut": 6,
+            "share_whole": {
+              "fraction": "2/13",
+              "value": 0.153846
+            },
+            "share_nests": {
+              "fraction": "8/13",
+              "value": 0.615385
+            },
+            "by_draft_vs_rule": {
+              "crossing": 5,
+              "inside": 8
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 13,
+                "whole": 2,
+                "nests": 8,
+                "whole_nests": 0,
+                "exactly_cut": 6,
+                "share_whole": {
+                  "fraction": "2/13",
+                  "value": 0.153846
+                },
+                "share_nests": {
+                  "fraction": "8/13",
+                  "value": 0.615385
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 5,
+                  "inside": 8
+                }
+              }
+            }
+          },
+          "1/2 to 3/4": {
+            "n": 11,
+            "whole": 3,
+            "nests": 3,
+            "whole_nests": 0,
+            "exactly_cut": 3,
+            "share_whole": {
+              "fraction": "3/11",
+              "value": 0.272727
+            },
+            "share_nests": {
+              "fraction": "3/11",
+              "value": 0.272727
+            },
+            "by_draft_vs_rule": {
+              "crossing": 8,
+              "inside": 3
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 11,
+                "whole": 3,
+                "nests": 3,
+                "whole_nests": 0,
+                "exactly_cut": 3,
+                "share_whole": {
+                  "fraction": "3/11",
+                  "value": 0.272727
+                },
+                "share_nests": {
+                  "fraction": "3/11",
+                  "value": 0.272727
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 8,
+                  "inside": 3
+                }
+              }
+            }
+          },
+          "3/4 or more": {
+            "n": 0,
+            "whole": 0,
+            "nests": 0,
+            "whole_nests": 0,
+            "exactly_cut": 0,
+            "share_whole": null,
+            "share_nests": null,
+            "by_draft_vs_rule": {},
+            "holds_the_part": 0,
+            "share_holds": null,
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              }
+            }
+          }
+        }
+      },
+      "d": {
+        "mean_cover": {
+          "fraction": "27940799/101399760",
+          "value": 0.275551
+        },
+        "mean_cover_where_it_nests": {
+          "fraction": "25010851/88315920",
+          "value": 0.283198
+        },
+        "mean_cover_where_it_does_not": {
+          "fraction": "58137/215600",
+          "value": 0.269652
+        },
+        "by_band": {
+          "below 1/4": {
+            "n": 68,
+            "whole": 40,
+            "nests": 23,
+            "whole_nests": 0,
+            "exactly_cut": 22,
+            "share_whole": {
+              "fraction": "10/17",
+              "value": 0.588235
+            },
+            "share_nests": {
+              "fraction": "23/68",
+              "value": 0.338235
+            },
+            "by_draft_vs_rule": {
+              "crossing": 45,
+              "inside": 23
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 68,
+                "whole": 40,
+                "nests": 23,
+                "whole_nests": 0,
+                "exactly_cut": 22,
+                "share_whole": {
+                  "fraction": "10/17",
+                  "value": 0.588235
+                },
+                "share_nests": {
+                  "fraction": "23/68",
+                  "value": 0.338235
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 45,
+                  "inside": 23
+                }
+              }
+            }
+          },
+          "1/4 to 1/2": {
+            "n": 30,
+            "whole": 10,
+            "nests": 18,
+            "whole_nests": 0,
+            "exactly_cut": 13,
+            "share_whole": {
+              "fraction": "1/3",
+              "value": 0.333333
+            },
+            "share_nests": {
+              "fraction": "3/5",
+              "value": 0.6
+            },
+            "by_draft_vs_rule": {
+              "crossing": 12,
+              "inside": 18
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 30,
+                "whole": 10,
+                "nests": 18,
+                "whole_nests": 0,
+                "exactly_cut": 13,
+                "share_whole": {
+                  "fraction": "1/3",
+                  "value": 0.333333
+                },
+                "share_nests": {
+                  "fraction": "3/5",
+                  "value": 0.6
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 12,
+                  "inside": 18
+                }
+              }
+            }
+          },
+          "1/2 to 3/4": {
+            "n": 18,
+            "whole": 8,
+            "nests": 10,
+            "whole_nests": 0,
+            "exactly_cut": 9,
+            "share_whole": {
+              "fraction": "4/9",
+              "value": 0.444444
+            },
+            "share_nests": {
+              "fraction": "5/9",
+              "value": 0.555556
+            },
+            "by_draft_vs_rule": {
+              "crossing": 8,
+              "inside": 10
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 18,
+                "whole": 8,
+                "nests": 10,
+                "whole_nests": 0,
+                "exactly_cut": 9,
+                "share_whole": {
+                  "fraction": "4/9",
+                  "value": 0.444444
+                },
+                "share_nests": {
+                  "fraction": "5/9",
+                  "value": 0.555556
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 8,
+                  "inside": 10
+                }
+              }
+            }
+          },
+          "3/4 or more": {
+            "n": 8,
+            "whole": 5,
+            "nests": 3,
+            "whole_nests": 0,
+            "exactly_cut": 3,
+            "share_whole": {
+              "fraction": "5/8",
+              "value": 0.625
+            },
+            "share_nests": {
+              "fraction": "3/8",
+              "value": 0.375
+            },
+            "by_draft_vs_rule": {
+              "crossing": 5,
+              "inside": 3
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 8,
+                "whole": 5,
+                "nests": 3,
+                "whole_nests": 0,
+                "exactly_cut": 3,
+                "share_whole": {
+                  "fraction": "5/8",
+                  "value": 0.625
+                },
+                "share_nests": {
+                  "fraction": "3/8",
+                  "value": 0.375
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 5,
+                  "inside": 3
+                }
+              }
+            }
+          }
+        }
+      },
+      "v": {
+        "mean_cover": {
+          "fraction": "6852317/24736635",
+          "value": 0.277011
+        },
+        "mean_cover_where_it_nests": {
+          "fraction": "1427177/4224990",
+          "value": 0.337794
+        },
+        "mean_cover_where_it_does_not": {
+          "fraction": "9423103/36798300",
+          "value": 0.256074
+        },
+        "by_band": {
+          "below 1/4": {
+            "n": 67,
+            "whole": 23,
+            "nests": 12,
+            "whole_nests": 0,
+            "exactly_cut": 10,
+            "share_whole": {
+              "fraction": "23/67",
+              "value": 0.343284
+            },
+            "share_nests": {
+              "fraction": "12/67",
+              "value": 0.179104
+            },
+            "by_draft_vs_rule": {
+              "crossing": 55,
+              "inside": 12
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 67,
+                "whole": 23,
+                "nests": 12,
+                "whole_nests": 0,
+                "exactly_cut": 10,
+                "share_whole": {
+                  "fraction": "23/67",
+                  "value": 0.343284
+                },
+                "share_nests": {
+                  "fraction": "12/67",
+                  "value": 0.179104
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 55,
+                  "inside": 12
+                }
+              }
+            }
+          },
+          "1/4 to 1/2": {
+            "n": 28,
+            "whole": 7,
+            "nests": 11,
+            "whole_nests": 0,
+            "exactly_cut": 7,
+            "share_whole": {
+              "fraction": "1/4",
+              "value": 0.25
+            },
+            "share_nests": {
+              "fraction": "11/28",
+              "value": 0.392857
+            },
+            "by_draft_vs_rule": {
+              "crossing": 17,
+              "inside": 11
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 28,
+                "whole": 7,
+                "nests": 11,
+                "whole_nests": 0,
+                "exactly_cut": 7,
+                "share_whole": {
+                  "fraction": "1/4",
+                  "value": 0.25
+                },
+                "share_nests": {
+                  "fraction": "11/28",
+                  "value": 0.392857
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 17,
+                  "inside": 11
+                }
+              }
+            }
+          },
+          "1/2 to 3/4": {
+            "n": 18,
+            "whole": 8,
+            "nests": 5,
+            "whole_nests": 0,
+            "exactly_cut": 2,
+            "share_whole": {
+              "fraction": "4/9",
+              "value": 0.444444
+            },
+            "share_nests": {
+              "fraction": "5/18",
+              "value": 0.277778
+            },
+            "by_draft_vs_rule": {
+              "crossing": 13,
+              "inside": 5
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 18,
+                "whole": 8,
+                "nests": 5,
+                "whole_nests": 0,
+                "exactly_cut": 2,
+                "share_whole": {
+                  "fraction": "4/9",
+                  "value": 0.444444
+                },
+                "share_nests": {
+                  "fraction": "5/18",
+                  "value": 0.277778
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 13,
+                  "inside": 5
+                }
+              }
+            }
+          },
+          "3/4 or more": {
+            "n": 8,
+            "whole": 3,
+            "nests": 3,
+            "whole_nests": 0,
+            "exactly_cut": 3,
+            "share_whole": {
+              "fraction": "3/8",
+              "value": 0.375
+            },
+            "share_nests": {
+              "fraction": "3/8",
+              "value": 0.375
+            },
+            "by_draft_vs_rule": {
+              "crossing": 5,
+              "inside": 3
+            },
+            "holds_the_part": 0,
+            "share_holds": {
+              "fraction": "0",
+              "value": 0.0
+            },
+            "by_part": {
+              "holds_the_part": {
+                "n": 0,
+                "whole": 0,
+                "nests": 0,
+                "whole_nests": 0,
+                "exactly_cut": 0,
+                "share_whole": null,
+                "share_nests": null,
+                "by_draft_vs_rule": {}
+              },
+              "cuts_the_part": {
+                "n": 8,
+                "whole": 3,
+                "nests": 3,
+                "whole_nests": 0,
+                "exactly_cut": 3,
+                "share_whole": {
+                  "fraction": "3/8",
+                  "value": 0.375
+                },
+                "share_nests": {
+                  "fraction": "3/8",
+                  "value": 0.375
+                },
+                "by_draft_vs_rule": {
+                  "crossing": 5,
+                  "inside": 3
+                }
+              }
+            }
+          }
+        }
+      }
+    }
   }
 }
