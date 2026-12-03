@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 2, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 3, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -166,7 +166,9 @@ two refuted and one reported, written up in `results_decided/`. The item it
 answers is struck in place. **The loop that sends the rule notice at its
 reported errors closed on December 2, 2026**: `PLAN_REPORTED.md`, seven signed
 rows, four held, two refuted and one reported, written up in
-`results_reported/`. The item it answers is struck in place.
+`results_reported/`. The item it answers is struck in place. **One thing its
+Stage C left free was read POST-RUN on December 3, 2026**, and the item it
+answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -683,13 +685,33 @@ leaves:
   where the rule crosses it. In the loop it wrote the part of the region the
   rule covers. The notes and the reasoning are recorded whole. Free on the
   records.
-- **Whether the gain in the function is the notice's or the draws'.** It rests
-  on two v1c runs that lost large regions, `H01`'s in one and four rules' in the
-  other. Pooling the draws the records hold of the same prompts would say how
-  often each arm cuts where those losses lie. Free on the records.
+- ~~**Whether the gain in the function is the notice's or the draws'.**~~ **Read
+  POST-RUN on 2026-12-03, and free** (`FINDINGS_REPORTED.md`, *One thing Stage C
+  left free*, F). Under run 3's draws the gain is the notice's. `H01`'s 8,400
+  points trace to case 19, a reported error in both runs, where v2b's paragraph
+  drew a cut 21 times in 22 and the notice drew `H03` whole 4 times in 5.
+  `H04`'s 1,680 trace to case 1432, whole under v2b's paragraph 5 times in 30
+  and under the notice 7 in 8. Under run 2's draws it is part notice, part draw,
+  part round: one draw, a wrong queue at case 1318, cost v1c r2 1,680 points,
+  and its round refused two drafts v1r r2's kept. So `RP-c` does not rest on a
+  draw the records can name.
 - **What took the points the rarest queue's whole births lost** in v1r r3, and
   `SECURITY_INCIDENT`'s in v1c r3, after their regions were written. Free on
   the records, as `impasse/lost.py` read such losses.
+  **[NOTE 2026-12-03] The second half, read POST-RUN.** `SECURITY_INCIDENT`'s
+  8,400 points are the enterprise tier's, left in a conflict with a rule of
+  `T2_TECHNICAL` born at case 394 that crosses the three whole rules v1c r3
+  wrote later. The engine refused each one's side over it for closing a cycle,
+  and kept the side of a rule born at case 1998 for the business tier alone.
+  The first half, v1r r3's rarest queue, is still to read.
+- **Why the engine refused v1c r3's three sides over the rule of case 394, and
+  kept the fourth.** Each declared the policy's order. Through which rules each
+  refused side closed its cycle, as `ranked/refusals.py` reads a refused edge,
+  is free on the records.
+- **Why v1c r2's round refused drafts v1r r2's kept.** At case 954 the two runs
+  drew the same cut, and at case 1964 v1c r2's draft held the gain's points as
+  v1r r2's did. The two bases, and the lists their rounds sent, differed by
+  then. Free on the records.
 - **The round that refuses a whole draft for one side left out.** In v1r r1 the
   answer left a crossing rule of `T2_TECHNICAL` without a side, and the round
   refused the draft that would have kept `H05`'s third of the rarest queue.
@@ -702,6 +724,11 @@ leaves:
   function, and this one the function and not the whole share. Calls.
 - **A first-call text that gets a missing default written whole** is still
   *What `PLAN_CAUSE.md` opens*'s. Calls.
+  **[NOTE 2026-12-03] Read POST-RUN, one reason it would pay.** At case 19 the
+  notice wrote `H03`, the keyword's default, as the manual writes it, and the
+  rules of `SECURITY_INCIDENT` born after it nested in it and won by
+  containment, with no side. v2b's paragraph wrote a cut, and the rule that later
+  filled the rest of the part crossed them and needed sides the engine refused.
 
 Lessons it leaves:
 
@@ -720,6 +747,18 @@ Lessons it leaves:
 - **Read the supply before betting on a queue.** Under one set of draws of three
   a third of the rarest queue never escalates, so a bet on the queue is a bet on
   the other two.
+- **A class by messages says where a text was sent, not what it did.** Read
+  POST-RUN, the notice was among the births that parted the runs on nearly all
+  of the gain, by its letter, and at two of its tickets both runs drew the same
+  rule. Before crediting a text with what two runs drew, pool the draws both
+  prompts hold at the ticket.
+- **A default that holds the rules it should lose to needs no side.** Written
+  whole, the keyword's default held the security rules born after it, and
+  containment ordered them. Cut, it left the rest of its part to a rule that
+  crossed them, and a crossing rule needs edges the engine may refuse.
+- **The same draft can part two runs at the round.** Twice under run 2's draws
+  v1c r2's round left unplaced a draft that held what v1r r2's kept. A reading of
+  what a text does in a loop should split the first call from the round.
 
 ---
 
