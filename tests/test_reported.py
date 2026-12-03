@@ -193,7 +193,10 @@ class TestTheConstantsAreTheDraftedOnes(unittest.TestCase):
                     taken.add(node.value.value)
         self.assertNotIn(plan.ORDER_SEED, taken)
         self.assertIn(149, taken)
-        self.assertEqual(max(x for x in taken if x < 2000), 149)
+        # Below this plan's own seed: a later thread's may be larger, as
+        # PLAN_DEFAULT.md's 157 is (2026-12-03). Read over every seed below 2000,
+        # the line failed the day a later package was written.
+        self.assertEqual(max(x for x in taken if x < plan.ORDER_SEED), 149)
 
     def test_the_lines_are_section_0s_as_fractions_on_their_sides(self):
         self.assertEqual(plan.LINES, {"RP-a": F(1, 10), "RP-b": F(1, 20), "RP-c": F(1, 100),
