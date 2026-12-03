@@ -19,7 +19,11 @@ What is pinned:
 - the gates' parts on rows built by hand, each failing on its own, and every
   fact owned by one gate;
 - that the record is POST-RUN, and that the writer refuses unsigned before it
-  reads or writes.
+  reads or writes;
+- added after the first run: a loop's own draw left out of its prompt's pool,
+  the same prompts' other draws counted, whole and nesting in the rule the
+  prompt names, the notice's other draws at a ticket beside the first calls'
+  own share, and how much of the part a rule covers, in bands at their edges.
 """
 
 from __future__ import annotations
@@ -37,7 +41,8 @@ UNSIGNED = {"passes": False, "found": 1, "unsigned": 1}
 
 def row(arm="v1r", ticket=1, cls="whole", rel=N.CROSSING, part=N.HOLDS_PART,
         to_rule=N.INSIDE, cut=True, held=False, queue="Q", rule="R1", digest="x", **over):
-    r = {"arm": arm, "ticket": ticket, "class": cls, "right_queue": cls not in N.LEFT_OUT,
+    r = {"arm": arm, "rep": 1, "ticket": ticket, "class": cls,
+         "right_queue": cls not in N.LEFT_OUT,
          "rule_vs_region": rel, "rule_vs_part": part, "draft_vs_rule": to_rule,
          "cut_by_the_rule": cut, "held": held, "queue": queue, "governing": "H01",
          "rule": rule, "rule_queue": "P", "digest": digest, "in_the_part": True,
@@ -291,6 +296,87 @@ class TestTheRecord(unittest.TestCase):
                 N.main([])
             with self.assertRaises(SystemExit):
                 N.main(["--dry-run"])
+
+
+class TestAddedAfterTheFirstRun(unittest.TestCase):
+    """The part added after the first run: the same prompts, the notice at the
+    ticket, and how much of the part the rule covers."""
+
+    def test_bands_at_their_edges(self):
+        self.assertEqual(N.band_of(F(0)), "below 1/4")
+        self.assertEqual(N.band_of(F(1, 4) - F(1, 1000)), "below 1/4")
+        self.assertEqual(N.band_of(F(1, 4)), "1/4 to 1/2")
+        self.assertEqual(N.band_of(F(1, 2)), "1/2 to 3/4")
+        self.assertEqual(N.band_of(F(3, 4)), "3/4 or more")
+        self.assertEqual(N.band_of(F(1)), "3/4 or more")
+
+    def test_the_own_draw_left_out(self):
+        r = row(ticket=7, rep=2)
+        pool = [{"record": "reported/v1r_r2", "ticket": 7},
+                {"record": "reported/v1r_r1", "ticket": 7},
+                {"record": "decided/pass1", "ticket": 7}]
+        self.assertEqual([x["record"] for x in N.others_than(pool, r)],
+                         ["reported/v1r_r1", "decided/pass1"])
+
+    def test_same_prompts(self):
+        r = row(ticket=7, rep=1, digest="n7", rule="R1", cls="cut_by_one")
+        pool = [{"record": "reported/v1r_r1", "ticket": 7, "k": "own"},
+                {"record": "decided/pass1", "ticket": 7, "k": "whole"},
+                {"record": "decided/pass2", "ticket": 7, "k": "nest"},
+                {"record": "decided/oncall", "ticket": 7, "k": "wrong"}]
+        shapes = {"whole": {"kind": "whole", "ext": 0b1110},
+                  "nest": {"kind": "not_whole", "ext": 0b0010},
+                  "wrong": {"kind": None, "ext": 0b0010}}
+        rules = {"v1r_r1": {"R1": 0b0011}}
+        with mock.patch.object(N.G, "shape", side_effect=lambda x: shapes[x["k"]]):
+            got = N.same_prompts({N.V1R: [r, row(ticket=8, digest="n8")]},
+                                 {"n7": pool}, rules)
+        self.assertEqual((got["first_calls"], got["whole"], got["nests"]), (1, 0, 1))
+        self.assertEqual((got["others"], got["others_right_queue"], got["others_whole"],
+                          got["others_nest"]), (3, 2, 1, 1))
+        self.assertEqual(got["rows"][0]["by_record"],
+                         {"decided/oncall": 1, "decided/pass1": 1, "decided/pass2": 1})
+
+    def test_notice_at_the_ticket(self):
+        rows = [row(ticket=7, rep=1, cls="whole"), row(ticket=8, rep=1, cls="other"),
+                row(ticket=9, rep=1, cls="whole")]
+        at = {7: [{"record": "reported/v1r_r1", "ticket": 7}, {"record": "x", "ticket": 7}],
+              8: [{"record": "x", "ticket": 8}], 9: [{"record": "reported/v1r_r1", "ticket": 9}]}
+        shares = {7: F(1, 2), 8: F(1, 4)}
+
+        def whole_share(pool):
+            if not pool:
+                return {"draws": 0, "right_queue": 0, "whole": 0, "share": None}
+            return {"draws": len(pool), "right_queue": 1, "whole": 0,
+                    "share": shares[pool[0]["ticket"]]}
+        with mock.patch.object(N.G, "notice_at_ticket", return_value=at), \
+                mock.patch.object(N.G, "whole_share", side_effect=whole_share):
+            got = N.notice_at_the_ticket({N.V1R: rows}, [])
+        self.assertEqual((got["first_calls"], got["with_other_draws"]), (3, 2))
+        self.assertEqual(got["own_share_whole"], F(1, 2))
+        self.assertEqual(got["mean_share"], F(3, 8))
+        self.assertEqual(got["own_less_mean"], F(1, 8))
+
+    def test_the_cover(self):
+        r = row(rep=1, rule="R1")
+        with mock.patch.object(N, "parts", return_value={"H01": 0b1111}):
+            self.assertEqual(N.cover_of(r, {"v1r_r1": {"R1": 0b0111}}), F(3, 4))
+            self.assertEqual(N.cover_of(r, {"v1r_r1": {"R1": 0b10001}}), F(1, 4))
+
+    def test_covers_by_band(self):
+        rows = [row(rep=1, rule="A", to_rule=N.INSIDE, cls="cut_by_one"),
+                row(rep=1, rule="B", to_rule=N.CROSSING, cls="whole")]
+        rules = {"v1r_r1": {"A": 0b0001, "B": 0b0111}}
+        pop = {k: [] for k in N.POPULATIONS}
+        pop[N.V1R] = rows
+        with mock.patch.object(N, "parts", return_value={"H01": 0b1111}):
+            got = N.covers(pop, rules)[N.V1R]
+        self.assertEqual(got["mean_cover"], F(1, 2))
+        self.assertEqual(got["mean_cover_where_it_nests"], F(1, 4))
+        self.assertEqual(got["mean_cover_where_it_does_not"], F(3, 4))
+        self.assertEqual(got["by_band"]["1/4 to 1/2"]["n"], 1)
+        self.assertEqual(got["by_band"]["3/4 or more"]["whole"], 1)
+        self.assertEqual(got["by_band"]["below 1/4"]["n"], 0)
 
 
 if __name__ == "__main__":
