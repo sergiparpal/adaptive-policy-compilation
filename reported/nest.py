@@ -167,6 +167,32 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN: THE SAME PROMPTS, THE NOTICE AT THE TICKET, AND THE COVER
+--------------------------------------------------------------------------
+The first run found that no rule that crosses the region holds the part, in any
+of the four populations: N2's stratum was empty, N3 read every crossing first
+call, and every nest in a crossing rule is a cut. It found the loop nesting
+about as often as asked alone, and, at the loop's own tickets, the notice
+writing the part whole more often than v2b's paragraph draws there, by more
+than a tenth. What is left of the gap to the asks lies in the rules the notice
+names, or in the draw. So this part reads:
+- **the same prompts**: every v1r crossing first call whose bytes another draw
+  in the records also sent, in another loop run, the smoke run or any session of
+  `PLAN_DECIDED.md`, with that prompt's other draws: how many, of the right
+  queue, whole, and nesting in the rule it names;
+- **the notice at the ticket**: for every v1r crossing first call, every other
+  draw of the notice at its ticket, whatever decision it named: its share whole,
+  and the first calls' own share beside their mean, as N4 reads v2b's
+  paragraph's pools;
+- **how much of the part the rule covers**: each population's crossing rows by
+  the share of the part's points the rule that decided holds, in four bands,
+  with how many nest and how many are whole, and the mean share where the draft
+  nests and where it does not.
+
+It was written after the five clauses above had been read. It carries no
+expectation and moves no clause.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-12-03, after Stage C. The expectation
@@ -654,6 +680,131 @@ def read_everything(loop: dict[str, list[dict]], asks: list[dict],
     }
 
 
+# ---------------------------------------------------------------------------
+# ADDED AFTER THE FIRST RUN: the same prompts, the notice at the ticket, the cover
+# ---------------------------------------------------------------------------
+
+BANDS = (("below 1/4", F(0), F(1, 4)), ("1/4 to 1/2", F(1, 4), F(1, 2)),
+         ("1/2 to 3/4", F(1, 2), F(3, 4)), ("3/4 or more", F(3, 4), F(1)))
+ADDED = (
+    "Added after the first run, after its five clauses were read: the same prompts' other "
+    "draws, the notice's other draws at each ticket, and how much of the part each rule "
+    "covers. No expectation; no clause moves.")
+
+
+def rules_of(runs: dict[str, dict[str, Any]]) -> dict[str, dict[str, int]]:
+    """Each run's rules, by identifier, as extensions."""
+    return {t: {r["rule_id"]: R.extension(r["conditions"]) for r in rec["rules"]}
+            for t, rec in runs.items()}
+
+
+def rule_ext_of(row: dict[str, Any], rules: dict[str, dict[str, int]]) -> int:
+    """The extension of the rule a row's notice named: the run's, or the frozen
+    error's."""
+    if row["arm"] in LOOP_ARMS:
+        return rules[plan.tag(row["arm"], row["rep"])][row["rule"]]
+    return d_sample.extension(d_errors.ERRORS[row["ticket"]][4], MI.space())
+
+
+def own_draw(row: dict[str, Any]) -> tuple[str, int]:
+    """The record and ticket under which a loop's first call is pooled."""
+    return f"reported/{plan.tag(row['arm'], row['rep'])}", row["ticket"]
+
+
+def others_than(pool: list[dict], row: dict[str, Any]) -> list[dict]:
+    me = own_draw(row)
+    return [x for x in pool if (x["record"], x["ticket"]) != me]
+
+
+def same_prompts(pop: dict[str, list[dict]], pools: dict[str, list[dict]],
+                 rules: dict[str, dict[str, int]]) -> dict[str, Any]:
+    """Every v1r crossing first call whose bytes another draw in the records also
+    sent, with those other draws: how many, of the right queue, whole, and
+    nesting in the rule the prompt names."""
+    rows = []
+    for r in pop[V1R]:
+        pool = others_than(pools.get(r["digest"], []), r)
+        if not pool:
+            continue
+        ext = rule_ext_of(r, rules)
+        shapes = [G.shape(x) for x in pool]
+        right = [s for s in shapes if s["kind"] is not None]
+        rows.append({
+            "ticket": r["ticket"], "run": plan.tag(r["arm"], r["rep"]), "rule": r["rule"],
+            "governing": r["governing"], "class": r["class"],
+            "nests": r["draft_vs_rule"] == INSIDE,
+            "others": len(pool), "others_right_queue": len(right),
+            "others_whole": sum(1 for s in right if s["kind"] == WHOLE),
+            "others_nest": sum(1 for s in right
+                               if s["ext"] is not None and R.relation(s["ext"], ext) == INSIDE),
+            "by_record": dict(sorted(Counter(x["record"] for x in pool).items()))})
+    n = len(rows)
+    return {"first_calls": n,
+            "whole": sum(1 for x in rows if x["class"] == WHOLE),
+            "nests": sum(1 for x in rows if x["nests"]),
+            "others": sum(x["others"] for x in rows),
+            "others_right_queue": sum(x["others_right_queue"] for x in rows),
+            "others_whole": sum(x["others_whole"] for x in rows),
+            "others_nest": sum(x["others_nest"] for x in rows),
+            "rows": rows}
+
+
+def notice_at_the_ticket(pop: dict[str, list[dict]], draws: list[dict]) -> dict[str, Any]:
+    """For every v1r crossing first call, every other draw of the notice at its
+    ticket, whatever decision it named: its share whole, and the first calls'
+    own share beside their mean, as N4 reads v2b's paragraph's pools."""
+    at = G.notice_at_ticket(draws)
+    rows = []
+    for r in pop[V1R]:
+        s = G.whole_share(others_than(at.get(r["ticket"], []), r))
+        rows.append({"ticket": r["ticket"], "run": plan.tag(r["arm"], r["rep"]),
+                     "class": r["class"], **s})
+    kept = [x for x in rows if x["share"] is not None]
+    own = ratio(sum(1 for x in kept if x["class"] == WHOLE), len(kept))
+    mean = sum((x["share"] for x in kept), F(0)) / len(kept) if kept else None
+    return {"first_calls": len(rows), "with_other_draws": len(kept),
+            "own_share_whole": own, "mean_share": mean, "own_less_mean": less(own, mean),
+            "rows": rows}
+
+
+def cover_of(row: dict[str, Any], rules: dict[str, dict[str, int]]) -> Fraction:
+    """The share of the governing rule's part the named rule covers."""
+    part = parts()[row["governing"]]
+    return F((rule_ext_of(row, rules) & part).bit_count(), part.bit_count())
+
+
+def band_of(c: Fraction) -> str:
+    for name, lo, hi in BANDS:
+        if lo <= c < hi:
+            return name
+    return BANDS[-1][0]
+
+
+def covers(pop: dict[str, list[dict]], rules: dict[str, dict[str, int]]) -> dict[str, Any]:
+    """Each population's crossing rows by how much of the part the rule covers."""
+    out = {}
+    for arm in POPULATIONS:
+        cs = [(r, cover_of(r, rules)) for r in pop[arm]]
+        nests = [c for r, c in cs if r["draft_vs_rule"] == INSIDE]
+        rest = [c for r, c in cs if r["draft_vs_rule"] != INSIDE]
+        out[arm] = {
+            "mean_cover": sum((c for _, c in cs), F(0)) / len(cs) if cs else None,
+            "mean_cover_where_it_nests": sum(nests, F(0)) / len(nests) if nests else None,
+            "mean_cover_where_it_does_not": sum(rest, F(0)) / len(rest) if rest else None,
+            "by_band": {name: tally([r for r, c in cs if band_of(c) == name])
+                        for name, _, _ in BANDS}}
+    return out
+
+
+def added(pop: dict[str, list[dict]], pools: dict[str, list[dict]], draws: list[dict],
+          runs: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    rules = rules_of(runs)
+    return {"note": ADDED,
+            "same_prompts": same_prompts(pop, pools, rules),
+            "notice_at_the_ticket": notice_at_the_ticket(pop, draws),
+            "covers": covers(pop, rules)}
+
+
 def row_out(r: dict[str, Any]) -> dict[str, Any]:
     return {k: v for k, v in r.items() if not k.startswith("_")}
 
@@ -714,6 +865,7 @@ def main(argv: list[str] | None = None) -> int:
         "shared_tickets": got["shared_tickets"],
         "same_bytes": got["same_bytes"],
         "rows": {arm: [row_out(r) for r in got["populations"][arm]] for arm in POPULATIONS},
+        "added_after_the_first_run": added(got["populations"], pools, draws, runs),
     })}), indent=2, default=str, ensure_ascii=False) + "\n")
     for c in clauses:
         print(f"  {c['clause']}: {'holds' if c['holds'] else 'fails'}")
