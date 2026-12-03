@@ -10,6 +10,8 @@ its own: `7030562` on `main`.
   reached it in #324, merged on 2026-12-02 at Sergi's word.
 - **The POST-RUN reading of whether the gain in the function is the notice's or
   the draws'** reached it in #327, merged on 2026-12-03 at Sergi's word.
+- **The POST-RUN reading of why the loop's first call nests in a crossing rule**
+  reaches it in #329.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -60,8 +62,8 @@ draws', which Stage C left free.
 **[NOTE 2026-12-03, later] And a second.** [`nest.json`](nest.json) is the
 POST-RUN reading of why the loop's first call nests in a crossing rule, which
 Stage C left free too.
-- **It was written from `a2a9045`**, on the branch `reported-nest`: the commit
-  that adds the part the reading read after its first run. The first run's
+- **It was written from `a2a9045`**, on the branch of #329: the commit that
+  adds the part the reading read after its first run. The first run's
   record, from `f4f4e43`, went in as `4a0652c`.
 - **Its code digest is `48edf9d9a57329dc`**, because `reported/nest.py` was added
   after Stage C. Its `_env` says `git_dirty`, for the same files, and
@@ -1171,7 +1173,7 @@ nests in a crossing rule, its first item. This reading answers it on the records
 alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reported.nest`, on 2026-12-03,
-on the branch `reported-nest`.
+on the branch of #329.
 - **The expectation came first.** `f4f4e43` carries `reported/nest.py` and its
   five clauses, written and committed before the reading ran.
 - **It ran first from `f4f4e43`**, and printed the verdicts below. Its record was
