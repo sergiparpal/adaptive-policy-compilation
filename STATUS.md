@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 2, 2026. **Not a history** — that is the four
+What is known, as of December 3, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -625,6 +625,21 @@ third recovers 61% of what full supervision buys, on corpus test.
 > base decides more of the function, by nesting rather than by writing the
 > region whole. Four of the six verdicts are thin.
 > [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md).
+>
+> **[NOTE 2026-12-03] Read POST-RUN, the gain `RP-c` rests on is not a draw the
+> records can name.** Each pair of runs under the same draws was set side by
+> side, and every rule standing where one base is right and the other is not
+> was classed by its birth against the other run.
+> - **Under run 3's draws the gain is the notice's.** It traces to two tickets
+>   where v2b's paragraph almost never drew what the notice drew: at case 19 a
+>   cut 21 times in 22, against `H03` whole 4 times in 5 under the notice.
+> - **Under run 2's draws it is part notice, part draw, part round.** One draw,
+>   a wrong queue at case 1318, cost v1c r2 1,680 points, and its round refused
+>   two drafts v1r r2's kept. v1c r2's base stood 6,376 points below the line
+>   that would have refuted the row.
+>
+> The row stays as signed, and still rests on three runs an arm.
+> [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *One thing Stage C left free*.
 
 ---
 
@@ -3389,6 +3404,28 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      is still to be asked.
 
    [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md).
+   **[NOTE 2026-12-03] Whether the gain is the notice's or the draws', read
+   POST-RUN.** Each pair of runs under the same draws was set side by side, and
+   every rule standing where one base is right and the other is not was classed
+   by its birth against the other run, and the two prompts' draws pooled where
+   the runs parted.
+   - **Under run 3's draws the gain is the notice's.** `H01`'s 8,400 points
+     trace to case 19, a reported error in both runs. v2b's paragraph drew a cut
+     there 21 times in 22, and the notice drew `H03` whole 4 times in 5. The cut
+     left a later ticket to a rule that crossed `SECURITY_INCIDENT`'s, and the
+     engine refused the side each of three whole security rules declared over
+     it.
+   - **Under run 2's draws it is part notice, part draw, part round.** One draw,
+     a wrong queue at case 1318, cost v1c r2 1,680 points, and its round refused
+     two drafts v1r r2's kept.
+   - **So `RP-c` does not rest on a draw the records can name**, and still rests
+     on three runs an arm.
+   - **What is open now** is why the first call nests in a crossing rule in the
+     loop, and why the engine refused the security rules' sides over the rule of
+     case 394. Both are free on the records. A first-call text that gets a
+     missing default written whole is still to be asked.
+
+   [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *One thing Stage C left free*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`

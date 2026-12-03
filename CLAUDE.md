@@ -2168,6 +2168,7 @@ The first command is blocking and writes nothing:
     python3 -m reported.run --dry-run                                    # RP-g1..RP-g3; must pass first
     PYTHONHASHSEED=0 python3 -m reported.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m reported.score                           # Stage C, free, from the runs
+    PYTHONHASHSEED=0 python3 -m reported.gain                            # POST-RUN: whether the gain is the notice's or the draws'
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m reported.run --arm v1r --rep 1  # then §2.3's order, never side by side
 
@@ -2192,6 +2193,17 @@ one costs, and a bet on a queue should read its supply first.
 **Two verdicts are thin both ways**: a run of either arm, in place of its
 median, would turn them. A plan that reads medians of three runs should say in
 §0 what runs of both arms straddling a line mean.
+
+**Read POST-RUN, the gain was mostly the notice's, and no draw the records can
+name carries the row.** Set beside v1c under the same draws, v1r's gain traced
+to tickets where v2b's paragraph almost never drew what the notice drew. One
+draw, a wrong queue, carried a smaller part of the other pair's gain, and the
+round another. **A class that reads which messages two runs sent says where a
+text was sent, not what it did**: before crediting a text with what two runs
+drew, pool the draws both prompts hold at the ticket. **And a default that holds
+the rules it should lose to needs no side**: written whole, the keyword's
+default let the security rules nest in it; cut, it left the rest of its part to
+a rule that crossed them and needed edges the engine refused.
 
 **Its runs were launched by the agent, as §2.5 let Sergi choose.** A supervisor
 ran them one at a time, committed each record alone and pushed it to one pull
