@@ -58,6 +58,7 @@ from collections import Counter
 from fractions import Fraction
 from typing import Any, Callable
 
+from harness.dsl import OPS
 from harness.provenance import describe, environment
 
 from cause import narrow
@@ -74,6 +75,7 @@ F = Fraction
 HOLDS, REFUTED, NO_VALUE = rl_score.HOLDS, rl_score.REFUTED, rl_score.NO_VALUE
 frac = rl_score.frac
 WHOLE = "whole"
+NO_RULE = "no_rule"
 RIGHT_OUT = W.RIGHT_OUT
 PASSES = plan.PASSES
 WITH_DEFAULTS = PASSES + ("defaults",)
@@ -123,17 +125,36 @@ def distance(rid: str, x: Fraction) -> Fraction:
 # The answers
 # ---------------------------------------------------------------------------
 
+def refused_by_the_dsl(payload: Any) -> bool:
+    """Whether a draft names a condition whose operator the DSL refuses, one
+    outside `harness.dsl.OPS`.
+
+    `placement/oncall.py`'s `draft_ext` declares an extension of None for *"one
+    the DSL refuses"*, and `placement/cost.py`'s `draft_class` classes such a
+    draft *no rule*. An operator outside `OPS` never reaches that `except`:
+    `rung2/engine2.py`'s `condition_mask` raises `AssertionError` first. No
+    closed record held one, and Stage C's first launch, on 2026-12-04, stopped on
+    one before it wrote or printed a row. This keeps the contract the two
+    functions declare without editing either: such a draft is classed *no
+    rule*, as §0's classes say, and it stays valid."""
+    conds = payload.get("conditions") if isinstance(payload, dict) else None
+    return isinstance(conds, list) and any(isinstance(c, dict) and c.get("op") not in OPS
+                                           for c in conds)
+
+
 def classed_rows(records: dict[str, dict], tickets: dict[str, dict] | None = None
                  ) -> list[dict[str, Any]]:
     """Every answer of the sessions, valid as §0 reads it, with its class when it
     is valid, whether it names its governing rule's queue, and `cause/narrow.py`'s
     codes when it names the right queue and a valid rule. The asker's flag is
-    kept as `valid_as_recorded`."""
+    kept as `valid_as_recorded`. A draft with an operator the DSL refuses is
+    classed *no rule* (`refused_by_the_dsl`)."""
     out = []
     for session, rec in records.items():
         for r in rec["rows"]:
             ok = plan.valid(r.get("failure"), r.get("payload"), r.get("served_by"))
-            c = W.classed(r["ticket"], r.get("payload")) if ok else None
+            c = ((NO_RULE if refused_by_the_dsl(r.get("payload"))
+                  else W.classed(r["ticket"], r.get("payload"))) if ok else None)
             gov = (tickets or {}).get(str(r["ticket"])) or {}
             codes = None
             if ok and c not in RIGHT_OUT and gov:
@@ -538,6 +559,9 @@ def reported(rows: list[dict], records: dict[str, dict], sample: dict) -> dict[s
         "valid_answers_naming_no_queue": {a: sum(1 for r in valid[a]
                                                  if not r.get("names_a_queue"))
                                           for a in prompts.ARMS},
+        "valid_answers_with_an_operator_the_dsl_refuses": {
+            a: sum(1 for r in valid[a] if refused_by_the_dsl(r.get("payload")))
+            for a in prompts.ARMS},
         "calls": calls(records),
     }
 

@@ -834,6 +834,32 @@ class TestStageC(unittest.TestCase):
                          ["tickets"], 19)
         json.dumps(got, default=str)
 
+    def test_an_operator_the_dsl_refuses_is_no_rule_and_stays_valid(self):
+        """`draft_ext` declares None for a condition the DSL refuses, which
+        `draft_class` classes *no rule*; an operator outside `harness.dsl.OPS`
+        raised before that `except`, and Stage C's first launch stopped on one
+        (2026-12-04). The guard keeps the declared contract."""
+        t = plan.DEFAULTS[0]
+        base = {"ticket": t, "arm": "n", "prompt": f"n:{t}", "rep": 0,
+                "served_by": plan.PROVIDER_NAME, "failure": None, "valid": True}
+        gt = {**RULE, "conditions": [{"attr": "severity", "op": "gt", "value": 1}]}
+        mixed = {**RULE, "conditions": [{"attr": "severity", "op": "eq", "value": 1},
+                                        {"attr": "prior_tickets_30d", "op": "lt", "value": 3}]}
+        rows = [{**base, "id": "gt", "payload": gt, "action": gt["action"]},
+                {**base, "id": "mixed", "payload": mixed, "action": mixed["action"]},
+                {**base, "id": "rule", "payload": dict(RULE), "action": RULE["action"]}]
+        got = {r["id"]: r for r in score.classed_rows({"pass1": {"rows": rows}}, self.tickets)}
+        for rid in ("gt", "mixed"):
+            with self.subTest(rid):
+                self.assertTrue(got[rid]["valid"])
+                self.assertEqual(got[rid]["class"], "no_rule")
+                self.assertIsNone(got[rid]["codes"])
+                self.assertTrue(score.refused_by_the_dsl(got[rid]["payload"]))
+        self.assertNotEqual(got["rule"]["class"], "no_rule")
+        self.assertFalse(score.refused_by_the_dsl(RULE))
+        self.assertFalse(score.refused_by_the_dsl({}))
+        self.assertFalse(score.refused_by_the_dsl(None))
+
     def test_validity_is_section_zeros_and_the_flag_agrees(self):
         """An empty object from the pinned provider is valid, and its class is no
         rule; a failed call and another provider's answer are not valid. The
