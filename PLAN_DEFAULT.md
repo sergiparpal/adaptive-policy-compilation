@@ -1,5 +1,32 @@
 # PLAN_DEFAULT — a first-call text that gets a missing default written whole
 
+> **[CLOSED 2026-12-04] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-03, before any figure of the plan existed. Its six adjudicated rows
+> were read on 2026-12-04.
+> - **`DF-b`, `DF-c` and `DF-f` hold**, `DF-c` thinly, as the drafter bet.
+> - **`DF-a`, `DF-d` and `DF-e` are refuted**, `DF-a` and `DF-e` thinly.
+> - `DF-g` is reported.
+>
+> **The figures are owned by
+> [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Two things went otherwise than this file says.** The findings give both.
+> - **Stage C's scorer met an answer whose rule used an operator the DSL
+>   refuses**, and its first launch stopped before it wrote a row. §9 classes
+>   every answer through `whole/paragraph.py`'s `classed`, which raised on it.
+>   Such a draft is now classed *no rule* before that call, as the functions it
+>   calls declare, by a correction committed alone, at Sergi's word, before any
+>   verdict existed.
+> - **The asks took less time than §1 priced**: eighteen and a half hours,
+>   summed, against a day to a day and a half. §1's money held.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-03. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-03, unsigned.** Under hard rule 2 of
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
 record is written until Sergi has signed §0.** The signature has to land before
