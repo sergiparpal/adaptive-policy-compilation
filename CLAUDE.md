@@ -184,7 +184,8 @@ the FINDINGS.
 2026-11-12 `corrections/run.py` and `corrections/ask.py`, and since 2026-11-18
 `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25 `cause/ask.py`, and
 since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, and
-since 2026-12-02 `reported/run.py`, all twenty-six below. It
+since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, all
+twenty-seven below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -2222,6 +2223,87 @@ ran them one at a time, committed each record alone and pushed it to one pull
 request. No run met a refusal for the rate or an outage. The merge waited for
 Sergi's word, and went in by auto-merge once CI was green.
 
+**`PLAN_DEFAULT.md` closed on 2026-12-04: a first-call text that gets a missing
+default written whole.** Six signed rows adjudicated, three held and three
+refuted, and one reported. Sergi signed §0 on 2026-12-03, before any figure it
+governs existed.
+- **What it asked.** It asked the loop's first call alone, with level 3's
+  manual and reasoning on, at `PLAN_HALVES.md`'s tickets: two passes, then a
+  session of the defaults' tickets. Four arms differ in one text.
+  - **`i`** is `PLAN_CAUSE.md`'s impasse notice, and **`e`** the empty base, as
+    that plan asked them.
+  - **`n`** is `i` with a sentence after the notice: a missing rule that holds
+    others is to be written whole, since the rules inside it stand and beat it
+    there with nothing declared. `PLAN_IMPASSE.md` §2.1 had drafted it.
+  - **`s`** is `i` under level 3's system prompt with one sentence after its
+    account of containment, on what a rule that holds others does. It asks for
+    nothing.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_default/FINDINGS_DEFAULT.md`, and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same answers back, so a paid session does not
+  start without Sergi asking for it.
+- **The gate.** Every writer in `default/` refuses while the plan carries a
+  blank signature line. The gate reads `PLAN_DEFAULT.md` and no other plan, and
+  counts every such line.
+- **What it calls.** `cause/`, `halves/`, `impasse/`, `reported/`, `whole/`,
+  `placement/`, `reasoned_loop/`, `first_match/`, `authorship/`,
+  `escalations/`, `reuse/` and `rung2/` are called by it and not edited. Its
+  asker is the loop's, with `placement/`'s pin.
+- **It sends the manual's texts again, and changes the system prompt in one
+  arm**, so its proposer-path modules are watched as the authority channel in
+  `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m default.ask --dry-run                                  # DF-g1..DF-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m default.sample                        # Stage A, free
+    PYTHONHASHSEED=0 python3 -m default.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m default.ask --session smoke  # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m default.ask --session pass1  # then pass2 and defaults, never side by side
+
+**Told at the impasse to write a missing default whole, and why, the first call
+writes it more often** (`DF-c` holds, thin), **and not the catch-all** (`DF-e`
+refuted, thin). The defaults that cross other rules gave way, and the one that
+holds every rule did not. A loop plan that sends the sentence should band the
+catch-all apart.
+
+**The same knowledge in the system prompt did nothing** (`DF-d` refuted). It
+stood far from the impasse and asked for nothing, and the reasoning seldom read
+it. A plan that puts a text in the system prompt should band whether the
+reasoning reads it.
+
+**The impasse notice moved between periods** (`DF-a` refuted, thin), **and the
+empty base, asked beside it, did not.** The other rows read this period's arms,
+as §0 said. A plan whose instrument row may read a drift should keep its
+reference arms in the same period, as this one did.
+
+**A shared classifier met an input no closed record held.** Stage C's first
+launch stopped before it wrote a row, on a rule whose operator the DSL refuses,
+which raised inside `placement/oncall.py`'s `draft_ext` before its own `except`
+saw it. `default/score.py` was corrected in a commit of its own, at Sergi's word
+and before any verdict existed, to class such a draft as `draft_ext` declares,
+*no rule*. A new scorer should be run before signature on a rule the DSL
+refuses, not only on an empty object.
+
+**A closed thread's test pinned the tree's largest seed.** `tests/test_reported.py`
+held that no package's seed exceeded `PLAN_DECIDED.md`'s, so this package's seed
+failed it. It now reads the seeds below its own plan's. A test that guards a
+seed's uniqueness should read the seeds below its own, not the tree's largest.
+
+**The asker's console printed counts and hours, never an answer.**
+`PLAN_DECIDED.md`'s printed queues, and reading a log showed some before Stage C.
+Here no console log held a queue's name.
+
+**Its sessions were launched by the agent, as §2.5 let Sergi choose.** A
+supervisor ran them one at a time, committed each record alone and pushed it to
+one pull request. No session met a refusal for the rate or an outage. Scheduled
+checks, at Sergi's request, read counts alone and told him when pass 1 and the
+last session ended. The merge waited for Sergi's word.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -2234,7 +2316,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py` and `reported/run.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py` and `default/ask.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -2330,7 +2412,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 2026-11-12, `corrections/run.py` and `corrections/ask.py`, and since
 2026-11-18, `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25,
 `cause/ask.py`, and since 2026-11-28, `impasse/run.py`, and since 2026-11-30,
-`decided/ask.py`, and since 2026-12-02, `reported/run.py`.
+`decided/ask.py`, and since 2026-12-02, `reported/run.py`, and since 2026-12-03,
+`default/ask.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

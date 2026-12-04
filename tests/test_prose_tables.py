@@ -109,6 +109,7 @@ THREADS = {
     "IM": ("results_impasse/score.json", ("verdicts",)),
     "DE": ("results_decided/score.json", ("verdicts",)),
     "RP": ("results_reported/score.json", ("verdicts",)),
+    "DF": ("results_default/score.json", ("verdicts",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -161,6 +162,7 @@ TABLES = {
     "results_impasse/FINDINGS_IMPASSE.md": ("IM",),
     "results_decided/FINDINGS_DECIDED.md": ("DE",),
     "results_reported/FINDINGS_REPORTED.md": ("RP",),
+    "results_default/FINDINGS_DEFAULT.md": ("DF",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {
