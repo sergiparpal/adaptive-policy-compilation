@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 3, 2026. **Not a history** — that is the four
+What is known, as of December 4, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -35,8 +35,9 @@ What is known, as of December 3, 2026. **Not a history** — that is the four
 [`results_ranked/FINDINGS_RANKED.md`](results_ranked/FINDINGS_RANKED.md),
 [`results_cause/FINDINGS_CAUSE.md`](results_cause/FINDINGS_CAUSE.md),
 [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md),
-[`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md) and
-[`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md),
+[`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md),
+[`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md) and
+[`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -100,7 +101,9 @@ beside v1c, in `PLAN_IMPASSE.md`**: seven more, closed on 2026-11-29 — plus
 **the loop's first call at a reported error, told what the base decided, in
 `PLAN_DECIDED.md`**: eight more, closed on 2026-12-01 — plus **the loop that
 tells its first call, at a reported error, what the base decided, beside v1c,
-in `PLAN_REPORTED.md`**: seven more, closed on 2026-12-02.
+in `PLAN_REPORTED.md`**: seven more, closed on 2026-12-02 — plus **a first-call
+text that gets a missing default written whole, in `PLAN_DEFAULT.md`**: seven
+more, closed on 2026-12-04.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -626,6 +629,31 @@ third recovers 61% of what full supervision buys, on corpus test.
 > region whole. Four of the six verdicts are thin.
 > [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md).
 >
+> **[NOTE 2026-12-04] Told at the impasse to write a missing default whole, and
+> why, the first call writes it more often, and not the catch-all; told the same
+> in the system prompt, it does not.** [`PLAN_DEFAULT.md`](PLAN_DEFAULT.md) asked
+> the loop's first call alone, with level 3's manual and reasoning on, pinned to
+> DeepInfra, at `PLAN_HALVES.md`'s 136 tickets. Its four arms were the impasse
+> notice, the empty base, the notice with a sentence asking for a missing rule
+> that holds others to be written whole, and the notice under a system prompt
+> with a sentence on what containment does for such a rule. Its rows on the
+> defaults read the 28 tickets `H08`, `H28` and `H29` govern.
+> - **The notice's sentence gave back a little more than half the defaults'
+>   gap** (`DF-c` holds, thin): 81 of 168 answers whole, against the impasse
+>   notice's 37 and the empty base's 109 (`DF-b` holds).
+> - **Not at the catch-all** (`DF-e` refuted, thin): 25 of 72 at `H29`'s
+>   tickets, against 10 and 45.
+> - **The system prompt's sentence did not reach the impasse** (`DF-d`
+>   refuted): 28 of 168, and more answers of another queue.
+> - **Neither sentence cost the region elsewhere** (`DF-f` holds), and the
+>   notice's raised it: 183 of 216 at the other tickets, against 145.
+> - **The impasse notice moved between periods** (`DF-a` refuted, thin), and the
+>   empty base did not.
+>
+> So a text at the impasse that asks for the default whole, and says why, gets it
+> written where the default crosses other rules, and not where it holds them all.
+> [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md).
+>
 > **[NOTE 2026-12-03] Read POST-RUN, the gain `RP-c` rests on is not a draw the
 > records can name.** Each pair of runs under the same draws was set side by
 > side, and every rule standing where one base is right and the other is not
@@ -708,7 +736,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and thirty-one rows have been signed before the figures they name existed. This
+**Two hundred and thirty-eight rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -775,7 +803,8 @@ a count behind it.
 | **IM** · the impasse notice in the loop (§0 of `PLAN_IMPASSE.md`) — *one row replicates a POST-RUN reading* | 7 | 6 | **1** | 0 | 5 | 1 |
 | **DE** · the first call told what the base decided (§0 of `PLAN_DECIDED.md`) — *one row replicates a closed thread's figure* | 8 | 7 | **2** | 0 | 5 | 1 |
 | **RP** · the rule notice in the loop (§0 of `PLAN_REPORTED.md`) — *one row replicates a closed thread's figure* | 7 | 6 | **2** | 0 | 4 | 1 |
-| **total** | **231** | **194** | **72** | **2** | **120** | **34** |
+| **DF** · a text for the missing default (§0 of `PLAN_DEFAULT.md`) — *one row replicates a closed thread's figure* | 7 | 6 | **3** | 0 | 3 | 1 |
+| **total** | **238** | **200** | **75** | **2** | **123** | **35** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -784,7 +813,7 @@ a count behind it.
 `N-c`, `N-d`, `Z-a`, `Z-b`, `Z-d`, `G-b`, `G-e`, `G-f`, `X-c`, `QA-c`,
 `QA-d`, `QA-e`, `FM-b`, `RR-d`, `RL-b`, `RL-e`, `RL-f`, `CH-c`, `PL-e`,
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
-`CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`.
+`CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -797,11 +826,11 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `WR-e`, `HV-a`, `HV-b`, `HV-d`, `HV-e`, `CR-a`, `CR-c`, `CR-d`, `RK-a`, `RK-b`,
 `RK-c`, `RK-d`, `RK-e`, `CA-a`, `CA-b`, `CA-c`, `CA-f`, `IM-a`, `IM-b`, `IM-d`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
-`RP-e`.
+`RP-e`, `DF-b`, `DF-c`, `DF-f`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
-`IM-g`, `DE-h`, `RP-g`.
+`IM-g`, `DE-h`, `RP-g`, `DF-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -829,16 +858,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 72 of 194 = **37.1%**
-refuted; without them, 70 of 188 = **37.2%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 75 of 200 = **37.5%**
+refuted; without them, 73 of 194 = **37.6%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 72 of 187 = **38.5%** and 70
-of 181 = **38.7%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 75 of 193 = **38.9%** and 73
+of 187 = **39.0%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1114,6 +1143,20 @@ of 181 = **38.7%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is now 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-04] Recomputed with the `DF` thread, in the same commit as its
+> row.** Seven rows were signed and six adjudicated: three refuted and three
+> held, three of the six thinly. One was reported. None of its bands was set on a
+> development set.
+> - **One of its rows is a replication.** `DF-b` replicates the gap between the
+>   empty base and the impasse notice at the defaults' tickets, which §0's figure
+>   5 had read off `PLAN_CAUSE.md`'s records before its line was drawn, as §0 of
+>   `PLAN_DEFAULT.md` says, and the row's mark says so.
+> - **It stays in every ratio.** It was signed before its own figures existed.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is still 0.1 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1187,6 +1230,8 @@ which owns all seven; and `DE` from
 [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md),
 which owns all eight; and `RP` from
 [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md),
+which owns all seven; and `DF` from
+[`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
 which owns all seven.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
@@ -3467,6 +3512,23 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      missing default written whole is still to be asked.
 
    [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *Why the loop's first call nests in a crossing rule*.
+   **[NOTE 2026-12-04] Measured by `PLAN_DEFAULT.md`: told at the impasse to write
+   a missing default whole, and why, the first call writes it more often.** It
+   asked the first call alone, in one period on DeepInfra, at `PLAN_HALVES.md`'s
+   136 tickets, beside the impasse notice and the empty base.
+   - **The notice's sentence gave back a little more than half the gap** at the
+     28 tickets the defaults govern (`DF-c` holds, thin): at `H08`'s and `H28`'s
+     tickets, and not at the catch-all's (`DF-e` refuted, thin).
+   - **The same knowledge in the system prompt did not** (`DF-d` refuted).
+   - **Neither cost the region elsewhere** (`DF-f` holds), and the notice's
+     sentence raised it.
+   - **What is open now** is the loop that sends the notice's sentence at its
+     impasses, which takes calls. Why the catch-all resists, and why the system
+     prompt's sentence lost the queue, are free on the records. So is whether the
+     impasse notice moved between periods by the draw or the day (`DF-a`
+     refuted, thin), from its pooled draws.
+
+   [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md).
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`

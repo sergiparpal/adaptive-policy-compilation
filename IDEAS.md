@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 3, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 4, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -169,7 +169,10 @@ rows, four held, two refuted and one reported, written up in
 `results_reported/`. The item it answers is struck in place. **One thing its
 Stage C left free was read POST-RUN on December 3, 2026**, and the item it
 answers is struck in place. **A second was read POST-RUN the same day**, and
-the item it answers is struck in place.
+the item it answers is struck in place. **A first-call text that gets a missing
+default written whole closed on December 4, 2026**: `PLAN_DEFAULT.md`, seven
+signed rows, three held, three refuted and one reported, written up in
+`results_default/`. The item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -181,6 +184,20 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A first-call text that gets a missing default written whole.** December 4,
+  2026, `PLAN_DEFAULT.md`, a dollar and forty-six cents. The loop's first call
+  was asked alone, with level 3's manual and reasoning on, pinned to DeepInfra,
+  at `PLAN_HALVES.md`'s 136 tickets, under four texts: the impasse notice, the
+  empty base, the notice with a sentence asking for a missing rule that holds
+  others to be written whole, and the notice under a system prompt that says what
+  containment does for such a rule.
+  - **The notice's sentence gave back a little more than half the defaults'
+    gap**, thinly, at `H08`'s and `H28`'s tickets and not at the catch-all's.
+  - **The system prompt's sentence did nothing for the defaults**, and lost the
+    queue more often.
+  - **Neither cost the region elsewhere**, and the notice's raised it.
+
+  What it leaves is in its own section below. `results_default/`.
 - **The loop that sends the rule notice at its reported errors.** December 2,
   2026, `PLAN_REPORTED.md`, fifty-four cents. `PLAN_PLACEMENT.md`'s v1c ran at
   level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage
@@ -663,6 +680,79 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_DEFAULT.md` opens and does not resolve
+
+Closed December 4, 2026. It asked the loop's first call alone, with level 3's
+manual and reasoning on, pinned to DeepInfra, at `PLAN_HALVES.md`'s 136
+tickets, under four texts: `PLAN_CAUSE.md`'s impasse notice and empty base; the
+notice with a sentence asking for a missing rule that holds others to be written
+whole, because the rules inside it keep winning there; and the notice under a
+system prompt with a sentence saying what containment does for a rule that holds
+others. Two passes, and a session asking the 28 tickets `H08`, `H28` and `H29`
+govern four times more.
+
+Told at the impasse to write the missing default whole, and why, the first call
+wrote it a little more than half the way from the notice to the empty base,
+thinly, at `H08`'s and `H28`'s tickets and not at the catch-all's. The same
+knowledge in the system prompt did nothing for the defaults, and lost the queue
+more often. The notice's sentence raised the region at the other tickets too,
+and the impasse notice itself wrote the region less often than in
+`PLAN_CAUSE.md`'s period. What that leaves:
+
+- **Why the catch-all resists.** `H29` holds every other rule and crosses none,
+  so written whole it needs no side. The notice's sentence wrote it whole in 25
+  of 72 answers. The notes and the reasoning are recorded whole. Free on the
+  records.
+- **Why the system prompt's sentence lost the queue.** At the defaults' tickets
+  it named another queue in 34 of 168 answers, against the impasse notice's 25,
+  and its words came back in 9 reasonings of 384. Free on the records.
+- **Why the notice's sentence raised the region where the rule holds few others
+  or none**: 183 of 216 answers whole at those tickets, against the notice's
+  145. Its condition is true for the few and false for none. Free on the records.
+- **Whether the impasse notice moved by the draw or the day.** It wrote the
+  region less often than eight days before (`DF-a` refuted, thin), and the empty
+  base did not move. `PLAN_CAUSE.md`'s and this plan's answers, and the loops'
+  first calls that sent the same bytes, are draws of one prompt. Pooled as
+  `impasse/draws.py` pooled them, they can say. Free on the records.
+- **The loop that sends the notice's sentence at its impasses**, beside v1n or
+  v1c, under the channel. Whether a whole default is born, what its round asks
+  of the rules it crosses, and whether the base decides more of the function.
+  Calls.
+- **The instruction or the place.** `n` and `s` differ in where the text stands
+  and in whether it asks for breadth. The notice's sentence without its
+  instruction, or the instruction in the system prompt, would separate the two.
+  Calls.
+- **A missing default at a reported error.** The notices that name the decision
+  did not write `T1_GENERAL`'s defaults whole (`FINDINGS_DECIDED.md`), and the
+  sentence was asked at the impasses alone. Calls.
+
+Lessons it leaves:
+
+- **A shared classifier can meet an input no closed record held.** Stage C's
+  first launch stopped on an answer whose rule used an operator the DSL refuses,
+  which raised inside the shared classes before their own `except` saw it. A
+  scorer should be run before signature on a rule the DSL refuses, an unknown
+  operator above all, as well as on an empty object. The correction followed
+  what the functions declare, and was made before any verdict existed, at
+  Sergi's word.
+- **A text far from the decision is not read as being about it.** The system
+  prompt's sentence said what containment does, and asked for nothing. It came
+  back in 9 reasonings of 384, and moved nothing. A plan that puts knowledge in
+  a system prompt should band whether the reasoning reads it, beside what it
+  does.
+- **An instrument row can fail while the period's comparisons stand.** The
+  impasse notice moved between periods, and the empty base, asked beside it, did
+  not. A plan that reads a drift should ask its reference arm again in the same
+  period, as this one did.
+- **A thin hold on the bet is a bet half won.** `DF-c` held beyond its error,
+  with one pass alone on the other side. A loop plan that relies on it should
+  band the defaults' share in the loop beside the function.
+- **The catch-all is a default apart.** It holds every other rule and crosses
+  none, and it resisted the sentence that moved the defaults that cross. A plan
+  that bands defaults together should band the catch-all apart, as this one did.
+
+---
+
 ## What `PLAN_REPORTED.md` opens and does not resolve
 
 Closed December 2, 2026. It ran `PLAN_PLACEMENT.md`'s v1c at level 3 with
@@ -735,6 +825,11 @@ leaves:
   the same prompts asked again in one period, beside each other. Calls.
 - **A first-call text that gets a missing default written whole** is still
   *What `PLAN_CAUSE.md` opens*'s. Calls.
+  **[NOTE 2026-12-04] Asked at the impasses by `PLAN_DEFAULT.md`.** Told at the
+  impasse to write the missing default whole, and why, the first call wrote it
+  a little more than half the way to the empty base (`DF-c` holds, thin), and not
+  the catch-all (`DF-e` refuted, thin). At a reported error, where case 19 was,
+  no text has been asked for it. See *What `PLAN_DEFAULT.md` opens*.
   **[NOTE 2026-12-03] Read POST-RUN, one reason it would pay.** At case 19 the
   notice wrote `H03`, the keyword's default, as the manual writes it, and the
   rules of `SECURITY_INCIDENT` born after it nested in it and won by
@@ -843,6 +938,9 @@ region back, with the queue. What that leaves:
 - **A first-call text that gets a missing default written whole** is still
   *What `PLAN_CAUSE.md` opens*'s. No notice wrote the region whole at
   `T1_GENERAL`'s tickets. Calls.
+  **[NOTE 2026-12-04] Asked at the impasses, not at the reported errors.**
+  `PLAN_DEFAULT.md` sent its sentences with the impasse notice. See *What
+  `PLAN_DEFAULT.md` opens*.
 
 Lessons it leaves:
 
@@ -1072,10 +1170,14 @@ answer. What that leaves:
   rule nested in the missing default. Written whole, the default is reasoned
   as the rule the others lie inside and beat. `H29` needs no declaration
   whole, and was narrowed as the other two were.
-- **A first-call text that gets a missing default written whole.** The impasse
-  notice could say that the rules nested in the missing rule stand, and win
-  inside it without a declaration. Or the system prompt could say what a rule
-  that holds others does under level 1. Calls.
+- ~~**A first-call text that gets a missing default written whole.**~~ The
+  impasse notice could say that the rules nested in the missing rule stand, and
+  win inside it without a declaration. Or the system prompt could say what a
+  rule that holds others does under level 1. Calls. **Asked both ways by
+  `PLAN_DEFAULT.md`, closed on 2026-12-04.** The notice's sentence gave back a
+  little more than half the gap at the defaults' tickets (`DF-c` holds, thin),
+  and not at the catch-all's (`DF-e` refuted, thin). The system prompt's sentence
+  did not (`DF-d` refuted). See *What `PLAN_DEFAULT.md` opens*.
   **[NOTE 2026-11-29] Still open after the loop.** Sent inside the loop, the
   notice narrowed at the defaults as it did alone (`IM-b` holds). See *What
   `PLAN_IMPASSE.md` opens*.
