@@ -6,16 +6,17 @@ its own: `64abd05` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke run and the three
   sessions** reached `main` in #331, merged on 2026-12-04 at Sergi's word.
 - **The scorer's correction, Stage C, this record, the banner that closes the
-  plan and the indexes** reach it in the pull request that carries this record.
+  plan and the indexes** reached it in #332, merged on 2026-12-04 by
+  auto-merge, at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
 
 Every record names in its `_env` the commit it was written from. Five were
-written on the branch of #331, and the rebase merge gave each of those commits a
-new hash on `main`. Each pair has the same subject, the same tree and the same
-`git patch-id --stable`, and the GitHub API names #331 behind the ten `main`
-commits.
+written on the branch of #331, and Stage C's on the branch of #332. Each rebase
+merge gave those commits new hashes on `main`. Each pair has the same subject,
+the same tree and the same `git patch-id --stable`, and the GitHub API names
+#331 behind its ten `main` commits and #332 behind its four.
 
 | record | written from | the same commit on `main` | code digest | `git_dirty`, `code_dirty` |
 |---|---|---|---|---|
@@ -24,12 +25,15 @@ commits.
 | `ask_pass1.json` | `d8b3efd`, the smoke run's commit, on the branch of #331 | `f84802b` | `ab8ac541f0b87ae6` | true, false |
 | `ask_pass2.json` | `069c535`, pass 1's commit, on the branch of #331 | `d02e1b5` | `ab8ac541f0b87ae6` | true, false |
 | `ask_defaults.json` | `b31b8f4`, pass 2's commit, on the branch of #331 | `367c8c8` | `ab8ac541f0b87ae6` | true, false |
-| `score.json` | `7f7d6a1`, the scorer's correction, one commit on `main`'s `f708a39` | — | `d4b56a79f002a8e9` | true, false |
+| `score.json` | `7f7d6a1`, the scorer's correction, on the branch of #332 | `9c71947` | `d4b56a79f002a8e9` | true, false |
 
 **`code_dirty` is false in every record.** The five records of #331 carry one
 code digest: no file of the code changed between the package's commit, `5c6826c`
 on `main`, and `f708a39`. Stage C carries another, and the two differ by one
-change, `7f7d6a1`, to `default/score.py` alone (*Stage C*, below).
+change, `7f7d6a1`, to `default/score.py` alone (*Stage C*, below). `main`
+computes Stage C's digest at that change's pair, `9c71947`, and still at the
+merge of #332, `bbadd0d`: no other commit of #332 changed a file the digest
+reads.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -155,8 +159,9 @@ traceback that named the operator `gt` (*Stage C*, below).
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m default.score`, on 2026-12-04.
 It ran from `7f7d6a1`, one commit on `main`'s `f708a39`, after #331 had merged,
-and wrote its record at 11:53. Its commit is `5e164a1`, on the branch of the
-pull request that carries this record.
+and wrote its record at 11:53. Its commit is `5e164a1`, on the branch of #332.
+On `main` the two are `9c71947` and `79c07c2`, each pair with the same subject,
+tree and `git patch-id --stable`.
 - **Its dry run ran first.** In both, `DF-g1` to `DF-g4` passed again, with the
   suite green.
 - **The record** is [`score.json`](score.json).
