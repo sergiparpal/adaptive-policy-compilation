@@ -9,8 +9,10 @@ says why.
 - **§2's choices are Sergi's.** Each carries the drafter's recommendation but
   §2.5, which carries none, and each is his to overrule at signature.
 - **Sergi asked on 2026-12-05 for the package to be written against this
-  draft**, and it implements §2's recommendations as drafted. He has chosen
-  none of them yet.
+  draft**, and it implements §2's recommendations as drafted. **The same day,
+  after it was written, he accepted them as drafted**: §2.1 to §2.4, §2.6 and
+  §2.7. **And he chose §2.5, which carried none**: the agent launches the runs,
+  through a supervisor.
 - **§§5 to 11 are written against the package, `missing/`**, and §0 says what
   writing it showed, in a dated addition. Each later correction is dated in
   place.
@@ -1289,10 +1291,13 @@ show:
 
 It also measures the price and the pace. No row reads its answers.
 
-### 2.5 Where the runs are launched — Sergi's choice, with no recommendation
+### 2.5 Where the runs are launched — Sergi chose the agent, through a supervisor, on 2026-12-05
 
-- **By the agent, detached from the agent's harness**, as every loop plan's since
-  `PLAN_PLACEMENT.md` were. A supervisor:
+The drafter offered this choice with no recommendation, and Sergi chose the
+first of its two options.
+
+- **By the agent, detached from the agent's harness — chosen**, as every loop
+  plan's since `PLAN_PLACEMENT.md` were. A supervisor:
   - runs them one at a time, in §2.3's order, never side by side, and resumes a
     run an outage has stopped;
   - commits each record alone, before the next run starts, with a message that
@@ -1304,8 +1309,8 @@ It also measures the price and the pace. No row reads its answers.
   - tells a launch a blocking check refused, which kept nothing, from one that
     resumed from the partial file;
   - never passes the overwrite flag, never skips the hook, and never merges.
-- **Or in Sergi's terminal**, one run at a time, with the key loaded as rule 7
-  says.
+- **Or in Sergi's terminal — not chosen**, one run at a time, with the key
+  loaded as rule 7 says.
 
 A run lasts about an hour, longer than a background command of the agent's
 harness should be trusted with, and a detached supervisor dies with WSL. Either
@@ -1852,16 +1857,13 @@ cap stopped the run. It prints no queue and no class, and nothing from which
 `impasses(r)` can be read, since the escalations it counts mix the impasses with
 the reported errors.
 
-**Who launches them** is Sergi's choice at signature (§2.5).
-
-- **If the agent**, it launches the smoke run directly, and the six runs through
-  a supervisor detached from the agent's harness, which does what §2.5 lists.
-  WSL stops the supervisor with the run; the agent then relaunches it, and the
-  run resumes from its partial file, every kept answer with its own seconds. A
-  check that matches the supervisor's process runs apart from the command that
-  launches it, by `kill -0` or `ps -p` and not by a search over `/proc`.
-- **If Sergi**, in his terminal, one run at a time, in §2.3's order, with the key
-  loaded as rule 7 says.
+**Who launches them.** The agent, as Sergi chose (§2.5): the smoke run
+directly, and the six runs through a supervisor detached from the agent's
+harness, which does what §2.5 lists. WSL stops the supervisor with the run; the
+agent then relaunches it, and the run resumes from its partial file, every kept
+answer with its own seconds. A check that matches the supervisor's process runs
+apart from the command that launches it, by `kill -0` or `ps -p` and not by a
+search over `/proc`.
 
     python3 -m missing.run --dry-run
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke
