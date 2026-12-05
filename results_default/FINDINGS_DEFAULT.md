@@ -8,6 +8,9 @@ its own: `64abd05` on `main`.
 - **The scorer's correction, Stage C, this record, the banner that closes the
   plan and the indexes** reached it in #332, merged on 2026-12-04 by
   auto-merge, at Sergi's word.
+- **The POST-RUN readings of whether the impasse notice moved by the draw or
+  by the day, and of why the catch-all resists the notice's sentence** reach it
+  in #334.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -44,8 +47,8 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 POST-RUN reading of whether the impasse notice moved between the periods by the
 draw or by the day, and [`catchall.json`](catchall.json) the reading of why the
 catch-all resists the notice's sentence. Stage C left both free.
-- **`day.json` was written from `1cd4d4b`**, on the branch `default-readings`:
-  the commit that carries the reading and its expectation. Its code digest is
+- **`day.json` was written from `1cd4d4b`**, on the branch of #334: the commit
+  that carries the reading and its expectation. Its code digest is
   `115661ca1029c29b`, because `default/day.py` was added after Stage C.
 - **`catchall.json` was written from `e112d71`**, on the same branch: the commit
   that carries that reading and its expectation. Its code digest is
@@ -464,7 +467,7 @@ between the periods, its sixth item. This reading answers it on the records
 alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m default.day`, on 2026-12-05, on
-the branch `default-readings`.
+the branch of #334.
 - **The expectation came first.** `1cd4d4b` carries `default/day.py` and its six
   clauses, written and committed before the reading ran.
 - **It ran from `1cd4d4b`**, and printed the verdicts below. Its record was
@@ -675,7 +678,7 @@ open.** *What Stage C does not settle*, above, names why the catch-all resists,
 its first item. This reading answers it on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m default.catchall`, on
-2026-12-05, on the branch `default-readings`.
+2026-12-05, on the branch of #334.
 - **The expectation came first.** `e112d71` carries `default/catchall.py`, its
   development counts and its five clauses, written and committed before the
   reading ran on the held-out answers.
@@ -814,8 +817,8 @@ put the statistic at zero.
 - **So the catch-all resists in two ways.** What Stage C's class counts against
   the sentence there includes answers that wrote the catch-all's own part, which
   rules of its own queue above it complete. And most of what the sentence leaves
-  narrowed there is the slice the notice alone writes. Counted with its own part, `n` stays far below the empty base: 24 of
-  60, against 38.
+  narrowed there is the slice the notice alone writes. Counted with its own
+  part, `n` stays far below the empty base: 24 of 60, against 38.
 
 ### What it does not settle
 
