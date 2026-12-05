@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 4, 2026. **Not a history** — that is the four
+What is known, as of December 5, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -688,6 +688,43 @@ third recovers 61% of what full supervision buys, on corpus test.
 >
 > The row stays as signed.
 > [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md), *Why the loop's first call nests in a crossing rule*.
+>
+> **[NOTE 2026-12-05] Read POST-RUN, the impasse notice moved by the day, not by
+> the draw.** Every draw of the notice, the empty base and v2b's paragraph under
+> `PLAN_DEFAULT.md`'s request, in eight plans' records and four windows, was
+> dealt again within each prompt.
+> - **The notice fell between the late window and December**, as `DF-a` read it
+>   on the passes (`DF-a` refuted, thin). Over every draw it fell by 0.0989 a
+>   prompt, and 15 deals of 10,000 lay as far. The empty base, asked on the same
+>   days, did not move, and neither window moved inside itself.
+> - **It fell in the region and not in the queue, at the tickets where the
+>   governing rule holds few rules of another queue or none**: −0.1418 over 99
+>   such prompts, and no deal lay as far. At the defaults it did not fall.
+> - **So the tickets `DF-f` reads carry the drift.** In December the notice's
+>   sentence stood above the notice there by about what the notice had lost
+>   since the late window. The sentence was asked in December alone.
+>
+> The row stays as signed.
+> [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md), *Draw or day*.
+>
+> **[NOTE 2026-12-05, later] Read POST-RUN, the catch-all resists in part by what
+> its class counts, and mostly by the slices.** Every answer at the defaults'
+> tickets was read for its reach: whole, the default's own part, a slice, or
+> another queue. A default's own part is what it decides itself, as the list's
+> first match.
+> - **Almost half the catch-all's part is decided above it, by rules of its own
+>   queue**: 2,350 of 5,220 points. No other default's part holds such a share.
+> - **The sentences wrote the catch-all's own part**, the pro tier at the
+>   severities from 3: the notice's sentence in 6 held-out answers of 60 and the
+>   system prompt's in 8, against the impasse notice's 3 and the empty base's
+>   none. Each left `H28`'s tiers to `H28`.
+> - **Counted whole, those answers bring the notice's sentence within one answer
+>   of `DF-e`'s midpoint on the held-out answers** (`DF-e` refuted, thin). Most
+>   of what it narrowed there is still the ticket's combination: 27 of its 33
+>   right-queue answers not whole.
+>
+> The row stays as signed.
+> [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md), *Why the catch-all resists the notice's sentence*.
 
 ---
 
@@ -3529,6 +3566,38 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      refuted, thin), from its pooled draws.
 
    [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md).
+   **[NOTE 2026-12-05] Draw or day, read POST-RUN.** Every draw of the impasse
+   notice, the empty base and v2b's paragraph under this request, in eight plans'
+   records and four windows, was dealt again within each prompt.
+   - **The notice moved by the day.** Between the late window and December its
+     share whole fell, and 15 deals of 10,000 lay as far. The empty base, asked
+     on the same days, did not move, and neither window moved inside itself.
+   - **It moved the region, not the queue**, at the tickets where the governing
+     rule holds few rules of another queue or none, and not at the defaults'.
+   - **One side test inside a window moved**: the notice's sentence, between
+     `PLAN_DEFAULT.md`'s two passes, where the other arms did not.
+   - **What is open now** is what changed between 2026-11-28 and 2026-12-03,
+     which the records do not say, and whether the move lasts and reached the
+     other texts, which takes calls. What the notice's lost whole drafts became
+     is free on the records.
+
+   [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md), *Draw or day*.
+   **[NOTE 2026-12-05, later] Why the catch-all resists, read POST-RUN.** Every
+   answer at the defaults' tickets was read for its reach, against what rules of
+   the default's own queue decide above it.
+   - **Almost half the catch-all's part is decided above it by rules of its own
+     queue**, and the sentences wrote what it decides itself where the other
+     arms seldom did. Counted whole, those answers bring the notice's sentence
+     within one answer of `DF-e`'s midpoint.
+   - **Most of what the sentence narrowed there is the ticket's combination**,
+     as under the notice alone.
+   - **What is open now** is the loop that sends the notice's sentence at its
+     impasses, which takes calls. Why the sentence leaves the catch-all's slices
+     where the notice does, and why the system prompt's sentence lost the queue,
+     are free on the records. So is why the notice's sentence raised the region
+     at the few and at none, which now reads beside a notice that fell there.
+
+   [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md), *Why the catch-all resists the notice's sentence*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`
