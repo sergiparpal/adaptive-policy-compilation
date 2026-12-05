@@ -121,3 +121,5 @@ results_reported/*.partial.jsonl
 # And the smoke run, the passes and the defaults' session of PLAN_DEFAULT.md
 # (default/ask.py).
 results_default/*.partial.jsonl
+# And the smoke run and the runs of PLAN_MISSING.md (missing/run.py).
+results_missing/*.partial.jsonl
