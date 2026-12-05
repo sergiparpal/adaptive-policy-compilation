@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 4, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 5, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -172,7 +172,9 @@ answers is struck in place. **A second was read POST-RUN the same day**, and
 the item it answers is struck in place. **A first-call text that gets a missing
 default written whole closed on December 4, 2026**: `PLAN_DEFAULT.md`, seven
 signed rows, three held, three refuted and one reported, written up in
-`results_default/`. The item it answers is struck in place.
+`results_default/`. The item it answers is struck in place. **Two things its
+Stage C left free were read POST-RUN on December 5, 2026**, and the two items
+they answer are struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -699,21 +701,52 @@ more often. The notice's sentence raised the region at the other tickets too,
 and the impasse notice itself wrote the region less often than in
 `PLAN_CAUSE.md`'s period. What that leaves:
 
-- **Why the catch-all resists.** `H29` holds every other rule and crosses none,
-  so written whole it needs no side. The notice's sentence wrote it whole in 25
-  of 72 answers. The notes and the reasoning are recorded whole. Free on the
-  records.
+- ~~**Why the catch-all resists.**~~ **Read POST-RUN on 2026-12-05, and free**
+  (`FINDINGS_DEFAULT.md`, *Why the catch-all resists the notice's sentence*, C).
+  In part by what its class counts, mostly by the slices. Rules of the
+  catch-all's own queue decide 2,350 of its part's 5,220 points above it, a
+  share no other default's part holds. The sentences wrote what it decides
+  itself, the pro tier at the severities from 3, where the other arms seldom
+  did, and left `H28`'s tiers to `H28`. Counted whole, those answers bring the
+  notice's sentence within one answer of `DF-e`'s midpoint on the held-out
+  answers. Most of what it narrowed there is its ticket's combination, as under
+  the notice alone, and it stays far below the empty base.
 - **Why the system prompt's sentence lost the queue.** At the defaults' tickets
   it named another queue in 34 of 168 answers, against the impasse notice's 25,
   and its words came back in 9 reasonings of 384. Free on the records.
 - **Why the notice's sentence raised the region where the rule holds few others
   or none**: 183 of 216 answers whole at those tickets, against the notice's
   145. Its condition is true for the few and false for none. Free on the records.
-- **Whether the impasse notice moved by the draw or the day.** It wrote the
-  region less often than eight days before (`DF-a` refuted, thin), and the empty
-  base did not move. `PLAN_CAUSE.md`'s and this plan's answers, and the loops'
-  first calls that sent the same bytes, are draws of one prompt. Pooled as
-  `impasse/draws.py` pooled them, they can say. Free on the records.
+  **[NOTE 2026-12-05] It now reads beside a notice that fell there.** Between the
+  periods the impasse notice fell at these tickets and not at the defaults', and
+  in December the sentence stood above it there by about what it had lost. The
+  sentence was asked in December alone (`FINDINGS_DEFAULT.md`, *Draw or day*).
+- ~~**Whether the impasse notice moved by the draw or the day.**~~ **Read
+  POST-RUN on 2026-12-05, and free** (`FINDINGS_DEFAULT.md`, *Draw or day*, Y).
+  By the day. Dealt again within each prompt over every record that sent it,
+  the late window's draws and December's part as far as the records do in 15
+  deals of 10,000. The empty base, asked on the same days, did not move, and
+  neither window moved inside itself. The notice moved in the region and not in
+  the queue, at the tickets where the rule holds few others or none and not at
+  the defaults'.
+- **What changed between 2026-11-28 and 2026-12-03, and whether it lasts.** The
+  bytes, the request and the provider are one on both sides, so the records do
+  not say. Only the empty base was asked on both sides of the move; v2b's
+  paragraph, the notice's sentence and the system prompt's were not. A period
+  that asks the notice beside them again would say whether the move lasts and
+  what it reached. Calls.
+- **What the notice's lost whole drafts became**, at the tickets where the rule
+  holds few others or none: a narrower draft, or another queue. The classes by
+  window weigh the tickets as each window asked them, and no stage reads them
+  per prompt there. Free on the records.
+- **Why the notice's sentence parted between its two passes**, where the other
+  three arms did not. One draw of each prompt a pass cannot tell an odd pass
+  from a move between the hours, and pass 1 is the catch-all reading's
+  development set. Calls.
+- **Why the sentence leaves the catch-all's slices where the notice does.** Most
+  of what it did not write whole at `H29`'s tickets cut the region by the
+  ticket's own values. Pass 1's words parted the reaches by hand, and no pattern
+  was frozen. Free on the records.
 - **The loop that sends the notice's sentence at its impasses**, beside v1n or
   v1c, under the channel. Whether a whole default is born, what its round asks
   of the rules it crosses, and whether the base decides more of the function.
@@ -750,6 +783,24 @@ Lessons it leaves:
 - **The catch-all is a default apart.** It holds every other rule and crosses
   none, and it resisted the sentence that moved the defaults that cross. A plan
   that bands defaults together should band the catch-all apart, as this one did.
+- **A class that reads a default's part counts against a draft what rules of
+  the default's own queue decide above it.** At the catch-all that is almost
+  half the part, and a draft that leaves it to them is classed a cut. A plan
+  that bands a default whole should read its own part beside it.
+- **A rise beside a reference arm can be the reference's drift.** In December
+  the notice's sentence stood above the impasse notice, where the notice had
+  fallen since the late window by about as much. A plan that reads a rise over
+  a reference arm should read the reference's drift where the rise lies.
+- **Class counts across windows weigh the tickets as each window asked them.**
+  December's defaults' session asked the defaults' tickets four times more, and
+  the notice narrows there, so part of its rise in *other* across the windows is
+  that session's. A reading across windows should weigh each prompt alike before
+  it reads the classes.
+- **A line drawn on one pass carries that pass.** The catch-all reading drew its
+  lines on pass 1, where the notice's sentence stood apart from its pass 2, as a
+  side test of the other reading showed only after the expectation was frozen.
+  Test a development pass against the others, arm by arm, before drawing lines
+  on it.
 
 ---
 

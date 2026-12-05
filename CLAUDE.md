@@ -2262,6 +2262,8 @@ The first command is blocking and writes nothing:
     python3 -m default.ask --dry-run                                  # DF-g1..DF-g4; must pass first
     PYTHONHASHSEED=0 python3 -m default.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m default.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m default.day                           # POST-RUN: draw or day, why the impasse notice moved between periods
+    PYTHONHASHSEED=0 python3 -m default.catchall                      # POST-RUN: why the catch-all resists the notice's sentence
     PYTHONHASHSEED=0 .venv/bin/python -m default.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m default.ask --session pass1  # then pass2 and defaults, never side by side
 
@@ -2297,6 +2299,30 @@ seed's uniqueness should read the seeds below its own, not the tree's largest.
 **The asker's console printed counts and hours, never an answer.**
 `PLAN_DECIDED.md`'s printed queues, and reading a log showed some before Stage C.
 Here no console log held a queue's name.
+
+**Read POST-RUN, the impasse notice moved by the day, not by the draw.** Dealt
+again within each prompt over every record that sent it, its draws in December
+parted from the late window's as almost no deal did, and the empty base, asked
+on the same days, did not move. It moved in the region and not in the queue, at
+the tickets where the governing rule holds few rules of another queue or none.
+**A rise beside a reference arm can be the reference's drift**: there the
+notice's sentence stood above the notice by about what the notice had lost.
+Read the reference's drift where the rise lies before crediting the text. **And
+class counts across windows weigh the tickets as each window asked them**:
+weigh each prompt alike before reading classes across windows.
+
+**Read POST-RUN, the catch-all resists in part by what its class counts, and
+mostly by the slices.** Rules of the catch-all's own queue decide almost half of
+its part above it. The sentences wrote what it decides itself and left those
+rules their tiers, which Stage C's class counts as a cut. Counted whole, those
+answers bring the sentence nearly to its midpoint, and most of what it narrowed
+there is still the ticket's combination. **A class that reads a default's part
+counts against a draft what rules of its own queue decide above it**: read the
+own part beside it. **And a line drawn on one pass carries that pass.** The
+reading drew its lines on a pass where the sentence stood apart from its other
+pass, as a side test of the other reading showed after the expectation was
+frozen. Test a development pass against the others, arm by arm, before drawing
+lines on it.
 
 **Its sessions were launched by the agent, as §2.5 let Sergi choose.** A
 supervisor ran them one at a time, committed each record alone and pushed it to
