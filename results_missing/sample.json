@@ -1,0 +1,3456 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-05T17:39:57Z",
+    "python": "3.12.3",
+    "openai": null,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "c7920eff790cf80a549a6089efd691c05a319e14",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "a007aa6a2653f95b"
+  },
+  "plan": "PLAN_MISSING.md",
+  "stage": "A",
+  "provenance": "Figures 1 to 9 were computed while drafting, on 2026-12-05, from the records of PLAN_PLACEMENT.md, PLAN_WHOLE.md, PLAN_IMPASSE.md, PLAN_REPORTED.md and PLAN_DEFAULT.md, from level 3's text and from the seed. Figures 1 to 5, 7, 8 and 9 were seen before \u00a70's lines were drawn; figure 6, the extensions in figure 4, the medians in figure 2 and the tickets by group in figure 8 were computed after the lines were drawn, before the draft was committed, and moved no line. The pooled draws were read on 2026-12-05 while the package was written, after the lines were drawn. This record recomputes them all and owns them. None of them is a figure of the runs this plan buys.",
+  "signature": {
+    "what": "every line starting `**Signed by Sergi:` in PLAN_MISSING.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+    "source": "PLAN_MISSING.md",
+    "found": 1,
+    "unsigned": 0,
+    "passes": true
+  },
+  "gates": {
+    "MS-g1": {
+      "what": "PLAN_IMPASSE.md's and PLAN_DEFAULT.md's verdicts come back from their records and their blocking checks pass; this plan's v1n is that plan's v1n on its three v1n runs' answers; v1m without the sentence is v1n, and without the notice too v1c; v1m is v1n but for the sentence, at the impasses alone and at every one of them; each arm's first call at an impasse is PLAN_DEFAULT.md's ask of its text; the suite green",
+      "impasse_verdicts": {
+        "rows": 6,
+        "missing_runs": [],
+        "departing": [],
+        "passes": true
+      },
+      "default_verdicts": {
+        "rows": 6,
+        "departing": [],
+        "passes": true
+      },
+      "impasse_checks": {
+        "IM-g1": true,
+        "IM-g2": true,
+        "IM-g3": true,
+        "placement_verdicts": true,
+        "whole_verdicts": true,
+        "whole_checks": true,
+        "passes": true
+      },
+      "default_checks": {
+        "DF-g1": true,
+        "DF-g2": true,
+        "DF-g3": true,
+        "passes": true
+      },
+      "replays": {
+        "im_v1n_r1": {
+          "calls": 103,
+          "replay_is_the_run": true,
+          "notice_at_as_recorded": true,
+          "records_alike": true,
+          "without_the_sentence_is_v1n": true,
+          "without_the_notice_too_is_v1c": true,
+          "apart_at_the_impasses_alone": true,
+          "sentence_at_the_impasses": true,
+          "impasses": 17,
+          "first_calls": 53,
+          "placement_calls": 50,
+          "calls_with_the_sentence": 32,
+          "v1m_asked_already": {
+            "text": "n",
+            "first_calls": 17,
+            "departing": [],
+            "passes": true
+          },
+          "v1n_asked_already": {
+            "text": "i",
+            "first_calls": 17,
+            "departing": [],
+            "passes": true
+          },
+          "passes": true
+        },
+        "im_v1n_r2": {
+          "calls": 79,
+          "replay_is_the_run": true,
+          "notice_at_as_recorded": true,
+          "records_alike": true,
+          "without_the_sentence_is_v1n": true,
+          "without_the_notice_too_is_v1c": true,
+          "apart_at_the_impasses_alone": true,
+          "sentence_at_the_impasses": true,
+          "impasses": 19,
+          "first_calls": 44,
+          "placement_calls": 35,
+          "calls_with_the_sentence": 32,
+          "v1m_asked_already": {
+            "text": "n",
+            "first_calls": 18,
+            "departing": [],
+            "passes": true
+          },
+          "v1n_asked_already": {
+            "text": "i",
+            "first_calls": 18,
+            "departing": [],
+            "passes": true
+          },
+          "passes": true
+        },
+        "im_v1n_r3": {
+          "calls": 84,
+          "replay_is_the_run": true,
+          "notice_at_as_recorded": true,
+          "records_alike": true,
+          "without_the_sentence_is_v1n": true,
+          "without_the_notice_too_is_v1c": true,
+          "apart_at_the_impasses_alone": true,
+          "sentence_at_the_impasses": true,
+          "impasses": 18,
+          "first_calls": 45,
+          "placement_calls": 39,
+          "calls_with_the_sentence": 32,
+          "v1m_asked_already": {
+            "text": "n",
+            "first_calls": 16,
+            "departing": [],
+            "passes": true
+          },
+          "v1n_asked_already": {
+            "text": "i",
+            "first_calls": 16,
+            "departing": [],
+            "passes": true
+          },
+          "passes": true
+        }
+      },
+      "suite": {
+        "ran": true,
+        "tests": 4334,
+        "result": "OK (skipped=5)",
+        "seconds": 239.6,
+        "passes": true
+      },
+      "passes": true
+    },
+    "MS-g2": {
+      "what": "v1n's texts are the ones PLAN_IMPASSE.md's v1n runs sent, and v1m's are v1c's and PLAN_DEFAULT.md's arm n's paragraph, quoted in the plan; both arms send PLAN_PLACEMENT.md's request with its pin, the one PLAN_DEFAULT.md's sessions were asked under; the proposer's path names no label; the defaults are the text's; \u00a70's figures come back",
+      "texts": {
+        "v1n_is_impasses": true,
+        "sent_by_the_v1n_runs": {
+          "im_v1n_r1": true,
+          "im_v1n_r2": true,
+          "im_v1n_r3": true,
+          "im_smoke": true
+        },
+        "system_prompt_digest": true,
+        "notice_base_digest": true,
+        "blind_base_digest": true,
+        "v1m_keys": true,
+        "v1m_shares_v1cs_four": {
+          "system_prompt": true,
+          "blind_base": true,
+          "placement_template": true,
+          "retry_message": true
+        },
+        "sentence_base_digest": true,
+        "sentence_digest": true,
+        "sent_by_plan_defaults_sessions": {
+          "pass1": true,
+          "pass2": true,
+          "defaults": true
+        },
+        "opens_with_arm_is_paragraph": true,
+        "names_nothing": true,
+        "ascii": true,
+        "quoted_in_the_plan": true,
+        "fingerprints_differ": true,
+        "passes": true
+      },
+      "requests": {
+        "same_for_both_arms_0": true,
+        "placements_but_for_the_pin_0": true,
+        "same_for_both_arms_1": true,
+        "placements_but_for_the_pin_1": true,
+        "pin": true,
+        "asker": true,
+        "plan_defaults_sessions_asked_under_it": true,
+        "passes": true
+      },
+      "no_label_on_the_proposers_path": {
+        "modules": [
+          "missing/plan.py",
+          "missing/protocol.py",
+          "missing/run.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "groups": {
+        "defaults": true,
+        "crossing": true,
+        "catch_all": true,
+        "impasses_defaults": true,
+        "passes": true
+      },
+      "drafting": {
+        "as_declared": {
+          "impasses_im": true,
+          "at_the_defaults_im": true,
+          "by_text": true,
+          "impasses_at_h27": true,
+          "whole_defaults": true,
+          "catch_alls_over_the_space": true,
+          "space_medians": true,
+          "asks_at_the_defaults": true,
+          "gaps": true,
+          "weighed": true,
+          "case_0": true,
+          "case_1": true,
+          "ticket_1_asks": true,
+          "catch_all_whole_asks": true,
+          "tickets_50_64": true,
+          "lost": true,
+          "lost_totals": true,
+          "the_eight": true,
+          "the_eight_govern": true,
+          "after_the_first": true,
+          "after_the_first_totals": true,
+          "oncall": true,
+          "groups_of_rules": true,
+          "held": true,
+          "crosses": true,
+          "governed": true,
+          "held_listed_first": true,
+          "tickets_by_group": true,
+          "schedule": true,
+          "defaults": true,
+          "crossing": true,
+          "catch_all": true
+        },
+        "passes": true
+      },
+      "passes": true
+    },
+    "MS-g3": {
+      "what": "the six runs alternate from the arm the seed draws; the smoke run is 30 cases under v1m with PLAN_CHANNEL.md's smoke draws; the coverage is 1/2; the cap is 400 escalations; run k of both arms reads PLAN_CHANNEL.md's draws of run k, as PLAN_IMPASSE.md's run k did; the partial files are ignored by git",
+      "schedule": [
+        [
+          "v1m",
+          1
+        ],
+        [
+          "v1n",
+          1
+        ],
+        [
+          "v1m",
+          2
+        ],
+        [
+          "v1n",
+          2
+        ],
+        [
+          "v1m",
+          3
+        ],
+        [
+          "v1n",
+          3
+        ]
+      ],
+      "as_declared": true,
+      "six_runs_three_an_arm": true,
+      "the_arms_alternate": true,
+      "each_repetition_in_order": true,
+      "smoke": true,
+      "coverage": true,
+      "cap": true,
+      "failures_in_a_row": true,
+      "draws_are_the_channels": true,
+      "the_partial_files_are_ignored": true,
+      "passes": true
+    },
+    "MS-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_MISSING.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_MISSING.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "references": {
+    "drafting": {
+      "impasses_im": {
+        "im_v1c_r1": [
+          17,
+          3,
+          3
+        ],
+        "im_v1c_r2": [
+          29,
+          13,
+          13
+        ],
+        "im_v1c_r3": [
+          38,
+          13,
+          13
+        ],
+        "im_v1n_r1": [
+          17,
+          6,
+          6
+        ],
+        "im_v1n_r2": [
+          19,
+          6,
+          6
+        ],
+        "im_v1n_r3": [
+          18,
+          6,
+          6
+        ]
+      },
+      "at_the_defaults_im": {
+        "im_v1c_r1": {
+          "H08": [
+            0,
+            0
+          ],
+          "H28": [
+            0,
+            0
+          ],
+          "H29": [
+            1,
+            3
+          ]
+        },
+        "im_v1c_r2": {
+          "H08": [
+            0,
+            4
+          ],
+          "H28": [
+            0,
+            4
+          ],
+          "H29": [
+            0,
+            5
+          ]
+        },
+        "im_v1c_r3": {
+          "H08": [
+            0,
+            2
+          ],
+          "H28": [
+            1,
+            5
+          ],
+          "H29": [
+            0,
+            6
+          ]
+        },
+        "im_v1n_r1": {
+          "H08": [
+            1,
+            1
+          ],
+          "H28": [
+            0,
+            1
+          ],
+          "H29": [
+            0,
+            4
+          ]
+        },
+        "im_v1n_r2": {
+          "H08": [
+            1,
+            2
+          ],
+          "H28": [
+            1,
+            1
+          ],
+          "H29": [
+            0,
+            3
+          ]
+        },
+        "im_v1n_r3": {
+          "H08": [
+            0,
+            1
+          ],
+          "H28": [
+            1,
+            4
+          ],
+          "H29": [
+            0,
+            1
+          ]
+        }
+      },
+      "by_text": {
+        "v2b": {
+          "H08": [
+            1,
+            22
+          ],
+          "H28": [
+            2,
+            37
+          ],
+          "H29": [
+            5,
+            67
+          ]
+        },
+        "v1d": {
+          "H08": [
+            0,
+            1
+          ],
+          "H28": [
+            0,
+            0
+          ],
+          "H29": [
+            3,
+            7
+          ]
+        },
+        "v1n": {
+          "H08": [
+            2,
+            4
+          ],
+          "H28": [
+            2,
+            6
+          ],
+          "H29": [
+            0,
+            8
+          ]
+        }
+      },
+      "impasses_at_h27": 0,
+      "whole_defaults": [
+        [
+          "pl_v1b_r1",
+          50,
+          "H29",
+          "the_region",
+          20,
+          "nacida",
+          0
+        ],
+        [
+          "pl_v1c_r1",
+          74,
+          "H08",
+          "within_or_across",
+          5,
+          "nacida",
+          11
+        ],
+        [
+          "pl_v1c_r3",
+          116,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ],
+        [
+          "wh_v1c_r1",
+          64,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ],
+        [
+          "wh_v1d_r1",
+          64,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ],
+        [
+          "wh_v1d_r2",
+          50,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ],
+        [
+          "wh_v1d_r3",
+          50,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ],
+        [
+          "im_v1c_r1",
+          64,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ],
+        [
+          "im_v1c_r3",
+          339,
+          "H28",
+          "the_region",
+          14,
+          "nacida",
+          2
+        ],
+        [
+          "im_v1n_r1",
+          658,
+          "H08",
+          "the_region",
+          8,
+          "nacida",
+          0
+        ],
+        [
+          "im_v1n_r2",
+          105,
+          "H28",
+          "the_region",
+          7,
+          "nacida",
+          4
+        ],
+        [
+          "im_v1n_r2",
+          658,
+          "H08",
+          "the_region",
+          8,
+          "nacida",
+          0
+        ],
+        [
+          "im_v1n_r3",
+          178,
+          "H28",
+          "the_region",
+          9,
+          "nacida",
+          3
+        ],
+        [
+          "rp_v1c_r2",
+          105,
+          "H28",
+          "within_or_across",
+          2,
+          "nacida",
+          8
+        ],
+        [
+          "rp_v1c_r3",
+          162,
+          "H29",
+          "the_region",
+          0,
+          "nacida",
+          0
+        ]
+      ],
+      "catch_alls_over_the_space": 8,
+      "space_medians": {
+        "with_a_catch_all": [
+          8,
+          "12763/13440"
+        ],
+        "others": [
+          16,
+          "4287/4480"
+        ]
+      },
+      "asks_at_the_defaults": {
+        "H08": {
+          "tickets": 9,
+          "i": [
+            17,
+            43
+          ],
+          "n": [
+            32,
+            45
+          ],
+          "e": [
+            35,
+            52
+          ],
+          "s": [
+            19,
+            44
+          ]
+        },
+        "H28": {
+          "tickets": 7,
+          "i": [
+            10,
+            40
+          ],
+          "n": [
+            24,
+            40
+          ],
+          "e": [
+            29,
+            42
+          ],
+          "s": [
+            3,
+            37
+          ]
+        },
+        "Dx": {
+          "tickets": 16,
+          "i": [
+            27,
+            83
+          ],
+          "n": [
+            56,
+            85
+          ],
+          "e": [
+            64,
+            94
+          ],
+          "s": [
+            22,
+            81
+          ]
+        },
+        "H29": {
+          "tickets": 12,
+          "i": [
+            10,
+            60
+          ],
+          "n": [
+            25,
+            62
+          ],
+          "e": [
+            45,
+            69
+          ],
+          "s": [
+            6,
+            53
+          ]
+        }
+      },
+      "gaps": {
+        "Dx": "2353/7055",
+        "H29": "22/93"
+      },
+      "weighed": {
+        "v1n": {
+          "met": 18,
+          "at_the_28": 16,
+          "Dx": {
+            "i": "9/80",
+            "n": "167/240",
+            "gap": "7/12"
+          },
+          "H29": {
+            "i": "11/48",
+            "n": "89/240",
+            "gap": "17/120"
+          }
+        },
+        "all": {
+          "met": 154,
+          "at_the_28": 127,
+          "Dx": {
+            "i": "59/405",
+            "n": "1133/1620",
+            "gap": "299/540"
+          },
+          "H29": {
+            "i": "457/2190",
+            "n": "1879/4380",
+            "gap": "193/876"
+          }
+        }
+      },
+      "case_0": {
+        "impasses": 24,
+        "governing": [
+          "H13"
+        ],
+        "whole": 23
+      },
+      "case_1": {
+        "impasses": 24,
+        "governing": [
+          "H29"
+        ],
+        "classes": {
+          "other": 24
+        },
+        "verdicts": {
+          "nacida": 23,
+          "sin_situar": 1
+        },
+        "unplaced_in": [
+          "rp_v1r_r1"
+        ]
+      },
+      "ticket_1_asks": {
+        "i": {
+          "other": 2,
+          "space": 2,
+          "wrong_queue": 2
+        },
+        "n": {
+          "narrower": 1,
+          "other": 2,
+          "space": 2,
+          "wrong_queue": 1
+        },
+        "e": {
+          "other": 1,
+          "space": 5
+        }
+      },
+      "catch_all_whole_asks": {
+        "i": [
+          10,
+          10
+        ],
+        "n": [
+          22,
+          25
+        ]
+      },
+      "tickets_50_64": {
+        "i": {
+          "50": 1,
+          "64": 0
+        },
+        "n": {
+          "50": 2,
+          "64": 2
+        },
+        "met": {
+          "50": 17,
+          "64": 19
+        }
+      },
+      "lost": {
+        "pl_v1b_r1": [
+          117975,
+          16425,
+          4130,
+          0
+        ],
+        "pl_v1b_r2": [
+          129040,
+          5360,
+          3420,
+          160
+        ],
+        "pl_v1b_r3": [
+          120535,
+          13865,
+          12125,
+          315
+        ],
+        "pl_v1c_r1": [
+          130025,
+          4375,
+          4080,
+          160
+        ],
+        "pl_v1c_r2": [
+          130140,
+          4260,
+          4160,
+          0
+        ],
+        "pl_v1c_r3": [
+          127820,
+          6580,
+          6500,
+          0
+        ],
+        "wh_v1c_r1": [
+          123540,
+          10860,
+          1780,
+          0
+        ],
+        "wh_v1c_r2": [
+          123112,
+          11288,
+          10980,
+          168
+        ],
+        "wh_v1c_r3": [
+          123950,
+          10450,
+          9145,
+          0
+        ],
+        "wh_v1d_r1": [
+          128680,
+          5720,
+          5500,
+          0
+        ],
+        "wh_v1d_r2": [
+          131760,
+          2640,
+          2620,
+          0
+        ],
+        "wh_v1d_r3": [
+          127440,
+          6960,
+          5940,
+          840
+        ],
+        "im_v1c_r1": [
+          132470,
+          1930,
+          1700,
+          210
+        ],
+        "im_v1c_r2": [
+          128755,
+          5645,
+          5380,
+          160
+        ],
+        "im_v1c_r3": [
+          110221,
+          24179,
+          23840,
+          0
+        ],
+        "im_v1n_r1": [
+          126240,
+          8160,
+          6660,
+          160
+        ],
+        "im_v1n_r2": [
+          127080,
+          7320,
+          6980,
+          0
+        ],
+        "im_v1n_r3": [
+          128480,
+          5920,
+          5900,
+          0
+        ],
+        "rp_v1c_r1": [
+          131520,
+          2880,
+          2780,
+          0
+        ],
+        "rp_v1c_r2": [
+          123960,
+          10440,
+          8260,
+          1680
+        ],
+        "rp_v1c_r3": [
+          123630,
+          10770,
+          10720,
+          0
+        ],
+        "rp_v1r_r1": [
+          131680,
+          2720,
+          2660,
+          0
+        ],
+        "rp_v1r_r2": [
+          128740,
+          5660,
+          5440,
+          0
+        ],
+        "rp_v1r_r3": [
+          132630,
+          1770,
+          1750,
+          0
+        ]
+      },
+      "lost_totals": {
+        "lost": 186177,
+        "under_the_eight": 152450,
+        "more_than_half": 22,
+        "defaults_own": 3853,
+        "runs_with_the_defaults_own": 9,
+        "catch_alls_own": 0
+      },
+      "the_eight": [
+        "H01",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H09",
+        "H13",
+        "H14"
+      ],
+      "the_eight_govern": 60120,
+      "after_the_first": {
+        "im_v1c_r1": [
+          17,
+          null,
+          0,
+          null,
+          0,
+          0,
+          15
+        ],
+        "im_v1c_r2": [
+          29,
+          45,
+          4,
+          105,
+          4,
+          8,
+          27
+        ],
+        "im_v1c_r3": [
+          38,
+          74,
+          2,
+          105,
+          6,
+          8,
+          36
+        ],
+        "im_v1n_r1": [
+          17,
+          658,
+          0,
+          105,
+          1,
+          1,
+          15
+        ],
+        "im_v1n_r2": [
+          19,
+          85,
+          2,
+          105,
+          0,
+          2,
+          17
+        ],
+        "im_v1n_r3": [
+          18,
+          658,
+          0,
+          105,
+          3,
+          3,
+          16
+        ]
+      },
+      "after_the_first_totals": {
+        "either": 68,
+        "impasses": 612,
+        "most_in_a_run": 8,
+        "v1n": [
+          6,
+          54
+        ],
+        "after_case_1": [
+          12,
+          37
+        ]
+      },
+      "oncall": {
+        "IMPASSE": 0,
+        "CONFLICT": 3,
+        "ERROR": 59
+      },
+      "groups_of_rules": {
+        "many": [
+          "H08",
+          "H27",
+          "H28",
+          "H29"
+        ],
+        "few": [
+          "H03",
+          "H06",
+          "H12",
+          "H16",
+          "H18"
+        ]
+      },
+      "held": {
+        "H08": [
+          "H04",
+          "H05",
+          "H06",
+          "H07"
+        ],
+        "H27": [
+          "H02",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H10",
+          "H15",
+          "H17"
+        ],
+        "H28": [
+          "H01",
+          "H04",
+          "H05",
+          "H06",
+          "H09",
+          "H13",
+          "H14"
+        ],
+        "H29": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12",
+          "H13",
+          "H14",
+          "H15",
+          "H16",
+          "H17",
+          "H18",
+          "H19",
+          "H20",
+          "H21",
+          "H22",
+          "H24",
+          "H25",
+          "H26",
+          "H27"
+        ]
+      },
+      "crosses": {
+        "H08": 14,
+        "H27": 10,
+        "H28": 16,
+        "H29": 0
+      },
+      "governed": {
+        "H08": 6720,
+        "H27": 0,
+        "H28": 1770,
+        "H29": 2870
+      },
+      "held_listed_first": true,
+      "tickets_by_group": {
+        "many": 28,
+        "few": 39,
+        "none": 69
+      },
+      "as_declared": {
+        "impasses_im": true,
+        "at_the_defaults_im": true,
+        "by_text": true,
+        "impasses_at_h27": true,
+        "whole_defaults": true,
+        "catch_alls_over_the_space": true,
+        "space_medians": true,
+        "asks_at_the_defaults": true,
+        "gaps": true,
+        "weighed": true,
+        "case_0": true,
+        "case_1": true,
+        "ticket_1_asks": true,
+        "catch_all_whole_asks": true,
+        "tickets_50_64": true,
+        "lost": true,
+        "lost_totals": true,
+        "the_eight": true,
+        "the_eight_govern": true,
+        "after_the_first": true,
+        "after_the_first_totals": true,
+        "oncall": true,
+        "groups_of_rules": true,
+        "held": true,
+        "crosses": true,
+        "governed": true,
+        "held_listed_first": true,
+        "tickets_by_group": true,
+        "schedule": true,
+        "defaults": true,
+        "crossing": true,
+        "catch_all": true
+      }
+    },
+    "groups": {
+      "H01": {
+        "holds": [],
+        "group": "none"
+      },
+      "H02": {
+        "holds": [],
+        "group": "none"
+      },
+      "H03": {
+        "holds": [
+          "H01",
+          "H02"
+        ],
+        "group": "few"
+      },
+      "H04": {
+        "holds": [],
+        "group": "none"
+      },
+      "H05": {
+        "holds": [],
+        "group": "none"
+      },
+      "H06": {
+        "holds": [
+          "H05"
+        ],
+        "group": "few"
+      },
+      "H07": {
+        "holds": [],
+        "group": "none"
+      },
+      "H08": {
+        "holds": [
+          "H04",
+          "H05",
+          "H06",
+          "H07"
+        ],
+        "group": "many"
+      },
+      "H09": {
+        "holds": [],
+        "group": "none"
+      },
+      "H10": {
+        "holds": [],
+        "group": "none"
+      },
+      "H11": {
+        "holds": [],
+        "group": "none"
+      },
+      "H12": {
+        "holds": [
+          "H09",
+          "H10",
+          "H11"
+        ],
+        "group": "few"
+      },
+      "H13": {
+        "holds": [],
+        "group": "none"
+      },
+      "H14": {
+        "holds": [],
+        "group": "none"
+      },
+      "H15": {
+        "holds": [],
+        "group": "none"
+      },
+      "H16": {
+        "holds": [
+          "H07",
+          "H15"
+        ],
+        "group": "few"
+      },
+      "H17": {
+        "holds": [],
+        "group": "none"
+      },
+      "H18": {
+        "holds": [
+          "H17"
+        ],
+        "group": "few"
+      },
+      "H19": {
+        "holds": [],
+        "group": "none"
+      },
+      "H20": {
+        "holds": [],
+        "group": "none"
+      },
+      "H21": {
+        "holds": [],
+        "group": "none"
+      },
+      "H22": {
+        "holds": [],
+        "group": "none"
+      },
+      "H23": {
+        "holds": [],
+        "group": "none"
+      },
+      "H24": {
+        "holds": [],
+        "group": "none"
+      },
+      "H25": {
+        "holds": [],
+        "group": "none"
+      },
+      "H26": {
+        "holds": [],
+        "group": "none"
+      },
+      "H27": {
+        "holds": [
+          "H02",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H10",
+          "H15",
+          "H17"
+        ],
+        "group": "many"
+      },
+      "H28": {
+        "holds": [
+          "H01",
+          "H04",
+          "H05",
+          "H06",
+          "H09",
+          "H13",
+          "H14"
+        ],
+        "group": "many"
+      },
+      "H29": {
+        "holds": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12",
+          "H13",
+          "H14",
+          "H15",
+          "H16",
+          "H17",
+          "H18",
+          "H19",
+          "H20",
+          "H21",
+          "H22",
+          "H24",
+          "H25",
+          "H26",
+          "H27"
+        ],
+        "group": "many"
+      }
+    },
+    "the_defaults_from_the_text": {
+      "defaults": [
+        "H08",
+        "H27",
+        "H28",
+        "H29"
+      ],
+      "crossing": [
+        "H08",
+        "H27",
+        "H28"
+      ],
+      "catch_all": [
+        "H29"
+      ]
+    },
+    "transcriber": {
+      "v1c_r1": {
+        "escalations": 23,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 21,
+        "calls": 42,
+        "rules": [
+          "H13",
+          "H29",
+          "H19",
+          "H24",
+          "H16",
+          "H20",
+          "H11",
+          "H10",
+          "H18",
+          "H07",
+          "H12",
+          "H08",
+          "H14",
+          "H09",
+          "H26",
+          "H17",
+          "H01",
+          "H15",
+          "H03",
+          "H05",
+          "H02",
+          "H06",
+          "H04"
+        ],
+        "space_right": 134380,
+        "space_points": 134400,
+        "corpus_right": 1999,
+        "corpus_cases": 2000,
+        "recall_oncall": "1",
+        "recall_space": {
+          "T1_GENERAL": [
+            5200,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            36720,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            8180,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            50400,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            16440,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            6300,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            4300,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 22,
+        "listed_v1b": 148,
+        "listed_v1c": 108,
+        "not_sent": 3,
+        "left_out": {
+          "inside": 6,
+          "containing": 29,
+          "governed": 5
+        }
+      },
+      "v1c_r2": {
+        "escalations": 22,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 20,
+        "calls": 40,
+        "rules": [
+          "H13",
+          "H29",
+          "H24",
+          "H18",
+          "H11",
+          "H20",
+          "H16",
+          "H12",
+          "H03",
+          "H10",
+          "H01",
+          "H19",
+          "H14",
+          "H07",
+          "H08",
+          "H09",
+          "H26",
+          "H17",
+          "H15",
+          "H02",
+          "H06",
+          "H04"
+        ],
+        "space_right": 132280,
+        "space_points": 134400,
+        "corpus_right": 1996,
+        "corpus_cases": 2000,
+        "recall_oncall": "2/3",
+        "recall_space": {
+          "T1_GENERAL": [
+            5200,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            36720,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            8180,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            50400,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            16440,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            4200,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            4300,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 21,
+        "listed_v1b": 132,
+        "listed_v1c": 98,
+        "not_sent": 3,
+        "left_out": {
+          "inside": 3,
+          "containing": 29,
+          "governed": 2
+        }
+      },
+      "v1c_r3": {
+        "escalations": 23,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 21,
+        "calls": 42,
+        "rules": [
+          "H13",
+          "H29",
+          "H19",
+          "H24",
+          "H18",
+          "H11",
+          "H20",
+          "H12",
+          "H03",
+          "H16",
+          "H14",
+          "H01",
+          "H10",
+          "H08",
+          "H09",
+          "H26",
+          "H07",
+          "H17",
+          "H15",
+          "H02",
+          "H05",
+          "H06",
+          "H04"
+        ],
+        "space_right": 134380,
+        "space_points": 134400,
+        "corpus_right": 1999,
+        "corpus_cases": 2000,
+        "recall_oncall": "1",
+        "recall_space": {
+          "T1_GENERAL": [
+            5200,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            36720,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            8180,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            50400,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            16440,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            6300,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            4300,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 22,
+        "listed_v1b": 148,
+        "listed_v1c": 111,
+        "not_sent": 3,
+        "left_out": {
+          "inside": 3,
+          "containing": 32,
+          "governed": 2
+        }
+      },
+      "v1c_smoke": {
+        "escalations": 9,
+        "impasses": 2,
+        "conflicts": 0,
+        "errors": 7,
+        "calls": 16,
+        "rules": [
+          "H13",
+          "H29",
+          "H19",
+          "H18",
+          "H10",
+          "H20",
+          "H12",
+          "H03",
+          "H11"
+        ],
+        "space_right": 49420,
+        "space_points": 134400,
+        "corpus_right": 1107,
+        "corpus_cases": 2000,
+        "recall_oncall": "0",
+        "recall_space": {
+          "T1_GENERAL": [
+            5220,
+            5220
+          ],
+          "T2_TECHNICAL": [
+            28960,
+            36720
+          ],
+          "T3_ENGINEERING": [
+            0,
+            8180
+          ],
+          "BILLING_SPECIALIST": [
+            6840,
+            6840
+          ],
+          "SECURITY_INCIDENT": [
+            0,
+            50400
+          ],
+          "ACCOUNT_MANAGER": [
+            7680,
+            16440
+          ],
+          "ONCALL_ESCALATION": [
+            0,
+            6300
+          ],
+          "SELF_SERVICE_DEFLECT": [
+            720,
+            4300
+          ]
+        },
+        "cover": 1,
+        "stopped_at": null,
+        "rounds": 8,
+        "listed_v1b": 20,
+        "listed_v1c": 10,
+        "not_sent": 1,
+        "left_out": {
+          "inside": 2,
+          "containing": 8
+        }
+      }
+    },
+    "pools": {
+      "n": {
+        "0": [
+          "whole",
+          "whole"
+        ],
+        "1": [
+          "whole",
+          "wrong_queue",
+          "other",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "2": [
+          "whole",
+          "whole"
+        ],
+        "3": [
+          "whole",
+          "whole"
+        ],
+        "4": [
+          "whole",
+          "whole"
+        ],
+        "6": [
+          "whole",
+          "whole"
+        ],
+        "7": [
+          "whole",
+          "whole"
+        ],
+        "8": [
+          "whole",
+          "whole"
+        ],
+        "9": [
+          "whole",
+          "whole"
+        ],
+        "10": [
+          "whole",
+          "other"
+        ],
+        "13": [
+          "whole",
+          "whole"
+        ],
+        "15": [
+          "whole",
+          "whole"
+        ],
+        "16": [
+          "whole",
+          "whole"
+        ],
+        "17": [
+          "whole",
+          "whole"
+        ],
+        "18": [
+          "whole",
+          "whole"
+        ],
+        "19": [
+          "whole",
+          "whole"
+        ],
+        "21": [
+          "whole",
+          "wrong_queue",
+          "wrong_queue",
+          "other",
+          "other",
+          "other"
+        ],
+        "22": [
+          "other",
+          "other"
+        ],
+        "23": [
+          "whole",
+          "whole"
+        ],
+        "25": [
+          "whole",
+          "whole"
+        ],
+        "26": [
+          "whole",
+          "whole"
+        ],
+        "28": [
+          "other",
+          "wrong_queue"
+        ],
+        "29": [
+          "whole",
+          "whole"
+        ],
+        "33": [
+          "other",
+          "other"
+        ],
+        "34": [
+          "whole",
+          "whole"
+        ],
+        "35": [
+          "other",
+          "whole"
+        ],
+        "38": [
+          "whole",
+          "whole"
+        ],
+        "42": [
+          "whole",
+          "other"
+        ],
+        "44": [
+          "whole",
+          "whole"
+        ],
+        "45": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "46": [
+          "whole",
+          "wrong_queue"
+        ],
+        "49": [
+          "whole",
+          "whole"
+        ],
+        "50": [
+          "other",
+          "whole",
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "55": [
+          "whole",
+          "whole"
+        ],
+        "57": [
+          "whole",
+          "whole"
+        ],
+        "58": [
+          "whole",
+          "whole"
+        ],
+        "64": [
+          "whole",
+          "other",
+          "whole",
+          "other",
+          "other",
+          "whole"
+        ],
+        "68": [
+          "wrong_queue",
+          "cut_by_one"
+        ],
+        "69": [
+          "wrong_queue",
+          "whole"
+        ],
+        "75": [
+          "whole",
+          "whole"
+        ],
+        "77": [
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "78": [
+          "whole",
+          "whole"
+        ],
+        "80": [
+          "whole",
+          "other"
+        ],
+        "86": [
+          "whole",
+          "wrong_queue",
+          "whole",
+          "wrong_queue",
+          "other",
+          "whole"
+        ],
+        "91": [
+          "whole",
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other"
+        ],
+        "92": [
+          "whole",
+          "whole"
+        ],
+        "96": [
+          "whole",
+          "cut_by_one"
+        ],
+        "102": [
+          "other",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "103": [
+          "whole",
+          "whole"
+        ],
+        "105": [
+          "whole",
+          "other",
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "106": [
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "107": [
+          "other",
+          "other"
+        ],
+        "111": [
+          "whole",
+          "whole"
+        ],
+        "120": [
+          "wrong_queue",
+          "other",
+          "other",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "123": [
+          "whole",
+          "whole"
+        ],
+        "131": [
+          "whole",
+          "wrong_queue"
+        ],
+        "135": [
+          "whole",
+          "whole"
+        ],
+        "138": [
+          "whole",
+          "whole"
+        ],
+        "141": [
+          "whole",
+          "whole"
+        ],
+        "147": [
+          "whole",
+          "whole",
+          "other",
+          "other",
+          "other",
+          "whole"
+        ],
+        "148": [
+          "whole",
+          "whole"
+        ],
+        "155": [
+          "whole",
+          "whole"
+        ],
+        "158": [
+          "whole",
+          "whole"
+        ],
+        "162": [
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other",
+          "other"
+        ],
+        "163": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "168": [
+          "whole",
+          "other"
+        ],
+        "172": [
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "180": [
+          "whole",
+          "whole"
+        ],
+        "192": [
+          "whole",
+          "other"
+        ],
+        "199": [
+          "other",
+          "other"
+        ],
+        "227": [
+          "whole",
+          "whole"
+        ],
+        "228": [
+          "whole",
+          "whole"
+        ],
+        "238": [
+          "whole",
+          "whole"
+        ],
+        "245": [
+          "whole",
+          "whole"
+        ],
+        "257": [
+          "whole",
+          "whole"
+        ],
+        "260": [
+          "wrong_queue",
+          "whole"
+        ],
+        "265": [
+          "whole",
+          "whole"
+        ],
+        "271": [
+          "whole",
+          "whole"
+        ],
+        "278": [
+          "whole",
+          "wrong_queue"
+        ],
+        "282": [
+          "whole",
+          "whole"
+        ],
+        "294": [
+          "whole",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "301": [
+          "whole",
+          "whole",
+          "whole",
+          "other",
+          "other",
+          "whole"
+        ],
+        "316": [
+          "whole",
+          "wrong_queue"
+        ],
+        "338": [
+          "whole",
+          "whole"
+        ],
+        "339": [
+          "wrong_queue",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "342": [
+          "whole",
+          "whole"
+        ],
+        "346": [
+          "whole",
+          "whole"
+        ],
+        "367": [
+          "whole",
+          "wrong_queue"
+        ],
+        "369": [
+          "whole",
+          "other"
+        ],
+        "388": [
+          "wrong_queue",
+          "whole",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "401": [
+          "whole",
+          "other"
+        ],
+        "402": [
+          "whole",
+          "whole"
+        ],
+        "448": [
+          "whole",
+          "whole"
+        ],
+        "456": [
+          "whole",
+          "whole"
+        ],
+        "467": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "476": [
+          "whole",
+          "whole"
+        ],
+        "511": [
+          "whole",
+          "whole"
+        ],
+        "530": [
+          "whole",
+          "whole"
+        ],
+        "564": [
+          "whole",
+          "whole"
+        ],
+        "566": [
+          "wrong_queue",
+          "whole"
+        ],
+        "567": [
+          "whole",
+          "whole"
+        ],
+        "580": [
+          "whole",
+          "other"
+        ],
+        "587": [
+          "whole",
+          "whole"
+        ],
+        "599": [
+          "whole",
+          "whole"
+        ],
+        "642": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole"
+        ],
+        "658": [
+          "whole",
+          "whole",
+          "other",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "676": [
+          "whole",
+          "whole"
+        ],
+        "688": [
+          "whole",
+          "whole"
+        ],
+        "710": [
+          "whole",
+          "whole"
+        ],
+        "725": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "739": [
+          "whole",
+          "whole"
+        ],
+        "751": [
+          "whole",
+          "whole"
+        ],
+        "761": [
+          "whole",
+          "whole"
+        ],
+        "762": [
+          "whole",
+          "whole",
+          "other",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "770": [
+          "whole",
+          "whole"
+        ],
+        "805": [
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "wrong_queue",
+          "whole"
+        ],
+        "816": [
+          "whole",
+          "whole"
+        ],
+        "855": [
+          "whole",
+          "other",
+          "cut_by_one",
+          "cut_by_one",
+          "whole",
+          "cut_by_one"
+        ],
+        "954": [
+          "whole",
+          "whole"
+        ],
+        "982": [
+          "whole",
+          "whole"
+        ],
+        "1063": [
+          "whole",
+          "whole"
+        ],
+        "1160": [
+          "other",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1229": [
+          "whole",
+          "whole"
+        ],
+        "1234": [
+          "whole",
+          "whole"
+        ],
+        "1235": [
+          "whole",
+          "whole"
+        ],
+        "1264": [
+          "whole",
+          "whole"
+        ],
+        "1318": [
+          "whole",
+          "cut_by_one",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "whole"
+        ],
+        "1432": [
+          "whole",
+          "whole"
+        ],
+        "1514": [
+          "whole",
+          "cut_by_one"
+        ],
+        "1704": [
+          "whole",
+          "whole"
+        ],
+        "1783": [
+          "whole",
+          "whole"
+        ],
+        "1802": [
+          "whole",
+          "whole"
+        ],
+        "1807": [
+          "whole",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "wrong_queue"
+        ],
+        "1871": [
+          "whole",
+          "whole"
+        ],
+        "1951": [
+          "whole",
+          "whole"
+        ],
+        "1998": [
+          "whole",
+          "whole",
+          "whole"
+        ]
+      },
+      "i": {
+        "0": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1": [
+          "other",
+          "wrong_queue",
+          "whole",
+          "wrong_queue",
+          "whole",
+          "other",
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other",
+          "other"
+        ],
+        "2": [
+          "other",
+          "cut_by_one",
+          "whole",
+          "cut_by_one",
+          "cut_by_one",
+          "cut_by_one",
+          "whole",
+          "cut_by_one"
+        ],
+        "3": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "4": [
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "6": [
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "7": [
+          "wrong_queue",
+          "whole",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "8": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "9": [
+          "whole",
+          "wrong_queue",
+          "whole",
+          "whole"
+        ],
+        "10": [
+          "whole",
+          "whole",
+          "other",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "13": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "other",
+          "whole"
+        ],
+        "15": [
+          "other",
+          "whole",
+          "other",
+          "whole",
+          "other"
+        ],
+        "16": [
+          "other",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "17": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "18": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "19": [
+          "cut_by_one",
+          "whole",
+          "cut_by_one",
+          "whole",
+          "whole"
+        ],
+        "21": [
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "22": [
+          "other",
+          "whole",
+          "cut_by_one",
+          "whole"
+        ],
+        "23": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "25": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "26": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "28": [
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "29": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "33": [
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "34": [
+          "other",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "35": [
+          "other",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "other",
+          "whole"
+        ],
+        "38": [
+          "other",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "42": [
+          "whole",
+          "other",
+          "whole",
+          "other"
+        ],
+        "44": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "45": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "46": [
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "49": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "50": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "55": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "57": [
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "58": [
+          "other",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "64": [
+          "other",
+          "wrong_queue",
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "68": [
+          "other",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "69": [
+          "whole",
+          "wrong_queue",
+          "whole",
+          "wrong_queue"
+        ],
+        "75": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "77": [
+          "whole",
+          "whole",
+          "other",
+          "whole"
+        ],
+        "78": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "80": [
+          "other",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "85": [
+          "other"
+        ],
+        "86": [
+          "other",
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "whole",
+          "other",
+          "other"
+        ],
+        "91": [
+          "other",
+          "whole",
+          "whole",
+          "other",
+          "other",
+          "other",
+          "wrong_queue",
+          "other"
+        ],
+        "92": [
+          "whole",
+          "other",
+          "whole",
+          "other"
+        ],
+        "96": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "102": [
+          "other",
+          "wrong_queue",
+          "whole",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "whole"
+        ],
+        "103": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "105": [
+          "other",
+          "other",
+          "whole",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "106": [
+          "whole",
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "107": [
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "111": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "120": [
+          "other",
+          "wrong_queue",
+          "other",
+          "whole",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "other"
+        ],
+        "123": [
+          "other",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "131": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "135": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "138": [
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "141": [
+          "whole",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "147": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "other",
+          "other"
+        ],
+        "148": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "155": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "158": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "162": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "163": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other"
+        ],
+        "168": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "172": [
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "178": [
+          "whole"
+        ],
+        "180": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "192": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "199": [
+          "whole",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "227": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "228": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "238": [
+          "whole",
+          "cut_by_one",
+          "whole",
+          "whole"
+        ],
+        "245": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "257": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "260": [
+          "whole",
+          "wrong_queue",
+          "wrong_queue",
+          "whole"
+        ],
+        "265": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "271": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "278": [
+          "cut_by_one",
+          "wrong_queue",
+          "whole",
+          "wrong_queue"
+        ],
+        "282": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "294": [
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "301": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "whole",
+          "other"
+        ],
+        "316": [
+          "wrong_queue",
+          "whole",
+          "whole",
+          "wrong_queue"
+        ],
+        "338": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "339": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "wrong_queue",
+          "other",
+          "other"
+        ],
+        "342": [
+          "whole",
+          "other",
+          "whole",
+          "cut_by_one",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "346": [
+          "cut_by_one",
+          "cut_by_one",
+          "whole",
+          "whole"
+        ],
+        "367": [
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "wrong_queue"
+        ],
+        "369": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "388": [
+          "other",
+          "whole",
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "394": [
+          "whole"
+        ],
+        "401": [
+          "other",
+          "wrong_queue",
+          "other",
+          "whole"
+        ],
+        "402": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "448": [
+          "whole",
+          "whole",
+          "cut_by_one",
+          "whole"
+        ],
+        "456": [
+          "other",
+          "whole",
+          "wrong_queue",
+          "whole"
+        ],
+        "467": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "476": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "511": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "530": [
+          "cut_by_one",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "564": [
+          "cut_by_one",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "566": [
+          "other",
+          "whole",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "567": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "whole"
+        ],
+        "580": [
+          "wrong_queue",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "587": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "599": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "642": [
+          "whole",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "other"
+        ],
+        "658": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "other"
+        ],
+        "676": [
+          "whole",
+          "whole",
+          "other",
+          "whole"
+        ],
+        "688": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "710": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "725": [
+          "wrong_queue",
+          "whole",
+          "other",
+          "other",
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "other"
+        ],
+        "739": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "751": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "761": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "762": [
+          "whole",
+          "other",
+          "other",
+          "whole",
+          "other",
+          "whole",
+          "other",
+          "other"
+        ],
+        "770": [
+          "whole",
+          "whole",
+          "whole",
+          "wrong_queue"
+        ],
+        "805": [
+          "whole",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "other"
+        ],
+        "816": [
+          "whole",
+          "wrong_queue",
+          "cut_by_one",
+          "whole"
+        ],
+        "855": [
+          "whole",
+          "whole",
+          "wrong_queue",
+          "other",
+          "cut_by_one",
+          "wrong_queue",
+          "other",
+          "wrong_queue"
+        ],
+        "954": [
+          "other",
+          "whole",
+          "whole",
+          "other",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "982": [
+          "whole",
+          "whole",
+          "cut_by_one",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1063": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1160": [
+          "whole",
+          "other",
+          "whole",
+          "other",
+          "whole",
+          "other",
+          "other",
+          "whole"
+        ],
+        "1229": [
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue",
+          "wrong_queue"
+        ],
+        "1234": [
+          "cut_by_one",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1235": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "1264": [
+          "whole",
+          "other",
+          "whole",
+          "whole"
+        ],
+        "1318": [
+          "other",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "cut_by_one",
+          "cut_by_one",
+          "wrong_queue",
+          "cut_by_one"
+        ],
+        "1432": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1514": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1704": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1783": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1802": [
+          "whole",
+          "other",
+          "other",
+          "other"
+        ],
+        "1807": [
+          "wrong_queue",
+          "other",
+          "wrong_queue",
+          "wrong_queue",
+          "whole",
+          "whole",
+          "whole",
+          "cut_by_one"
+        ],
+        "1871": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1951": [
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ],
+        "1998": [
+          "whole",
+          "whole",
+          "whole",
+          "whole"
+        ]
+      }
+    },
+    "schedule": [
+      [
+        "v1m",
+        1
+      ],
+      [
+        "v1n",
+        1
+      ],
+      [
+        "v1m",
+        2
+      ],
+      [
+        "v1n",
+        2
+      ],
+      [
+        "v1m",
+        3
+      ],
+      [
+        "v1n",
+        3
+      ]
+    ],
+    "schedule_as_declared": true,
+    "channels": {
+      "v1m_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "v1n_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "v1m_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "v1n_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "v1m_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      },
+      "v1n_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      }
+    },
+    "streams": {
+      "r1": {
+        "seed": "PLAN_CHANNEL/channel/97/r1",
+        "sha16": "1347b9525a1e06a3"
+      },
+      "r2": {
+        "seed": "PLAN_CHANNEL/channel/97/r2",
+        "sha16": "e81548d721b99577"
+      },
+      "r3": {
+        "seed": "PLAN_CHANNEL/channel/97/r3",
+        "sha16": "1f60e3d5e68553d4"
+      },
+      "smoke": {
+        "seed": "PLAN_CHANNEL/channel/97/smoke",
+        "sha16": "029047351ae2d471"
+      }
+    },
+    "texts_sha16": {
+      "v1n": {
+        "system_prompt": "7b883f03a863d647",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd",
+        "notice_base": "24b1b5c42568dd32"
+      },
+      "v1m": {
+        "system_prompt": "7b883f03a863d647",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd",
+        "notice_base": "6348841de1884ded"
+      }
+    },
+    "fingerprints": {
+      "v1n": "c8808ef1bf07d1f6",
+      "v1m": "7a277101486a4763"
+    },
+    "base_text": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n",
+    "notice_texts": {
+      "v1n": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n\nAVISO DEL MOTOR: ninguna regla de la base casa este ticket. Por eso no ha podido\ndecidirlo.\n",
+      "v1m": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n\nAVISO DEL MOTOR: ninguna regla de la base casa este ticket. Por eso no ha podido\ndecidirlo.\nSi la regla que falta contiene otras reglas de la lista, escribela entera: las\nque caen dentro de ella siguen en pie y le ganan alli sin declarar nada.\n"
+    }
+  }
+}
