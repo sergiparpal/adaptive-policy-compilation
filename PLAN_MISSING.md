@@ -1,15 +1,19 @@
 # PLAN_MISSING — the loop whose first call is told, at an impasse, to write a missing rule that holds others whole, beside v1n, under half the errors reported
 
-**Status: drafted by Claude on 2026-12-05, unsigned.** Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
-record is written until Sergi has signed §0.** The signature has to land before
-any figure named here exists, in its own commit, staged by name. That includes
-Stage A, which spends nothing: §11 says why.
+**Status: drafted by Claude on 2026-12-05, completed against its package the
+same day, unsigned.** Under hard rule 2 of `CLAUDE.md` a model may draft a band
+and may not sign it. **Nothing runs and no record is written until Sergi has
+signed §0.** The signature has to land before any figure named here exists, in
+its own commit, staged by name. That includes Stage A, which spends nothing: §11
+says why.
 - **§2's choices are Sergi's.** Each carries the drafter's recommendation but
   §2.5, which carries none, and each is his to overrule at signature.
-- **§§5 to 11 describe a package, `missing/`, which is not written yet.** They
-  are to be written against it before the signature, as `PLAN_IMPASSE.md`'s
-  were, and §0 is to say what writing it showed, in a dated addition.
+- **Sergi asked on 2026-12-05 for the package to be written against this
+  draft**, and it implements §2's recommendations as drafted. He has chosen
+  none of them yet.
+- **§§5 to 11 are written against the package, `missing/`**, and §0 says what
+  writing it showed, in a dated addition. Each later correction is dated in
+  place.
 
 **Asked for by Sergi on 2026-12-05**, after a reading of what the project leaves
 open, in which the drafter named this plan as the next step.
@@ -259,6 +263,73 @@ Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
 
+**[Added before signature, 2026-12-05] What writing the package showed.** Sergi
+asked for the package on 2026-12-05, and it was written the same day, against
+this draft. Its checks and its scorer were run before the signature.
+
+- **`MS-g1` to `MS-g3` pass**, with the suite green, in `python3 -m missing.run
+  --dry-run`. They print whether each check passes, and no figure.
+- **v1n is `PLAN_IMPASSE.md`'s v1n, on its runs' own answers.** Served each of
+  that plan's three v1n runs' answers by `placement.gates.Replay`, this plan's
+  v1n gives back the run's rules and causes, case for case, and sends the notice
+  at exactly the run's `notice_at`: 54 impasse escalations, 17, 19 and 18.
+  - **With the sentence held off**, v1m's proposer sends v1n's messages at every
+    one of the three runs' 266 calls, byte for byte, and leaves the same record.
+    **With the notice held off too**, it sends v1c's.
+  - **With the sentence**, it sends v1n's messages but for the one paragraph at
+    the 96 calls of the 54 impasse escalations, and v1c's at the other 170. The
+    sentence was sent at exactly the records' impasses, and at no other case.
+  - **At the 51 of those impasses whose ticket is one of `PLAN_HALVES.md`'s
+    136**, v1m's first call is `PLAN_DEFAULT.md`'s arm `n`'s ask, byte for byte,
+    and v1n's is arm `i`'s.
+- **§0's figures came back as declared, and one passage of figure 4's text did
+  not.** `MS-g2` recomputes figures 1 to 9 from the records, the text and the
+  seed, and prints only whether each is `DECLARED`'s: every one is. A test that
+  reads §0's text against `DECLARED` found that figure 4 had swapped two of
+  ticket 1's counts under `n`. `DECLARED` and the records give *other* in 2 and
+  another queue in 1, and the text is corrected to say so.
+- **Stage C's scorer was run in memory, to test the code**, and nothing was
+  written. `PLAN_IMPASSE.md`'s three v1c runs stood in for v1n, and its three
+  v1n runs for v1m. Only whether each value agreed was printed.
+  - **Its six rows gave back figures §0 already declares, or a record already
+    publishes**: `MS-a` and `MS-b` figure 1's pooled shares, 4 of 10 against 1
+    of 15 at `D×` and 0 of 8 against 1 of 14 at the catch-all; `MS-c`, `MS-d`
+    and `MS-e` the values `IM-c`, `IM-d` and `IM-e` read; and `MS-f` 4 of 4,
+    figure 2's whole defaults under v1n.
+  - **Its reported row was computed and not printed.**
+- **A draft the DSL refuses is classed *no rule*, as §6.21 asks.**
+  `impasse/references.py`'s reading of the drafts raises on one, inside
+  `placement/oncall.py`'s `draft_ext`, as `PLAN_DEFAULT.md`'s Stage C did.
+  `missing/references.py`'s `classable` empties such a draft's conditions on a
+  copy of the record before any reading, so that it is classed as `draft_ext`
+  declares. Tests run the scorer on such a rule and on an empty object, both
+  written by hand.
+- **No rule of §0 changed, and no line, and one passage was made explicit.**
+  Leaving a run out of a pooled share can empty an arm's denominator, and §0 did
+  not say what that does to *thin*. It turns nothing, as `impasse/score.py` read
+  `IM-b`, and a row's minimum decides whether it has a value, not whether it is
+  thin. §0's paragraph on *thin* now says so, dated. Each row's record names the
+  arms that thin it, so that `MS-g` lists the verdicts thin both ways.
+- **Which side had the label was checked against the code**, as §0 asks, and the
+  table stands. The sentence is `default/prompts.py`'s, and names no queue, no
+  rule and no ticket. v1m's proposer is told the cause by
+  `impasse.protocol.propose_v1n`'s flag, which the loop sets from the
+  escalation's cause and nothing else. `MS-g2` reads the proposer's path, its
+  names and its string literals, for anything of the truth.
+- **Three passages of the draft were corrected**, none in a row or a band.
+  - §5.5's pool of arm `i`'s draws holds `PLAN_IMPASSE.md`'s smoke run, which
+    ran v1n, as `impasse/draws.py` pools smoke runs.
+  - §9's console prints no conflicts, as `impasse/run.py`'s does not.
+  - §11's plumbing names the README's tree.
+- **One closed thread's test count was stale, and was corrected.**
+  `tests/test_writer_lists.py` said twenty-nine modules, twenty-six of them
+  gated, while its set had held thirty since `PLAN_DEFAULT.md`'s package. It now
+  says thirty-one and twenty-eight. The correction travels with the package.
+- **What was printed while writing it, and is read by no row.** The keys of one
+  of `PLAN_DEFAULT.md`'s session records, and its first row without its rule,
+  reasoning or call attempts: arm `s`'s answer at ticket 50, which named
+  `T1_GENERAL`. No other answer was printed.
+
 **The runs.** `R = 3` runs per arm. Each run is `PLAN_REUSE.md`'s loop over the
 2,000 cases of `generate_corpus(2000, seed=17)`, with a fresh rung 2 engine. Its
 trigger is `PLAN_CHANNEL.md`'s channel at coverage 1/2. Run `k` of either arm
@@ -337,8 +408,11 @@ not in the scorer, which is where `PLAN_AUTHORSHIP.md`'s `E-c` lost its verdict.
   side of its line: `PLAN_MANUAL.md`'s test, as every loop plan since
   `PLAN_PLACEMENT.md` applied it. **A verdict on a pooled share is labelled
   *thin*** when leaving out any one run of an arm the row reads would put it on
-  the other side, as `PLAN_IMPASSE.md`'s `IM-b` was read. The label does not
-  change the verdict.
+  the other side, as `PLAN_IMPASSE.md`'s `IM-b` was read. **[Added before
+  signature, 2026-12-05]** A run whose leaving out empties its arm's
+  denominator leaves no share, and turns nothing, as `impasse/score.py` read
+  `IM-b`. A row's minimum, below, decides whether it has a value, not whether it
+  is thin. The label does not change the verdict.
 - **A verdict thin both ways** is one that a run of either arm would turn. It
   says that the runs of both arms straddle the line, as two of
   `PLAN_REPORTED.md`'s did, and the findings say so beside it.
@@ -587,6 +661,19 @@ but what the repository and the agent's notes hold, and in it the drafter read:
     `tests/test_impasse.py` and `tests/test_default.py`.
   - **Level 3's system prompt**: the lines of twelve of its rules, `H01`, `H04`
     to `H09`, `H13`, `H14` and `H27` to `H29`.
+  - **[Added before signature, 2026-12-05] While writing the package**:
+    `impasse/plan.py`, `protocol.py`, `references.py`, `gates.py`, `sample.py`,
+    `run.py` and `score.py`, whole, and `tests/test_impasse.py`, whole. In part:
+    `impasse/draws.py`'s opening and its pooling; `impasse/lost.py`'s opening
+    and readers; `reported/gates.py` and `reported/score.py`; `default/plan.py`,
+    `default/gates.py`, `default/score.py` and `default/catchall.py`;
+    `channel/gates.py`'s replay and `channel/score.py`'s rows;
+    `placement/score.py`'s and `reasoned_loop/score.py`'s verdict words;
+    `whole/protocol.py`'s `messages_for`; `placement/cost.py`'s `draft_class`;
+    `cause/plan.py`'s sessions; `reasoned_loop/protocol.py`'s request; the lines
+    of `rung2/engine2.py` and `harness/dsl.py` that refuse an operator; and the
+    registries the package touched, with `tests/test_default.py`'s lines on
+    seeds.
 - **The agent's notes**, and the drafting kits `PLAN_DEFAULT.md`'s and
   `PLAN_REPORTED.md`'s drafter left outside the tree.
 - **The three analytical documents `CLAUDE.md` asks a new one to read first.** A
@@ -695,7 +782,7 @@ groups; figure 9 reads the seed.
      `PLAN_REPORTED.md`'s v1r r1.
    - **In `PLAN_DEFAULT.md`'s asks, ticket 1 drew six answers an arm.** Under `n`:
      a rule over the space in 2, a whole draft narrower than the space,
-     *severity 3 or more*, in 1, *other* in 1 and another queue in 2. Under `i`:
+     *severity 3 or more*, in 1, *other* in 2 and another queue in 1. Under `i`:
      a rule over the space in 2, *other* in 2 and another queue in 2. Under `e`,
      a rule over the space in 5.
    - **Over the catch-all's 12 tickets**, the whole answers were rules over the
@@ -1478,8 +1565,8 @@ Both arms run `PLAN_CHANNEL.md`'s channel arm, called through `placement/`.
 - **The asks each first call is set beside**: every closed record that sent the
   same prompt, as `impasse/draws.py` pools them. For v1m's first calls at an
   impasse that is `PLAN_DEFAULT.md`'s arm `n`; for v1n's, arm `i` in
-  `PLAN_CAUSE.md`'s and `PLAN_DEFAULT.md`'s sessions, and v1n's first calls in
-  `PLAN_IMPASSE.md`'s runs.
+  `PLAN_CAUSE.md`'s and `PLAN_DEFAULT.md`'s sessions, and v1n's first calls at
+  an impasse in `PLAN_IMPASSE.md`'s smoke run and its three v1n runs.
 
 ---
 
@@ -1618,6 +1705,25 @@ earlier records not yet committed, and so do placeholder files a sandbox leaves
 untracked at the root. The supervisor commits each record before the next run,
 and `code_dirty` is what identifies the code.
 
+**[Added before signature, 2026-12-05] Found writing the package.**
+
+- **The flag is v1n's, called.** v1m adds one attribute to v1n's proposer, and
+  no flag of its own, so `propose_v1n` tells both arms the cause and clears it
+  in a `finally`, as `tests/test_impasse.py` pins. A test here pins that a loop
+  under v1m leaves v1n's record, with the sentence at its impasses alone.
+- **A draft the DSL refuses raises inside `impasse/references.py`'s reading**,
+  through `placement/oncall.py`'s `draft_ext`. `missing/references.py`'s
+  `classable` empties such a draft's conditions on a copy first, and a test pins
+  that the record itself is left as it was.
+- **Leaving a run out can empty a pooled share's denominator.** §0 now says what
+  that does to *thin* (*What writing the package showed*).
+- **The text of a figure can drift from `DECLARED`.** A test reads each of §0's
+  figures in the text against `DECLARED`, and found one swap, corrected before
+  the signature.
+- **A writer list's count can lag its set.** `tests/test_writer_lists.py` named
+  one module fewer than its set held, and nothing failed. The count is corrected
+  with the package.
+
 ---
 
 ## 7. Blocking checks, before any record is written
@@ -1741,10 +1847,10 @@ answers.
 
 **The console prints counts**, as `impasse/run.py`'s does: as a run goes, the
 cases, the rules, the escalations and the calls; at its end, the rules, the
-escalations, the conflicts, the failed proposals, the rules refused, the calls
-and whether the cap stopped the run. It prints no queue and no class, and
-nothing from which `impasses(r)` can be read, since the escalations it counts
-mix the impasses with the reported errors.
+escalations, the failed proposals, the rules refused, the calls and whether the
+cap stopped the run. It prints no queue and no class, and nothing from which
+`impasses(r)` can be read, since the escalations it counts mix the impasses with
+the reported errors.
 
 **Who launches them** is Sergi's choice at signature (§2.5).
 
@@ -1905,8 +2011,8 @@ v1n's protocol is `impasse/protocol.py`'s.
 - **The seed.** `tests/test_reported.py` and `tests/test_default.py` read the
   seeds below their own plans', so a larger seed passes them.
   `tests/test_missing.py` reads the seeds below its own.
-- **The README's table of writers** gains its rows, and so does its table of
-  tests.
+- **The README** gains the package in its tree, its rows in the table of
+  writers, and its line in the table of tests.
 
 **The list of modules allowed to see the oracle does not grow.** Tests touch no
 network.
