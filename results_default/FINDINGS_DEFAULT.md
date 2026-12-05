@@ -40,6 +40,19 @@ repository's.** Empty placeholder files sat untracked in the repository's root
 throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 `PLAN_DECIDED.md`'s records. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-05] And two POST-RUN records.** [`day.json`](day.json) is the
+POST-RUN reading of whether the impasse notice moved between the periods by the
+draw or by the day, and [`catchall.json`](catchall.json) the reading of why the
+catch-all resists the notice's sentence. Stage C left both free.
+- **`day.json` was written from `1cd4d4b`**, on the branch `default-readings`:
+  the commit that carries the reading and its expectation. Its code digest is
+  `115661ca1029c29b`, because `default/day.py` was added after Stage C.
+- **`catchall.json` was written from `e112d71`**, on the same branch: the commit
+  that carries that reading and its expectation. Its code digest is
+  `2a89d709ab12e7a5`, because `default/catchall.py` was added after the first.
+- **Each `_env` says `git_dirty`**, for the same files, and `code_dirty` is
+  false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **All three stages ran between 2026-12-03 and 2026-12-04. `DF-b`, `DF-c` and
@@ -401,12 +414,28 @@ statistic is 0.5263 (10/19), `DF-c`'s 0.0614 (7/114) and `DF-d`'s −0.2982
 1. **Why the catch-all resists.** `H29` holds every other rule and needs no side.
    The notice's sentence wrote it whole in 25 of 72 answers. The notes and the
    reasoning are recorded whole. Free on the records.
+
+   **[NOTE 2026-12-05] Read POST-RUN: in part by what its class counts, mostly by
+   the slices.** Rules of the catch-all's own queue decide 2,350 of its part's
+   5,220 points above it, a share no other default's part holds. The sentences
+   wrote what the catch-all decides itself, the pro tier at the severities from
+   3, where the other arms seldom did, and left `H28`'s tiers to `H28`. Counted
+   whole, those answers bring `n` within one answer of `DF-e`'s midpoint on the
+   held-out answers. Most of what `n` did not write whole there is its ticket's
+   combination, as under the notice alone. *Why the catch-all resists the
+   notice's sentence*, below.
 2. **Why the system prompt's sentence lost the queue.** At `T_D` it named another
    queue in 34 of 168 answers, against the impasse notice's 25. Free on the
    records.
 3. **Why the notice's sentence raised the region at the tickets of the few and of
    none**, where its condition, a missing rule that holds others, is true for
    the few and false for none. Free on the records.
+
+   **[NOTE 2026-12-05] The draw-or-day reading bears on it.** Between the periods
+   the impasse notice fell at the tickets of the few and of none, and not at the
+   defaults'. In December the sentence stood above it at `T_O` by about what it
+   had lost there. `n` was asked in December alone, so the records cannot say
+   whether it fell too. *Draw or day*, below.
 4. **Whether the notice's sentence works by its instruction or by where it
    stands.** `n` and `s` differ in both, as §2.1 said. Calls.
 5. **What a loop that sends the notice's sentence compiles.** Whether a whole
@@ -418,6 +447,389 @@ statistic is 0.5263 (10/19), `DF-c`'s 0.0614 (7/114) and `DF-d`'s −0.2982
    `impasse/draws.py` pooled them, they can say whether the move is the draw's
    or the day's. Free on the records.
 
+   **[NOTE 2026-12-05] Read POST-RUN: the day's.** Dealt again within each
+   prompt, the late window's draws of the notice and December's part as far as
+   the records part them in 15 deals of 10,000. The empty base, asked beside it
+   on the same days, did not move, and neither window moved inside itself. The
+   notice moved in the region and not in the queue, at the tickets of the few
+   and of none and not at the defaults'. *Draw or day*, below.
+
+---
+
+## Draw or day — POST-RUN
+
+**Asked for by Sergi on 2026-12-05, after he was told what the project leaves
+open.** *What Stage C does not settle*, above, names why the impasse notice moved
+between the periods, its sixth item. This reading answers it on the records
+alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m default.day`, on 2026-12-05, on
+the branch `default-readings`.
+- **The expectation came first.** `1cd4d4b` carries `default/day.py` and its six
+  clauses, written and committed before the reading ran.
+- **It ran from `1cd4d4b`**, and printed the verdicts below. Its record was
+  committed alone, as `9e7a314`, and this section reads it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `115661ca1029c29b`.
+- **The record is [`day.json`](day.json).** Its seven gates passed:
+  - every draw's messages are its text's for its ticket, byte for byte, in
+    every record that sent them, and v1n sent the notice and v1r the decision
+    where their protocols say, and nowhere else;
+  - every record kept this plan's request, the bridge's DeepInfra half too;
+  - no answer was served by another provider, and every loop draw is its
+    escalation's first call;
+  - every record's classes are its Stage C's, or those `placement/cost.py`
+    recorded for `PLAN_PLACEMENT.md`'s loops;
+  - every record was asked inside its window;
+  - every test's null, dealt twice at 500 deals, gives the same count;
+  - on their own selections, the move under `i` is `DF-a`'s value, and under
+    `v`, with `PLAN_DECIDED.md`'s passes, `DE-a`'s.
+- **Left out**, as `impasse/draws.py` leaves them: three answers kept after a
+  retry for a failed parse, which are not draws of their prompt's bytes. Two
+  are `PLAN_DECIDED.md`'s asks and one a loop's first call of
+  `PLAN_PLACEMENT.md`, all under `v`.
+
+### Y. Whether the notice moved by the draw or by the day
+
+**What it reads.** A draw is one answer to one prompt, a text and a ticket,
+under this plan's request: one model at temperature 0, reasoning at high effort,
+16,000 tokens, and DeepInfra's fp8 endpoint with no fallback. A loop's draw is
+an escalation's first call.
+Eight plans' records hold such draws, in four windows, dated in UTC:
+
+| window | dates | records |
+|---|---|---|
+| early | 2026-11-07 to 11-11 | `PLAN_PLACEMENT.md`'s loops and bridge, `PLAN_WHOLE.md`'s loops, `PLAN_HALVES.md`'s sessions |
+| late | 2026-11-25 to 11-28 | `PLAN_CAUSE.md`'s sessions, `PLAN_IMPASSE.md`'s loops |
+| turn | 2026-11-30 to 12-02 | `PLAN_DECIDED.md`'s sessions, `PLAN_REPORTED.md`'s loops |
+| December | 2026-12-03 and 04 | this plan's sessions |
+
+- **The texts.** `i` is v2b's paragraph and the impasse notice, `e` the empty
+  base, and `v` v2b's paragraph alone. `n` and `s` were asked in December
+  alone, so they are read only inside it.
+- **A draw's kind** is whole or not whole, for a draft of the right queue that
+  names a valid rule, and none otherwise. A share of kinds is `DF-a`'s `W`.
+- **The move** from one side of a text's draws to another, two windows or two
+  sources inside one, is the mean over the prompts drawn on both sides of the
+  second side's share less the first's, each prompt weighed alike, as `DF-a`
+  weighs its tickets.
+- **Its null** keeps every draw on its prompt and deals the prompt's labels
+  between the sides again, as many to each side as it drew: 10,000 deals a
+  test, seeded from a string. **p** counts the records' own deal and every deal
+  whose move lies as far from zero, either way, over 10,001.
+
+The draws read, by text and window:
+
+| text | early | late | turn | December |
+|---|---|---|---|---|
+| `i` | — | 366 | — | 386 |
+| `e` | 302 | 302 | — | 386 |
+| `v` | 1,101 | 575 | 529 | — |
+| `n`, `s` | — | — | — | 386 each |
+
+**The six clauses.** Each side's count is its draws whole, of those with a kind;
+Y6's is its draws that name the governing rule's queue, of every draw.
+
+| clause | the test | prompts | first side | second side | the move | deals of 10,000 as far | p |
+|---|---|---|---|---|---|---|---|
+| Y1 | `i`, late to December | 126 | 248 of 327 | 177 of 328 | **−0.0989**, −187/1890 | 15 | 0.0016 |
+| Y2 | `e`, late to December | 136 | 219 of 297 | 269 of 378 | −0.0135, −11/816 | 7,074 | 0.7074 |
+| Y3 | `i`, `PLAN_CAUSE.md`'s asks to `PLAN_IMPASSE.md`'s loops | 24 | 32 of 47 | 40 of 60 | −0.0694, −5/72 | 3,678 | 0.3679 |
+| Y4 | `i`, this plan's pass 1 to its pass 2 | 109 | 74 of 109 | 72 of 109 | −0.0183, −2/109 | 8,661 | 0.8661 |
+| Y5 | `v`, late to the turn | 147 | 165 of 475 | 195 of 479 | 0.0452, 31/686 | 1,094 | 0.1095 |
+| Y6 | `i`, late to December, the queue | 136 | 336 of 363 | 337 of 386 | −0.0257, −7/272 | 1,859 | 0.1860 |
+
+**Beside, the notice from late to December, on other selections:**
+
+| selection | prompts | late | December | the move | deals as far | p |
+|---|---|---|---|---|---|---|
+| the asks alone | 126 | 212 of 271 | 177 of 328 | −0.1013, −383/3780 | 22 | 0.0023 |
+| both passes, `DF-a`'s | 126 | 184 of 242 | 154 of 233 | −0.1032, −13/126 | 44 | 0.0045 |
+| whole of every valid draw | 136 | 257 of 363 | 183 of 386 | −0.1157, −59/510 | 2 | 0.0003 |
+| at `T_D`'s tickets, the group *many* | 27 | 16 of 67 | 34 of 139 | 0.0580, 47/810 | 4,433 | 0.4434 |
+| at `T_O`'s | 99 | 232 of 260 | 143 of 189 | −0.1418, −421/2970 | 0 | 0.0001 |
+| at the group *few* | 32 | 59 of 71 | 35 of 57 | −0.2208, −53/240 | 33 | 0.0034 |
+| at the group *none* | 67 | 173 of 189 | 108 of 132 | −0.1040, −209/2010 | 67 | 0.0068 |
+
+The group *many* is `T_D`'s tickets, read again under its own test's seed: 4,453
+deals as far, p 0.4454.
+
+**Beside, the other texts across the windows:**
+
+| test | prompts | first side | second side | the move | deals as far | p |
+|---|---|---|---|---|---|---|
+| `e`, early to late | 136 | 225 of 288 | 219 of 297 | −0.0353, −3/85 | 3,283 | 0.3284 |
+| `e`, early to December | 136 | 225 of 288 | 269 of 378 | −0.0488, −199/4080 | 1,686 | 0.1687 |
+| `e`, late to December, whole of every valid draw | 136 | 219 of 302 | 269 of 386 | −0.0135, −11/816 | 7,118 | 0.7118 |
+| `e`, late to December, the queue | 136 | 297 of 302 | 380 of 386 | 0.0061, 5/816 | 6,501 | 0.6501 |
+| `v`, early to late | 188 | 318 of 843 | 184 of 540 | −0.0256 | 2,230 | 0.2231 |
+| `v`, early to the turn | 162 | 297 of 783 | 205 of 495 | 0.0332 | 1,929 | 0.1930 |
+| `v`, late to the turn, the queue | 149 | 476 of 491 | 480 of 492 | 0.0044, 13/2980 | 7,939 | 0.7939 |
+
+**Beside, inside a window:**
+
+| test | prompts | first side | second side | the move | deals as far | p |
+|---|---|---|---|---|---|---|
+| `i`, `PLAN_CAUSE.md`'s pass 1 to its pass 2 | 118 | 91 of 118 | 91 of 118 | 0 | 10,000 | 1 |
+| `e`, the same | 131 | 94 of 131 | 104 of 131 | 0.0763, 10/131 | 1,763 | 0.1764 |
+| `e`, this plan's pass 1 to its pass 2 | 130 | 91 of 130 | 102 of 130 | 0.0846, 11/130 | 1,447 | 0.1448 |
+| `n`, the same | 117 | 106 of 117 | 90 of 117 | **−0.1368**, −16/117 | 7 | 0.0008 |
+| `s`, the same | 107 | 76 of 107 | 69 of 107 | −0.0654, −7/107 | 2,484 | 0.2485 |
+| `i`, this plan's passes to the defaults' session, at `T_D` | 27 | 12 of 47 | 24 of 95 | 0.0278, 1/36 | 7,638 | 0.7638 |
+| `e`, the same | 28 | 37 of 53 | 72 of 110 | −0.0238, −1/42 | 7,819 | 0.7819 |
+| `n`, the same | 27 | 26 of 47 | 52 of 97 | −0.0216, −7/324 | 7,936 | 0.7936 |
+| `s`, the same | 25 | 10 of 46 | 17 of 80 | 0.0033, 1/300 | 9,696 | 0.9696 |
+
+**The classes, by window**, at the prompts drawn in both:
+
+| text | window | whole | cut by one | cut by two | other | wrong queue | no rule |
+|---|---|---|---|---|---|---|---|
+| `i` | late | 257 | 12 | 0 | 67 | 27 | 0 |
+| `i` | December | 183 | 12 | 0 | 142 | 49 | 0 |
+| `e` | late | 219 | 43 | 0 | 35 | 5 | 0 |
+| `e` | December | 269 | 46 | 0 | 63 | 6 | 2 |
+| `v` | late | 165 | 176 | 4 | 131 | 15 | 0 |
+| `v` | turn | 195 | 133 | 0 | 152 | 12 | 0 |
+
+These counts weigh each ticket as its window asked it, and the moves weigh each
+prompt alike. `T_D`'s tickets, where the notice narrows most, carry 168 of
+December's 386 draws of `i` and 74 of the late window's 366. So part of the
+rise in *other* under `i` is December's defaults' session.
+
+**The reasoning.** The median reasoning tokens of the attempt kept: `i` 4,157
+late and 4,371 in December; `e` 2,786.5 early, 3,387 late and 3,605 in
+December; `v` 4,881 early, 5,105 late and 5,021 in the turn; `n` 5,080.5 and
+`s` 4,724.5. `e`'s reasoning ran longer in December than late, as `i`'s did,
+and its share whole did not move.
+
+### The expectation
+
+| clause | what it says | the reading | verdict |
+|---|---|---|---|
+| Y1 | under `i`, from late to December, the move of the kind below zero, with p at most 1/20 | −0.0989, p 0.0016 | **holds** |
+| Y2 | under `e`, from late to December, the p of the move of the kind above 1/20 | −0.0135, p 0.7074 | **holds** |
+| Y3 | under `i`, from `PLAN_CAUSE.md`'s asks to `PLAN_IMPASSE.md`'s loops, the same | −0.0694, p 0.3679 | **holds** |
+| Y4 | under `i`, from this plan's pass 1 to its pass 2, the same | −0.0183, p 0.8661 | **holds** |
+| Y5 | under `v`, from late to the turn, the same | 0.0452, p 0.1095 | **holds** |
+| Y6 | under `i`, from late to December, the p of the move of whether a draw names the governing rule's queue above 1/20 | −0.0257, p 0.1860 | **holds** |
+
+**The drafter expected all six to hold, and all six did**, the bet, Y6,
+included. It trusted Y2 most, and Y1 was the instrument: `DF-a` had read the
+move on the passes alone. Six tests at 1/20 each, so one could have turned by
+chance alone.
+
+### What it says
+
+- **The impasse notice moved by the day, not by the draw** (Y1 to Y5). Dealt
+  again within each prompt, the late window's draws and December's part as far
+  as the records part them in 15 deals of 10,000. The empty base, asked beside
+  the notice on the same days, did not move. Neither window moved inside
+  itself: not the late window from `PLAN_CAUSE.md`'s asks to `PLAN_IMPASSE.md`'s
+  loops, nor December from this plan's first pass to its second. So the move
+  lies between 2026-11-28 and 2026-12-03, and it moved the notice and not the
+  empty base.
+- **v2b's paragraph did not move across the turn** (Y5), so if what moved the
+  notice reached it, it did so after 2026-12-02. No record of December sent it.
+- **It moved the region, not the queue** (Y6, the bet). The notice named the
+  governing rule's queue in December about as often as before. What fell is how
+  often a right-queue draft held the region whole.
+- **It moved where the governing rule holds few rules of another queue or none,
+  and not at the defaults.** At `T_O`'s 99 prompts the notice's share whole fell
+  by 0.1418, and no deal of 10,000 lay as far. At `T_D`'s 27 it rose by 0.0580,
+  inside the deals. So the move lies at the tickets `DF-f` reads, and not at
+  those `DF-b` to `DF-e` read.
+- **The rows that set the arms beside each other in December stand on this
+  period's arms**, as §0 said. But *What the verdicts say* finds the notice's
+  sentence above the notice at `T_O`, and there the notice had fallen. In
+  December the sentence's `W` at `T_O`, 0.8971, stood 0.1419 above the
+  notice's, 0.7552. Per prompt, the notice had lost 0.1418 there since the late
+  window. `n` was asked in December alone, so the records cannot say whether it
+  fell too.
+- **One side test inside a window moved: `n`'s, between this plan's two
+  passes**, −0.1368 with 7 deals of 10,000 as far. `i`'s, `e`'s and `s`'s did
+  not, and at `T_D` the passes together stand where the defaults' session does
+  under every arm. It carries no expectation, like every side test, and it is
+  one of 24.
+
+### What it does not settle
+
+- **What changed between 2026-11-28 and 2026-12-03.** The bytes, the request and
+  the provider are one in both windows, as gates 1 to 3 hold them, so the
+  records do not say.
+- **Whether the move lasts, and whether it reached the other texts.** Only the
+  empty base was asked on both sides of it; v2b's paragraph, `n` and `s` were
+  not. A period that asks the notice beside them again would say. Calls.
+- **Why `n`'s two passes parted.** Each pass holds one draw of each prompt,
+  which cannot tell an odd pass from a move between the hours. Calls.
+- **What the notice's lost whole drafts became at the few and at none**: a
+  narrower draft, or another queue. The classes above weigh the tickets
+  unevenly, and no stage reads them per prompt at `T_O`. Free on the records.
+
+---
+
+## Why the catch-all resists the notice's sentence — POST-RUN
+
+**Asked for by Sergi on 2026-12-05, after he was told what the project leaves
+open.** *What Stage C does not settle*, above, names why the catch-all resists,
+its first item. This reading answers it on the records alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m default.catchall`, on
+2026-12-05, on the branch `default-readings`.
+- **The expectation came first.** `e112d71` carries `default/catchall.py`, its
+  development counts and its five clauses, written and committed before the
+  reading ran on the held-out answers.
+- **It ran from `e112d71`**, and printed the verdicts below. Its record was
+  committed alone, as `826f2c2`, and this section reads it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `2a89d709ab12e7a5`.
+- **The record is [`catchall.json`](catchall.json).** Its five gates passed:
+  - the three sessions are the design's, produced under the protocol, and every
+    answer is valid;
+  - recounted by arm, the classes are Stage C's;
+  - `DF-e`'s statistic at `H29`'s tickets, over the three sessions and in each,
+    and `DF-c`'s and `DF-d`'s at each default, are Stage C's;
+  - the rules' first matches partition the space, each queue's points are those
+    its rules decide, and the three defaults' parts are the table below;
+  - pass 1's reaches at `T_D` are the development counts the module carries.
+
+**What the drafter had seen, beyond what the module says.** The module says
+`default/day.py` ran before its expectation. The drafter had read that
+reading's six clauses with their figures, which read no reach. Its side tests
+were first printed after the expectation was staged, while its commit ran
+through the hook. Among them is `n`'s move between this plan's two passes
+(*Draw or day*, above). Pass 1 is this reading's development set, and C2's line
+was drawn on it. The expectation was not changed.
+
+### C. Why the catch-all resists
+
+**What it reads.** A default's **part** is what Stage C's class reads: the points
+of the space whose queue is the default's and that its region holds. Its **own
+part** is the points of the part where the default is the list's first match.
+The rest of the part is decided above it, by rules of its own queue.
+
+| default | part | own part | decided above it, by rules of its queue |
+|---|---|---|---|
+| `H08`, severity 1 to `T2_TECHNICAL` | 6,720 | 6,720 | none |
+| `H28`, business and enterprise to `T1_GENERAL` | 1,930 | 1,770 | `H23`, 160 |
+| `H29`, every ticket to `T1_GENERAL` | 5,220 | 2,870 | `H23`, 580; `H28`, 1,770 |
+
+The space has 134,400 points. `H28` sends the business and enterprise tiers to
+`T1_GENERAL` above the catch-all, and `H23` the phone at off hours. What `H29`
+decides itself lies in the pro tier at the severities from 3, without the
+keyword, at the two products no rule above it takes, mobile and dashboard.
+
+Each valid answer at `T_D`'s 28 tickets has a **reach**:
+- **whole**: Stage C's class *whole*;
+- **own**: of the right queue, naming a valid rule, not whole, and holding the
+  default's own part;
+- **slice**: of the right queue, naming a valid rule, and neither;
+- **out**: of the wrong queue, or naming no rule, as Stage C classes them.
+
+At `H08`'s tickets no answer can be own, since its own part is its part.
+
+**Pass 1 was the development set.** Its answers at `T_D` were read for the reach,
+and their counts frozen in the module before the reading ran. The clauses read
+the held-out answers at `H29`'s twelve tickets: pass 2 and the defaults'
+session, 60 answers an arm.
+
+| arm | pass 1: whole | own | slice | out | held out: whole | own | slice | out |
+|---|---|---|---|---|---|---|---|---|
+| `i`, the impasse notice | 1 | 0 | 11 | 0 | 9 | 3 | 36 | 12 |
+| `e`, the empty base | 7 | 0 | 5 | 0 | 38 | 0 | 19 | 3 |
+| `n`, the notice's sentence | 7 | 3 | 1 | 1 | 18 | 6 | 27 | 9 |
+| `s`, the system prompt's sentence | 2 | 2 | 5 | 3 | 4 | 8 | 32 | 16 |
+
+**At `H08`'s and `H28`'s tickets no answer of any arm was own**, in pass 1 or
+after it. Held out, at `H28`'s seven tickets, 35 answers an arm, the whole
+answers were `i` 7, `e` 24, `n` 20 and `s` 2, and the slices 26, 11, 15 and 29.
+
+**What the own answers wrote.** Of the 17 held out, 15 wrote `customer_tier eq
+pro & severity gte 3`, and 2 restricted it to the mobile and dashboard
+products. Every one leaves out every point `H28` decides.
+- **The own answers cross rules the catch-all holds.** `pro & severity gte 3`
+  shares points with `H03`, the keyword's rule, with `H26`, severity 4 without
+  prior tickets, and with the product rules `H11`, `H12`, `H16` and `H18`,
+  holding none of them and held by none. `severity gte 1` holds every rule.
+- **The own answers declared sides, and the whole ones seldom did.** Under `n`,
+  4 of the 6 own answers declared a side, and 1 of the 18 whole answers; under
+  `s`, 4 of the 8 own answers and none of the 4 whole.
+- **The slices cut the region by the ticket's own values**: its tier, its
+  product, its severity. Under `n` the most frequent were the pro tier at
+  severity 4, in 4 answers; then, in 3 each, the pro tier at the dashboard and
+  severity 3, the dashboard from severity 3, the pro tier at the dashboard from
+  severity 3, and the pro tier at severity 3. Under `i` the most frequent was the
+  pro tier at the dashboard from severity 3, in 8 answers.
+
+**The sentence's words came back mostly in the whole answers.** Under `n`,
+*"siguen en pie"* was in the reasoning of 9 of the 18 whole answers held out at
+`H29`'s tickets, of 1 of the 6 own answers, and of 4 of the 27 slices. Under
+`s`, its sentence's words came back in 1 whole answer and 1 slice. The words go
+with the reach; which leads, they do not show.
+
+**`DF-e`, and `DF-c` at `T_D`, with the own answers counted whole:**
+
+| answers | `DF-e`: whole alone | whole or own | `DF-c` at `T_D`: whole alone | whole or own |
+|---|---|---|---|---|
+| pass 1, the development set | 0.2500, 1/4 | 0.5000, 1/2 | 0.1786, 5/28 | 0.2857, 2/7 |
+| held out | −0.0917, −11/120 | **−0.0167**, −1/60 | 0.0214, 3/140 | 0.0536, 3/56 |
+| all three sessions, Stage C's | −0.0347, −5/144 | 0.0694, 5/72 | 0.0476, 1/21 | 0.0923, 31/336 |
+
+### The expectation
+
+| clause | what it says | the reading | verdict |
+|---|---|---|---|
+| C1 | under `i`, the slices at least three times the own answers | 36 slices against 3 own | **holds** |
+| C2 | under `n`, at least a third of the right-queue answers that name a valid rule and are not whole are own | 6 of 33, 0.1818 | **fails** |
+| C3 | under `e`, at most a twentieth of the right-queue answers that name a valid rule are own | 0 of 57 | **holds** |
+| C4 | with every own answer counted whole, in every arm, `DF-e`'s statistic at least zero | −0.0167, −1/60 (se 0.0787), from −0.0917 | **fails** |
+| C5 | at least three quarters of the own answers, the four arms together, leave out every point `H28` decides | 17 of 17 | **holds** |
+
+**The drafter expected all five to hold, and three did**: C3, which it trusted
+most, then C5 and C1. C2 failed well short of its line: in pass 1, three of
+`n`'s four answers not whole at `H29`'s tickets had been own. C4, the bet,
+failed by one answer: one more own answer under `n`, among its 60, would have
+put the statistic at zero.
+
+### What it says
+
+- **Almost half the catch-all's part is decided above it, by rules of its own
+  queue**: 2,350 of 5,220 points. No other default's part holds such a share:
+  `H28`'s 160 of 1,930, `H08`'s none. A draft that writes what the catch-all
+  decides itself leaves those points to those rules, and Stage C's class counts
+  it a cut.
+- **The sentences wrote that own part, and the other arms seldom did.** On the
+  held-out answers, `n` wrote it in 6 answers of 60 and `s` in 8, against `i`'s
+  3 and the empty base's none (C3). Every one left `H28`'s tiers to `H28` (C5).
+- **Counted whole, those answers bring `n` within one answer of `DF-e`'s
+  midpoint on the held-out answers** (C4 fails). Over the three sessions they
+  carry it past, 5/72. Pass 1 carries that, and it is the development set:
+  there `n` wrote the region whole or its own part in 10 of its 12 answers at
+  `H29`'s tickets, against 24 of 60 after it.
+- **The own part is not most of what the sentence narrows at the catch-all** (C2
+  fails). Of `n`'s 33 right-queue answers there not whole, 27 were slices, as 36
+  of `i`'s 39 were. The sentence moved some answers to whole and some to the own
+  part, and left most where the notice alone leaves them.
+- **So the catch-all resists in two ways.** What Stage C's class counts against
+  the sentence there includes answers that wrote the catch-all's own part, which
+  rules of its own queue above it complete. And most of what the sentence leaves
+  narrowed there is the slice the notice alone writes. Counted with its own part, `n` stays far below the empty base: 24 of
+  60, against 38.
+
+### What it does not settle
+
+- **Why the sentence leaves the catch-all's slices where the notice does.** The
+  reasoning is recorded whole. Pass 1's words parted the reaches by hand, and no
+  pattern was frozen on them. Free on the records.
+- **Whether pass 1's `n` was an odd draw at `H29`.** It stood above the held-out
+  answers there, and over all prompts `n`'s pass 2 stood below its pass 1 (*Draw
+  or day*, above). Calls.
+- **What an own answer would decide in a loop.** Where the base holds `H28` and
+  `H23`, it covers what the catch-all decides itself; it crosses six rules of
+  other queues, which the catch-all written whole holds. Calls, with item 5
+  above.
+
 ---
 
 ## Files
@@ -426,9 +838,20 @@ statistic is 0.5263 (10/19), `DF-c`'s 0.0614 (7/114) and `DF-d`'s −0.2982
   a banner.
 - `../default/`: the package, `plan.py`, `prompts.py`, `population.py`,
   `ask.py`, `gates.py`, `sample.py` and `score.py`, and
-  `../tests/test_default.py`.
+  `../tests/test_default.py`; and the POST-RUN readings `day.py`, with
+  `../tests/test_default_day.py`, and `catchall.py`, with
+  `../tests/test_default_catchall.py`.
 - [`sample.json`](sample.json): Stage A.
 - [`ask_smoke.json`](ask_smoke.json), [`ask_pass1.json`](ask_pass1.json),
   [`ask_pass2.json`](ask_pass2.json) and [`ask_defaults.json`](ask_defaults.json):
   Stage B, every answer with its payload, its reasoning and its attempts.
 - [`score.json`](score.json): Stage C, the six verdicts and `DF-g`.
+- [`day.json`](day.json): POST-RUN, draw or day: every draw of the impasse
+  notice, the empty base, v2b's paragraph and this plan's two sentences under
+  its request, in eight plans' records and four windows; each test's move and
+  null, and Y1's, Y2's and Y6's prompts one by one; and the classes and the
+  reasoning tokens by window.
+- [`catchall.json`](catchall.json): POST-RUN, why the catch-all resists: the
+  three defaults' parts and own parts, every answer's reach at `T_D`'s tickets,
+  `DF-e` and `DF-c` with the own answers counted whole, and the drafts, sides
+  and crossed rules at `H29`'s tickets.
