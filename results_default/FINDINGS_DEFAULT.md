@@ -9,8 +9,9 @@ its own: `64abd05` on `main`.
   plan and the indexes** reached it in #332, merged on 2026-12-04 by
   auto-merge, at Sergi's word.
 - **The POST-RUN readings of whether the impasse notice moved by the draw or
-  by the day, and of why the catch-all resists the notice's sentence** reach it
-  in #334.
+  by the day, and of why the catch-all resists the notice's sentence** reached
+  it in #334, merged by auto-merge on 2026-12-05 once CI was green, at Sergi's
+  word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -47,14 +48,23 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 POST-RUN reading of whether the impasse notice moved between the periods by the
 draw or by the day, and [`catchall.json`](catchall.json) the reading of why the
 catch-all resists the notice's sentence. Stage C left both free.
-- **`day.json` was written from `1cd4d4b`**, on the branch of #334: the commit
-  that carries the reading and its expectation. Its code digest is
-  `115661ca1029c29b`, because `default/day.py` was added after Stage C.
-- **`catchall.json` was written from `e112d71`**, on the same branch: the commit
-  that carries that reading and its expectation. Its code digest is
-  `2a89d709ab12e7a5`, because `default/catchall.py` was added after the first.
+- **`day.json` was written from `1cd4d4b`**, on the branch of #334, which is
+  `651acd6` on `main`: the commit that carries the reading and its expectation.
+  Its code digest is `115661ca1029c29b`, because `default/day.py` was added
+  after Stage C. `main` computes it at `651acd6`.
+- **`catchall.json` was written from `e112d71`**, on the same branch, which is
+  `8691986` on `main`: the commit that carries that reading and its
+  expectation. Its code digest is `2a89d709ab12e7a5`, because
+  `default/catchall.py` was added after the first. `main` computes it at
+  `8691986`, and still at the merge of #334.
 - **Each `_env` says `git_dirty`**, for the same files, and `code_dirty` is
   false. The modules Stage C ran did not change.
+- **On #334's branch the seven commits were `1cd4d4b`, `9e7a314`, `e112d71`,
+  `826f2c2`, `f4bf76e`, `8e2256a` and `53d35ad`**, and on `main` they are
+  `651acd6`, `766910b`, `8691986`, `00bea22`, `2753441`, `a546065` and
+  `a978045`. Each pair has the same subject, the same tree and the same
+  `git patch-id --stable`, and the GitHub API names #334 behind the seven
+  `main` commits.
 
 **This record owns every figure in it.**
 
@@ -468,10 +478,11 @@ alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m default.day`, on 2026-12-05, on
 the branch of #334.
-- **The expectation came first.** `1cd4d4b` carries `default/day.py` and its six
-  clauses, written and committed before the reading ran.
-- **It ran from `1cd4d4b`**, and printed the verdicts below. Its record was
-  committed alone, as `9e7a314`, and this section reads it.
+- **The expectation came first.** `651acd6` on `main` carries `default/day.py`
+  and its six clauses, written and committed before the reading ran.
+- **It ran from `1cd4d4b`**, `651acd6` on `main`, and printed the verdicts
+  below. Its record was committed alone, as `766910b` on `main`, and this
+  section reads it.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `115661ca1029c29b`.
@@ -679,11 +690,12 @@ its first item. This reading answers it on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m default.catchall`, on
 2026-12-05, on the branch of #334.
-- **The expectation came first.** `e112d71` carries `default/catchall.py`, its
-  development counts and its five clauses, written and committed before the
-  reading ran on the held-out answers.
-- **It ran from `e112d71`**, and printed the verdicts below. Its record was
-  committed alone, as `826f2c2`, and this section reads it.
+- **The expectation came first.** `8691986` on `main` carries
+  `default/catchall.py`, its development counts and its five clauses, written
+  and committed before the reading ran on the held-out answers.
+- **It ran from `e112d71`**, `8691986` on `main`, and printed the verdicts
+  below. Its record was committed alone, as `00bea22` on `main`, and this
+  section reads it.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `2a89d709ab12e7a5`.
