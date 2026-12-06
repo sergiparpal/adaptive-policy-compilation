@@ -8,7 +8,8 @@ its own: `312a994` on `main`.
 - **Stage C, this record, the banner that closes the plan and the indexes**
   reached it in #337, merged on 2026-12-06 at Sergi's word.
 - **The POST-RUN reading of whether the gain in the function is the rule over
-  the space's or the draws'** reaches it in #340.
+  the space's or the draws'** reached it in #340, merged by auto-merge on
+  2026-12-06 once CI was green, at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -47,12 +48,14 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 **[NOTE 2026-12-06] And one POST-RUN record.** [`gain.json`](gain.json) is the
 POST-RUN reading of whether the gain in the function is the rule over the
 space's or the draws', which Stage C left free.
-- **It was written from `b88cfc6`**, on the branch of #340: the commit that
-  adds the part the reading read after its first run. The first run's record,
-  from `f42acb2`, went in as `c719c02`.
+- **It was written from `b88cfc6`**, on the branch of #340, which is `ef67508` on
+  `main`: the commit that adds the part the reading read after its first run.
+  The first run's record, from `f42acb2`, `88e948e` on `main`, went in as
+  `6b1b8ef` on `main`.
 - **Its code digest is `4b422196610050b6`**, because `missing/gain.py` was added
-  after Stage C. Its `_env` says `git_dirty`, for the same files, and
-  `code_dirty` is false. The modules Stage C ran did not change.
+  after Stage C. `main` computes it at `ef67508`, and still at the merge of #340.
+  Its `_env` says `git_dirty`, for the same files, and `code_dirty` is false. The
+  modules Stage C ran did not change.
 
 **This record owns every figure in it.**
 
@@ -994,18 +997,22 @@ lost part of `H06` in every run. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m missing.gain`, on 2026-12-06,
 on the branch of #340.
-- **The expectation came first.** `f42acb2` carries `missing/gain.py` and its
-  five clauses, written and committed before the reading ran.
-- **It ran first from `f42acb2`**, and printed the verdicts below. Its record
-  was committed alone, as `c719c02`.
-- **The module then gained a part read after that run**, in `b88cfc6`: both
-  runs' rounds wherever a chain met a draft left unplaced, and the gap
-  recounted with such a round downstream. It carries no expectation, and no
-  clause was changed. The reading ran again from `b88cfc6` and printed the same
-  verdicts. Apart from `_env` and that part, the two records are the same, key
-  for key.
-- **The second record was committed alone**, as `a7aadff`, and this section
-  reads it.
+- **The expectation came first.** `88e948e` on `main` carries `missing/gain.py`
+  and its five clauses, written and committed before the reading ran.
+- **It ran first from `f42acb2`**, `88e948e` on `main`, and printed the verdicts
+  below. Its record was committed alone, as `6b1b8ef` on `main`.
+- **The module then gained a part read after that run**, in `b88cfc6`, `ef67508`
+  on `main`: both runs' rounds wherever a chain met a draft left unplaced, and
+  the gap recounted with such a round downstream. It carries no expectation, and
+  no clause was changed. The reading ran again from `b88cfc6` and printed the
+  same verdicts. Apart from `_env` and that part, the two records are the same,
+  key for key.
+- **The second record was committed alone**, as `37b12e0` on `main`, and this
+  section reads it.
+- **On #340's branch the seven commits were `f42acb2`, `c719c02`, `b88cfc6`,
+  `a7aadff`, `a3480d5`, `93cc071` and `1e921fa`.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`, and the GitHub
+  API names #340 behind the seven `main` commits.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `4b422196610050b6`.
