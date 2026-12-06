@@ -1,14 +1,14 @@
 {
   "_env": {
-    "recorded_at": "2026-12-06T11:34:00Z",
+    "recorded_at": "2026-12-06T11:54:08Z",
     "python": "3.12.3",
     "openai": null,
     "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
     "pythonhashseed": "0",
-    "git_commit": "f42acb2273e1093af9dda34a2804315cce10408b",
+    "git_commit": "b88cfc6d6e127b1ad5624c67384a7ec9db89d7b5",
     "git_dirty": true,
     "code_dirty": false,
-    "code_digest": "59e38c35e8276e2a"
+    "code_digest": "4b422196610050b6"
   },
   "plan": "PLAN_MISSING.md",
   "signature": {
@@ -6665,6 +6665,1165 @@
         },
         "a_tenth_of_the_gain": false,
         "a_tenth_of_the_loss": true
+      }
+    }
+  },
+  "added_after_the_first_run": {
+    "note": "Added after the first run, after its five clauses were read: both runs' rounds wherever a parting birth's chain met a draft left unplaced, and every pair's gain and loss recounted with such a round downstream. No expectation; no clause moves.",
+    "rounds": [
+      {
+        "ticket": 3,
+        "governing_rule": "H19",
+        "births_whose_chains_meet_it": [
+          {
+            "pair": 3,
+            "side": "gain",
+            "rule_id": "R0034",
+            "run": "v1m_r3",
+            "points": 768
+          }
+        ],
+        "the_run_where_it_was_born": {
+          "run": "v1n_r3",
+          "cause": "IMPASSE",
+          "text": "i",
+          "draft_class": "whole",
+          "verdict": "nacida",
+          "rule_id": "R0004",
+          "listed": [
+            "R0001"
+          ],
+          "listed_the_ticket_matches": [],
+          "answer": {
+            "placed": [
+              "R0001"
+            ],
+            "left_without_a_side": [],
+            "placed_every_listed_rule": true,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        },
+        "the_run_that_left_it_unplaced": {
+          "run": "v1m_r3",
+          "cause": "IMPASSE",
+          "text": "n",
+          "draft_class": "whole",
+          "verdict": "sin_situar",
+          "rule_id": null,
+          "listed": [
+            "R0001"
+          ],
+          "listed_the_ticket_matches": [],
+          "answer": {
+            "placed": [],
+            "left_without_a_side": [
+              "R0001"
+            ],
+            "placed_every_listed_rule": false,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": true
+          }
+        }
+      },
+      {
+        "ticket": 13,
+        "governing_rule": "H20",
+        "births_whose_chains_meet_it": [
+          {
+            "pair": 1,
+            "side": "gain",
+            "rule_id": "R0011",
+            "run": "v1m_r1",
+            "points": 840
+          },
+          {
+            "pair": 1,
+            "side": "gain",
+            "rule_id": "R0016",
+            "run": "v1n_r1",
+            "points": 840
+          },
+          {
+            "pair": 1,
+            "side": "loss",
+            "rule_id": "R0037",
+            "run": "v1m_r1",
+            "points": 420
+          }
+        ],
+        "the_run_where_it_was_born": {
+          "run": "v1n_r1",
+          "cause": "IMPASSE",
+          "text": "i",
+          "draft_class": "whole",
+          "verdict": "nacida",
+          "rule_id": "R0007",
+          "listed": [
+            "R0001"
+          ],
+          "listed_the_ticket_matches": [],
+          "answer": {
+            "placed": [
+              "R0001"
+            ],
+            "left_without_a_side": [],
+            "placed_every_listed_rule": true,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        },
+        "the_run_that_left_it_unplaced": {
+          "run": "v1m_r1",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "whole",
+          "verdict": "sin_situar",
+          "rule_id": null,
+          "listed": [
+            "R0001"
+          ],
+          "listed_the_ticket_matches": [],
+          "answer": {
+            "placed": [],
+            "left_without_a_side": [
+              "R0001"
+            ],
+            "placed_every_listed_rule": false,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": true
+          }
+        }
+      },
+      {
+        "ticket": 513,
+        "governing_rule": "H06",
+        "births_whose_chains_meet_it": [
+          {
+            "pair": 2,
+            "side": "loss",
+            "rule_id": "R0035",
+            "run": "v1m_r2",
+            "points": 520
+          }
+        ],
+        "the_run_where_it_was_born": {
+          "run": "v1n_r2",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "whole",
+          "verdict": "nacida",
+          "rule_id": "R0029",
+          "listed": [
+            "R0023",
+            "R0013",
+            "R0018",
+            "R0024",
+            "R0007",
+            "R0025",
+            "R0005",
+            "R0009",
+            "R0008",
+            "R0011",
+            "R0004",
+            "R0015",
+            "R0028",
+            "R0006",
+            "R0027"
+          ],
+          "listed_the_ticket_matches": [
+            "R0018",
+            "R0009",
+            "R0011",
+            "R0015",
+            "R0006"
+          ],
+          "answer": {
+            "placed": [
+              "R0023",
+              "R0013",
+              "R0018",
+              "R0024",
+              "R0007",
+              "R0025",
+              "R0005",
+              "R0009",
+              "R0008",
+              "R0011",
+              "R0004",
+              "R0015",
+              "R0028",
+              "R0006",
+              "R0027"
+            ],
+            "left_without_a_side": [],
+            "placed_every_listed_rule": true,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        },
+        "the_run_that_left_it_unplaced": {
+          "run": "v1m_r2",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "cut_by_one",
+          "verdict": "sin_situar",
+          "rule_id": null,
+          "listed": [
+            "R0021",
+            "R0013",
+            "R0015",
+            "R0006",
+            "R0014",
+            "R0025",
+            "R0010",
+            "R0005",
+            "R0028",
+            "R0007"
+          ],
+          "listed_the_ticket_matches": [
+            "R0021",
+            "R0010",
+            "R0005"
+          ],
+          "answer": {
+            "placed": [
+              "R0021",
+              "R0010",
+              "R0005"
+            ],
+            "left_without_a_side": [
+              "R0006",
+              "R0007",
+              "R0013",
+              "R0014",
+              "R0015",
+              "R0025",
+              "R0028"
+            ],
+            "placed_every_listed_rule": false,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": true
+          }
+        }
+      },
+      {
+        "ticket": 954,
+        "governing_rule": "H04",
+        "births_whose_chains_meet_it": [
+          {
+            "pair": 2,
+            "side": "gain",
+            "rule_id": "R0036",
+            "run": "v1m_r2",
+            "points": 3200
+          }
+        ],
+        "the_run_where_it_was_born": {
+          "run": "v1m_r2",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "cut_by_one",
+          "verdict": "nacida",
+          "rule_id": "R0036",
+          "listed": [
+            "R0027",
+            "R0014",
+            "R0015",
+            "R0005",
+            "R0030",
+            "R0031",
+            "R0007",
+            "R0013",
+            "R0034",
+            "R0022",
+            "R0025",
+            "R0028",
+            "R0010",
+            "R0021",
+            "R0024",
+            "R0019",
+            "R0032",
+            "R0006"
+          ],
+          "listed_the_ticket_matches": [
+            "R0006"
+          ],
+          "answer": {
+            "placed": [
+              "R0027",
+              "R0014",
+              "R0015",
+              "R0005",
+              "R0030",
+              "R0031",
+              "R0007",
+              "R0013",
+              "R0034",
+              "R0022",
+              "R0025",
+              "R0028",
+              "R0010",
+              "R0021",
+              "R0024",
+              "R0019",
+              "R0032",
+              "R0006"
+            ],
+            "left_without_a_side": [],
+            "placed_every_listed_rule": true,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        },
+        "the_run_that_left_it_unplaced": {
+          "run": "v1n_r2",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "whole",
+          "verdict": "sin_situar",
+          "rule_id": null,
+          "listed": [
+            "R0022",
+            "R0008",
+            "R0009",
+            "R0001",
+            "R0024",
+            "R0026",
+            "R0005",
+            "R0007",
+            "R0033",
+            "R0016",
+            "R0020",
+            "R0023",
+            "R0006",
+            "R0013",
+            "R0018",
+            "R0011",
+            "R0031",
+            "R0028",
+            "R0004"
+          ],
+          "listed_the_ticket_matches": [
+            "R0008",
+            "R0001"
+          ],
+          "answer": {
+            "placed": [
+              "R0008",
+              "R0001"
+            ],
+            "left_without_a_side": [
+              "R0004",
+              "R0005",
+              "R0006",
+              "R0007",
+              "R0009",
+              "R0011",
+              "R0013",
+              "R0016",
+              "R0018",
+              "R0020",
+              "R0022",
+              "R0023",
+              "R0024",
+              "R0026",
+              "R0028",
+              "R0031",
+              "R0033"
+            ],
+            "placed_every_listed_rule": false,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": true
+          }
+        }
+      },
+      {
+        "ticket": 1229,
+        "governing_rule": "H18",
+        "births_whose_chains_meet_it": [
+          {
+            "pair": 3,
+            "side": "loss",
+            "rule_id": "R0045",
+            "run": "v1n_r3",
+            "points": 120
+          }
+        ],
+        "the_run_where_it_was_born": {
+          "run": "v1n_r3",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "other",
+          "verdict": "nacida",
+          "rule_id": "R0045",
+          "listed": [
+            "R0021",
+            "R0003",
+            "R0020"
+          ],
+          "listed_the_ticket_matches": [],
+          "answer": {
+            "placed": [
+              "R0021",
+              "R0003",
+              "R0020"
+            ],
+            "left_without_a_side": [],
+            "placed_every_listed_rule": true,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        },
+        "the_run_that_left_it_unplaced": {
+          "run": "v1m_r3",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "cut_by_one",
+          "verdict": "sin_situar",
+          "rule_id": null,
+          "listed": [
+            "R0003",
+            "R0013"
+          ],
+          "listed_the_ticket_matches": [],
+          "answer": {
+            "placed": [],
+            "left_without_a_side": [
+              "R0003",
+              "R0013"
+            ],
+            "placed_every_listed_rule": false,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": true
+          }
+        }
+      },
+      {
+        "ticket": 1951,
+        "governing_rule": "H04",
+        "births_whose_chains_meet_it": [
+          {
+            "pair": 2,
+            "side": "gain",
+            "rule_id": "R0041",
+            "run": "v1m_r2",
+            "points": 1000
+          }
+        ],
+        "the_run_where_it_was_born": {
+          "run": "v1m_r2",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "whole",
+          "verdict": "nacida",
+          "rule_id": "R0041",
+          "listed": [
+            "R0007",
+            "R0021",
+            "R0010",
+            "R0031",
+            "R0013",
+            "R0006",
+            "R0005",
+            "R0032",
+            "R0028",
+            "R0014",
+            "R0039",
+            "R0022",
+            "R0024",
+            "R0027",
+            "R0019",
+            "R0034",
+            "R0030",
+            "R0025",
+            "R0015"
+          ],
+          "listed_the_ticket_matches": [
+            "R0013",
+            "R0014",
+            "R0039",
+            "R0024"
+          ],
+          "answer": {
+            "placed": [
+              "R0007",
+              "R0021",
+              "R0010",
+              "R0031",
+              "R0013",
+              "R0006",
+              "R0005",
+              "R0032",
+              "R0028",
+              "R0014",
+              "R0039",
+              "R0022",
+              "R0024",
+              "R0027",
+              "R0019",
+              "R0034",
+              "R0030",
+              "R0025",
+              "R0015"
+            ],
+            "left_without_a_side": [],
+            "placed_every_listed_rule": true,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        },
+        "the_run_that_left_it_unplaced": {
+          "run": "v1n_r2",
+          "cause": "ERROR",
+          "text": "v",
+          "draft_class": "whole",
+          "verdict": "sin_situar",
+          "rule_id": null,
+          "listed": [
+            "R0005",
+            "R0033",
+            "R0001",
+            "R0028",
+            "R0018",
+            "R0031",
+            "R0007",
+            "R0006",
+            "R0004",
+            "R0011",
+            "R0016",
+            "R0013",
+            "R0038",
+            "R0008",
+            "R0022",
+            "R0023",
+            "R0026",
+            "R0037",
+            "R0024",
+            "R0020",
+            "R0009"
+          ],
+          "listed_the_ticket_matches": [
+            "R0005",
+            "R0038",
+            "R0022",
+            "R0037"
+          ],
+          "answer": {
+            "placed": [
+              "R0001"
+            ],
+            "left_without_a_side": [
+              "R0004",
+              "R0005",
+              "R0006",
+              "R0007",
+              "R0008",
+              "R0009",
+              "R0011",
+              "R0013",
+              "R0016",
+              "R0018",
+              "R0020",
+              "R0022",
+              "R0023",
+              "R0024",
+              "R0026",
+              "R0028",
+              "R0031",
+              "R0033",
+              "R0037",
+              "R0038"
+            ],
+            "placed_every_listed_rule": false,
+            "placed_the_listed_rules_the_ticket_matches_and_no_other": false
+          }
+        }
+      }
+    ],
+    "recounted_with_the_round_downstream": {
+      "pairs": {
+        "1": {
+          "gain": {
+            "by_root": {
+              "among": {
+                "the_rule_over_the_space": 520,
+                "drawn": 840,
+                "the_sentence": 0,
+                "downstream": 2000,
+                "unresolved": 0
+              },
+              "only": {
+                "the_rule_over_the_space": 0,
+                "drawn": 0,
+                "the_sentence": 0,
+                "downstream": 640,
+                "unresolved": 0
+              },
+              "mixed": 1360,
+              "none": 0
+            },
+            "by_root_by_part": {
+              "H04": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 640,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 640,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              },
+              "H08": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 840,
+                  "the_sentence": 0,
+                  "downstream": 840,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 840,
+                "none": 0
+              },
+              "H14": {
+                "among": {
+                  "the_rule_over_the_space": 520,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 520,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 520,
+                "none": 0
+              }
+            },
+            "births_whose_roots_change": []
+          },
+          "loss": {
+            "by_root": {
+              "among": {
+                "the_rule_over_the_space": 260,
+                "drawn": 1100,
+                "the_sentence": 0,
+                "downstream": 680,
+                "unresolved": 0
+              },
+              "only": {
+                "the_rule_over_the_space": 0,
+                "drawn": 420,
+                "the_sentence": 0,
+                "downstream": 0,
+                "unresolved": 0
+              },
+              "mixed": 680,
+              "none": 0
+            },
+            "by_root_by_part": {
+              "H06": {
+                "among": {
+                  "the_rule_over_the_space": 260,
+                  "drawn": 1100,
+                  "the_sentence": 0,
+                  "downstream": 680,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 420,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 680,
+                "none": 0
+              }
+            },
+            "births_whose_roots_change": []
+          }
+        },
+        "2": {
+          "gain": {
+            "by_root": {
+              "among": {
+                "the_rule_over_the_space": 80,
+                "drawn": 160,
+                "the_sentence": 0,
+                "downstream": 4320,
+                "unresolved": 0
+              },
+              "only": {
+                "the_rule_over_the_space": 0,
+                "drawn": 40,
+                "the_sentence": 0,
+                "downstream": 4200,
+                "unresolved": 0
+              },
+              "mixed": 160,
+              "none": 0
+            },
+            "by_root_by_part": {
+              "H03": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 40,
+                  "the_sentence": 0,
+                  "downstream": 40,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 40,
+                "none": 0
+              },
+              "H04": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 4200,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 4200,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              },
+              "H16": {
+                "among": {
+                  "the_rule_over_the_space": 80,
+                  "drawn": 40,
+                  "the_sentence": 0,
+                  "downstream": 40,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 80,
+                "none": 0
+              },
+              "H18": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 80,
+                  "the_sentence": 0,
+                  "downstream": 40,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 40,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 40,
+                "none": 0
+              }
+            },
+            "births_whose_roots_change": [
+              {
+                "rule_id": "R0036",
+                "run": "v1m_r2",
+                "side": "holder",
+                "points": 3200,
+                "roots_first": [
+                  "downstream",
+                  "drawn",
+                  "the_rule_over_the_space"
+                ],
+                "roots_recounted": [
+                  "downstream"
+                ]
+              },
+              {
+                "rule_id": "R0041",
+                "run": "v1m_r2",
+                "side": "holder",
+                "points": 1000,
+                "roots_first": [
+                  "downstream",
+                  "drawn",
+                  "the_rule_over_the_space"
+                ],
+                "roots_recounted": [
+                  "downstream"
+                ]
+              }
+            ]
+          },
+          "loss": {
+            "by_root": {
+              "among": {
+                "the_rule_over_the_space": 0,
+                "drawn": 520,
+                "the_sentence": 0,
+                "downstream": 1880,
+                "unresolved": 0
+              },
+              "only": {
+                "the_rule_over_the_space": 0,
+                "drawn": 320,
+                "the_sentence": 0,
+                "downstream": 1680,
+                "unresolved": 0
+              },
+              "mixed": 200,
+              "none": 0
+            },
+            "by_root_by_part": {
+              "H01": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 40,
+                  "the_sentence": 0,
+                  "downstream": 560,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 520,
+                  "unresolved": 0
+                },
+                "mixed": 40,
+                "none": 0
+              },
+              "H06": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 480,
+                  "the_sentence": 0,
+                  "downstream": 160,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 320,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 160,
+                "none": 0
+              },
+              "H13": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 640,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 640,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              },
+              "H14": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 520,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 520,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              }
+            },
+            "births_whose_roots_change": [
+              {
+                "rule_id": "R0035",
+                "run": "v1m_r2",
+                "side": "taker",
+                "points": 520,
+                "roots_first": [
+                  "downstream",
+                  "drawn",
+                  "the_rule_over_the_space"
+                ],
+                "roots_recounted": [
+                  "downstream"
+                ]
+              }
+            ]
+          }
+        },
+        "3": {
+          "gain": {
+            "by_root": {
+              "among": {
+                "the_rule_over_the_space": 0,
+                "drawn": 3200,
+                "the_sentence": 0,
+                "downstream": 768,
+                "unresolved": 0
+              },
+              "only": {
+                "the_rule_over_the_space": 0,
+                "drawn": 3200,
+                "the_sentence": 0,
+                "downstream": 768,
+                "unresolved": 0
+              },
+              "mixed": 0,
+              "none": 0
+            },
+            "by_root_by_part": {
+              "H01": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 3200,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 3200,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              },
+              "H08": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 768,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 768,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              }
+            },
+            "births_whose_roots_change": []
+          },
+          "loss": {
+            "by_root": {
+              "among": {
+                "the_rule_over_the_space": 0,
+                "drawn": 2280,
+                "the_sentence": 40,
+                "downstream": 800,
+                "unresolved": 0
+              },
+              "only": {
+                "the_rule_over_the_space": 0,
+                "drawn": 1480,
+                "the_sentence": 0,
+                "downstream": 0,
+                "unresolved": 0
+              },
+              "mixed": 800,
+              "none": 0
+            },
+            "by_root_by_part": {
+              "H04": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 840,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 840,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              },
+              "H06": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 640,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 640,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 0,
+                "none": 0
+              },
+              "H13": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 640,
+                  "the_sentence": 0,
+                  "downstream": 640,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 640,
+                "none": 0
+              },
+              "H18": {
+                "among": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 160,
+                  "the_sentence": 40,
+                  "downstream": 160,
+                  "unresolved": 0
+                },
+                "only": {
+                  "the_rule_over_the_space": 0,
+                  "drawn": 0,
+                  "the_sentence": 0,
+                  "downstream": 0,
+                  "unresolved": 0
+                },
+                "mixed": 160,
+                "none": 0
+              }
+            },
+            "births_whose_roots_change": [
+              {
+                "rule_id": "R0045",
+                "run": "v1n_r3",
+                "side": "holder",
+                "points": 120,
+                "roots_first": [
+                  "downstream",
+                  "drawn"
+                ],
+                "roots_recounted": [
+                  "downstream"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "net_by_root": {
+        "among": {
+          "the_rule_over_the_space": {
+            "gain": 600,
+            "loss": 260,
+            "net": 340
+          },
+          "drawn": {
+            "gain": 4200,
+            "loss": 3900,
+            "net": 300
+          },
+          "the_sentence": {
+            "gain": 0,
+            "loss": 40,
+            "net": -40
+          },
+          "downstream": {
+            "gain": 7088,
+            "loss": 3360,
+            "net": 3728
+          },
+          "unresolved": {
+            "gain": 0,
+            "loss": 0,
+            "net": 0
+          }
+        },
+        "only": {
+          "the_rule_over_the_space": {
+            "gain": 0,
+            "loss": 0,
+            "net": 0
+          },
+          "drawn": {
+            "gain": 3240,
+            "loss": 2220,
+            "net": 1020
+          },
+          "the_sentence": {
+            "gain": 0,
+            "loss": 0,
+            "net": 0
+          },
+          "downstream": {
+            "gain": 5608,
+            "loss": 1680,
+            "net": 3928
+          },
+          "unresolved": {
+            "gain": 0,
+            "loss": 0,
+            "net": 0
+          }
+        },
+        "mixed": {
+          "gain": 1520,
+          "loss": 1680,
+          "net": -160
+        },
+        "none": {
+          "gain": 0,
+          "loss": 0,
+          "net": 0
+        }
       }
     }
   }
