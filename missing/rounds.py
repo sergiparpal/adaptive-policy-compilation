@@ -52,7 +52,10 @@ sets them apart.
 
 **What is read beside:**
 - every class by plan, arm, run, cause, the list's length (1, 2 to 5, 6 to 10,
-  11 or more, the bands of the five FINDINGS) and the kinds the list holds;
+  11 or more, the bands four of the five FINDINGS read, the fifth's runs among
+  them) and the kinds the list holds;
+- the rounds that listed both kinds, by how many of the ticket's rules the list
+  held: one, two, or three or more;
 - pooled over the unplaced answers that listed both kinds, the share of the
   ticket's rules the answers placed, and the share of the others;
 - at reported errors, of the answered rounds that listed two rules or more, the
@@ -498,8 +501,8 @@ def outside(rows: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def by_matched(rows: list[dict[str, Any]]) -> dict[str, Any]:
-    """The unplaced answers that listed both kinds, by how many of the ticket's
-    rules the list held."""
+    """Every round that listed both kinds, tallied by how many of the ticket's
+    rules its list held."""
     both = [r for r in rows if r["kinds"] == BOTH]
     keys = {"1": lambda n: n == 1, "2": lambda n: n == 2, "3+": lambda n: n >= 3}
     return {k: tally([r for r in both if f(len(r["ticket_rules"]))]) for k, f in keys.items()}
