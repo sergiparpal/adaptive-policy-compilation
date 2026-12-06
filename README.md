@@ -69,6 +69,7 @@ up in four places at once.
 | **DE** · the first call told what the base decided | the loop's first call asked alone at the 110 of `PLAN_HALVES.md`'s tickets a reasoning loop reported, with level 3's manual and reasoning on, pinned to DeepInfra, each ticket with one of its reported errors drawn, under four paragraphs where the base would be — v2b's, the review notice that names nothing, that notice with the queue the base decided, and with the rule that decided it — in two passes and a session of the rarest queue's tickets, to see whether naming the decision keeps the queue and gives the governing region back — closed 2026-12-01 | [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md) |
 | **RP** · the rule notice in the loop | `PLAN_PLACEMENT.md`'s v1c at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1r, which is v1c with `PLAN_DECIDED.md`'s rule notice at the first call of each reported error, filled by the loop with the queue and the rule that decided, three runs an arm, alternating, to see whether a loop that tells its first call what its base decided compiles more of the function and the rarest queue — closed 2026-12-02 | [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md) |
 | **DF** · a text for the missing default | the loop's first call alone, at level 3 with reasoning on, pinned to DeepInfra, at `PLAN_HALVES.md`'s 136 tickets, under `PLAN_CAUSE.md`'s impasse notice and empty base, the notice with a sentence asking for a missing rule that holds others to be written whole, and the notice under a system prompt that says what containment does for such a rule, to see whether a text gets the defaults written whole — closed 2026-12-04 | [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md) |
+| **MS** · the sentence in the loop | `PLAN_IMPASSE.md`'s v1n at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1m, which is v1n with `PLAN_DEFAULT.md`'s sentence after the impasse notice, asking for a missing rule that holds others to be written whole, three runs an arm, alternating, to see whether a loop that sends it gets the defaults written whole, lets them be born, and compiles more of the function — closed 2026-12-06 | [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1260,6 +1261,42 @@ PYTHONHASHSEED=0 .venv/bin/python -m default.ask --session smoke  # Stage B · s
 PYTHONHASHSEED=0 .venv/bin/python -m default.ask --session pass1  # then pass2 and defaults, one at a time
 ```
 
+**[`PLAN_MISSING.md`](PLAN_MISSING.md) closed on 2026-12-06**: the loop whose
+first call is told, at an impasse, to write a missing rule that holds others
+whole. Sergi signed §0 on 2026-12-05, before any of its figures existed.
+- **What it ran.** `PLAN_IMPASSE.md`'s v1n at level 3 with reasoning on, every
+  call pinned to DeepInfra's fp8 endpoint, under the channel at coverage 1/2,
+  three runs an arm, alternating, beside v1m: v1n with `PLAN_DEFAULT.md`'s
+  sentence after the impasse notice, at the first call of each impasse and
+  nowhere else.
+- **Why.** Asked alone, that sentence got the defaults that cross other rules
+  written whole more often, and not the catch-all. Whether a loop that sends it
+  lets them be born, and compiles more of the function, was the loop's
+  question.
+
+Its record is [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its three writers. `impasse/`, `default/`, `placement/`, `whole/`, `cause/`,
+`channel/`, `reasoned_loop/`, `first_match/`, `blind/`, `authorship/`,
+`manual/`, `escalations/`, `edges/`, `reuse/` and `rung2/` are called by it and
+not edited; its proposer and asker are `placement/`'s, with that plan's pin. The sentence reaches the proposer as
+the flag the loop sets from the escalation's cause, and from nothing else.
+
+Stages A and C are free, and each reproduces from the committed records in a
+few minutes, most of it the suite inside its first check. **Stage B spent**:
+its records are guarded, and a re-run neither overwrites them nor gives the
+same rules back. A paid run does not start without Sergi asking for it. The six
+runs took 4 hours 0 minutes on DeepInfra, which refused no call for the rate.
+A run stopped by an outage resumes from its partial file with the same command.
+
+```bash
+python3 -m missing.run --dry-run                                    # MS-g1..MS-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m missing.sample                          # Stage A · the references
+PYTHONHASHSEED=0 python3 -m missing.score                           # Stage C · MS-a to MS-f, and MS-g
+PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke            # Stage B · spends · only on Sergi's say
+PYTHONHASHSEED=0 .venv/bin/python -m missing.run --arm v1m --rep 1  # then §2.3's order, one run at a time
+```
+
 What each of them should produce is in the record it belongs to; the corrected
 figures are indexed in [`STATUS.md`](STATUS.md). And before touching anything,
 the test suite — **no API calls and no writes to `results*/`**:
@@ -1576,7 +1613,8 @@ the change is in [`results2/CHANGELOG.md`](results2/CHANGELOG.md).
 > and the three of `impasse/`, which run `PLAN_IMPASSE.md`'s, and the three of
 > `decided/`, which run `PLAN_DECIDED.md`'s, and the three of `reported/`, which
 > run `PLAN_REPORTED.md`'s, and the three of `default/`, which run
-> `PLAN_DEFAULT.md`'s.
+> `PLAN_DEFAULT.md`'s, and the three of `missing/`, which run
+> `PLAN_MISSING.md`'s.
 >
 > **Since August 8, 2026 the two paid commands refuse to overwrite.** The guard
 > is in [`harness/record_guard.py`](harness/record_guard.py) and it distinguishes
@@ -2793,7 +2831,7 @@ adaptive-policy-compilation/
     results_queue_alone/  results_first_match/  results_reasoned_rule/
     results_reasoned_loop/  results_channel/  results_placement/  results_whole/  results_halves/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
-    results_decided/  results_reported/  results_default/
+    results_decided/  results_reported/  results_default/  results_missing/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:
