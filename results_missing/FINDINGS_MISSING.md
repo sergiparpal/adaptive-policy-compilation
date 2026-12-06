@@ -6,7 +6,7 @@ its own: `312a994` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke run and the six
   runs** reached `main` in #336, merged on 2026-12-05 at Sergi's word.
 - **Stage C, this record, the banner that closes the plan and the indexes**
-  reach it in the pull request that carries this record.
+  reached it in #337, merged on 2026-12-06 at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -33,9 +33,9 @@ thirteen `main` commits.
 digest.** No file of the code changed between the package's commit, `9b0409a`
 on `main`, and `8cfaaf1`: the commits between them touch the plan and
 `results_missing/` alone. So `main` computes that digest at the signature and
-after it, with `harness.provenance`. The package's code did not change between
-the signature and Stage C, and the pull request that carries this record
-changes no file the digest reads.
+after it, with `harness.provenance`. It computes it still at the merge of #337,
+`34d95d7`. The package's code did not change between the signature and Stage C,
+and no commit of #337 changed code the digest reads.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -374,8 +374,11 @@ no stage codes it.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m missing.score`, from `8cfaaf1`,
 v1n r3's commit on `main` after #336 merged, on a tree whose code was clean.
-- **When.** It wrote its record on 2026-12-06 at 00:03. Its commit is
-  `ea14041`, on the branch of the pull request that carries this record.
+- **When.** It wrote its record on 2026-12-06 at 00:03. Its commit, `ea14041`
+  on the branch of #337, is `4afdd05` on `main`, with the same subject and
+  `git patch-id --stable`. Their trees differ by
+  `results_reported/FINDINGS_REPORTED.md` alone, which #338 corrected on `main`
+  before #337 merged.
 - **The checks.** Its dry run ran first. In both, `MS-g1` to `MS-g4` passed
   again, with the suite green, before anything was written.
 - **The runs.** All six were read, and none is missing. Every run's rebuilt base
