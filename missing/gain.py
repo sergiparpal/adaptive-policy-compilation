@@ -302,6 +302,34 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN: WHERE A ROUND PARTED THE RUNS
+--------------------------------------------------------------------------
+The first run found all five clauses holding. Under run 2's draws the rule over
+the space was among the roots of every point of `H04`'s gain, and so were
+*drawn* and *downstream*. Read after the run, both of v1n r2's first calls at
+`H04`'s tickets, 954 and 1951, drew a draft holding every point v1m r2's births
+there stand on, and its rounds left both unplaced. Those rounds had listed 19
+and 21 rules, and their answers declared a side against 2 of them and 1. The
+step to the rules a round left without a side gathered the roots of 17 rules and
+20. v1m r2's rounds at the same tickets listed 18 rules and 19, and their
+answers placed every one. So this part reads:
+- **both rounds wherever a chain met a draft left unplaced**: at every ticket
+  where a parting birth's chain meets a birth drawn alike whose other run's
+  round left the draft unplaced, each run's escalation and round there. It reads
+  the rules each round listed, those its answer placed, declaring the draft
+  beats them or loses to them, and those it left without a side. It also reads
+  which of the listed rules the ticket matches, and the parting births whose
+  chains meet the ticket, with their points;
+- **every pair's gain and loss recounted with the round downstream**: such a
+  birth leads to *downstream*, as a birth drawn alike and born there does, and
+  not to the rules the round left without a side. It reads each side's points
+  by root, its parts by root, the births whose roots the recount changes, and
+  the nets summed over the pairs.
+
+It was written after the five clauses above had been read. It carries no
+expectation and moves no clause.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-12-06, after Stage C. The expectation
@@ -396,6 +424,10 @@ PROVENANCE = (
     "POST-RUN: asked for by Sergi on 2026-12-06, after Stage C. The expectation in the "
     "module's docstring was written and committed before the reading ran. Not a signed row; "
     "no verdict moves.")
+ADDED = (
+    "Added after the first run, after its five clauses were read: both runs' rounds wherever a "
+    "parting birth's chain met a draft left unplaced, and every pair's gain and loss recounted "
+    "with such a round downstream. No expectation; no clause moves.")
 
 jsonable = NO.jsonable
 load = RG.load
@@ -702,27 +734,32 @@ def unplaced_of(esc: dict) -> list[str] | None:
 
 
 def roots_of(rid: str, mine: dict[str, Any], other: dict[str, Any], memo: dict,
-             on: int | None = None) -> frozenset:
-    """A rule's roots, against the other run, where it stands on `on`."""
-    key = (mine["tag"], rid, on)
+             on: int | None = None, follow_rounds: bool = True,
+             steps: set | None = None) -> frozenset:
+    """A rule's roots, against the other run, where it stands on `on`. With
+    `follow_rounds` off, a birth drawn alike whose other run's round left the
+    draft unplaced leads downstream (the part added after the first run).
+    `steps`, when given, gathers every such birth the chain meets, as (its
+    run, the other run, its ticket); give it a fresh memo."""
+    key = (mine["tag"], rid, on, follow_rounds)
     if key in memo:
         return memo[key]
     memo[key] = frozenset({UNRESOLVED})          # a chain only goes back; this is a guard
-    got = frozenset(_roots(rid, mine, other, memo, on))
+    got = frozenset(_roots(rid, mine, other, memo, on, follow_rounds, steps))
     memo[key] = got
     return got
 
 
 def _follow(rids: list[str], run: dict[str, Any], against: dict[str, Any], memo: dict,
-            on: int | None) -> set[str]:
+            on: int | None, follow_rounds: bool = True, steps: set | None = None) -> set[str]:
     out: set[str] = set()
     for x in rids:
-        out |= roots_of(x, run, against, memo, on)
+        out |= roots_of(x, run, against, memo, on, follow_rounds, steps)
     return out
 
 
 def _roots(rid: str, mine: dict[str, Any], other: dict[str, Any], memo: dict,
-           on: int | None) -> set[str]:
+           on: int | None, follow_rounds: bool = True, steps: set | None = None) -> set[str]:
     if rid in mine["over_space"]:
         return {SPACE}
     idx = mine["born"][rid]
@@ -736,15 +773,20 @@ def _roots(rid: str, mine: dict[str, Any], other: dict[str, Any], memo: dict,
         if not out:
             out.add(R_SENTENCE)
     elif cls == ALONE:
-        out |= _follow(undefeated_at(other, idx), other, mine, memo, point_of(idx))
+        out |= _follow(undefeated_at(other, idx), other, mine, memo, point_of(idx),
+                       follow_rounds, steps)
     elif cls == CAUSE:
         n_run, i_run = met_no_impasse(mine, other, idx)
-        out |= _follow(undefeated_at(n_run, idx), n_run, i_run, memo, point_of(idx))
+        out |= _follow(undefeated_at(n_run, idx), n_run, i_run, memo, point_of(idx),
+                       follow_rounds, steps)
     elif cls == ALIKE:
         esc = other["escalations"][idx]
-        left = unplaced_of(esc) if esc.get("verdict") == UNPLACED else None
+        unplaced = esc.get("verdict") == UNPLACED
+        if unplaced and steps is not None:
+            steps.add((mine["tag"], other["tag"], idx))
+        left = unplaced_of(esc) if unplaced and follow_rounds else None
         if left:
-            out |= _follow(left, other, mine, memo, None)
+            out |= _follow(left, other, mine, memo, None, follow_rounds, steps)
         else:
             out.add(DOWNSTREAM)
     return out or {UNRESOLVED}
@@ -1119,6 +1161,99 @@ def expectation(pairs: dict[int, dict[str, Any]], masks: dict[str, int],
 
 
 # ---------------------------------------------------------------------------
+# Added after the first run: where a round parted the runs
+# ---------------------------------------------------------------------------
+
+def round_at(run: dict[str, Any], idx: int) -> dict[str, Any]:
+    """A run's escalation at a ticket and its round: the rules it listed, those
+    the answer placed and those it left without a side, and the listed rules
+    the ticket matches."""
+    esc = run["escalations"][idx]
+    calls = esc.get("calls") or []
+    listed = list((calls[0] if calls else {}).get("listed") or [])
+    rules = {r.rule_id: r for r in run["engine"].rules}
+    case = MI.corpus()[idx]
+    row: dict[str, Any] = {
+        "run": run["tag"], "cause": esc["kind"], "text": run["texts"][idx],
+        "draft_class": run["classes"][idx], "verdict": esc.get("verdict"),
+        "rule_id": esc.get("rule_id"), "listed": listed,
+        "listed_the_ticket_matches": [rid for rid in listed if rules[rid].matches(case)]}
+    c1 = next((c for c in calls if c.get("round") == 1), None)
+    if c1 is None or c1.get("payload") is None:
+        row["answer"] = None
+        return row
+    left = list(c1.get("unplaced") or [])
+    placed = [rid for rid in listed if rid not in left]
+    row["answer"] = {"placed": placed, "left_without_a_side": left,
+                     "placed_every_listed_rule": not left,
+                     "placed_the_listed_rules_the_ticket_matches_and_no_other":
+                         set(placed) == set(row["listed_the_ticket_matches"])}
+    return row
+
+
+def steps_of(x: dict[str, Any]) -> set:
+    """Every birth drawn alike whose other run's round left the draft unplaced
+    that a parting birth's chain meets, as the first reading follows it."""
+    steps: set = set()
+    roots_of(x["rule_id"], x["_mine"], x["_other"], {}, x["_m"], True, steps)
+    return steps
+
+
+def rounds_read(pairs: dict[int, dict[str, Any]],
+                runs: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    """Both runs' rounds at every ticket where a chain met a draft left
+    unplaced, with the parting births whose chains meet it."""
+    reach: dict[tuple, list[dict[str, Any]]] = {}
+    for k, pair in pairs.items():
+        for side in ("gain", "loss"):
+            for x in pair[side]["_rules"]:
+                for s in steps_of(x):
+                    reach.setdefault(s, []).append({
+                        "pair": k, "side": side, "rule_id": x["rule_id"],
+                        "run": x["_mine"]["tag"], "points": x["_m"].bit_count()})
+    out = []
+    for s in sorted(reach, key=lambda s: (s[2], s[0], s[1])):
+        mine, other, idx = runs[s[0]], runs[s[1]], s[2]
+        out.append({"ticket": idx, "governing_rule": mine["rows"][idx].get("truth_rule"),
+                    "births_whose_chains_meet_it": reach[s],
+                    "the_run_where_it_was_born": round_at(mine, idx),
+                    "the_run_that_left_it_unplaced": round_at(other, idx)})
+    return out
+
+
+def recounted(pairs: dict[int, dict[str, Any]], masks: dict[str, int]) -> dict[str, Any]:
+    """Every side's points by root with a birth drawn alike whose other run's
+    round left the draft unplaced leading downstream."""
+    memo: dict = {}
+    shaped: dict[int, dict[str, Any]] = {}
+    out: dict[str, Any] = {"pairs": {}}
+    for k, pair in pairs.items():
+        shaped[k], out["pairs"][str(k)] = {}, {}
+        for side in ("gain", "loss"):
+            gap, rules = pair[f"_{side}"], pair[side]["_rules"]
+            again = [{"roots": sorted(roots_of(x["rule_id"], x["_mine"], x["_other"], memo,
+                                               x["_m"], False)), "_m": x["_m"]} for x in rules]
+            pts = point_roots(gap, again)
+            shaped[k][side] = {"_points": pts}
+            out["pairs"][str(k)][side] = {
+                "by_root": counted(pts),
+                "by_root_by_part": {g: counted(pts, m) for g, m in masks.items() if gap & m},
+                "births_whose_roots_change": [
+                    {"rule_id": x["rule_id"], "run": x["_mine"]["tag"], "side": x["side"],
+                     "points": x["_m"].bit_count(), "roots_first": x["roots"],
+                     "roots_recounted": y["roots"]}
+                    for x, y in zip(rules, again) if y["roots"] != x["roots"]]}
+    out["net_by_root"] = net_by_root(shaped)
+    return out
+
+
+def added(pairs: dict[int, dict[str, Any]], runs: dict[str, dict[str, Any]],
+          masks: dict[str, int]) -> dict[str, Any]:
+    return {"note": ADDED, "rounds": rounds_read(pairs, runs),
+            "recounted_with_the_round_downstream": recounted(pairs, masks)}
+
+
+# ---------------------------------------------------------------------------
 # The gates
 # ---------------------------------------------------------------------------
 
@@ -1365,7 +1500,7 @@ def read_everything(runs: dict[str, dict[str, Any]], draws: list[dict]) -> dict[
         prompts[k] = {side: parting_prompts(pairs[k][side], pools) for side in ("gain", "loss")}
         space[k] = at_the_space(m, n, pools)
     return {"masks": masks, "pairs": pairs, "parts": parts, "prompts": prompts,
-            "space": space, "net": net_by_root(pairs)}
+            "space": space, "net": net_by_root(pairs), "added": added(pairs, runs, masks)}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -1416,6 +1551,7 @@ def main(argv: list[str] | None = None) -> int:
         "net_by_root": got["net"],
         "parting_prompts": {str(k): v for k, v in got["prompts"].items()},
         "parts": {str(k): v for k, v in got["parts"].items()},
+        "added_after_the_first_run": got["added"],
     }))}), indent=2, default=str, ensure_ascii=False) + "\n")
     for c in clauses:
         print(f"  {c['clause']}: {'holds' if c['holds'] else 'fails'}")
