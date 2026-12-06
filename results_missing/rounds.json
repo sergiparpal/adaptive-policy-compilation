@@ -1,0 +1,5403 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-06T16:38:25Z",
+    "python": "3.12.3",
+    "openai": null,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "5a1bec91f3f18e97e92e1a195369889b476c49cb",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "bdb8af32515999fb"
+  },
+  "plan": "PLAN_MISSING.md",
+  "signature": {
+    "what": "every line starting `**Signed by Sergi:` in PLAN_MISSING.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+    "source": "PLAN_MISSING.md",
+    "found": 1,
+    "unsigned": 0,
+    "passes": true
+  },
+  "provenance": "POST-RUN: asked for by Sergi on 2026-12-06, after missing/gain.py's reading. The expectation was written and committed before the reading ran. Not a signed row, not on STATUS.md's scoreboard, not a calibration event. Zero API calls.",
+  "source": {
+    "runs": {
+      "placement/v1c_r1": "results_placement/loop_v1c_r1.json",
+      "placement/v1c_r2": "results_placement/loop_v1c_r2.json",
+      "placement/v1c_r3": "results_placement/loop_v1c_r3.json",
+      "whole/v1c_r1": "results_whole/loop_v1c_r1.json",
+      "whole/v1d_r1": "results_whole/loop_v1d_r1.json",
+      "whole/v1c_r2": "results_whole/loop_v1c_r2.json",
+      "whole/v1d_r2": "results_whole/loop_v1d_r2.json",
+      "whole/v1c_r3": "results_whole/loop_v1c_r3.json",
+      "whole/v1d_r3": "results_whole/loop_v1d_r3.json",
+      "impasse/v1c_r1": "results_impasse/loop_v1c_r1.json",
+      "impasse/v1n_r1": "results_impasse/loop_v1n_r1.json",
+      "impasse/v1c_r2": "results_impasse/loop_v1c_r2.json",
+      "impasse/v1n_r2": "results_impasse/loop_v1n_r2.json",
+      "impasse/v1c_r3": "results_impasse/loop_v1c_r3.json",
+      "impasse/v1n_r3": "results_impasse/loop_v1n_r3.json",
+      "reported/v1r_r1": "results_reported/loop_v1r_r1.json",
+      "reported/v1c_r1": "results_reported/loop_v1c_r1.json",
+      "reported/v1r_r2": "results_reported/loop_v1r_r2.json",
+      "reported/v1c_r2": "results_reported/loop_v1c_r2.json",
+      "reported/v1r_r3": "results_reported/loop_v1r_r3.json",
+      "reported/v1c_r3": "results_reported/loop_v1c_r3.json",
+      "missing/v1m_r1": "results_missing/loop_v1m_r1.json",
+      "missing/v1n_r1": "results_missing/loop_v1n_r1.json",
+      "missing/v1m_r2": "results_missing/loop_v1m_r2.json",
+      "missing/v1n_r2": "results_missing/loop_v1n_r2.json",
+      "missing/v1m_r3": "results_missing/loop_v1m_r3.json",
+      "missing/v1n_r3": "results_missing/loop_v1n_r3.json"
+    },
+    "stage_c": {
+      "placement": "results_placement/score.json",
+      "whole": "results_whole/score.json",
+      "impasse": "results_impasse/score.json",
+      "reported": "results_reported/score.json",
+      "missing": "results_missing/score.json"
+    },
+    "gain": "results_missing/gain.json"
+  },
+  "surface": "the placement rounds of the 27 runs; the corpus's tickets",
+  "constants": {
+    "THIRD": "1/3",
+    "HALF": "1/2",
+    "LEAST_PLANS": 4,
+    "BANDS": [
+      "1",
+      "2-5",
+      "6-10",
+      "11+"
+    ]
+  },
+  "gates": [
+    {
+      "gate": 1,
+      "what": "the 27 runs of a v1c round, by plan, each its arm's protocol and each rebuilt by its plan's Stage C",
+      "passes": true
+    },
+    {
+      "gate": 2,
+      "what": "every list its first call's and v1c's kept rules, every answer's rules without a side its payload's, born exactly where it leaves none",
+      "passes": true
+    },
+    {
+      "gate": 3,
+      "what": "every listed rule born before the ticket, of another queue, crossing the draft or equal to it, and listed once",
+      "passes": true
+    },
+    {
+      "gate": 4,
+      "what": "at an impasse the ticket matches no listed rule",
+      "passes": true
+    },
+    {
+      "gate": 5,
+      "what": "both runs' rounds at the six tickets gain.json's added part read are gain.json's",
+      "passes": true
+    }
+  ],
+  "expectation": [
+    {
+      "clause": "Q1",
+      "what": "of the unplaced answers that listed both kinds, at least a third set the ticket's rules apart",
+      "reading": {
+        "of": 63,
+        "count": 36,
+        "share": {
+          "fraction": "4/7",
+          "value": 0.571429
+        }
+      },
+      "holds": true
+    },
+    {
+      "clause": "Q2",
+      "what": "pooled over the unplaced answers that listed both kinds, the share of the ticket's rules placed above the others'",
+      "reading": {
+        "answers": 63,
+        "the_ticket_s_rules": {
+          "of": 126,
+          "count": 95,
+          "share": {
+            "fraction": "95/126",
+            "value": 0.753968
+          }
+        },
+        "the_others": {
+          "of": 588,
+          "count": 125,
+          "share": {
+            "fraction": "125/588",
+            "value": 0.212585
+          }
+        }
+      },
+      "holds": true
+    },
+    {
+      "clause": "Q3",
+      "what": "at least four of the five plans hold an answer that sets the ticket's rules apart",
+      "reading": {
+        "plans": [
+          "impasse",
+          "missing",
+          "placement",
+          "reported",
+          "whole"
+        ]
+      },
+      "holds": true
+    },
+    {
+      "clause": "Q4",
+      "what": "of every unplaced answer, fewer than half set the ticket's rules apart",
+      "reading": {
+        "of": 140,
+        "count": 36,
+        "share": {
+          "fraction": "9/35",
+          "value": 0.257143
+        }
+      },
+      "holds": true
+    },
+    {
+      "clause": "Q5",
+      "what": "at reported errors, of the answered rounds that listed two rules or more, the share unplaced higher where both kinds were listed than where the ticket matches none",
+      "reading": {
+        "both_kinds": {
+          "of": 448,
+          "count": 54,
+          "share": {
+            "fraction": "27/224",
+            "value": 0.120536
+          }
+        },
+        "the_others_only": {
+          "of": 328,
+          "count": 22,
+          "share": {
+            "fraction": "11/164",
+            "value": 0.067073
+          }
+        }
+      },
+      "holds": true
+    }
+  ],
+  "all": {
+    "rounds": 1400,
+    "answered": 1377,
+    "without_an_answer": {
+      "cambiada": 1,
+      "rechazada": 22
+    },
+    "unplaced": 140,
+    "classes": {
+      "the_ticket_s_rules_alone": 34,
+      "the_others_alone": 2,
+      "none_placed": 51,
+      "some_placed": 53
+    },
+    "set_apart": 36,
+    "unplaced_listing_both_kinds": 63
+  },
+  "by_plan": {
+    "placement": {
+      "rounds": 226,
+      "answered": 218,
+      "without_an_answer": {
+        "rechazada": 8
+      },
+      "unplaced": 22,
+      "classes": {
+        "the_ticket_s_rules_alone": 2,
+        "the_others_alone": 1,
+        "none_placed": 7,
+        "some_placed": 12
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 7
+    },
+    "whole": {
+      "rounds": 350,
+      "answered": 335,
+      "without_an_answer": {
+        "cambiada": 1,
+        "rechazada": 14
+      },
+      "unplaced": 43,
+      "classes": {
+        "the_ticket_s_rules_alone": 11,
+        "the_others_alone": 1,
+        "none_placed": 19,
+        "some_placed": 12
+      },
+      "set_apart": 12,
+      "unplaced_listing_both_kinds": 19
+    },
+    "impasse": {
+      "rounds": 276,
+      "answered": 276,
+      "without_an_answer": {},
+      "unplaced": 21,
+      "classes": {
+        "the_ticket_s_rules_alone": 7,
+        "the_others_alone": 0,
+        "none_placed": 5,
+        "some_placed": 9
+      },
+      "set_apart": 7,
+      "unplaced_listing_both_kinds": 11
+    },
+    "reported": {
+      "rounds": 300,
+      "answered": 300,
+      "without_an_answer": {},
+      "unplaced": 33,
+      "classes": {
+        "the_ticket_s_rules_alone": 9,
+        "the_others_alone": 0,
+        "none_placed": 10,
+        "some_placed": 14
+      },
+      "set_apart": 9,
+      "unplaced_listing_both_kinds": 18
+    },
+    "missing": {
+      "rounds": 248,
+      "answered": 248,
+      "without_an_answer": {},
+      "unplaced": 21,
+      "classes": {
+        "the_ticket_s_rules_alone": 5,
+        "the_others_alone": 0,
+        "none_placed": 10,
+        "some_placed": 6
+      },
+      "set_apart": 5,
+      "unplaced_listing_both_kinds": 8
+    }
+  },
+  "by_arm": {
+    "impasse/v1c": {
+      "rounds": 152,
+      "answered": 152,
+      "without_an_answer": {},
+      "unplaced": 10,
+      "classes": {
+        "the_ticket_s_rules_alone": 3,
+        "the_others_alone": 0,
+        "none_placed": 4,
+        "some_placed": 3
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 5
+    },
+    "impasse/v1n": {
+      "rounds": 124,
+      "answered": 124,
+      "without_an_answer": {},
+      "unplaced": 11,
+      "classes": {
+        "the_ticket_s_rules_alone": 4,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 6
+      },
+      "set_apart": 4,
+      "unplaced_listing_both_kinds": 6
+    },
+    "missing/v1m": {
+      "rounds": 122,
+      "answered": 122,
+      "without_an_answer": {},
+      "unplaced": 11,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 7,
+        "some_placed": 3
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 1
+    },
+    "missing/v1n": {
+      "rounds": 126,
+      "answered": 126,
+      "without_an_answer": {},
+      "unplaced": 10,
+      "classes": {
+        "the_ticket_s_rules_alone": 4,
+        "the_others_alone": 0,
+        "none_placed": 3,
+        "some_placed": 3
+      },
+      "set_apart": 4,
+      "unplaced_listing_both_kinds": 7
+    },
+    "placement/v1c": {
+      "rounds": 226,
+      "answered": 218,
+      "without_an_answer": {
+        "rechazada": 8
+      },
+      "unplaced": 22,
+      "classes": {
+        "the_ticket_s_rules_alone": 2,
+        "the_others_alone": 1,
+        "none_placed": 7,
+        "some_placed": 12
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 7
+    },
+    "reported/v1c": {
+      "rounds": 159,
+      "answered": 159,
+      "without_an_answer": {},
+      "unplaced": 17,
+      "classes": {
+        "the_ticket_s_rules_alone": 6,
+        "the_others_alone": 0,
+        "none_placed": 3,
+        "some_placed": 8
+      },
+      "set_apart": 6,
+      "unplaced_listing_both_kinds": 12
+    },
+    "reported/v1r": {
+      "rounds": 141,
+      "answered": 141,
+      "without_an_answer": {},
+      "unplaced": 16,
+      "classes": {
+        "the_ticket_s_rules_alone": 3,
+        "the_others_alone": 0,
+        "none_placed": 7,
+        "some_placed": 6
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 6
+    },
+    "whole/v1c": {
+      "rounds": 213,
+      "answered": 205,
+      "without_an_answer": {
+        "rechazada": 8
+      },
+      "unplaced": 23,
+      "classes": {
+        "the_ticket_s_rules_alone": 9,
+        "the_others_alone": 1,
+        "none_placed": 7,
+        "some_placed": 6
+      },
+      "set_apart": 10,
+      "unplaced_listing_both_kinds": 13
+    },
+    "whole/v1d": {
+      "rounds": 137,
+      "answered": 130,
+      "without_an_answer": {
+        "cambiada": 1,
+        "rechazada": 6
+      },
+      "unplaced": 20,
+      "classes": {
+        "the_ticket_s_rules_alone": 2,
+        "the_others_alone": 0,
+        "none_placed": 12,
+        "some_placed": 6
+      },
+      "set_apart": 2,
+      "unplaced_listing_both_kinds": 6
+    }
+  },
+  "by_run": {
+    "placement/v1c_r1": {
+      "rounds": 88,
+      "answered": 84,
+      "without_an_answer": {
+        "rechazada": 4
+      },
+      "unplaced": 10,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 1,
+        "none_placed": 4,
+        "some_placed": 5
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 2
+    },
+    "placement/v1c_r2": {
+      "rounds": 58,
+      "answered": 56,
+      "without_an_answer": {
+        "rechazada": 2
+      },
+      "unplaced": 4,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 3
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 2
+    },
+    "placement/v1c_r3": {
+      "rounds": 80,
+      "answered": 78,
+      "without_an_answer": {
+        "rechazada": 2
+      },
+      "unplaced": 8,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 3,
+        "some_placed": 4
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 3
+    },
+    "whole/v1c_r1": {
+      "rounds": 80,
+      "answered": 77,
+      "without_an_answer": {
+        "rechazada": 3
+      },
+      "unplaced": 8,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 4,
+        "some_placed": 3
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 2
+    },
+    "whole/v1d_r1": {
+      "rounds": 43,
+      "answered": 42,
+      "without_an_answer": {
+        "rechazada": 1
+      },
+      "unplaced": 5,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 3,
+        "some_placed": 2
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 1
+    },
+    "whole/v1c_r2": {
+      "rounds": 60,
+      "answered": 57,
+      "without_an_answer": {
+        "rechazada": 3
+      },
+      "unplaced": 5,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 1,
+        "none_placed": 2,
+        "some_placed": 1
+      },
+      "set_apart": 2,
+      "unplaced_listing_both_kinds": 2
+    },
+    "whole/v1d_r2": {
+      "rounds": 52,
+      "answered": 49,
+      "without_an_answer": {
+        "cambiada": 1,
+        "rechazada": 2
+      },
+      "unplaced": 7,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 3,
+        "some_placed": 3
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 2
+    },
+    "whole/v1c_r3": {
+      "rounds": 73,
+      "answered": 71,
+      "without_an_answer": {
+        "rechazada": 2
+      },
+      "unplaced": 10,
+      "classes": {
+        "the_ticket_s_rules_alone": 7,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 2
+      },
+      "set_apart": 7,
+      "unplaced_listing_both_kinds": 9
+    },
+    "whole/v1d_r3": {
+      "rounds": 42,
+      "answered": 39,
+      "without_an_answer": {
+        "rechazada": 3
+      },
+      "unplaced": 8,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 6,
+        "some_placed": 1
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 3
+    },
+    "impasse/v1c_r1": {
+      "rounds": 41,
+      "answered": 41,
+      "without_an_answer": {},
+      "unplaced": 1,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 0
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "impasse/v1n_r1": {
+      "rounds": 50,
+      "answered": 50,
+      "without_an_answer": {},
+      "unplaced": 3,
+      "classes": {
+        "the_ticket_s_rules_alone": 2,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 1
+      },
+      "set_apart": 2,
+      "unplaced_listing_both_kinds": 3
+    },
+    "impasse/v1c_r2": {
+      "rounds": 52,
+      "answered": 52,
+      "without_an_answer": {},
+      "unplaced": 2,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 1
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "impasse/v1n_r2": {
+      "rounds": 35,
+      "answered": 35,
+      "without_an_answer": {},
+      "unplaced": 4,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 3
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 1
+    },
+    "impasse/v1c_r3": {
+      "rounds": 59,
+      "answered": 59,
+      "without_an_answer": {},
+      "unplaced": 7,
+      "classes": {
+        "the_ticket_s_rules_alone": 3,
+        "the_others_alone": 0,
+        "none_placed": 2,
+        "some_placed": 2
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 5
+    },
+    "impasse/v1n_r3": {
+      "rounds": 39,
+      "answered": 39,
+      "without_an_answer": {},
+      "unplaced": 4,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 2
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 2
+    },
+    "reported/v1r_r1": {
+      "rounds": 47,
+      "answered": 47,
+      "without_an_answer": {},
+      "unplaced": 7,
+      "classes": {
+        "the_ticket_s_rules_alone": 2,
+        "the_others_alone": 0,
+        "none_placed": 4,
+        "some_placed": 1
+      },
+      "set_apart": 2,
+      "unplaced_listing_both_kinds": 3
+    },
+    "reported/v1c_r1": {
+      "rounds": 60,
+      "answered": 60,
+      "without_an_answer": {},
+      "unplaced": 9,
+      "classes": {
+        "the_ticket_s_rules_alone": 3,
+        "the_others_alone": 0,
+        "none_placed": 2,
+        "some_placed": 4
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 6
+    },
+    "reported/v1r_r2": {
+      "rounds": 51,
+      "answered": 51,
+      "without_an_answer": {},
+      "unplaced": 3,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 3
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 2
+    },
+    "reported/v1c_r2": {
+      "rounds": 49,
+      "answered": 49,
+      "without_an_answer": {},
+      "unplaced": 6,
+      "classes": {
+        "the_ticket_s_rules_alone": 3,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 2
+      },
+      "set_apart": 3,
+      "unplaced_listing_both_kinds": 5
+    },
+    "reported/v1r_r3": {
+      "rounds": 43,
+      "answered": 43,
+      "without_an_answer": {},
+      "unplaced": 6,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 3,
+        "some_placed": 2
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 1
+    },
+    "reported/v1c_r3": {
+      "rounds": 50,
+      "answered": 50,
+      "without_an_answer": {},
+      "unplaced": 2,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 2
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 1
+    },
+    "missing/v1m_r1": {
+      "rounds": 35,
+      "answered": 35,
+      "without_an_answer": {},
+      "unplaced": 2,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 1
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "missing/v1n_r1": {
+      "rounds": 47,
+      "answered": 47,
+      "without_an_answer": {},
+      "unplaced": 4,
+      "classes": {
+        "the_ticket_s_rules_alone": 2,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 1
+      },
+      "set_apart": 2,
+      "unplaced_listing_both_kinds": 3
+    },
+    "missing/v1m_r2": {
+      "rounds": 38,
+      "answered": 38,
+      "without_an_answer": {},
+      "unplaced": 1,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 0
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 1
+    },
+    "missing/v1n_r2": {
+      "rounds": 36,
+      "answered": 36,
+      "without_an_answer": {},
+      "unplaced": 3,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 2
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 3
+    },
+    "missing/v1m_r3": {
+      "rounds": 49,
+      "answered": 49,
+      "without_an_answer": {},
+      "unplaced": 8,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 6,
+        "some_placed": 2
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "missing/v1n_r3": {
+      "rounds": 43,
+      "answered": 43,
+      "without_an_answer": {},
+      "unplaced": 3,
+      "classes": {
+        "the_ticket_s_rules_alone": 1,
+        "the_others_alone": 0,
+        "none_placed": 2,
+        "some_placed": 0
+      },
+      "set_apart": 1,
+      "unplaced_listing_both_kinds": 1
+    }
+  },
+  "by_cause": {
+    "IMPASSE": {
+      "rounds": 438,
+      "answered": 434,
+      "without_an_answer": {
+        "rechazada": 4
+      },
+      "unplaced": 45,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 35,
+        "some_placed": 10
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "CONFLICT": {
+      "rounds": 98,
+      "answered": 97,
+      "without_an_answer": {
+        "rechazada": 1
+      },
+      "unplaced": 12,
+      "classes": {
+        "the_ticket_s_rules_alone": 4,
+        "the_others_alone": 1,
+        "none_placed": 2,
+        "some_placed": 5
+      },
+      "set_apart": 5,
+      "unplaced_listing_both_kinds": 9
+    },
+    "ERROR": {
+      "rounds": 864,
+      "answered": 846,
+      "without_an_answer": {
+        "cambiada": 1,
+        "rechazada": 17
+      },
+      "unplaced": 83,
+      "classes": {
+        "the_ticket_s_rules_alone": 30,
+        "the_others_alone": 1,
+        "none_placed": 14,
+        "some_placed": 38
+      },
+      "set_apart": 31,
+      "unplaced_listing_both_kinds": 54
+    }
+  },
+  "by_length": {
+    "1": {
+      "rounds": 237,
+      "answered": 236,
+      "without_an_answer": {
+        "rechazada": 1
+      },
+      "unplaced": 36,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 36,
+        "some_placed": 0
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "2-5": {
+      "rounds": 583,
+      "answered": 570,
+      "without_an_answer": {
+        "cambiada": 1,
+        "rechazada": 12
+      },
+      "unplaced": 44,
+      "classes": {
+        "the_ticket_s_rules_alone": 7,
+        "the_others_alone": 1,
+        "none_placed": 14,
+        "some_placed": 22
+      },
+      "set_apart": 8,
+      "unplaced_listing_both_kinds": 14
+    },
+    "6-10": {
+      "rounds": 335,
+      "answered": 331,
+      "without_an_answer": {
+        "rechazada": 4
+      },
+      "unplaced": 32,
+      "classes": {
+        "the_ticket_s_rules_alone": 15,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 17
+      },
+      "set_apart": 15,
+      "unplaced_listing_both_kinds": 23
+    },
+    "11+": {
+      "rounds": 245,
+      "answered": 240,
+      "without_an_answer": {
+        "rechazada": 5
+      },
+      "unplaced": 28,
+      "classes": {
+        "the_ticket_s_rules_alone": 12,
+        "the_others_alone": 1,
+        "none_placed": 1,
+        "some_placed": 14
+      },
+      "set_apart": 13,
+      "unplaced_listing_both_kinds": 26
+    }
+  },
+  "by_kinds": {
+    "both_kinds": {
+      "rounds": 530,
+      "answered": 515,
+      "without_an_answer": {
+        "rechazada": 15
+      },
+      "unplaced": 63,
+      "classes": {
+        "the_ticket_s_rules_alone": 34,
+        "the_others_alone": 2,
+        "none_placed": 3,
+        "some_placed": 24
+      },
+      "set_apart": 36,
+      "unplaced_listing_both_kinds": 63
+    },
+    "the_ticket_s_rules_only": {
+      "rounds": 17,
+      "answered": 17,
+      "without_an_answer": {},
+      "unplaced": 1,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 0
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    },
+    "the_others_only": {
+      "rounds": 853,
+      "answered": 845,
+      "without_an_answer": {
+        "cambiada": 1,
+        "rechazada": 7
+      },
+      "unplaced": 76,
+      "classes": {
+        "the_ticket_s_rules_alone": 0,
+        "the_others_alone": 0,
+        "none_placed": 47,
+        "some_placed": 29
+      },
+      "set_apart": 0,
+      "unplaced_listing_both_kinds": 0
+    }
+  },
+  "by_how_many_of_the_ticket_s_rules": {
+    "1": {
+      "rounds": 312,
+      "answered": 305,
+      "without_an_answer": {
+        "rechazada": 7
+      },
+      "unplaced": 34,
+      "classes": {
+        "the_ticket_s_rules_alone": 20,
+        "the_others_alone": 2,
+        "none_placed": 2,
+        "some_placed": 10
+      },
+      "set_apart": 22,
+      "unplaced_listing_both_kinds": 34
+    },
+    "2": {
+      "rounds": 123,
+      "answered": 117,
+      "without_an_answer": {
+        "rechazada": 6
+      },
+      "unplaced": 14,
+      "classes": {
+        "the_ticket_s_rules_alone": 9,
+        "the_others_alone": 0,
+        "none_placed": 0,
+        "some_placed": 5
+      },
+      "set_apart": 9,
+      "unplaced_listing_both_kinds": 14
+    },
+    "3+": {
+      "rounds": 95,
+      "answered": 93,
+      "without_an_answer": {
+        "rechazada": 2
+      },
+      "unplaced": 15,
+      "classes": {
+        "the_ticket_s_rules_alone": 5,
+        "the_others_alone": 0,
+        "none_placed": 1,
+        "some_placed": 9
+      },
+      "set_apart": 5,
+      "unplaced_listing_both_kinds": 15
+    }
+  },
+  "rule_shares": {
+    "answers": 63,
+    "the_ticket_s_rules": {
+      "of": 126,
+      "count": 95,
+      "share": {
+        "fraction": "95/126",
+        "value": 0.753968
+      }
+    },
+    "the_others": {
+      "of": 588,
+      "count": 125,
+      "share": {
+        "fraction": "125/588",
+        "value": 0.212585
+      }
+    }
+  },
+  "at_reported_errors": {
+    "both_kinds": {
+      "all": {
+        "of": 448,
+        "count": 54,
+        "share": {
+          "fraction": "27/224",
+          "value": 0.120536
+        }
+      },
+      "by_length": {
+        "2-5": {
+          "of": 109,
+          "count": 11,
+          "share": {
+            "fraction": "11/109",
+            "value": 0.100917
+          }
+        },
+        "6-10": {
+          "of": 166,
+          "count": 21,
+          "share": {
+            "fraction": "21/166",
+            "value": 0.126506
+          }
+        },
+        "11+": {
+          "of": 173,
+          "count": 22,
+          "share": {
+            "fraction": "22/173",
+            "value": 0.127168
+          }
+        }
+      }
+    },
+    "the_ticket_s_rules_only": {
+      "all": {
+        "of": 2,
+        "count": 0,
+        "share": {
+          "fraction": "0",
+          "value": 0.0
+        }
+      },
+      "by_length": {
+        "2-5": {
+          "of": 2,
+          "count": 0,
+          "share": {
+            "fraction": "0",
+            "value": 0.0
+          }
+        },
+        "6-10": {
+          "of": 0,
+          "count": 0,
+          "share": null
+        },
+        "11+": {
+          "of": 0,
+          "count": 0,
+          "share": null
+        }
+      }
+    },
+    "the_others_only": {
+      "all": {
+        "of": 328,
+        "count": 22,
+        "share": {
+          "fraction": "11/164",
+          "value": 0.067073
+        }
+      },
+      "by_length": {
+        "2-5": {
+          "of": 232,
+          "count": 13,
+          "share": {
+            "fraction": "13/232",
+            "value": 0.056034
+          }
+        },
+        "6-10": {
+          "of": 73,
+          "count": 7,
+          "share": {
+            "fraction": "7/73",
+            "value": 0.09589
+          }
+        },
+        "11+": {
+          "of": 23,
+          "count": 2,
+          "share": {
+            "fraction": "2/23",
+            "value": 0.086957
+          }
+        }
+      }
+    }
+  },
+  "the_rule_that_decided": {
+    "rounds": {
+      "of": 864,
+      "count": 406,
+      "share": {
+        "fraction": "203/432",
+        "value": 0.469907
+      }
+    },
+    "unplaced": {
+      "the_ticket_s_rules_alone": {
+        "of": 30,
+        "count": 26,
+        "share": {
+          "fraction": "13/15",
+          "value": 0.866667
+        }
+      },
+      "the_others_alone": {
+        "of": 1,
+        "count": 0,
+        "share": {
+          "fraction": "0",
+          "value": 0.0
+        }
+      },
+      "none_placed": {
+        "of": 14,
+        "count": 4,
+        "share": {
+          "fraction": "2/7",
+          "value": 0.285714
+        }
+      },
+      "some_placed": {
+        "of": 38,
+        "count": 17,
+        "share": {
+          "fraction": "17/38",
+          "value": 0.447368
+        }
+      }
+    }
+  },
+  "the_sides_of_the_answers_that_set_apart": {
+    "the_ticket_s_rules_alone": {
+      "beats": 54,
+      "loses_to": 0,
+      "both": 0
+    },
+    "the_others_alone": {
+      "beats": 7,
+      "loses_to": 7,
+      "both": 0
+    }
+  },
+  "citations_outside_the_list": {
+    "answers": 140,
+    "citing_outside": 35,
+    "by_what": {
+      "an_identifier_of_the_manual": 35,
+      "a_rule_not_listed": 0,
+      "anything_else": 0
+    },
+    "by_class": {
+      "the_ticket_s_rules_alone": {
+        "an_identifier_of_the_manual": 2,
+        "a_rule_not_listed": 0,
+        "anything_else": 0
+      },
+      "the_others_alone": {
+        "an_identifier_of_the_manual": 0,
+        "a_rule_not_listed": 0,
+        "anything_else": 0
+      },
+      "none_placed": {
+        "an_identifier_of_the_manual": 30,
+        "a_rule_not_listed": 0,
+        "anything_else": 0
+      },
+      "some_placed": {
+        "an_identifier_of_the_manual": 3,
+        "a_rule_not_listed": 0,
+        "anything_else": 0
+      }
+    }
+  },
+  "unplaced_answers": [
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 12,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 13,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 26,
+      "cause": "ERROR",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0012",
+      "class": "none_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 77,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001",
+        "R0013",
+        "R0003",
+        "R0016",
+        "R0022",
+        "R0004"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001",
+        "R0003",
+        "R0016",
+        "R0022",
+        "R0004"
+      ],
+      "sides": {
+        "R0001": "beats",
+        "R0003": "beats",
+        "R0016": "loses_to",
+        "R0022": "beats",
+        "R0004": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 567,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0016",
+        "R0052",
+        "R0035",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 593,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0029",
+        "R0032",
+        "R0044",
+        "R0011",
+        "R0036",
+        "R0057",
+        "R0017",
+        "R0031",
+        "R0045",
+        "R0024",
+        "R0009",
+        "R0053",
+        "R0049",
+        "R0015",
+        "R0041",
+        "R0039",
+        "R0050",
+        "R0051",
+        "R0022",
+        "R0014",
+        "R0046",
+        "R0035"
+      ],
+      "the_ticket_s_rules": [
+        "R0029",
+        "R0036"
+      ],
+      "placed": [
+        "R0032",
+        "R0044",
+        "R0041",
+        "R0022",
+        "R0035"
+      ],
+      "sides": {
+        "R0032": "loses_to",
+        "R0044": "loses_to",
+        "R0041": "loses_to",
+        "R0022": "loses_to",
+        "R0035": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 1046,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0027",
+        "R0023",
+        "R0014",
+        "R0052",
+        "R0043",
+        "R0065",
+        "R0056",
+        "R0016",
+        "R0041",
+        "R0035"
+      ],
+      "the_ticket_s_rules": [
+        "R0023"
+      ],
+      "placed": [
+        "R0001",
+        "R0027",
+        "R0014",
+        "R0052",
+        "R0043",
+        "R0065",
+        "R0056",
+        "R0016",
+        "R0041",
+        "R0035"
+      ],
+      "sides": {
+        "R0001": "beats",
+        "R0027": "beats",
+        "R0014": "beats",
+        "R0052": "loses_to",
+        "R0043": "loses_to",
+        "R0065": "loses_to",
+        "R0056": "beats",
+        "R0016": "loses_to",
+        "R0041": "loses_to",
+        "R0035": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0033",
+      "class": "the_others_alone"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 1114,
+      "cause": "ERROR",
+      "listed": [
+        "R0035",
+        "R0016",
+        "R0065",
+        "R0001",
+        "R0056",
+        "R0027",
+        "R0043",
+        "R0052"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0035",
+        "R0016",
+        "R0065",
+        "R0043",
+        "R0052"
+      ],
+      "sides": {
+        "R0035": "loses_to",
+        "R0016": "loses_to",
+        "R0065": "loses_to",
+        "R0043": "loses_to",
+        "R0052": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0033",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r1",
+      "ticket": 1371,
+      "cause": "ERROR",
+      "listed": [
+        "R0022",
+        "R0035",
+        "R0029"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0022",
+        "R0035"
+      ],
+      "sides": {
+        "R0022": "beats",
+        "R0035": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0060",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r2",
+      "ticket": 19,
+      "cause": "ERROR",
+      "listed": [
+        "R0003",
+        "R0005",
+        "R0002",
+        "R0006",
+        "R0007"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0003",
+        "R0005"
+      ],
+      "sides": {
+        "R0003": "beats",
+        "R0005": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0009",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r2",
+      "ticket": 369,
+      "cause": "ERROR",
+      "listed": [
+        "R0025",
+        "R0034",
+        "R0009",
+        "R0003",
+        "R0030",
+        "R0006"
+      ],
+      "the_ticket_s_rules": [
+        "R0025",
+        "R0030"
+      ],
+      "placed": [
+        "R0025",
+        "R0030"
+      ],
+      "sides": {
+        "R0025": "beats",
+        "R0030": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0030",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "placement/v1c_r2",
+      "ticket": 813,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0041",
+        "R0018",
+        "R0026",
+        "R0034",
+        "R0007",
+        "R0036",
+        "R0001",
+        "R0014",
+        "R0022",
+        "R0044",
+        "R0040",
+        "R0027",
+        "R0029"
+      ],
+      "the_ticket_s_rules": [
+        "R0007",
+        "R0014",
+        "R0027"
+      ],
+      "placed": [
+        "R0041",
+        "R0018",
+        "R0034",
+        "R0007",
+        "R0001",
+        "R0014",
+        "R0044",
+        "R0040",
+        "R0027",
+        "R0029"
+      ],
+      "sides": {
+        "R0041": "loses_to",
+        "R0018": "loses_to",
+        "R0034": "loses_to",
+        "R0007": "beats",
+        "R0001": "beats",
+        "R0014": "beats",
+        "R0044": "loses_to",
+        "R0040": "loses_to",
+        "R0027": "beats",
+        "R0029": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r2",
+      "ticket": 1951,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0034",
+        "R0040",
+        "R0033"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0057",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 15,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 31,
+      "cause": "ERROR",
+      "listed": [
+        "R0009",
+        "R0002",
+        "R0006",
+        "R0010",
+        "R0011",
+        "R0013",
+        "R0015",
+        "R0012"
+      ],
+      "the_ticket_s_rules": [
+        "R0009",
+        "R0012"
+      ],
+      "placed": [
+        "R0009",
+        "R0012"
+      ],
+      "sides": {
+        "R0009": "beats",
+        "R0012": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0009",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 58,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0016",
+        "R0020",
+        "R0019",
+        "R0009",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0020",
+        "R0009"
+      ],
+      "sides": {
+        "R0020": "beats",
+        "R0009": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 287,
+      "cause": "ERROR",
+      "listed": [
+        "R0004",
+        "R0019",
+        "R0006",
+        "R0028",
+        "R0014",
+        "R0020",
+        "R0015",
+        "R0016",
+        "R0033"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0006",
+        "R0033"
+      ],
+      "sides": {
+        "R0006": "beats",
+        "R0033": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0024",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 342,
+      "cause": "ERROR",
+      "listed": [
+        "R0038",
+        "R0024",
+        "R0037",
+        "R0039",
+        "R0015",
+        "R0028",
+        "R0025",
+        "R0006",
+        "R0018",
+        "R0009",
+        "R0033",
+        "R0011",
+        "R0032",
+        "R0020",
+        "R0040",
+        "R0030",
+        "R0036",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0038",
+        "R0024",
+        "R0037",
+        "R0039",
+        "R0015",
+        "R0028",
+        "R0025",
+        "R0006",
+        "R0018",
+        "R0009",
+        "R0033",
+        "R0011",
+        "R0032",
+        "R0020",
+        "R0040",
+        "R0030",
+        "R0036"
+      ],
+      "sides": {
+        "R0038": "beats",
+        "R0024": "beats",
+        "R0037": "beats",
+        "R0039": "beats",
+        "R0015": "beats",
+        "R0028": "beats",
+        "R0025": "beats",
+        "R0006": "beats",
+        "R0018": "beats",
+        "R0009": "beats",
+        "R0033": "beats",
+        "R0011": "beats",
+        "R0032": "beats",
+        "R0020": "beats",
+        "R0040": "beats",
+        "R0030": "beats",
+        "R0036": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0029",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 1264,
+      "cause": "ERROR",
+      "listed": [
+        "R0062",
+        "R0021",
+        "R0009",
+        "R0026",
+        "R0012",
+        "R0024",
+        "R0061",
+        "R0031",
+        "R0035",
+        "R0051",
+        "R0016",
+        "R0001",
+        "R0032",
+        "R0064",
+        "R0038"
+      ],
+      "the_ticket_s_rules": [
+        "R0021",
+        "R0009",
+        "R0026",
+        "R0012",
+        "R0061",
+        "R0031"
+      ],
+      "placed": [
+        "R0062",
+        "R0021",
+        "R0009",
+        "R0026",
+        "R0012",
+        "R0061",
+        "R0031",
+        "R0035",
+        "R0051",
+        "R0016",
+        "R0001",
+        "R0032",
+        "R0064",
+        "R0038"
+      ],
+      "sides": {
+        "R0062": "beats",
+        "R0021": "beats",
+        "R0009": "beats",
+        "R0026": "beats",
+        "R0012": "beats",
+        "R0061": "beats",
+        "R0031": "beats",
+        "R0035": "beats",
+        "R0051": "beats",
+        "R0016": "beats",
+        "R0001": "beats",
+        "R0032": "beats",
+        "R0064": "beats",
+        "R0038": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0009",
+      "class": "some_placed"
+    },
+    {
+      "run": "placement/v1c_r3",
+      "ticket": 1951,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0069",
+        "R0065",
+        "R0074",
+        "R0071",
+        "R0030",
+        "R0015",
+        "R0018",
+        "R0006",
+        "R0038",
+        "R0049",
+        "R0028",
+        "R0009",
+        "R0032",
+        "R0044",
+        "R0011",
+        "R0062",
+        "R0053",
+        "R0033",
+        "R0040",
+        "R0051",
+        "R0054",
+        "R0043",
+        "R0073",
+        "R0050",
+        "R0041",
+        "R0072",
+        "R0037",
+        "R0025"
+      ],
+      "the_ticket_s_rules": [
+        "R0065",
+        "R0071",
+        "R0018",
+        "R0049",
+        "R0054",
+        "R0041"
+      ],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0065",
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 8,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0006",
+        "R0005",
+        "R0002",
+        "R0007",
+        "R0008"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0005",
+        "R0002",
+        "R0007",
+        "R0008"
+      ],
+      "sides": {
+        "R0005": "loses_to",
+        "R0002": "beats",
+        "R0007": "loses_to",
+        "R0008": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 10,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H26",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H04",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H05",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H06",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H07",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H08",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H14",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H15",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 17,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 42,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 72,
+      "cause": "ERROR",
+      "listed": [
+        "R0012"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0021",
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 169,
+      "cause": "ERROR",
+      "listed": [
+        "R0030",
+        "R0005",
+        "R0014",
+        "R0003",
+        "R0018"
+      ],
+      "the_ticket_s_rules": [
+        "R0014",
+        "R0003",
+        "R0018"
+      ],
+      "placed": [
+        "R0030",
+        "R0005",
+        "R0014",
+        "R0003"
+      ],
+      "sides": {
+        "R0030": "beats",
+        "R0005": "beats",
+        "R0014": "beats",
+        "R0003": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0018",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 662,
+      "cause": "ERROR",
+      "listed": [
+        "R0019",
+        "R0039"
+      ],
+      "the_ticket_s_rules": [
+        "R0019"
+      ],
+      "placed": [
+        "R0019"
+      ],
+      "sides": {
+        "R0019": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0005",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r1",
+      "ticket": 1235,
+      "cause": "ERROR",
+      "listed": [
+        "R0025",
+        "R0042",
+        "R0001",
+        "R0024",
+        "R0053",
+        "R0063",
+        "R0060"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0024",
+        "R0053",
+        "R0060"
+      ],
+      "sides": {
+        "R0024": "beats",
+        "R0053": "beats",
+        "R0060": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0009",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1d_r1",
+      "ticket": 25,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r1",
+      "ticket": 49,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r1",
+      "ticket": 257,
+      "cause": "ERROR",
+      "listed": [
+        "R0019",
+        "R0022",
+        "R0015",
+        "R0026",
+        "R0004",
+        "R0010",
+        "R0008",
+        "R0007",
+        "R0006",
+        "R0027",
+        "R0023",
+        "R0018",
+        "R0028",
+        "R0024"
+      ],
+      "the_ticket_s_rules": [
+        "R0008"
+      ],
+      "placed": [
+        "R0019",
+        "R0008"
+      ],
+      "sides": {
+        "R0019": "beats",
+        "R0008": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0008",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1d_r1",
+      "ticket": 316,
+      "cause": "ERROR",
+      "listed": [
+        "R0025"
+      ],
+      "the_ticket_s_rules": [
+        "R0025"
+      ],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0025",
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r1",
+      "ticket": 1951,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0039",
+        "R0038",
+        "R0031",
+        "R0028",
+        "R0024"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001",
+        "R0038"
+      ],
+      "sides": {
+        "R0001": "beats",
+        "R0038": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0032",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1c_r2",
+      "ticket": 16,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r2",
+      "ticket": 20,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0003",
+        "R0011",
+        "R0005"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0003",
+        "R0005"
+      ],
+      "sides": {
+        "R0003": "beats",
+        "R0005": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1c_r2",
+      "ticket": 25,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H11",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H14",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H04",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H05",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H06",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H08",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H09",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r2",
+      "ticket": 511,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0034",
+        "R0025",
+        "R0018",
+        "R0001",
+        "R0031"
+      ],
+      "the_ticket_s_rules": [
+        "R0025"
+      ],
+      "placed": [
+        "R0034",
+        "R0018",
+        "R0001",
+        "R0031"
+      ],
+      "sides": {
+        "R0034": "beats",
+        "R0018": "beats",
+        "R0001": "beats",
+        "R0031": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "the_others_alone"
+    },
+    {
+      "run": "whole/v1c_r2",
+      "ticket": 1818,
+      "cause": "ERROR",
+      "listed": [
+        "R0003",
+        "R0031",
+        "R0025",
+        "R0056",
+        "R0012",
+        "R0005"
+      ],
+      "the_ticket_s_rules": [
+        "R0031"
+      ],
+      "placed": [
+        "R0031"
+      ],
+      "sides": {
+        "R0031": "beats"
+      },
+      "cited_outside_the_list": [
+        {
+          "cited": "H28",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0031",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H29",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 10,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 33,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0011",
+        "R0006"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H10",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H11",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 85,
+      "cause": "ERROR",
+      "listed": [
+        "R0012",
+        "R0017",
+        "R0006",
+        "R0011",
+        "R0014",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [
+        "R0017",
+        "R0011"
+      ],
+      "placed": [
+        "R0017",
+        "R0006",
+        "R0011"
+      ],
+      "sides": {
+        "R0017": "beats",
+        "R0006": "beats",
+        "R0011": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0011",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 710,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0024",
+        "R0014",
+        "R0012"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0014"
+      ],
+      "sides": {
+        "R0014": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 922,
+      "cause": "ERROR",
+      "listed": [
+        "R0024",
+        "R0021",
+        "R0015",
+        "R0034",
+        "R0033",
+        "R0012"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0021",
+        "R0015"
+      ],
+      "sides": {
+        "R0021": "beats",
+        "R0015": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0009",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1d_r2",
+      "ticket": 941,
+      "cause": "ERROR",
+      "listed": [
+        "R0006",
+        "R0031",
+        "R0033",
+        "R0020",
+        "R0014",
+        "R0034",
+        "R0024",
+        "R0012"
+      ],
+      "the_ticket_s_rules": [
+        "R0006",
+        "R0014"
+      ],
+      "placed": [
+        "R0006",
+        "R0014"
+      ],
+      "sides": {
+        "R0006": "beats",
+        "R0014": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0006",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 180,
+      "cause": "ERROR",
+      "listed": [
+        "R0034",
+        "R0019",
+        "R0013",
+        "R0022",
+        "R0033",
+        "R0007",
+        "R0031",
+        "R0032",
+        "R0018",
+        "R0005",
+        "R0026",
+        "R0014",
+        "R0035"
+      ],
+      "the_ticket_s_rules": [
+        "R0034"
+      ],
+      "placed": [
+        "R0034"
+      ],
+      "sides": {
+        "R0034": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0034",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 456,
+      "cause": "ERROR",
+      "listed": [
+        "R0026",
+        "R0033",
+        "R0046",
+        "R0018",
+        "R0005",
+        "R0014",
+        "R0035",
+        "R0039",
+        "R0041",
+        "R0013",
+        "R0019",
+        "R0007",
+        "R0032",
+        "R0022",
+        "R0047",
+        "R0031",
+        "R0034"
+      ],
+      "the_ticket_s_rules": [
+        "R0041"
+      ],
+      "placed": [
+        "R0041"
+      ],
+      "sides": {
+        "R0041": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0041",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 530,
+      "cause": "ERROR",
+      "listed": [
+        "R0014",
+        "R0031",
+        "R0010",
+        "R0029",
+        "R0042",
+        "R0035",
+        "R0047",
+        "R0043",
+        "R0009",
+        "R0036"
+      ],
+      "the_ticket_s_rules": [
+        "R0029",
+        "R0047",
+        "R0043"
+      ],
+      "placed": [
+        "R0014",
+        "R0010"
+      ],
+      "sides": {
+        "R0014": "beats",
+        "R0010": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0043",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 593,
+      "cause": "ERROR",
+      "listed": [
+        "R0039",
+        "R0022",
+        "R0026",
+        "R0032",
+        "R0007",
+        "R0031",
+        "R0033",
+        "R0035",
+        "R0021",
+        "R0029",
+        "R0038",
+        "R0041",
+        "R0047",
+        "R0014",
+        "R0046",
+        "R0019",
+        "R0034"
+      ],
+      "the_ticket_s_rules": [
+        "R0039",
+        "R0022",
+        "R0032",
+        "R0034"
+      ],
+      "placed": [
+        "R0039",
+        "R0022",
+        "R0026",
+        "R0007",
+        "R0031",
+        "R0021",
+        "R0041",
+        "R0047",
+        "R0014",
+        "R0046",
+        "R0019",
+        "R0034"
+      ],
+      "sides": {
+        "R0039": "beats",
+        "R0022": "beats",
+        "R0026": "loses_to",
+        "R0007": "loses_to",
+        "R0031": "loses_to",
+        "R0021": "loses_to",
+        "R0041": "beats",
+        "R0047": "loses_to",
+        "R0014": "loses_to",
+        "R0046": "loses_to",
+        "R0019": "loses_to",
+        "R0034": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0022",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 1191,
+      "cause": "ERROR",
+      "listed": [
+        "R0051",
+        "R0013",
+        "R0016",
+        "R0048",
+        "R0045",
+        "R0026",
+        "R0044",
+        "R0030",
+        "R0056",
+        "R0052",
+        "R0046",
+        "R0037",
+        "R0020",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [
+        "R0037"
+      ],
+      "placed": [
+        "R0037"
+      ],
+      "sides": {
+        "R0037": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0037",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 1585,
+      "cause": "ERROR",
+      "listed": [
+        "R0045",
+        "R0013",
+        "R0046",
+        "R0051",
+        "R0056",
+        "R0048",
+        "R0016",
+        "R0026",
+        "R0052",
+        "R0062",
+        "R0020",
+        "R0037",
+        "R0001",
+        "R0030",
+        "R0044",
+        "R0061"
+      ],
+      "the_ticket_s_rules": [
+        "R0037"
+      ],
+      "placed": [
+        "R0037"
+      ],
+      "sides": {
+        "R0037": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0037",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 1638,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0004",
+        "R0023",
+        "R0033",
+        "R0026",
+        "R0037",
+        "R0016",
+        "R0032",
+        "R0062",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [
+        "R0037"
+      ],
+      "placed": [
+        "R0037"
+      ],
+      "sides": {
+        "R0037": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 1704,
+      "cause": "ERROR",
+      "listed": [
+        "R0030",
+        "R0051",
+        "R0029",
+        "R0039",
+        "R0041",
+        "R0036",
+        "R0023",
+        "R0007",
+        "R0017",
+        "R0015",
+        "R0027",
+        "R0043",
+        "R0016",
+        "R0064",
+        "R0032",
+        "R0033",
+        "R0010",
+        "R0035",
+        "R0028",
+        "R0044",
+        "R0009",
+        "R0001",
+        "R0056",
+        "R0038",
+        "R0012",
+        "R0057",
+        "R0034",
+        "R0065",
+        "R0040",
+        "R0052",
+        "R0014",
+        "R0058",
+        "R0025",
+        "R0006",
+        "R0026",
+        "R0063",
+        "R0042",
+        "R0019",
+        "R0031",
+        "R0008",
+        "R0047",
+        "R0054",
+        "R0050",
+        "R0022",
+        "R0046"
+      ],
+      "the_ticket_s_rules": [
+        "R0039",
+        "R0023",
+        "R0046"
+      ],
+      "placed": [
+        "R0039",
+        "R0023",
+        "R0046"
+      ],
+      "sides": {
+        "R0039": "beats",
+        "R0023": "beats",
+        "R0046": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0046",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1c_r3",
+      "ticket": 1824,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0026",
+        "R0062",
+        "R0061",
+        "R0051",
+        "R0001",
+        "R0016",
+        "R0047",
+        "R0020",
+        "R0023",
+        "R0014",
+        "R0045"
+      ],
+      "the_ticket_s_rules": [
+        "R0026",
+        "R0014"
+      ],
+      "placed": [
+        "R0026",
+        "R0014"
+      ],
+      "sides": {
+        "R0026": "beats",
+        "R0014": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 5,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0004"
+      ],
+      "the_ticket_s_rules": [
+        "R0004"
+      ],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H24",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0004",
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 13,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H29",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 15,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 34,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0004"
+      ],
+      "the_ticket_s_rules": [
+        "R0004"
+      ],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H24",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0004",
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 42,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H24",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H25",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H26",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H27",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H28",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H29",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H04",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H05",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H06",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H08",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 74,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0012"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0015",
+      "class": "some_placed"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 161,
+      "cause": "ERROR",
+      "listed": [
+        "R0011",
+        "R0012"
+      ],
+      "the_ticket_s_rules": [
+        "R0011"
+      ],
+      "placed": [
+        "R0011"
+      ],
+      "sides": {
+        "R0011": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0011",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "whole/v1d_r3",
+      "ticket": 369,
+      "cause": "ERROR",
+      "listed": [
+        "R0012",
+        "R0004"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0023",
+      "class": "none_placed"
+    },
+    {
+      "run": "impasse/v1c_r1",
+      "ticket": 10,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "impasse/v1n_r1",
+      "ticket": 369,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0020",
+        "R0016"
+      ],
+      "the_ticket_s_rules": [
+        "R0020"
+      ],
+      "placed": [
+        "R0020"
+      ],
+      "sides": {
+        "R0020": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "impasse/v1n_r1",
+      "ticket": 925,
+      "cause": "ERROR",
+      "listed": [
+        "R0015",
+        "R0020",
+        "R0027",
+        "R0024",
+        "R0031"
+      ],
+      "the_ticket_s_rules": [
+        "R0020",
+        "R0027",
+        "R0031"
+      ],
+      "placed": [
+        "R0020",
+        "R0027",
+        "R0031"
+      ],
+      "sides": {
+        "R0020": "beats",
+        "R0027": "beats",
+        "R0031": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0027",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "impasse/v1n_r1",
+      "ticket": 1773,
+      "cause": "ERROR",
+      "listed": [
+        "R0045",
+        "R0008",
+        "R0043",
+        "R0012",
+        "R0019",
+        "R0049",
+        "R0024",
+        "R0033",
+        "R0007",
+        "R0041"
+      ],
+      "the_ticket_s_rules": [
+        "R0008"
+      ],
+      "placed": [
+        "R0045",
+        "R0008",
+        "R0043",
+        "R0012",
+        "R0019",
+        "R0049",
+        "R0024",
+        "R0033",
+        "R0007"
+      ],
+      "sides": {
+        "R0045": "loses_to",
+        "R0008": "beats",
+        "R0043": "beats",
+        "R0012": "beats",
+        "R0019": "beats",
+        "R0049": "beats",
+        "R0024": "loses_to",
+        "R0033": "loses_to",
+        "R0007": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0008",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1c_r2",
+      "ticket": 116,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0010",
+        "R0017",
+        "R0020",
+        "R0006"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "impasse/v1c_r2",
+      "ticket": 1951,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0045",
+        "R0052",
+        "R0038",
+        "R0018"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0056",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1n_r2",
+      "ticket": 138,
+      "cause": "ERROR",
+      "listed": [
+        "R0007",
+        "R0022",
+        "R0015",
+        "R0014"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0022",
+        "R0015"
+      ],
+      "sides": {
+        "R0022": "loses_to",
+        "R0015": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0020",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1n_r2",
+      "ticket": 567,
+      "cause": "ERROR",
+      "listed": [
+        "R0015",
+        "R0029",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0020",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1n_r2",
+      "ticket": 1229,
+      "cause": "ERROR",
+      "listed": [
+        "R0020",
+        "R0015",
+        "R0003",
+        "R0025"
+      ],
+      "the_ticket_s_rules": [
+        "R0025"
+      ],
+      "placed": [
+        "R0025"
+      ],
+      "sides": {
+        "R0025": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0031",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "impasse/v1n_r2",
+      "ticket": 1951,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0029",
+        "R0037",
+        "R0015"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0032",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 77,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001",
+        "R0016",
+        "R0025",
+        "R0028",
+        "R0024"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 116,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0020",
+        "R0030",
+        "R0007"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 232,
+      "cause": "ERROR",
+      "listed": [
+        "R0036",
+        "R0024",
+        "R0001",
+        "R0025",
+        "R0028",
+        "R0040",
+        "R0039",
+        "R0037"
+      ],
+      "the_ticket_s_rules": [
+        "R0024",
+        "R0037"
+      ],
+      "placed": [
+        "R0024",
+        "R0037"
+      ],
+      "sides": {
+        "R0024": "beats",
+        "R0037": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0024",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 235,
+      "cause": "ERROR",
+      "listed": [
+        "R0031",
+        "R0025",
+        "R0021",
+        "R0024",
+        "R0040"
+      ],
+      "the_ticket_s_rules": [
+        "R0025"
+      ],
+      "placed": [
+        "R0025",
+        "R0024",
+        "R0040"
+      ],
+      "sides": {
+        "R0025": "beats",
+        "R0024": "beats",
+        "R0040": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0025",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 851,
+      "cause": "ERROR",
+      "listed": [
+        "R0016",
+        "R0001",
+        "R0043",
+        "R0048",
+        "R0051",
+        "R0055",
+        "R0042",
+        "R0045",
+        "R0041",
+        "R0047"
+      ],
+      "the_ticket_s_rules": [
+        "R0042"
+      ],
+      "placed": [
+        "R0042"
+      ],
+      "sides": {
+        "R0042": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0042",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 922,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0041",
+        "R0007",
+        "R0052",
+        "R0042",
+        "R0012",
+        "R0020",
+        "R0009",
+        "R0050",
+        "R0024",
+        "R0038",
+        "R0030",
+        "R0015",
+        "R0004",
+        "R0035",
+        "R0048",
+        "R0010"
+      ],
+      "the_ticket_s_rules": [
+        "R0052",
+        "R0012",
+        "R0009",
+        "R0030"
+      ],
+      "placed": [
+        "R0041",
+        "R0007",
+        "R0052",
+        "R0042",
+        "R0012",
+        "R0020",
+        "R0050",
+        "R0024",
+        "R0038",
+        "R0030",
+        "R0015",
+        "R0004",
+        "R0035",
+        "R0048",
+        "R0010"
+      ],
+      "sides": {
+        "R0041": "beats",
+        "R0007": "loses_to",
+        "R0052": "beats",
+        "R0042": "beats",
+        "R0012": "beats",
+        "R0020": "beats",
+        "R0050": "loses_to",
+        "R0024": "beats",
+        "R0038": "beats",
+        "R0030": "beats",
+        "R0015": "loses_to",
+        "R0004": "beats",
+        "R0035": "beats",
+        "R0048": "loses_to",
+        "R0010": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1c_r3",
+      "ticket": 1704,
+      "cause": "ERROR",
+      "listed": [
+        "R0038",
+        "R0051",
+        "R0035",
+        "R0046",
+        "R0049",
+        "R0044",
+        "R0029",
+        "R0007",
+        "R0052",
+        "R0017",
+        "R0032",
+        "R0063",
+        "R0019",
+        "R0064",
+        "R0041",
+        "R0042",
+        "R0012",
+        "R0045",
+        "R0034",
+        "R0030",
+        "R0010",
+        "R0001",
+        "R0059",
+        "R0015",
+        "R0055",
+        "R0043",
+        "R0054",
+        "R0060",
+        "R0065",
+        "R0020",
+        "R0016",
+        "R0004",
+        "R0031",
+        "R0053",
+        "R0024",
+        "R0040",
+        "R0009",
+        "R0057",
+        "R0058",
+        "R0025",
+        "R0056"
+      ],
+      "the_ticket_s_rules": [
+        "R0040",
+        "R0025"
+      ],
+      "placed": [
+        "R0040",
+        "R0025"
+      ],
+      "sides": {
+        "R0040": "beats",
+        "R0025": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0050",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "impasse/v1n_r3",
+      "ticket": 106,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0015",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1n_r3",
+      "ticket": 732,
+      "cause": "ERROR",
+      "listed": [
+        "R0034",
+        "R0015"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0010",
+      "class": "none_placed"
+    },
+    {
+      "run": "impasse/v1n_r3",
+      "ticket": 941,
+      "cause": "ERROR",
+      "listed": [
+        "R0014",
+        "R0034",
+        "R0018",
+        "R0007",
+        "R0037",
+        "R0031",
+        "R0008",
+        "R0035",
+        "R0033",
+        "R0021",
+        "R0036",
+        "R0019",
+        "R0015",
+        "R0009",
+        "R0022",
+        "R0010"
+      ],
+      "the_ticket_s_rules": [
+        "R0007",
+        "R0033",
+        "R0021",
+        "R0019",
+        "R0022",
+        "R0010"
+      ],
+      "placed": [
+        "R0018",
+        "R0036"
+      ],
+      "sides": {
+        "R0018": "beats",
+        "R0036": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0022",
+      "class": "some_placed"
+    },
+    {
+      "run": "impasse/v1n_r3",
+      "ticket": 1432,
+      "cause": "ERROR",
+      "listed": [
+        "R0014",
+        "R0030",
+        "R0029",
+        "R0021",
+        "R0001",
+        "R0019",
+        "R0010",
+        "R0031",
+        "R0007",
+        "R0035",
+        "R0039",
+        "R0008",
+        "R0037",
+        "R0033",
+        "R0040",
+        "R0018",
+        "R0034",
+        "R0009",
+        "R0028",
+        "R0026",
+        "R0015"
+      ],
+      "the_ticket_s_rules": [
+        "R0029",
+        "R0008",
+        "R0026"
+      ],
+      "placed": [
+        "R0029",
+        "R0008",
+        "R0026"
+      ],
+      "sides": {
+        "R0029": "beats",
+        "R0008": "beats",
+        "R0026": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0026",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 1,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 12,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H27",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H29",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 35,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0015",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H14",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 155,
+      "cause": "ERROR",
+      "listed": [
+        "R0026",
+        "R0030",
+        "R0029",
+        "R0017",
+        "R0008",
+        "R0001",
+        "R0005",
+        "R0009",
+        "R0027",
+        "R0016",
+        "R0028",
+        "R0020",
+        "R0015",
+        "R0025",
+        "R0019",
+        "R0031",
+        "R0022",
+        "R0007",
+        "R0010"
+      ],
+      "the_ticket_s_rules": [
+        "R0015",
+        "R0019"
+      ],
+      "placed": [
+        "R0015",
+        "R0019"
+      ],
+      "sides": {
+        "R0015": "beats",
+        "R0019": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0015",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 257,
+      "cause": "ERROR",
+      "listed": [
+        "R0028",
+        "R0031",
+        "R0020",
+        "R0036",
+        "R0005",
+        "R0019",
+        "R0015",
+        "R0009",
+        "R0008",
+        "R0027",
+        "R0038",
+        "R0037"
+      ],
+      "the_ticket_s_rules": [
+        "R0008"
+      ],
+      "placed": [
+        "R0028",
+        "R0031",
+        "R0020",
+        "R0036",
+        "R0005",
+        "R0019",
+        "R0015",
+        "R0009",
+        "R0008",
+        "R0027",
+        "R0037"
+      ],
+      "sides": {
+        "R0028": "beats",
+        "R0031": "beats",
+        "R0020": "beats",
+        "R0036": "beats",
+        "R0005": "beats",
+        "R0019": "beats",
+        "R0015": "beats",
+        "R0009": "beats",
+        "R0008": "beats",
+        "R0027": "beats",
+        "R0037": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0008",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r1",
+      "ticket": 470,
+      "cause": "ERROR",
+      "listed": [
+        "R0006",
+        "R0029",
+        "R0035",
+        "R0004",
+        "R0016",
+        "R0026",
+        "R0038",
+        "R0033",
+        "R0007",
+        "R0009"
+      ],
+      "the_ticket_s_rules": [
+        "R0026"
+      ],
+      "placed": [
+        "R0026"
+      ],
+      "sides": {
+        "R0026": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0026",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 10,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 58,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 87,
+      "cause": "ERROR",
+      "listed": [
+        "R0017",
+        "R0008",
+        "R0016",
+        "R0012",
+        "R0006",
+        "R0013",
+        "R0004",
+        "R0015",
+        "R0007",
+        "R0002",
+        "R0010",
+        "R0009"
+      ],
+      "the_ticket_s_rules": [
+        "R0002"
+      ],
+      "placed": [
+        "R0002"
+      ],
+      "sides": {
+        "R0002": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0002",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 309,
+      "cause": "ERROR",
+      "listed": [
+        "R0003",
+        "R0024",
+        "R0015",
+        "R0022",
+        "R0027",
+        "R0001",
+        "R0005",
+        "R0025",
+        "R0030"
+      ],
+      "the_ticket_s_rules": [
+        "R0015"
+      ],
+      "placed": [
+        "R0015"
+      ],
+      "sides": {
+        "R0015": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0015",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 365,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0002",
+        "R0015",
+        "R0013",
+        "R0011",
+        "R0032",
+        "R0018",
+        "R0006",
+        "R0016",
+        "R0030"
+      ],
+      "the_ticket_s_rules": [
+        "R0015",
+        "R0018"
+      ],
+      "placed": [
+        "R0002",
+        "R0015",
+        "R0013",
+        "R0011",
+        "R0018",
+        "R0006"
+      ],
+      "sides": {
+        "R0002": "beats",
+        "R0015": "beats",
+        "R0013": "beats",
+        "R0011": "loses_to",
+        "R0018": "beats",
+        "R0006": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 367,
+      "cause": "ERROR",
+      "listed": [
+        "R0023",
+        "R0027",
+        "R0029",
+        "R0035"
+      ],
+      "the_ticket_s_rules": [
+        "R0027"
+      ],
+      "placed": [
+        "R0027",
+        "R0029"
+      ],
+      "sides": {
+        "R0027": "beats",
+        "R0029": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0027",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 369,
+      "cause": "ERROR",
+      "listed": [
+        "R0024",
+        "R0036",
+        "R0020",
+        "R0003",
+        "R0027",
+        "R0005"
+      ],
+      "the_ticket_s_rules": [
+        "R0020"
+      ],
+      "placed": [
+        "R0024",
+        "R0020"
+      ],
+      "sides": {
+        "R0024": "loses_to",
+        "R0020": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0020",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 723,
+      "cause": "ERROR",
+      "listed": [
+        "R0020",
+        "R0027",
+        "R0003",
+        "R0036",
+        "R0039",
+        "R0005",
+        "R0024"
+      ],
+      "the_ticket_s_rules": [
+        "R0020"
+      ],
+      "placed": [
+        "R0020"
+      ],
+      "sides": {
+        "R0020": "beats"
+      },
+      "cited_outside_the_list": [
+        {
+          "cited": "H28",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0020",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r1",
+      "ticket": 1773,
+      "cause": "ERROR",
+      "listed": [
+        "R0037",
+        "R0025",
+        "R0053",
+        "R0031",
+        "R0024",
+        "R0047",
+        "R0035"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0025",
+        "R0031",
+        "R0047"
+      ],
+      "sides": {
+        "R0025": "beats",
+        "R0031": "loses_to",
+        "R0047": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0007",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r2",
+      "ticket": 106,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0007",
+        "R0014",
+        "R0021",
+        "R0015",
+        "R0022",
+        "R0016",
+        "R0011",
+        "R0008",
+        "R0012",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r2",
+      "ticket": 135,
+      "cause": "ERROR",
+      "listed": [
+        "R0012",
+        "R0016",
+        "R0022",
+        "R0027",
+        "R0013",
+        "R0023",
+        "R0007"
+      ],
+      "the_ticket_s_rules": [
+        "R0022"
+      ],
+      "placed": [
+        "R0012",
+        "R0016",
+        "R0022",
+        "R0027",
+        "R0013",
+        "R0007"
+      ],
+      "sides": {
+        "R0012": "loses_to",
+        "R0016": "loses_to",
+        "R0022": "beats",
+        "R0027": "beats",
+        "R0013": "beats",
+        "R0007": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0022",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r2",
+      "ticket": 1113,
+      "cause": "ERROR",
+      "listed": [
+        "R0007",
+        "R0027",
+        "R0042",
+        "R0008",
+        "R0036",
+        "R0018",
+        "R0012",
+        "R0023",
+        "R0043",
+        "R0016",
+        "R0026",
+        "R0011",
+        "R0037",
+        "R0010"
+      ],
+      "the_ticket_s_rules": [
+        "R0010"
+      ],
+      "placed": [
+        "R0018"
+      ],
+      "sides": {
+        "R0018": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0024",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1c_r2",
+      "ticket": 49,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0003",
+        "R0005"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1c_r2",
+      "ticket": 55,
+      "cause": "ERROR",
+      "listed": [
+        "R0017",
+        "R0008",
+        "R0004",
+        "R0013",
+        "R0015",
+        "R0014",
+        "R0007",
+        "R0012",
+        "R0009"
+      ],
+      "the_ticket_s_rules": [
+        "R0017"
+      ],
+      "placed": [
+        "R0017"
+      ],
+      "sides": {
+        "R0017": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0017",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r2",
+      "ticket": 138,
+      "cause": "ERROR",
+      "listed": [
+        "R0024",
+        "R0008",
+        "R0017",
+        "R0014",
+        "R0021",
+        "R0013"
+      ],
+      "the_ticket_s_rules": [
+        "R0024"
+      ],
+      "placed": [
+        "R0024"
+      ],
+      "sides": {
+        "R0024": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0024",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r2",
+      "ticket": 437,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0031",
+        "R0003",
+        "R0005",
+        "R0023"
+      ],
+      "the_ticket_s_rules": [
+        "R0031"
+      ],
+      "placed": [
+        "R0031"
+      ],
+      "sides": {
+        "R0031": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r2",
+      "ticket": 954,
+      "cause": "ERROR",
+      "listed": [
+        "R0033",
+        "R0018",
+        "R0020",
+        "R0001",
+        "R0036",
+        "R0040",
+        "R0008",
+        "R0013",
+        "R0045",
+        "R0028",
+        "R0032",
+        "R0035",
+        "R0012",
+        "R0027",
+        "R0029",
+        "R0022",
+        "R0044",
+        "R0042",
+        "R0007"
+      ],
+      "the_ticket_s_rules": [
+        "R0020",
+        "R0001"
+      ],
+      "placed": [
+        "R0033",
+        "R0018",
+        "R0036",
+        "R0040",
+        "R0008",
+        "R0013",
+        "R0045",
+        "R0028",
+        "R0032",
+        "R0035",
+        "R0012",
+        "R0027",
+        "R0029",
+        "R0022",
+        "R0044",
+        "R0042"
+      ],
+      "sides": {
+        "R0033": "beats",
+        "R0018": "beats",
+        "R0036": "loses_to",
+        "R0040": "loses_to",
+        "R0008": "beats",
+        "R0013": "beats",
+        "R0045": "beats",
+        "R0028": "beats",
+        "R0032": "beats",
+        "R0035": "beats",
+        "R0012": "beats",
+        "R0027": "beats",
+        "R0029": "beats",
+        "R0022": "beats",
+        "R0044": "beats",
+        "R0042": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0020",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1c_r2",
+      "ticket": 1964,
+      "cause": "ERROR",
+      "listed": [
+        "R0036",
+        "R0040",
+        "R0021",
+        "R0018",
+        "R0052",
+        "R0033",
+        "R0047",
+        "R0044"
+      ],
+      "the_ticket_s_rules": [
+        "R0021",
+        "R0052"
+      ],
+      "placed": [
+        "R0021",
+        "R0018",
+        "R0052",
+        "R0033"
+      ],
+      "sides": {
+        "R0021": "beats",
+        "R0018": "beats",
+        "R0052": "beats",
+        "R0033": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0052",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r3",
+      "ticket": 10,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0003",
+        "R0005",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "loses_to"
+      },
+      "cited_outside_the_list": [
+        {
+          "cited": "H28",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r3",
+      "ticket": 16,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H23",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H28",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r3",
+      "ticket": 25,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0010"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r3",
+      "ticket": 58,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0011",
+        "R0010",
+        "R0017",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0011"
+      ],
+      "sides": {
+        "R0011": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1r_r3",
+      "ticket": 386,
+      "cause": "ERROR",
+      "listed": [
+        "R0017",
+        "R0010"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0016",
+      "class": "none_placed"
+    },
+    {
+      "run": "reported/v1r_r3",
+      "ticket": 530,
+      "cause": "ERROR",
+      "listed": [
+        "R0033",
+        "R0018",
+        "R0011",
+        "R0027",
+        "R0028",
+        "R0010",
+        "R0024"
+      ],
+      "the_ticket_s_rules": [
+        "R0027",
+        "R0028"
+      ],
+      "placed": [
+        "R0027",
+        "R0028"
+      ],
+      "sides": {
+        "R0027": "beats",
+        "R0028": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0027",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "reported/v1c_r3",
+      "ticket": 845,
+      "cause": "ERROR",
+      "listed": [
+        "R0035",
+        "R0044",
+        "R0013",
+        "R0021",
+        "R0007",
+        "R0032",
+        "R0038",
+        "R0040",
+        "R0033",
+        "R0036",
+        "R0022"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0021",
+        "R0007",
+        "R0032",
+        "R0033",
+        "R0036",
+        "R0022"
+      ],
+      "sides": {
+        "R0021": "beats",
+        "R0007": "beats",
+        "R0032": "beats",
+        "R0033": "beats",
+        "R0036": "beats",
+        "R0022": "loses_to"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0029",
+      "class": "some_placed"
+    },
+    {
+      "run": "reported/v1c_r3",
+      "ticket": 941,
+      "cause": "ERROR",
+      "listed": [
+        "R0011",
+        "R0019",
+        "R0035",
+        "R0038",
+        "R0039",
+        "R0007",
+        "R0041",
+        "R0021",
+        "R0044",
+        "R0045",
+        "R0013",
+        "R0040",
+        "R0028",
+        "R0031",
+        "R0025",
+        "R0036",
+        "R0018",
+        "R0016"
+      ],
+      "the_ticket_s_rules": [
+        "R0039",
+        "R0007",
+        "R0041",
+        "R0021",
+        "R0013",
+        "R0031",
+        "R0025",
+        "R0036",
+        "R0016"
+      ],
+      "placed": [
+        "R0011",
+        "R0039",
+        "R0007",
+        "R0041",
+        "R0021",
+        "R0045",
+        "R0013",
+        "R0028",
+        "R0031",
+        "R0025",
+        "R0036",
+        "R0018",
+        "R0016"
+      ],
+      "sides": {
+        "R0011": "beats",
+        "R0039": "beats",
+        "R0007": "beats",
+        "R0041": "beats",
+        "R0021": "beats",
+        "R0045": "beats",
+        "R0013": "beats",
+        "R0028": "beats",
+        "R0031": "beats",
+        "R0025": "beats",
+        "R0036": "beats",
+        "R0018": "beats",
+        "R0016": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0039",
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1m_r1",
+      "ticket": 13,
+      "cause": "ERROR",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0002",
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1m_r1",
+      "ticket": 1432,
+      "cause": "ERROR",
+      "listed": [
+        "R0036",
+        "R0031",
+        "R0001",
+        "R0032",
+        "R0030",
+        "R0020"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0031",
+        "R0001"
+      ],
+      "sides": {
+        "R0031": "beats",
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0013",
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1n_r1",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1n_r1",
+      "ticket": 34,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0002",
+        "R0003"
+      ],
+      "the_ticket_s_rules": [
+        "R0003"
+      ],
+      "placed": [
+        "R0003"
+      ],
+      "sides": {
+        "R0003": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0003",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "missing/v1n_r1",
+      "ticket": 226,
+      "cause": "ERROR",
+      "listed": [
+        "R0017",
+        "R0024",
+        "R0002",
+        "R0022",
+        "R0018",
+        "R0003"
+      ],
+      "the_ticket_s_rules": [
+        "R0002"
+      ],
+      "placed": [
+        "R0017",
+        "R0002",
+        "R0022",
+        "R0018",
+        "R0003"
+      ],
+      "sides": {
+        "R0017": "beats",
+        "R0002": "beats",
+        "R0022": "beats",
+        "R0018": "beats",
+        "R0003": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0025",
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1n_r1",
+      "ticket": 448,
+      "cause": "ERROR",
+      "listed": [
+        "R0004",
+        "R0032",
+        "R0028",
+        "R0026",
+        "R0023",
+        "R0005",
+        "R0033",
+        "R0021",
+        "R0016",
+        "R0008",
+        "R0015",
+        "R0014",
+        "R0013",
+        "R0019",
+        "R0010",
+        "R0001",
+        "R0007",
+        "R0020"
+      ],
+      "the_ticket_s_rules": [
+        "R0005",
+        "R0016",
+        "R0008",
+        "R0015"
+      ],
+      "placed": [
+        "R0005",
+        "R0016",
+        "R0008",
+        "R0015"
+      ],
+      "sides": {
+        "R0005": "beats",
+        "R0016": "beats",
+        "R0008": "beats",
+        "R0015": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0027",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "missing/v1m_r2",
+      "ticket": 513,
+      "cause": "ERROR",
+      "listed": [
+        "R0021",
+        "R0013",
+        "R0015",
+        "R0006",
+        "R0014",
+        "R0025",
+        "R0010",
+        "R0005",
+        "R0028",
+        "R0007"
+      ],
+      "the_ticket_s_rules": [
+        "R0021",
+        "R0010",
+        "R0005"
+      ],
+      "placed": [
+        "R0021",
+        "R0010",
+        "R0005"
+      ],
+      "sides": {
+        "R0021": "beats",
+        "R0010": "beats",
+        "R0005": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0021",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "missing/v1n_r2",
+      "ticket": 729,
+      "cause": "ERROR",
+      "listed": [
+        "R0007",
+        "R0017",
+        "R0023",
+        "R0024",
+        "R0005"
+      ],
+      "the_ticket_s_rules": [
+        "R0007"
+      ],
+      "placed": [
+        "R0007",
+        "R0023",
+        "R0024",
+        "R0005"
+      ],
+      "sides": {
+        "R0007": "beats",
+        "R0023": "loses_to",
+        "R0024": "loses_to",
+        "R0005": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0032",
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1n_r2",
+      "ticket": 954,
+      "cause": "ERROR",
+      "listed": [
+        "R0022",
+        "R0008",
+        "R0009",
+        "R0001",
+        "R0024",
+        "R0026",
+        "R0005",
+        "R0007",
+        "R0033",
+        "R0016",
+        "R0020",
+        "R0023",
+        "R0006",
+        "R0013",
+        "R0018",
+        "R0011",
+        "R0031",
+        "R0028",
+        "R0004"
+      ],
+      "the_ticket_s_rules": [
+        "R0008",
+        "R0001"
+      ],
+      "placed": [
+        "R0008",
+        "R0001"
+      ],
+      "sides": {
+        "R0008": "beats",
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0001",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "missing/v1n_r2",
+      "ticket": 1951,
+      "cause": "ERROR",
+      "listed": [
+        "R0005",
+        "R0033",
+        "R0001",
+        "R0028",
+        "R0018",
+        "R0031",
+        "R0007",
+        "R0006",
+        "R0004",
+        "R0011",
+        "R0016",
+        "R0013",
+        "R0038",
+        "R0008",
+        "R0022",
+        "R0023",
+        "R0026",
+        "R0037",
+        "R0024",
+        "R0020",
+        "R0009"
+      ],
+      "the_ticket_s_rules": [
+        "R0005",
+        "R0038",
+        "R0022",
+        "R0037"
+      ],
+      "placed": [
+        "R0001"
+      ],
+      "sides": {
+        "R0001": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0037",
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 3,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 35,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0002",
+        "R0010",
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0010",
+        "R0001"
+      ],
+      "sides": {
+        "R0010": "loses_to",
+        "R0001": "loses_to"
+      },
+      "cited_outside_the_list": [
+        {
+          "cited": "H28",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H29",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": null,
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 71,
+      "cause": "ERROR",
+      "listed": [
+        "R0001",
+        "R0013",
+        "R0010"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [
+        "R0001",
+        "R0010"
+      ],
+      "sides": {
+        "R0001": "loses_to",
+        "R0010": "loses_to"
+      },
+      "cited_outside_the_list": [
+        {
+          "cited": "H23",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H26",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H27",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H04",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H05",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H06",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H08",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H13",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H14",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        },
+        {
+          "cited": "H17",
+          "in": "loses_to",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0014",
+      "class": "some_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 226,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0013",
+        "R0012",
+        "R0003"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 263,
+      "cause": "CONFLICT",
+      "listed": [
+        "R0013",
+        "R0012",
+        "R0003"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 530,
+      "cause": "ERROR",
+      "listed": [
+        "R0028"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0026",
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 1114,
+      "cause": "ERROR",
+      "listed": [
+        "R0028"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0038",
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1m_r3",
+      "ticket": 1229,
+      "cause": "ERROR",
+      "listed": [
+        "R0003",
+        "R0013"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": "R0021",
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1n_r3",
+      "ticket": 32,
+      "cause": "ERROR",
+      "listed": [
+        "R0004",
+        "R0009",
+        "R0008",
+        "R0002",
+        "R0006",
+        "R0007"
+      ],
+      "the_ticket_s_rules": [
+        "R0004"
+      ],
+      "placed": [
+        "R0004"
+      ],
+      "sides": {
+        "R0004": "beats"
+      },
+      "cited_outside_the_list": [],
+      "decided_by": "R0004",
+      "class": "the_ticket_s_rules_alone"
+    },
+    {
+      "run": "missing/v1n_r3",
+      "ticket": 35,
+      "cause": "IMPASSE",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [],
+      "decided_by": null,
+      "class": "none_placed"
+    },
+    {
+      "run": "missing/v1n_r3",
+      "ticket": 51,
+      "cause": "ERROR",
+      "listed": [
+        "R0001"
+      ],
+      "the_ticket_s_rules": [],
+      "placed": [],
+      "sides": {},
+      "cited_outside_the_list": [
+        {
+          "cited": "H13",
+          "in": "beats",
+          "is": "an_identifier_of_the_manual"
+        }
+      ],
+      "decided_by": "R0009",
+      "class": "none_placed"
+    }
+  ]
+}
