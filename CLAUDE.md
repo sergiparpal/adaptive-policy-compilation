@@ -2370,6 +2370,7 @@ The first command is blocking and writes nothing:
     python3 -m missing.run --dry-run                                    # MS-g1..MS-g3; must pass first
     PYTHONHASHSEED=0 python3 -m missing.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m missing.score                           # Stage C, free, from the runs
+    PYTHONHASHSEED=0 python3 -m missing.gain                            # POST-RUN: whether the gain is the rule over the space's or the draws'
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --arm v1m --rep 1  # then §2.3's order, never side by side
 
@@ -2399,6 +2400,19 @@ channel hears of it. The loop asked about as often as without the sentence,
 mostly at reported errors, under the text both arms send there. A plan whose
 text acts at the impasses should count what the base it leaves decides
 unasked.
+
+**Read POST-RUN, the gain was mostly neither the rule over the space's nor the
+first calls' draws.** Set beside v1n under the same draws, most of the net lay
+where both runs drew the same draft and parted after it, above all where one
+run's round left that draft without a side against nearly every listed rule.
+The medians' gap rested on the first calls' draws, and the rule over the space
+was the only root of no point. **A step that follows an answer to the rules it
+left out gathers the whole list**: a clause on the rule over the space held by
+its letter, through every root the list carried, and missed its account. Count
+what such a step gathers before a clause leans on one rule. **And a clause that
+weighs two causes can turn on which rules it counts on which points**: read
+with the losing run's rules of other queues counted on every point, as
+`reported/gain.py` counted them, one clause that held would have failed.
 
 **Its runs were launched by the agent, as §2.5 let Sergi choose.** A
 supervisor ran them one at a time, committed each record alone and pushed it to
