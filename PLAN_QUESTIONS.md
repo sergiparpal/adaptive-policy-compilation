@@ -2,11 +2,13 @@
 
 **Status: drafted by Claude on 2026-12-06, unsigned.** Sergi accepted §2's
 nine choices the same day. The package was then written, and its blocking checks
-run, before the signature (§0, *What writing the package showed*). Under hard
-rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored and
-no record is written until Sergi has signed §0.** The signature has to land
-before any figure named here exists, in its own commit, staged by name. Nothing
-here costs a call, and §9 says why the gate binds anyway.
+run, before the signature (§0, *What writing the package showed*). He then chose
+that a drawn yes or no asks only about a queue some ranking decides (§2.7).
+Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it.
+**Nothing is scored and no record is written until Sergi has signed §0.** The
+signature has to land before any figure named here exists, in its own commit,
+staged by name. Nothing here costs a call, and §9 says why the gate binds
+anyway.
 
 **This plan exists because the outside reading of December 2026 proposed a
 repair of the loop's base from a reviewer's yes or no, and the records already
@@ -133,16 +135,18 @@ day. Its checks were run before the signature.
     a cell asked again can move the top set. `QU-f` reads the yes-or-no arm at
     50. §2.6 accepted the widening, and §6.6 declared that a cell asked again
     weighs again.
-  - **A drawn yes or no can ask what no answer informs.** In 387, 390 and 425
+  - **A drawn yes or no could ask what no answer informs.** In 387, 390 and 425
     cells, a queue of an undefeated rule is decided by no ranking's order: a
     rule of another queue, nested in one of that queue's rules, is pulled before
     it in every order. At the arrivals, 414 of 2,741, 361 of 3,190 and 441 of
     2,935 yes-or-no pairs ask about such a queue. Asked one, a *yes* agrees with
     no ranking and a *no* with all, so neither moves one ranking against
-    another. §2.7 draws among every pair, as §0 defines a question, and the
-    chosen arm never values them, so part of `QU-c`'s control is spent there.
-    **Drawing only pairs about a queue some ranking decides is Sergi's call
-    before signature.** The package draws as §2.7 says.
+    another. §2.7 drew among every pair, as §0 defines a question, and the
+    chosen arm never values them, so part of `QU-c`'s control would have been
+    spent there. **Sergi chose, the same day, that a drawn yes or no asks only
+    about a queue some ranking decides**, for the reason §2.7 already skipped a
+    pair after a *yes*: the chosen arm never asks it. §0's drawn arm, §2.7 and
+    `QU-g2`'s replay say so, and no line or band moved.
 - **What was printed while writing it, and is read by no line**: the make-up of
   §1, the counts above, and each run's first question, all read without the
   truth.
@@ -190,9 +194,10 @@ any figure.**
   question it may ask splits any of its candidates, is read where it stopped.
 - **The chosen arm** asks, at each step, the question its selector values most
   (§3). It reads the answers and never the truth.
-- **A drawn arm** asks the same questions in the order of one seeded shuffle.
-  There are 25 draws for each kind of question and each pool. They are nested:
-  a draw's first `k` questions are the same at every larger budget.
+- **A drawn arm** asks the same kinds of question in the order of one seeded
+  shuffle, a yes or no only about a queue some ranking decides at its ticket
+  (§2.7). There are 25 draws for each kind of question and each pool. They are
+  nested: a draw's first `k` questions are the same at every larger budget.
 - **The comparators.**
   - **At once** is `CR-d`'s: the median of the shares of the run's three
     at-once answers at all its labels.
@@ -370,7 +375,8 @@ bet is `QU-f`.** The drafter trusts `QU-e`'s refutation most, then `QU-b`'s.
   - In L r1 the line still sits 0.0212 below the best.
 
 **[Added before signature, 2026-12-06] These expectations were written before
-§1's make-up was counted, and are left as drafted.** Under either stand-in, the
+§1's make-up was counted and before Sergi left out of the draws the pairs no
+answer informs (§2.7), and are left as drafted.** Under either stand-in, the
 space's chosen arm asks 3 to 6 of its first 50 questions in the keyword half,
 where `QU-f`'s expectation looks for its gain, and the drawn labels about half.
 How the arm asks under the policy is not counted.
@@ -520,7 +526,9 @@ pair of figures below gives the declared stand-in's, then the Borda one's.
   15,340 and 13,467 points. At the arrivals, 406, 353 and 441 tickets lie in them,
   and 414 of 2,741, 361 of 3,190 and 441 of 2,935 yes-or-no pairs ask about such a
   queue. Over the space, 17,175 of 307,500, 15,485 of 332,520 and 13,587 of
-  286,003 do.
+  286,003 do. Since Sergi's choice of 2026-12-06 a draw shuffles only the rest
+  (§2.7): 2,327, 2,829 and 2,494 pairs at the arrivals, and 290,325, 317,035 and
+  272,416 over the space.
 
 **The truth** enters only to answer, to score and to reproduce. It comes through
 `manual/instrument.py`'s `space_truth`, which reaches it through
@@ -643,9 +651,13 @@ Two others were considered and dropped:
 - **Labels at arrivals**: the pool's tickets in order of first arrival, shuffled
   by `random.Random(20000 + d).shuffle`, for `d` from 0 to 24.
 - **Yes or no at arrivals**: every pair of a pool ticket and a queue of an
-  undefeated rule there, by first arrival and then `ACTIONS`' order, shuffled by
-  `random.Random(20100 + d)`. A pair whose ticket already had a *yes* is
-  skipped, since the chosen arm never asks it.
+  undefeated rule there that some ranking decides there, by first arrival and
+  then `ACTIONS`' order, shuffled by `random.Random(20100 + d)`. A pair whose
+  ticket already had a *yes* is skipped, since the chosen arm never asks it.
+  **[Changed at Sergi's word, 2026-12-06]** A pair about a queue no ranking
+  decides is left out for the same reason: whatever its answer, it moves no
+  ranking against another, and the chosen arm never asks it (§0, *What writing
+  the package showed*).
 - **The space's pool**: the same over every contested point, by number, with
   `random.Random(20200 + d)` and `random.Random(20300 + d)`.
 
@@ -951,7 +963,8 @@ figure exists**.
   - Built twice, every draw is equal.
   - Every top set is the scores' after its budget's answers, so the budgets
     nest.
-  - Every question asked was askable when it was asked, the closure included.
+  - Every question asked was askable when it was asked, the closure included,
+    and every yes or no asks about a queue some ranking decides at its cell.
   - The chosen arm's first question is the same under both stand-ins, since it
     reads no answer.
   - The selection module names no truth, in a name or in a string literal.
