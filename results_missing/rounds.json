@@ -1,14 +1,14 @@
 {
   "_env": {
-    "recorded_at": "2026-12-06T16:38:25Z",
+    "recorded_at": "2026-12-06T16:50:34Z",
     "python": "3.12.3",
     "openai": null,
     "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
     "pythonhashseed": "0",
-    "git_commit": "5a1bec91f3f18e97e92e1a195369889b476c49cb",
+    "git_commit": "8318e5c4ddd98732fed9a92588bc87ff5c4c5c36",
     "git_dirty": true,
     "code_dirty": false,
-    "code_digest": "bdb8af32515999fb"
+    "code_digest": "a5b4ee33f4799f47"
   },
   "plan": "PLAN_MISSING.md",
   "signature": {
@@ -5399,5 +5399,327 @@
       "decided_by": "R0009",
       "class": "none_placed"
     }
-  ]
+  ],
+  "added_after_the_first_run": {
+    "what": "Added after the first run, with no expectation: each run's first rule, the rounds that listed it, the answers that left it without a side and cited an identifier of the manual, and every identifier of the manual the unplaced answers cited.",
+    "the_first_rule": {
+      "the_first_rules": [
+        {
+          "queue": "ACCOUNT_MANAGER",
+          "conditions": [
+            [
+              "customer_tier",
+              "eq",
+              "enterprise"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              5
+            ]
+          ],
+          "born_at": 0,
+          "ids": [
+            "R0001"
+          ],
+          "runs": [
+            "placement/v1c_r1",
+            "placement/v1c_r2",
+            "placement/v1c_r3",
+            "whole/v1c_r1",
+            "whole/v1d_r1",
+            "whole/v1c_r2",
+            "whole/v1d_r2",
+            "whole/v1c_r3",
+            "whole/v1d_r3",
+            "impasse/v1c_r1",
+            "impasse/v1n_r1",
+            "impasse/v1c_r2",
+            "impasse/v1n_r2",
+            "impasse/v1c_r3",
+            "impasse/v1n_r3",
+            "reported/v1r_r1",
+            "reported/v1c_r1",
+            "reported/v1r_r2",
+            "reported/v1r_r3",
+            "reported/v1c_r3",
+            "missing/v1m_r1",
+            "missing/v1n_r1",
+            "missing/v1m_r2",
+            "missing/v1n_r2",
+            "missing/v1m_r3",
+            "missing/v1n_r3"
+          ]
+        },
+        {
+          "queue": "ACCOUNT_MANAGER",
+          "conditions": [
+            [
+              "customer_tier",
+              "eq",
+              "enterprise"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              5
+            ],
+            [
+              "product",
+              "eq",
+              "dashboard"
+            ]
+          ],
+          "born_at": 0,
+          "ids": [
+            "R0001"
+          ],
+          "runs": [
+            "reported/v1c_r2"
+          ]
+        }
+      ],
+      "the_rounds_that_listed_it": 695,
+      "answered": 686,
+      "left_it_without_a_side": {
+        "of": 686,
+        "count": 56,
+        "share": {
+          "fraction": "4/49",
+          "value": 0.081633
+        }
+      },
+      "of_those_citing_an_identifier_of_the_manual": {
+        "of": 56,
+        "count": 29,
+        "share": {
+          "fraction": "29/56",
+          "value": 0.517857
+        }
+      },
+      "the_identifiers_they_cited": {
+        "H13": {
+          "beats": 12,
+          "loses_to": 17,
+          "both": 0
+        },
+        "H29": {
+          "beats": 4,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H04": {
+          "beats": 0,
+          "loses_to": 3,
+          "both": 0
+        },
+        "H05": {
+          "beats": 0,
+          "loses_to": 3,
+          "both": 0
+        },
+        "H06": {
+          "beats": 0,
+          "loses_to": 3,
+          "both": 0
+        },
+        "H08": {
+          "beats": 0,
+          "loses_to": 3,
+          "both": 0
+        },
+        "H14": {
+          "beats": 1,
+          "loses_to": 2,
+          "both": 0
+        },
+        "H24": {
+          "beats": 3,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H26": {
+          "beats": 2,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H27": {
+          "beats": 2,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H28": {
+          "beats": 2,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H07": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H09": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H11": {
+          "beats": 1,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H15": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H23": {
+          "beats": 1,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H25": {
+          "beats": 1,
+          "loses_to": 0,
+          "both": 0
+        }
+      },
+      "those_answers": {
+        "of_every_unplaced_answer": {
+          "of": 140,
+          "count": 29,
+          "share": {
+            "fraction": "29/140",
+            "value": 0.207143
+          }
+        },
+        "classes": {
+          "the_ticket_s_rules_alone": 0,
+          "the_others_alone": 0,
+          "none_placed": 29,
+          "some_placed": 0
+        },
+        "causes": {
+          "IMPASSE": 24,
+          "CONFLICT": 0,
+          "ERROR": 5
+        },
+        "plans": {
+          "placement": 6,
+          "whole": 12,
+          "impasse": 1,
+          "reported": 6,
+          "missing": 4
+        },
+        "lengths": {
+          "1": 26,
+          "2-5": 3,
+          "6-10": 0,
+          "11+": 0
+        },
+        "runs": 15,
+        "the_latest_ticket": 58
+      }
+    },
+    "the_manual_s_identifiers": {
+      "answers": 35,
+      "by_identifier": {
+        "H13": {
+          "beats": 12,
+          "loses_to": 18,
+          "both": 0
+        },
+        "H28": {
+          "beats": 6,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H29": {
+          "beats": 5,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H04": {
+          "beats": 0,
+          "loses_to": 4,
+          "both": 0
+        },
+        "H05": {
+          "beats": 0,
+          "loses_to": 4,
+          "both": 0
+        },
+        "H06": {
+          "beats": 0,
+          "loses_to": 4,
+          "both": 0
+        },
+        "H08": {
+          "beats": 0,
+          "loses_to": 4,
+          "both": 0
+        },
+        "H14": {
+          "beats": 1,
+          "loses_to": 3,
+          "both": 0
+        },
+        "H24": {
+          "beats": 3,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H26": {
+          "beats": 3,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H27": {
+          "beats": 3,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H11": {
+          "beats": 1,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H23": {
+          "beats": 2,
+          "loses_to": 0,
+          "both": 0
+        },
+        "H07": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H09": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H10": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H15": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H17": {
+          "beats": 0,
+          "loses_to": 1,
+          "both": 0
+        },
+        "H25": {
+          "beats": 1,
+          "loses_to": 0,
+          "both": 0
+        }
+      }
+    }
+  }
 }
