@@ -26,13 +26,19 @@ What is pinned:
 - the gates' parts on records built by hand, each failing on its own, and the
   gates' refusal of empty sets;
 - the record's private keys dropped, and that it is POST-RUN;
-- that the writer refuses unsigned before it reads or writes.
+- that the writer refuses unsigned before it reads or writes;
+- the part added after the first run: a round that left the other run's draft
+  unplaced leading downstream when rounds are not followed, the rounds a chain
+  meets gathered, a round's listed rules, those its answer placed and left
+  without a side and those the ticket matches, both rounds at each ticket a
+  chain met, and a side recounted with the round downstream.
 """
 
 from __future__ import annotations
 
 import unittest
 from fractions import Fraction
+from types import SimpleNamespace
 from unittest import mock
 
 from impasse import protocol as im_protocol
@@ -241,6 +247,104 @@ class TestTheRoots(unittest.TestCase):
         self.assertEqual(got["roots"], [G.SPACE])
         shallow = G.trace("N5", self.n, self.m, {}, None, 0, set())
         self.assertEqual(shallow["more"], "deeper")
+
+    # the part added after the first run
+
+    def test_the_round_downstream_when_rounds_are_not_followed(self):
+        self.assertEqual(set(G.roots_of("Mc", self.m, self.n, {}, None, False)), {G.DOWNSTREAM})
+        self.assertEqual(set(G.roots_of("Mb", self.m, self.n, {}, None, False)), {G.R_DRAWN})
+        self.assertEqual(set(G.roots_of("N5", self.n, self.m, {}, None, False)), {G.SPACE})
+
+    def test_the_rounds_a_chain_meets(self):
+        steps: set = set()
+        G.roots_of("Mc", self.m, self.n, {}, None, True, steps)
+        self.assertEqual(steps, {("m", "n", 4)})
+        steps = set()
+        G.roots_of("Md", self.m, self.n, {}, None, True, steps)      # no answer came back
+        self.assertEqual(steps, {("m", "n", 6)})
+        steps = set()
+        G.roots_of("Mb", self.m, self.n, {}, None, True, steps)
+        self.assertEqual(steps, set())
+        x = {"rule_id": "Mc", "_mine": self.m, "_other": self.n, "_m": 1}
+        self.assertEqual(G.steps_of(x), {("m", "n", 4)})
+
+    def pair_of(self, rid, roots):
+        x = {"rule_id": rid, "_mine": self.m, "_other": self.n, "_m": 0b11, "roots": roots,
+             "side": G.HOLDER}
+        return {"_gain": 0b111, "_loss": 0, "gain": {"_rules": [x]}, "loss": {"_rules": []}}
+
+    def test_a_side_recounted_with_the_round_downstream(self):
+        got = G.recounted({1: self.pair_of("Mc", [G.SPACE])}, {"H": 0b111})
+        side = got["pairs"]["1"]["gain"]
+        self.assertEqual(side["by_root"]["only"][G.DOWNSTREAM], 2)
+        self.assertEqual(side["by_root"]["among"][G.SPACE], 0)
+        self.assertEqual(side["by_root"]["none"], 1)
+        self.assertEqual(side["births_whose_roots_change"][0]["roots_recounted"], [G.DOWNSTREAM])
+        self.assertEqual(got["net_by_root"]["only"][G.DOWNSTREAM]["net"], 2)
+        same = G.recounted({1: self.pair_of("Mb", [G.R_DRAWN])}, {"H": 0b111})
+        self.assertEqual(same["pairs"]["1"]["gain"]["births_whose_roots_change"], [])
+
+    def test_both_rounds_where_a_chain_met_one(self):
+        for run in (self.m, self.n):
+            run["engine"] = SimpleNamespace(rules=[])
+            run["rows"] = {4: {"truth_rule": "H07"}}
+        got = G.rounds_read({1: self.pair_of("Mc", [G.SPACE])}, {"m": self.m, "n": self.n})
+        self.assertEqual(len(got), 1)
+        self.assertEqual((got[0]["ticket"], got[0]["governing_rule"]), (4, "H07"))
+        self.assertEqual(got[0]["births_whose_chains_meet_it"],
+                         [{"pair": 1, "side": "gain", "rule_id": "Mc", "run": "m", "points": 2}])
+        self.assertEqual(got[0]["the_run_where_it_was_born"]["run"], "m")
+        self.assertIsNone(got[0]["the_run_where_it_was_born"]["answer"])
+        left = got[0]["the_run_that_left_it_unplaced"]
+        self.assertEqual((left["run"], left["verdict"]), ("n", "sin_situar"))
+        self.assertEqual(left["answer"]["left_without_a_side"], ["Nx"])
+
+
+class Rule:
+    def __init__(self, rule_id, hit):
+        self.rule_id, self.hit = rule_id, hit
+
+    def matches(self, case):
+        return self.hit
+
+
+class TheRoundAtATicket(unittest.TestCase):
+
+    def run_with(self, calls):
+        return {"tag": "m", "texts": {5: G.V}, "classes": {5: "whole"},
+                "engine": SimpleNamespace(rules=[Rule("R1", True), Rule("R2", False),
+                                                 Rule("R3", False)]),
+                "escalations": {5: {"idx": 5, "kind": "ERROR", "verdict": "sin_situar",
+                                    "rule_id": None, "calls": calls}}}
+
+    def calls(self, unplaced):
+        return [{"round": 0, "payload": {"action": "Q"}, "listed": ["R2", "R1", "R3"]},
+                {"round": 1, "payload": {"action": "Q"}, "unplaced": unplaced}]
+
+    def test_the_answer_that_placed_what_the_ticket_matches(self):
+        got = G.round_at(self.run_with(self.calls(["R2", "R3"])), 5)
+        self.assertEqual(got["listed"], ["R2", "R1", "R3"])
+        self.assertEqual(got["listed_the_ticket_matches"], ["R1"])
+        self.assertEqual(got["answer"]["placed"], ["R1"])
+        self.assertEqual(got["answer"]["left_without_a_side"], ["R2", "R3"])
+        self.assertFalse(got["answer"]["placed_every_listed_rule"])
+        self.assertTrue(got["answer"]["placed_the_listed_rules_the_ticket_matches_and_no_other"])
+
+    def test_the_answer_that_placed_every_rule(self):
+        got = G.round_at(self.run_with(self.calls([])), 5)
+        self.assertEqual(got["answer"]["placed"], ["R2", "R1", "R3"])
+        self.assertTrue(got["answer"]["placed_every_listed_rule"])
+        self.assertFalse(got["answer"]["placed_the_listed_rules_the_ticket_matches_and_no_other"])
+
+    def test_a_round_whose_answer_never_came_back(self):
+        calls = self.calls([])
+        calls[1]["payload"] = None
+        self.assertIsNone(G.round_at(self.run_with(calls), 5)["answer"])
+        self.assertIsNone(G.round_at(self.run_with(calls[:1]), 5)["answer"])
+
+    def test_the_note(self):
+        self.assertIn("after the first run", G.ADDED)
+        self.assertIn("no clause moves", G.ADDED)
 
 
 class TestTheReplay(unittest.TestCase):
