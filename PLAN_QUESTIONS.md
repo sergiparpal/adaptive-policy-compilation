@@ -1,7 +1,9 @@
 # PLAN_QUESTIONS — questions chosen to split the rankings of the loop's own rules
 
-**Status: drafted by Claude on 2026-12-06, unsigned.** Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored and
+**Status: drafted by Claude on 2026-12-06, unsigned.** Sergi accepted §2's
+nine choices the same day. The package was then written, and its blocking checks
+run, before the signature (§0, *What writing the package showed*). Under hard
+rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored and
 no record is written until Sergi has signed §0.** The signature has to land
 before any figure named here exists, in its own commit, staged by name. Nothing
 here costs a call, and §9 says why the gate binds anyway.
@@ -81,6 +83,76 @@ it costs nothing.
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
+
+**[Added before signature, 2026-12-06] What writing the package showed.** Sergi
+accepted §2's nine choices on 2026-12-06, and the package was written the same
+day. Its checks were run before the signature.
+
+- **`QU-g1` to `QU-g3` pass**, with the suite green, in `python3 -m
+  questions.score --dry-run`. They print whether each check passes, the
+  published figures they reproduce where one disagrees, none did, and the
+  selections' make-up under the two stand-in reviewers, which §1 now carries.
+- **Every published figure `QU-g1` recomputes came back**, fraction for
+  fraction, in every run: the best ranking with its ties, the blind quantiles,
+  the medians by the place of `SECURITY_INCIDENT`, the rankings the labels
+  choose with their count, quantiles and labels right, the stated, Borda,
+  revealed and Stage C rankings, and the declared ranking from every
+  declaration and from the installed votes. The records hold §4's figures.
+- **§1's material came back as the drafter counted it**, and `questions/plan.py`
+  pins it.
+- **One rule was added to §2.6 after Sergi accepted it: a cell closes.** Writing
+  the chosen arm showed that some answers move no ranking against another. A
+  label naming a queue no ranking decides at the ticket's cell agrees with none
+  of them. *No* about every queue some ranking decides there, at one ticket,
+  agrees with all of them alike. After either, the question's value has not
+  moved, and the arm would ask the same cell again, ticket after ticket, until
+  the pool ran out of them. So the arm asks nothing more at such a cell (§2.6,
+  §3). The drawn arms are unchanged.
+  **The rule is Sergi's to strike at signature**, and the stall it prevents is
+  pinned by a test on a board built by hand.
+- **The scores' addition had a fault, and `QU-g3`'s first launch found it.**
+  A first weight whose lowest bits are zero reached past the planes kept so far,
+  and the check stopped before it printed anything. It was fixed, and a test
+  pins it.
+- **The stage ran end to end on an answer key that is not the policy's.** Every
+  point was given the queue the declared ranking's order decides there, or
+  `T1_GENERAL` where no rule matches, which reads no truth, and `stage_run` and
+  the verdicts ran on L r1 under it. Its figures are that key's, and none is a
+  figure of this plan. It showed the stage runs, in about a minute a run, and
+  that the record would weigh about a megabyte a run. The draws' top sets are
+  now kept without the rankings' names and recall, which the chosen arms' keep.
+- **Two facts the counts show bear on the rows**, and are declared here so that
+  the signature can weigh them:
+  - **The space's chosen arm asks again at a few heavy cells.** Under either
+    stand-in and in either kind, its first 50 questions fall in 14 to 18 cells
+    and its 251 in 14 to 19. Once no question splits its top set, its committee
+    widens to rankings the answers already put lower, and the heaviest cells
+    split those, at other points. A stand-in answers as one ranking does, so its
+    top set is the rankings that agree with every answer, and once no question
+    splits it, no later answer moves it. The policy is no ranking, and under it
+    a cell asked again can move the top set. `QU-f` reads the yes-or-no arm at
+    50. §2.6 accepted the widening, and §6.6 declared that a cell asked again
+    weighs again.
+  - **A drawn yes or no can ask what no answer informs.** In 387, 390 and 425
+    cells, a queue of an undefeated rule is decided by no ranking's order: a
+    rule of another queue, nested in one of that queue's rules, is pulled before
+    it in every order. At the arrivals, 414 of 2,741, 361 of 3,190 and 441 of
+    2,935 yes-or-no pairs ask about such a queue. Asked one, a *yes* agrees with
+    no ranking and a *no* with all, so neither moves one ranking against
+    another. §2.7 draws among every pair, as §0 defines a question, and the
+    chosen arm never values them, so part of `QU-c`'s control is spent there.
+    **Drawing only pairs about a queue some ranking decides is Sergi's call
+    before signature.** The package draws as §2.7 says.
+- **What was printed while writing it, and is read by no line**: the make-up of
+  §1, the counts above, and each run's first question, all read without the
+  truth.
+- **Passages of the draft were made exact**, none in a row or a band: §2.3 says
+  that an answer at an uncontested ticket moves no ranking against another,
+  where it said that it moves no score, since one that agrees with every ranking
+  raises every score alike; §3 says how the cells are computed without the
+  truth, and defines a point's number, a queue no ranking decides and the
+  stand-in reviewers, and adds the closure; §7 says what `QU-g1` to `QU-g3`
+  check; §9 names every line the plumbing adds.
 
 **Every row names its statistic, its denominator and its surface here, before
 any figure.**
@@ -297,6 +369,12 @@ bet is `QU-f`.** The drafter trusts `QU-e`'s refutation most, then `QU-b`'s.
     keyword's (`corrections/hierarchy.py`'s account).
   - In L r1 the line still sits 0.0212 below the best.
 
+**[Added before signature, 2026-12-06] These expectations were written before
+§1's make-up was counted, and are left as drafted.** Under either stand-in, the
+space's chosen arm asks 3 to 6 of its first 50 questions in the keyword half,
+where `QU-f`'s expectation looks for its gain, and the drawn labels about half.
+How the arm asks under the policy is not counted.
+
 **The drafter's record argues against comfort.**
 - **The scoreboard.** On `STATUS.md`'s, 76 of 205 adjudicated rows were refuted.
 - **The nearest reading.** `corrections/hierarchy.py`'s drafter expected six
@@ -384,23 +462,65 @@ rankings that order the pair one way and the other decide differently.
 at 206, 205 and 228 distinct tickets. Of those tickets, 167, 194 and 190 are
 contested, and 4, 5 and 13 lie in the keyword half.
 
-**The selections' make-up, not counted yet.** `PLAN_ESCALATIONS.md`'s `J-d` was
-banded on a selection whose make-up nobody had counted, and `IDEAS.md` asks this
-plan to count in §1 what its selector selects. The chosen arm reads the answers,
-so its make-up under the reviewer reads the truth, and cannot be counted before
-signature. What can be counted is counted by the package's dry run, once §2's
-choices are settled, and entered here, dated, before signature:
-- each run's, pool's and kind's first chosen question, which reads no answer;
-- the chosen arm's first 251 questions when the answers come from two stand-in
-  reviewers that read no truth: the declared ranking's order, and the stated
-  rankings' Borda order. For each:
-  - the questions' tickets in the keyword half;
-  - the queues contesting them;
-  - their cells' weights;
-  - the *yes* among the yes or no;
-- the drawn label arms' make-up, which reads no answer;
-- the pool's tickets at which every ranking decides alike, which a draw may ask
-  and the chosen arm never does.
+**[Added before signature, 2026-12-06] The selections' make-up, counted.**
+`PLAN_ESCALATIONS.md`'s `J-d` was banded on a selection whose make-up nobody had
+counted, and `IDEAS.md` asks this plan to count in §1 what its selector selects.
+The chosen arm reads the answers, so its make-up under the reviewer reads the
+truth, and cannot be counted before signature. What can be counted was counted
+by the package's dry run, under the two stand-in reviewers of §3, which read no
+truth: the declared ranking's order and the stated rankings' Borda order. Each
+pair of figures below gives the declared stand-in's, then the Borda one's.
+
+- **The first question reads no answer**, and is the same under both.
+  - In L r1 and L r2, every pool's and kind's first question is at the cell
+    where `SECURITY_INCIDENT` and `ONCALL_ESCALATION` contest, of 935 and 940
+    points; a yes or no asks about `SECURITY_INCIDENT`.
+  - In L r3 it is at a cell of 640 points where `ACCOUNT_MANAGER` and
+    `ONCALL_ESCALATION` contest; a yes or no asks about `ACCOUNT_MANAGER`. The
+    space's first label goes to another cell of 640 points, where
+    `SECURITY_INCIDENT` contests them too.
+- **The chosen yes-or-no arm on the arrivals' pool**, at the budgets of `QU-a`
+  to `QU-d`:
+
+| run | budget | distinct cells | in the keyword half | at a cell `SECURITY_INCIDENT` contests | the cells' weight, summed | *yes* |
+|---|---|---|---|---|---|---|
+| L r1 | 10 | 10 · 10 | 3 · 3 | 3 · 3 | 4,660 · 4,900 | 3 · 6 |
+| L r1 | 50 | 23 · 31 | 4 · 3 | 4 · 3 | 16,320 · 9,800 | 32 · 43 |
+| L r2 | 10 | 10 · 10 | 3 · 3 | 2 · 2 | 4,125 · 4,125 | 4 · 5 |
+| L r2 | 50 | 29 · 26 | 4 · 6 | 3 · 5 | 9,955 · 11,440 | 30 · 37 |
+| L r3 | 10 | 10 · 9 | 2 · 2 | 1 · 1 | 3,737 · 3,672 | 4 · 5 |
+| L r3 | 50 | 24 · 25 | 7 · 5 | 4 · 4 | 8,442 · 8,622 | 30 · 40 |
+
+- **The chosen label arm on the arrivals' pool at 251**, `QU-e`'s: 126 · 112,
+  108 · 96 and 98 · 117 distinct cells; 17 · 17, 18 · 29 and 13 · 8 tickets in
+  the keyword half; 15 · 15, 11 · 13 and 4 · 4 at a cell `SECURITY_INCIDENT`
+  contests; the cells' weight summed, 43,525 · 49,215, 30,420 · 34,145 and
+  36,230 · 35,124.
+- **The drawn label arms on the arrivals' pool**, the median of the 25 draws and
+  their range, read no answer. At 251: 13 (8 to 15), 10 (5 to 15) and 10 (5 to
+  14) tickets in the keyword half; 4 (0 to 6), 3 (0 to 5) and 1 (0 to 3) at a
+  cell `SECURITY_INCIDENT` contests; the cells' weight summed, 26,165, 21,065 and
+  20,588 at the median. The chosen label arm's 251 questions weigh 1.4 to 1.9
+  times the median draw's. At 50 the draws hold 3, 2 and 1 tickets of the
+  keyword half at the median.
+- **The chosen yes-or-no arm on the space's pool at 50**, `QU-f`'s: 18 · 18,
+  17 · 16 and 18 · 14 distinct cells; 5 · 6, 4 · 5 and 4 · 3 questions in the
+  keyword half, and as many at a cell `SECURITY_INCIDENT` contests but in L r3,
+  2 · 2; the cells' weight summed, 18,985 · 18,730, 11,900 · 14,980 and
+  11,892 · 11,122; 30 · 36, 29 · 39 and 27 · 37 *yes*. **At 251 its questions
+  still fall in 18 · 18, 19 · 16 and 19 · 17 cells**: once no question splits
+  its top set, the committee widens, and the heaviest cells are asked again at
+  other points (§0, *What writing the package showed*). The drawn label arms on
+  the space's pool hold 26, 23 and 27 tickets of the keyword half in 50, at the
+  median.
+- **The tickets at which every ranking decides alike**, which a draw may ask and
+  the chosen arm never does: 240, 182 and 269 of the arrivals' pool, and 4,025,
+  3,680 and 4,045 points of the space's.
+- **The queues no ranking decides** (§3): 387, 390 and 425 cells hold one, 16,170,
+  15,340 and 13,467 points. At the arrivals, 406, 353 and 441 tickets lie in them,
+  and 414 of 2,741, 361 of 3,190 and 441 of 2,935 yes-or-no pairs ask about such a
+  queue. Over the space, 17,175 of 307,500, 15,485 of 332,520 and 13,587 of
+  286,003 do.
 
 **The truth** enters only to answer, to score and to reproduce. It comes through
 `manual/instrument.py`'s `space_truth`, which reaches it through
@@ -411,8 +531,11 @@ module of this plan imports the oracle.
 
 **The cost.** `corrections/hierarchy.py` read the 40,320 rankings under both
 constructions, with the labels, in about three minutes a run. This plan reads
-one construction, each ranking's decision at every cell, and 1,248 top sets. The
-drafter has timed none of it.
+one construction, each ranking's decision at every cell, and 1,248 top sets.
+**[Added before signature, 2026-12-06] Timed while writing the package**: a
+run's cells, with every ranking's decisions and share, take about forty
+seconds, and the stage about a minute a run on an answer key that is not the
+policy's, the three runs side by side. The dry run is the suite's length.
 
 ---
 
@@ -451,8 +574,8 @@ before it. Its clauses read pulled, and every ranking of §4 is pulled.
 
 - **The arrivals' pool** is what a deployment's reviewer sees: tickets that
   came. Both arms keep only the contested ones. At any other ticket every
-  ranking decides alike, so no answer moves a score. Which tickets are contested
-  reads no truth.
+  ranking decides alike, so no answer moves one ranking against another. Which
+  tickets are contested reads no truth.
 - **The space's pool** asks at a ticket built where the rankings part: the
   lowest-numbered point of the chosen cell not yet asked. It is
   [`ARBITRATION_REPORT.md`](ARBITRATION_REPORT.md) §7, P1's ticket built from the
@@ -497,7 +620,15 @@ are, so that `QU-d` can be read apart from the weighting.
     queue.
 - **Ties** go to the ticket that arrived first, then to `X` in `ACTIONS`' order.
 - **What may be asked**: a label at a ticket not yet asked; a yes or no at a
-  ticket with no *yes* yet, about a queue not yet asked there.
+  ticket with no *yes* yet, about a queue not yet asked there; and nothing at a
+  closed cell.
+- **[Added after Sergi accepted §2, 2026-12-06] A cell closes** once one of its
+  tickets has shown that its queue is one no ranking decides there: a label
+  naming such a queue, or a *no* at one ticket about every queue some ranking
+  decides there. Those answers move no ranking against another, so the arm's
+  value for the cell does not move either, and without the closure it would ask
+  the same cell again, ticket after ticket (§0, *What writing the package
+  showed*).
 
 Two others were considered and dropped:
 - **Halving**: keeping only the rankings every answer allows, the version space
@@ -560,13 +691,21 @@ around, truth, space.n)`, with `inside, around = containment(engine)`. A
 ranking's share is `instance.score(instance.searched(order))` over 134,400, as
 `corrections/hierarchy.py`'s `scores_of` computes it.
 
-**The cells, without the truth.** The contested points and the undefeated rules
-come from `corrections.shape.undefeated(engine.ext, inside)` and the rules'
-queues, as the instance computes them, without its truth.
+**The cells, without the truth.** `corrections.shape.instance` is called with
+an empty truth. It computes the contested points and the rules undefeated at
+each, as it does with the truth, and nothing the truth would add.
+- **A point's number** is its index in the space's enumeration: point `i` is bit
+  `n − 1 − i` of every mask, `rung2/pair_benchmark.py`'s convention.
 - A contested point's signature is the set of rules undefeated there.
-- A cell is the points of one signature, and its weight is their count.
+- A cell is the points of one signature, and its weight is their count. Cells
+  are numbered by their lowest point.
 - **A ranking decides a cell** with the queue of the first rule of its order in
-  the signature.
+  the signature. Every order puts each rule strictly inside another before it,
+  so that is the engine's decision at every point of the cell. `QU-g3` checks
+  it: every ranking's right points read off its cells equal the instance's.
+- **A queue of a cell may be decided by no ranking**, where a rule of another
+  queue nested in one of its rules is pulled before it in every order. 387, 390
+  and 425 cells hold such a queue (§1).
 
 **The pools.** The arrivals' pool is the corpus's cases from
 `manual.instrument.corpus()`, each taken as its point of the space. They are
@@ -578,7 +717,14 @@ space's pool is every contested point, by number.
 
 **The reviewer**, built by the scorer from `manual.instrument.space_truth()`: at
 `T`, the queue whose mask holds `T`. A label's answer is that queue. A yes or
-no's is whether it is `X`.
+no's is whether it is `X`. The selection module is handed it as a function from
+a point's number to a queue.
+
+**The stand-in reviewers**, for the dry run alone, which answers nothing with
+the policy. Each is a ranking whose order answers at `T` with the queue it
+decides at `T`'s cell: the declared ranking, number 24,083 in L r1 and L r3 and
+24,087 in L r2, and the stated rankings' Borda ranking, number 24,024. They read
+no truth, and §1's make-up is counted under them.
 
 **Scores.** After each answer, every ranking that agrees gains `c`'s weight.
 
@@ -586,6 +732,10 @@ no's is whether it is `X`.
 answers.
 
 **The chosen arm**, at each step:
+0. **Askable** is §2.6's: a label at a ticket not yet asked; a yes or no at a
+   ticket with no *yes* yet, about a queue of its cell not yet asked there; and
+   nothing at a closed cell. At each cell, a question goes to the cell's earliest
+   ticket where it is still askable.
 1. **The committee** is the top set. If no askable question splits it, the
    committee is the rankings of the two highest scores, and so on.
 2. **For each askable question**, let `n` be the committee's size, `n_X` its
@@ -595,6 +745,9 @@ answers.
    `ACTIONS`' order. In the space's pool they go to the lowest point.
 4. **The arm stops** when no askable question has value above zero, even for the
    committee of every ranking.
+5. **[Added after Sergi accepted §2, 2026-12-06] A cell closes** after a label
+   naming a queue no ranking decides there, or after a *no* at one ticket about
+   every queue some ranking decides there (§2.6).
 
 **The drawn arms** are §2.7's.
 
@@ -611,7 +764,9 @@ literals included.
   best ranking does, read whole. No answer from the pool can tell them from the
   best;
 - **the run's labels, weighted**: the top set after the run's 216, 209 and 235
-  labels, each scored as an answer and weighted by its cell.
+  labels, each scored as an answer and weighted by its cell. A label at an
+  uncontested ticket agrees with every ranking alike, or with none, and moves no
+  ranking against another.
 
 **One ranking out of a top set** is the one the run's declared votes prefer. It
 gathers the most votes of `declared.json`'s `votes.all` for pairs it orders as
@@ -785,19 +940,26 @@ figure exists**.
     - the blind quantiles, and the medians by the place of `SECURITY_INCIDENT`;
     - the rankings the labels choose, with their count, quantiles and labels
       right;
-    - the stated, revealed and Stage C rankings' shares.
-  - The declared ranking's share reproduces `declared.json`'s.
+    - the stated, Borda, revealed and Stage C rankings' shares.
+  - The declared ranking's share reproduces `declared.json`'s, from every
+    declaration and from the installed votes alone, and so does the number of
+    its median order.
   - The records hold §4's figures.
-- **QU-g2 — The selections read no truth.**
+- **QU-g2 — The selections read no truth.** Every arm runs under both stand-in
+  reviewers of §3, in every run, pool and kind, with the 25 draws under one.
   - Given the same answers, the chosen arm asks the same questions twice.
-  - Built twice, every draw is equal, and its budgets nest.
-  - Every question asked was askable when it was asked.
-  - The chosen arm's first question is the same under every reviewer, since it
+  - Built twice, every draw is equal.
+  - Every top set is the scores' after its budget's answers, so the budgets
+    nest.
+  - Every question asked was askable when it was asked, the closure included.
+  - The chosen arm's first question is the same under both stand-ins, since it
     reads no answer.
   - The selection module names no truth, in a name or in a string literal.
 - **QU-g3 — Every order installs.** Every pulled order of every ranking puts
-  every rule strictly inside another before it. Each run's best ranking's order,
-  installed into a fresh rung 2 engine, gives the share the instance reads.
+  every rule strictly inside another before it. The cells decide as the orders
+  do: every ranking's right points read off its cells equal the instance's.
+  Each run's best ranking's order, installed into a fresh rung 2 engine, gives
+  the share the instance reads.
 - **QU-g4 — The signature**, §9.
 
 ---
@@ -886,7 +1048,8 @@ results_questions/FINDINGS_QUESTIONS.md
 **The plumbing, in the same commit as the modules**: `questions` joins
 `CODE_ROOTS` in `harness/provenance.py` and the roots the oracle scan walks in
 `tests/test_oracle_separation.py`; the README's table of writers gains
-`questions/score.py`'s row, and its list of dry runs gains the command. **The
+`questions/score.py`'s row, its list of dry runs gains the command, and its
+tree and its table of tests gain their lines. **The
 list of modules allowed to see the oracle does not grow.**
 
 ---
