@@ -22,7 +22,15 @@ What is pinned:
 - the 27 runs scheduled, three of `PLAN_PLACEMENT.md`'s v1c and six of each
   other plan, and no v1b run;
 - the record's path, that it is POST-RUN, and that the writer refuses unsigned
-  before it reads or writes.
+  before it reads or writes;
+- and the part added after the first run: a run's first rule, the earliest born
+  and the lowest identifier among those, its conditions written out, the
+  identifiers of the manual an answer cited with their sides, once an answer,
+  the first rules grouped by queue, conditions and birth, the rounds that listed
+  the first rule, the answers that left it without a side and those of them that
+  cited an identifier, by class, cause, plan and length, with their runs and
+  latest ticket, and every identifier the unplaced answers cited; and nothing
+  cited.
 """
 
 from __future__ import annotations
@@ -410,10 +418,116 @@ class TheRuns(unittest.TestCase):
                                    "missing": 6})
 
 
+class Cond:
+    def __init__(self, attr, op, value):
+        self.attr, self.op, self.value = attr, op, value
+
+
+class Written:
+    def __init__(self, *conds):
+        self.conditions = [Cond(*c) for c in conds]
+
+
+H13 = (("customer_tier", "eq", "enterprise"), ("prior_tickets_30d", "gte", 5))
+
+
+class TheFirstRule(unittest.TestCase):
+    """The part added after the first run."""
+
+    def a_run(self, name, first=H13):
+        births = {"R0001": 0, "R0002": 3, "R0003": 7}
+        return {"name": name,
+                "rules": {rid: {"rule": Written(*(first if rid == "R0001" else
+                                                  (("severity", "gte", b),))),
+                                "action": "ACCOUNT_MANAGER" if rid == "R0001" else "B",
+                                "born_at": b, "ext": 0}
+                          for rid, b in births.items()}}
+
+    def a_round(self, run, listed, placed, cause="IMPASSE", cited=(), answer=True, ticket=5):
+        r = a_row([], list(listed), placed=list(placed), cause=cause, answer=answer)
+        r["run"], r["ticket"] = run, ticket
+        if answer:
+            r["answer"]["cited_outside_the_list"] = [
+                {"cited": c, "in": d, "is": R.outside_of(c, list(listed), {})} for c, d in cited]
+        return r
+
+    def test_the_earliest_born_and_the_lowest_identifier(self):
+        run = {"rules": {"R0002": {"born_at": 0}, "R0001": {"born_at": 0},
+                         "R0003": {"born_at": 3}}}
+        self.assertEqual(R.first_rule(run), "R0001")
+        self.assertEqual(R.first_rule({"rules": {"R0005": {"born_at": 0},
+                                                 "R0001": {"born_at": 2}}}), "R0005")
+
+    def test_conditions_written_out(self):
+        self.assertEqual(R.conditions_of(Written(*H13)),
+                         [["customer_tier", "eq", "enterprise"], ["prior_tickets_30d", "gte", 5]])
+
+    def test_identifiers_with_their_sides_once_an_answer(self):
+        a = self.a_round("missing/v1n_r1", ["R0001"], [],
+                         cited=[("H13", "beats"), ("H13", "loses_to"), ("H24", "beats"),
+                                ("H24", "beats"), ("R0099", "beats")])
+        b = self.a_round("missing/v1n_r1", ["R0001"], [], cited=[("H24", "loses_to")])
+        self.assertEqual([x["cited"] for x in R.manual_cited(a)], ["H13", "H13", "H24", "H24"])
+        self.assertEqual(R.identifier_sides([a, b]),
+                         {"H24": {R.BEATS: 1, R.LOSES_TO: 1, R.BOTH_SIDES: 0},
+                          "H13": {R.BEATS: 0, R.LOSES_TO: 0, R.BOTH_SIDES: 1}})
+        self.assertEqual(list(R.identifier_sides([a, b])), ["H24", "H13"])
+
+    def test_the_first_rule_and_the_rounds_that_listed_it(self):
+        one, two, other = "missing/v1n_r1", "missing/v1m_r1", "whole/v1c_r1"
+        runs = {one: self.a_run(one), two: self.a_run(two),
+                other: self.a_run(other, first=(("product", "eq", "api"),))}
+        rows = [
+            self.a_round(one, ["R0001"], [], cited=[("H13", "beats")], ticket=3),
+            self.a_round(one, ["R0001", "R0002"], ["R0002"], cause="ERROR",
+                         cited=[("H13", "loses_to")], ticket=12),
+            self.a_round(two, ["R0001"], ["R0001"]),
+            self.a_round(two, ["R0001"], [], answer=False),
+            self.a_round(two, ["R0002"], [], cited=[("H13", "beats")]),
+            self.a_round(other, ["R0001"], [], ticket=40),
+        ]
+        got = R.first_rules(runs, rows)
+        self.assertEqual(got["the_first_rules"][0],
+                         {"queue": "ACCOUNT_MANAGER", "conditions": R.conditions_of(Written(*H13)),
+                          "born_at": 0, "ids": ["R0001"], "runs": [one, two]})
+        self.assertEqual(got["the_first_rules"][1]["runs"], [other])
+        self.assertEqual(got["the_rounds_that_listed_it"], 5)
+        self.assertEqual(got["answered"], 4)
+        self.assertEqual((got["left_it_without_a_side"]["count"],
+                          got["left_it_without_a_side"]["of"]), (3, 4))
+        self.assertEqual((got["of_those_citing_an_identifier_of_the_manual"]["count"],
+                          got["of_those_citing_an_identifier_of_the_manual"]["of"]), (2, 3))
+        self.assertEqual(got["the_identifiers_they_cited"],
+                         {"H13": {R.BEATS: 1, R.LOSES_TO: 1, R.BOTH_SIDES: 0}})
+        those = got["those_answers"]
+        self.assertEqual((those["of_every_unplaced_answer"]["count"],
+                          those["of_every_unplaced_answer"]["of"]), (2, 4))
+        self.assertEqual(those["classes"], {R.TICKET_ALONE: 0, R.OTHERS_ALONE: 0,
+                                            R.NONE_PLACED: 1, R.SOME_PLACED: 1})
+        self.assertEqual(those["causes"], {R.IMPASSE: 1, R.CONFLICT: 0, R.ERROR: 1})
+        self.assertEqual(those["plans"], {"placement": 0, "whole": 0, "impasse": 0,
+                                          "reported": 0, "missing": 2})
+        self.assertEqual(those["lengths"], {"1": 1, "2-5": 1, "6-10": 0, "11+": 0})
+        self.assertEqual((those["runs"], those["the_latest_ticket"]), (1, 12))
+        man = R.manual_identifiers(rows)
+        self.assertEqual(man["answers"], 3)
+        self.assertEqual(man["by_identifier"], {"H13": {R.BEATS: 2, R.LOSES_TO: 1,
+                                                        R.BOTH_SIDES: 0}})
+
+    def test_nothing_cited(self):
+        runs = {"missing/v1n_r1": self.a_run("missing/v1n_r1")}
+        got = R.first_rules(runs, [self.a_round("missing/v1n_r1", ["R0002"], [])])
+        self.assertEqual(got["the_rounds_that_listed_it"], 0)
+        self.assertIsNone(got["left_it_without_a_side"]["share"])
+        self.assertIsNone(got["those_answers"]["the_latest_ticket"])
+        self.assertEqual(R.manual_identifiers([]), {"answers": 0, "by_identifier": {}})
+
+
 class TheRecord(unittest.TestCase):
 
     def test_post_run(self):
         self.assertTrue(R.PROVENANCE.startswith("POST-RUN"))
+        self.assertTrue(R.ADDED.startswith("Added after the first run, with no expectation"))
         self.assertEqual(R.record_path(), R.plan.OUT / "rounds.json")
 
     def test_refuses_unsigned_before_reading(self):
