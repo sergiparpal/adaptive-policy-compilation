@@ -757,6 +757,23 @@ third recovers 61% of what full supervision buys, on corpus test.
 > default that crosses other rules written whole inside the loop is still to
 > run.
 > [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md).
+>
+> **[NOTE 2026-12-06, later] Read POST-RUN, the gain `MS-c` rests on is not the
+> rule over the space's.** Each pair of runs under the same draws was set side
+> by side, and every rule standing where one base is right and the other is not
+> was followed back through both bases to what first made them differ.
+> - **The rule over the space is the only root of no point of the gap.** Read
+>   with the rounds that left a draft unplaced downstream, it nets 340 of the
+>   gap's 4,788 points, and the first calls' draws net 300.
+> - **Most of the net lies where both runs drew the same draft and parted after
+>   it**: above all `H04`'s 4,200 points under run 2's draws, where v1n r2's
+>   rounds left nearly every listed rule without a side.
+> - **`MS-c`'s two medians are run 3's, and the draws at four first calls carry
+>   their gap.** v1m lost part of `H06` in every pair to a draw at the part's
+>   first escalated ticket, where v1n's first call wrote the region whole.
+>
+> The row stays as signed, and still rests on three runs an arm.
+> [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md), *One thing Stage C left free*.
 
 ---
 
@@ -3677,6 +3694,30 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      refused 16 edges for closing a cycle, are free on the records.
 
    [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md).
+   **[NOTE 2026-12-06, later] Whether the gain is the rule over the space's or
+   the draws', read POST-RUN.** Each pair of runs under the same draws was set
+   side by side. Every rule standing where one base is right and the other is
+   not was followed back through both bases to what first made them differ, and
+   every draw the records hold of the prompts the runs sent at a first call was
+   pooled.
+   - **Mostly neither.** The rule over the space is the only root of no point,
+     and read with the rounds that left a draft unplaced downstream it nets 340
+     of the gap's 4,788 points. The first calls' draws net 300.
+   - **Most of the net lies where both runs drew the same draft and parted after
+     it**: above all `H04`'s 4,200 points under run 2's draws, where v1n r2's
+     rounds left 17 and 20 listed rules without a side.
+   - **`MS-c`'s two medians are run 3's, and the draws at four first calls carry
+     their gap.** v1m lost part of `H06` in every pair to a draw at the part's
+     first escalated ticket, where v1n's first call wrote the region whole,
+     which those prompts draw about one time in three.
+   - **What is open now** is the sentence at the defaults that cross other
+     rules, inside the loop, and whether the list or the draw left v1n r2's
+     drafts of `H04` unplaced. Both take calls. How often a v1c round sets the
+     listed rules the ticket matches apart from the rest, why the answer at case
+     1951 took them for rules that contain its draft, and why v1m r3's engine
+     refused 16 edges for closing a cycle, are free on the records.
+
+   [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md), *One thing Stage C left free*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`

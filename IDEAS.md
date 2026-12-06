@@ -177,7 +177,9 @@ Stage C left free were read POST-RUN on December 5, 2026**, and the two items
 they answer are struck in place. **The loop that sends the notice's sentence at
 its impasses closed on December 6, 2026**: `PLAN_MISSING.md`, seven signed rows,
 four held, one refuted, one with no value and one reported, written up in
-`results_missing/`. The item it answers is struck in place.
+`results_missing/`. The item it answers is struck in place. **One thing its
+Stage C left free was read POST-RUN the same day**, and the two items it
+answers are struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -722,17 +724,43 @@ through the reported errors, where both arms send v1c's text. What that leaves:
   more often (`DF-c` holds, thin). A loop meets the catch-all's first ticket
   before theirs, so a loop that sends the sentence at every impasse asks it
   there only when its first call at case 1 does not write the space. Calls.
-- **Whether the gain in the function is the rule over the space's or the
-  draws'.** It is thin both ways, and it rests on regions one arm lost and the
-  other kept: v1n r2's `H04` and v1n r3's `H01`, against v1m's `H06`.
-  `reported/gain.py` read such a question for `PLAN_REPORTED.md`'s pairs, part
-  by part and draw by draw. Free on the records.
-- **Why v1m lost part of `H06` in every run, and v1n none.** Every ticket of
-  `H06` that escalated under v1m was a reported error, and every right-queue
-  first call there cut the region. Free on the records.
+- ~~**Whether the gain in the function is the rule over the space's or the
+  draws'.**~~ **Read POST-RUN on 2026-12-06, and free** (`FINDINGS_MISSING.md`,
+  *One thing Stage C left free*, P). Mostly neither. The rule over the space is
+  the only root of no point of the gap, and read with the rounds that left a
+  draft unplaced downstream it nets less than a tenth of it, about what the
+  first calls' draws net. Most of the net lies where both runs drew the same
+  draft and parted after it, above all `H04`'s part under run 2's draws: v1n
+  r2's first calls at cases 954 and 1951 drew drafts holding every point v1m
+  r2's births there stand on, and v1n r2's rounds left nearly every listed rule
+  without a side. `MS-c`'s two medians are run 3's, and the draws at four first
+  calls carry their gap, above all v1m r3's at case 44, which wrote a part of
+  `H01`'s region that v1n r3's did not.
+- ~~**Why v1m lost part of `H06` in every run, and v1n none.**~~ **Read POST-RUN
+  on 2026-12-06, and free** (the same section). A draw at the part's first
+  escalated ticket. Both runs of every pair were sent v2b's paragraph there, and
+  v1n's first call wrote the region whole each time, which those prompts draw
+  about one time in three. v1n met no later ticket of the part at an
+  escalation. v1m's cut, and under two of the three draws cut again at the later
+  tickets reported.
 - **Why the round left v1n r2's two whole drafts of `H04` unplaced.** Each left
   a crossing rule without a side, and the rarest queue lost two thirds of its
   region behind them. Free on the records.
+  **[NOTE 2026-12-06] Read in part POST-RUN.** The answers left 17 and 20 of the
+  rules listed without a side. At case 954 the answer placed the two listed
+  rules the ticket matches and no other. At case 1951 it took the four the
+  ticket matches for rules that contain the draft, which a round never lists.
+  v1m r2's rounds at the same tickets, sent other lists, placed every rule.
+  Which listed rules differ, and where each was born, is free on the records.
+  Whether the list or the draw left the drafts unplaced needs both runs' rounds
+  asked again. Calls.
+- **How often a v1c round's answer sets the listed rules the ticket matches
+  apart from the rest.** Of the six rounds that left a draft unplaced where
+  v1m's runs and v1n's parted, three did. Two placed exactly those rules, and
+  one took them for rules that contain its draft, which its reasoning, recorded
+  whole, could explain. Every v1c round of `PLAN_PLACEMENT.md`,
+  `PLAN_WHOLE.md`, `PLAN_IMPASSE.md`, `PLAN_REPORTED.md` and `PLAN_MISSING.md`
+  is recorded with its list and its answer. Free on the records.
 - **Why v1m r3's engine refused 16 edges for closing a cycle**, 12 of them right
   over the space, where the other runs refused 0 to 4. Free on the records.
 
@@ -758,6 +786,20 @@ Lessons it leaves:
   catch-all crosses no rule, so no round was sent for it. A plan that bands
   what a round lets be born should count in §0 the drafts whose round has
   nothing to list.
+- **A step through a round left unplaced gathers the whole list.** Read
+  POST-RUN, a birth both runs drew alike was followed, where the other run's
+  round had left the draft unplaced, to the rules that answer left without a
+  side. v1n r2's answers had left nearly every listed rule so, and the step
+  gathered every root those rules carried. A clause on the rule over the space
+  held there by its letter, and missed its account, one rule the answer had
+  left out. A chain that steps through an answer's omissions should count what
+  the step gathers before a clause leans on one rule among them.
+- **A clause that compares two roots' nets can turn on which takers it reads.**
+  P4 held narrowly reading the takers only where the losing run leaves a point
+  in a conflict or outranked. Read with the takers on every point, as
+  `reported/gain.py` read them, it would have failed. A reading that weighs two
+  causes against each other should say before it runs which rules it counts on
+  which points.
 
 ---
 
