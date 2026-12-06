@@ -179,7 +179,8 @@ its impasses closed on December 6, 2026**: `PLAN_MISSING.md`, seven signed rows,
 four held, one refuted, one with no value and one reported, written up in
 `results_missing/`. The item it answers is struck in place. **One thing its
 Stage C left free was read POST-RUN the same day**, and the two items it
-answers are struck in place.
+answers are struck in place. **One thing that one left free was read POST-RUN
+the same day too**, and the item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -754,13 +755,32 @@ through the reported errors, where both arms send v1c's text. What that leaves:
   Which listed rules differ, and where each was born, is free on the records.
   Whether the list or the draw left the drafts unplaced needs both runs' rounds
   asked again. Calls.
-- **How often a v1c round's answer sets the listed rules the ticket matches
-  apart from the rest.** Of the six rounds that left a draft unplaced where
-  v1m's runs and v1n's parted, three did. Two placed exactly those rules, and
-  one took them for rules that contain its draft, which its reasoning, recorded
-  whole, could explain. Every v1c round of `PLAN_PLACEMENT.md`,
-  `PLAN_WHOLE.md`, `PLAN_IMPASSE.md`, `PLAN_REPORTED.md` and `PLAN_MISSING.md`
-  is recorded with its list and its answer. Free on the records.
+- ~~**How often a v1c round's answer sets the listed rules the ticket matches
+  apart from the rest.**~~ **Read POST-RUN on 2026-12-06, and free**
+  (`FINDINGS_MISSING.md`, *How often a v1c round's answer sets the listed rules
+  the ticket matches apart from the rest*, Q). About a quarter of the round's
+  refusals in the 27 runs whose round is v1c's did, nearly all by placing
+  exactly the rules the ticket matches, with the draft above every one of them.
+  Most of the rest listed one kind alone. A list that holds the ticket's rules
+  was refused more often at reported errors, at every length. And a fifth of
+  the refusals named the base's first rule, which writes `H13`'s line whole in
+  every run but one, by the manual's identifier, which is no rule of the base.
+- **Why an answer leaves out the listed rules its ticket does not match.** An
+  answer that places exactly the ticket's rules declares its draft above them,
+  and leaves the rules that cross the draft away from the ticket without a
+  side. The notes and the reasoning of every answer are recorded whole, and no
+  stage codes them. Why the answer at case 1951 took the rules its ticket
+  matches for rules that contain its draft is the same question, asked of one
+  answer. Free on the records.
+- **What a round that read a cited identifier of the manual as the listed rule
+  that writes its line would have let be born.** Every run's first rule but one
+  writes `H13`'s line whole, and 29 of the round's refusals cited `H13` and left
+  that rule without a side. How many drafts such a round would have let be born
+  is free on the records, beside the manual's lines. What the loops would have
+  done after them takes calls.
+- **Whether a round that asked for a side against the ticket's rules apart from
+  the others would be refused less**, or one that showed each listed rule's
+  region shared with the draft. A change of protocol. Calls.
 - **Why v1m r3's engine refused 16 edges for closing a cycle**, 12 of them right
   over the space, where the other runs refused 0 to 4. Free on the records.
 
@@ -800,6 +820,22 @@ Lessons it leaves:
   `reported/gain.py` read them, it would have failed. A reading that weighs two
   causes against each other should say before it runs which rules it counts on
   which points.
+- **A round that asks for a side against rules its ticket never meets can be
+  answered for the ticket alone.** Read POST-RUN over every run whose round is
+  v1c's, about a quarter of the round's refusals placed exactly the listed
+  rules the ticket matches, the draft above each, and left the rules that cross
+  the draft away from the ticket without a side. At reported errors a list that
+  held the ticket's rules was refused more often, at every length. A protocol
+  that keeps such a round should say in §0 what such an answer does.
+- **A numbered manual is cited in the round too.** A fifth of the refusals
+  named the base's first rule, which writes `H13`'s line whole in every run but
+  one, by the line's identifier, and so left the rule without a side.
+  `PLAN_MANUAL.md`'s engine dropped such declarations; v1c's round refuses the
+  draft.
+- **Read a confound where the clause reads.** Q5's account said the five plans'
+  tables showed no rise of the unplaced share with the list's length. That held
+  over every length, and not over the lists of two rules or more the clause
+  read. The reading split by length, and the bet held in each band.
 
 ---
 

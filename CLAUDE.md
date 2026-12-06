@@ -2371,6 +2371,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m missing.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m missing.score                           # Stage C, free, from the runs
     PYTHONHASHSEED=0 python3 -m missing.gain                            # POST-RUN: whether the gain is the rule over the space's or the draws'
+    PYTHONHASHSEED=0 python3 -m missing.rounds                          # POST-RUN: how often a round sets the ticket's rules apart
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --arm v1m --rep 1  # then §2.3's order, never side by side
 
@@ -2413,6 +2414,22 @@ what such a step gathers before a clause leans on one rule. **And a clause that
 weighs two causes can turn on which rules it counts on which points**: read
 with the losing run's rules of other queues counted on every point, as
 `reported/gain.py` counted them, one clause that held would have failed.
+
+**Read POST-RUN, v1c's round refuses an answer that places only what its
+ticket needs, and one that names a rule by the manual's identifier.** Over
+every run whose round is v1c's, each refused answer that placed exactly the
+listed rules its ticket matches declared its draft above them all, and left the
+rules that cross the draft away from the ticket without a side. At reported
+errors, a list that held the ticket's rules was refused more often, at every
+length. **A round that asks for a side against rules the ticket never meets
+can be answered for the ticket alone**: a protocol that keeps such a round
+should say in §0 what such an answer does. **And `PLAN_MANUAL.md`'s lesson holds
+in the round.** Nearly every run's first rule writes a line of the manual
+whole, and answers that named it only by the line's identifier left it without
+a side, which the round refuses. **And read a confound where the clause
+reads**: the bet's account said the tables showed no rise with the list's
+length, true over every length and not over the lists of two rules or more the
+clause read. The reading split by length, and the bet held in each band.
 
 **Its runs were launched by the agent, as §2.5 let Sergi choose.** A
 supervisor ran them one at a time, committed each record alone and pushed it to
