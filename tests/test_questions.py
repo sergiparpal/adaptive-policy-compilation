@@ -10,7 +10,8 @@ WHAT IS PINNED HERE, AND WHY.
   * The chosen arm by hand, on boards built here: its ties, its committee that
     widens, its stop, and the closure of a cell whose answers move no ranking
     against another.
-  * The drawn arms by hand: seeded, nested, and skipping a pair after a *yes*.
+  * The drawn arms by hand: seeded, nested, skipping a pair after a *yes*, and
+    asking only about a queue some ranking decides.
   * That `select.py` names no truth, in a name or a string literal, and that
     the check catches a subscript.
   * That `questions/gates.py`, which the dry run runs, answers the arms only
@@ -320,10 +321,19 @@ class TestTheDrawsByHand(unittest.TestCase):
         random.Random(plan.DRAW_SEED + 0 + 4).shuffle(seq)
         self.assertEqual(select.sequence(self.b, self.p, "label", 4), seq)
 
-    def test_the_yes_or_no_pairs_are_every_queue_of_the_cell(self):
+    def test_the_yes_or_no_pairs_are_the_queues_some_ranking_decides(self):
         seq = select.sequence(self.b, self.p, "yes_no", 0)
         self.assertEqual(sorted(seq), sorted((t, q) for t, c in enumerate(self.p.cell)
                                              for q, _ in self.b.split[c]))
+        # C is a queue of cell 0 that no ranking decides: no draw asks about it.
+        b = board((10, {A: 0b0011, B: 0b1100, C: 0}), (5, {A: 0b0101, D: 0b1010}))
+        p = pool([0, 1, 0])
+        for d in range(plan.DRAWS):
+            self.assertEqual(sorted(select.sequence(b, p, "yes_no", d)),
+                             sorted([(0, A), (0, B), (1, A), (1, D), (2, A), (2, B)]))
+        arm = select.drawn(b, p, "yes_no", answering({100: C, 101: A, 102: C}), 0, budgets=(30,))
+        self.assertNotIn(C, {a.about for a in arm.asked})
+        self.assertEqual(select.askable_throughout(b, p, "yes_no", arm.asked, False), [])
 
     def test_the_budgets_nest(self):
         truth = {pt: A for pt in self.p.points}
@@ -361,6 +371,12 @@ class TestWhatMayBeAsked(unittest.TestCase):
         stray = select.Asked(ticket=0, point=100, cell=0, kind="yes_no", about=D, answer="no")
         self.assertTrue(any("not of its cell" in x for x in
                             select.askable_throughout(b, p, "yes_no", [stray], False)))
+        undecided = board((10, {A: 0b0011, B: 0b1100, C: 0}))
+        idle = select.Asked(ticket=0, point=100, cell=0, kind="yes_no", about=C, answer="no")
+        for chosen_arm in (True, False):
+            self.assertTrue(any("no ranking decides" in x for x in
+                                select.askable_throughout(undecided, p, "yes_no", [idle],
+                                                          chosen_arm)))
 
     def test_a_reviewer_must_name_a_queue(self):
         with self.assertRaises(ValueError):
