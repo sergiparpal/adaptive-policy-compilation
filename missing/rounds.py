@@ -185,6 +185,25 @@ The dry run ran before the expectation was committed, and printed pass or fail
 alone.
 
 --------------------------------------------------------------------------
+ADDED AFTER THE FIRST RUN
+--------------------------------------------------------------------------
+The first run's record counted 35 unplaced answers that cited an identifier of
+the manual, 30 of them answers that placed no listed rule. Read in its rows, 29
+of those 30 cited `H13`, and every one of the 29 listed `R0001`. So this part,
+added after that run, reads:
+- **each run's first rule**, the earliest born and the lowest identifier among
+  those, grouped by its queue, its conditions and its birth;
+- **the rounds that listed it**: how many came back, how many answers left it
+  without a side, how many of those cited an identifier of the manual, which
+  identifiers on which side, and where those answers fall, by class, cause,
+  plan and the list's length, with their runs and their latest ticket;
+- **every identifier of the manual the unplaced answers cited**, each counted
+  once an answer.
+
+It carries no expectation, and no clause was changed. It reads no truth either:
+which line of the manual a rule's conditions are is read outside the module.
+
+--------------------------------------------------------------------------
 PROVENANCE
 --------------------------------------------------------------------------
 **POST-RUN.** Asked for by Sergi on 2026-12-06, after `missing/gain.py`'s
@@ -256,6 +275,10 @@ PROVENANCE = (
     "POST-RUN: asked for by Sergi on 2026-12-06, after missing/gain.py's reading. The "
     "expectation was written and committed before the reading ran. Not a signed row, not on "
     "STATUS.md's scoreboard, not a calibration event. Zero API calls.")
+ADDED = (
+    "Added after the first run, with no expectation: each run's first rule, the rounds that "
+    "listed it, the answers that left it without a side and cited an identifier of the manual, "
+    "and every identifier of the manual the unplaced answers cited.")
 
 
 def record_path() -> Path:
@@ -539,6 +562,88 @@ def read_everything(runs: dict[str, dict[str, Any]], rows: list[dict[str, Any]])
 
 
 # ---------------------------------------------------------------------------
+# Added after the first run: each run's first rule, and the manual's identifiers
+# ---------------------------------------------------------------------------
+
+def first_rule(run: dict[str, Any]) -> str:
+    """A run's first rule: the earliest born, the lowest identifier among those."""
+    return min(run["rules"], key=lambda rid: (run["rules"][rid]["born_at"], rid))
+
+
+def conditions_of(rule: Any) -> list[list[Any]]:
+    return [[c.attr, c.op, c.value] for c in rule.conditions]
+
+
+def manual_cited(r: dict[str, Any]) -> list[dict[str, Any]]:
+    """An answer's citations of an identifier of the manual, in its order."""
+    return [x for x in r["answer"]["cited_outside_the_list"] if x["is"] == MANUAL]
+
+
+def identifier_sides(rs: list[dict[str, Any]]) -> dict[str, dict[str, int]]:
+    """Each identifier of the manual the answers cited, with the side each answer
+    gave it, counted once an answer."""
+    out: dict[str, dict[str, int]] = {}
+    for r in rs:
+        cited = manual_cited(r)
+        beats = {x["cited"] for x in cited if x["in"] == BEATS}
+        loses = {x["cited"] for x in cited if x["in"] == LOSES_TO}
+        for i in dict.fromkeys(x["cited"] for x in cited):
+            out.setdefault(i, {BEATS: 0, LOSES_TO: 0, BOTH_SIDES: 0})[side_of(i, beats, loses)] += 1
+    return dict(sorted(out.items(), key=lambda kv: (-sum(kv[1].values()), kv[0])))
+
+
+def first_rules(runs: dict[str, dict[str, Any]], rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Each run's first rule, grouped by its queue, its conditions and its birth;
+    the rounds that listed it, the answers that left it without a side, those of
+    them that cited an identifier of the manual, and where those answers fall."""
+    firsts = {name: first_rule(run) for name, run in runs.items()}
+    groups: dict[str, dict[str, Any]] = {}
+    for name, run in runs.items():
+        rid = firsts[name]
+        r = run["rules"][rid]
+        conds = conditions_of(r["rule"])
+        g = groups.setdefault(json.dumps([r["action"], conds, r["born_at"]], default=str),
+                              {"queue": r["action"], "conditions": conds,
+                               "born_at": r["born_at"], "ids": [], "runs": []})
+        if rid not in g["ids"]:
+            g["ids"].append(rid)
+        g["runs"].append(name)
+    listing = [r for r in rows if firsts[r["run"]] in r["listed"]]
+    ans = [r for r in listing if answered(r)]
+    left = [r for r in ans if firsts[r["run"]] in r["answer"]["left_without_a_side"]]
+    citing = [r for r in left if manual_cited(r)]
+    return {
+        "the_first_rules": sorted(groups.values(), key=lambda g: (-len(g["runs"]), g["runs"][0])),
+        "the_rounds_that_listed_it": len(listing),
+        "answered": len(ans),
+        "left_it_without_a_side": count(len(left), len(ans)),
+        "of_those_citing_an_identifier_of_the_manual": count(len(citing), len(left)),
+        "the_identifiers_they_cited": identifier_sides(citing),
+        "those_answers": {
+            "of_every_unplaced_answer": count(len(citing), sum(unplaced(r) for r in rows)),
+            "classes": {c: sum(r["answer"]["class"] == c for r in citing) for c in CLASSES},
+            "causes": {c: sum(r["cause"] == c for r in citing) for c in CAUSES},
+            "plans": {k: sum(r["plan"] == k for r in citing) for k, _, _, _ in PLANS},
+            "lengths": {b: sum(r["band"] == b for r in citing) for b in BANDS},
+            "runs": len({r["run"] for r in citing}),
+            "the_latest_ticket": max((r["ticket"] for r in citing), default=None)},
+    }
+
+
+def manual_identifiers(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Every identifier of the manual the unplaced answers cited, with its side,
+    each counted once an answer."""
+    citing = [r for r in rows if unplaced(r) and manual_cited(r)]
+    return {"answers": len(citing), "by_identifier": identifier_sides(citing)}
+
+
+def added_after_the_first_run(runs: dict[str, dict[str, Any]],
+                              rows: list[dict[str, Any]]) -> dict[str, Any]:
+    return {"what": ADDED, "the_first_rule": first_rules(runs, rows),
+            "the_manual_s_identifiers": manual_identifiers(rows)}
+
+
+# ---------------------------------------------------------------------------
 # What is expected
 # ---------------------------------------------------------------------------
 
@@ -738,6 +843,7 @@ def main(argv: list[str] | None = None) -> int:
         "gates": checked,
         "expectation": clauses,
         **got,
+        "added_after_the_first_run": added_after_the_first_run(runs, rows),
     }))}), indent=2, default=str, ensure_ascii=False) + "\n")
     for c in clauses:
         print(f"  {c['clause']}: {'holds' if c['holds'] else 'fails'}")
