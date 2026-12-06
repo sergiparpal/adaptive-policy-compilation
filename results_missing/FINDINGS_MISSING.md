@@ -10,6 +10,8 @@ its own: `312a994` on `main`.
 - **The POST-RUN reading of whether the gain in the function is the rule over
   the space's or the draws'** reached it in #340, merged by auto-merge on
   2026-12-06 once CI was green, at Sergi's word.
+- **The POST-RUN reading of how often a v1c round's answer sets the listed
+  rules the ticket matches apart from the rest** reaches it in #342.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -60,9 +62,9 @@ space's or the draws', which Stage C left free.
 **[NOTE 2026-12-06, later] And a second.** [`rounds.json`](rounds.json) is the
 POST-RUN reading of how often a v1c round's answer sets the listed rules the
 ticket matches apart from the rest, which the first left free.
-- **It was written from `8318e5c`**, on the branch `missing-rounds`: the commit
-  that adds the part the reading read after its first run. The first run's
-  record, from `5a1bec9`, went in as `56ad1e1`.
+- **It was written from `8318e5c`**, on the branch of #342: the commit that
+  adds the part the reading read after its first run. The first run's record,
+  from `5a1bec9`, went in as `56ad1e1`.
 - **Its code digest is `a5b4ee33f4799f47`**, because `missing/rounds.py` was
   added after the first reading. Its `_env` says `git_dirty`, for the same
   files, and `code_dirty` is false. The modules Stage C ran did not change.
@@ -1402,7 +1404,7 @@ apart from the rest, its second item. This reading answers it on the records
 alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m missing.rounds`, on 2026-12-06,
-on the branch `missing-rounds`.
+on the branch of #342.
 - **The expectation came first.** `8380210` carries `missing/rounds.py` and its
   five clauses, written and committed before the reading ran.
 - **Two docstrings were corrected before it ran**, in `5a1bec9`. One said a
