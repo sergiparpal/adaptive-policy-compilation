@@ -42,6 +42,16 @@ repository's.** Empty placeholder files sat untracked in the repository's root
 throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 `PLAN_DECIDED.md`'s records. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-06] And one POST-RUN record.** [`gain.json`](gain.json) is the
+POST-RUN reading of whether the gain in the function is the rule over the
+space's or the draws', which Stage C left free.
+- **It was written from `b88cfc6`**, on the branch `missing-gain`: the commit
+  that adds the part the reading read after its first run. The first run's
+  record, from `f42acb2`, went in as `c719c02`.
+- **Its code digest is `4b422196610050b6`**, because `missing/gain.py` was added
+  after Stage C. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **Stages A and B ran on 2026-12-05, and Stage C on 2026-12-06. Five of the six
@@ -939,13 +949,419 @@ holds.
   other kept: v1n r2's `H04` and v1n r3's `H01`, against v1m's `H06`.
   `reported/gain.py` read such a question for `PLAN_REPORTED.md`'s pairs, part
   by part and draw by draw. Free.
+
+  **[NOTE 2026-12-06] Read POST-RUN: mostly neither.** The rule over the space
+  is the only root of no point of the gap. Read with the rounds that left a
+  draft unplaced downstream, it is among the roots of 860 points, and the first
+  calls' draws net 300 of the 4,788. Most of the net lies where both runs drew
+  the same draft and parted after it, above all at v1n r2's rounds at `H04`'s
+  tickets. `MS-c`'s two medians are run 3's, and the draws carry their gap: the
+  rule over the space is among the roots of none of it. *One thing Stage C left
+  free*, below.
 - **Why v1m lost part of `H06` in every run, and v1n none.** Every ticket of
   `H06` that escalated under v1m was a reported error, and every right-queue
   first call there cut the region. Free.
+
+  **[NOTE 2026-12-06] Read POST-RUN: a draw at the part's first ticket.** At
+  `H06`'s first escalated ticket both runs of every pair were sent v2b's
+  paragraph. v1n's first call wrote the region whole each time, which those
+  prompts draw about one time in three, and v1n met no later ticket of the
+  part. *One thing Stage C left free*, below.
 - **Why the round left v1n r2's two whole drafts of `H04` unplaced.** Each left a
   crossing rule without a side. Free.
+
+  **[NOTE 2026-12-06] Read in part POST-RUN.** The answers left 17 and 20 of the
+  rules listed without a side. At case 954 the answer placed the two listed
+  rules the ticket matches and no other. At case 1951 it took the four the
+  ticket matches for rules that contain the draft, which a round never lists.
+  v1m r2's rounds at the same tickets, sent other lists, placed every rule.
+  Whether the list or the draw left the drafts unplaced needs calls. *One thing
+  Stage C left free*, below.
 - **Why v1m r3's engine refused 16 edges for closing a cycle**, 12 of them right
   over the space, where the other runs refused 0 to 4. Free.
+
+---
+
+## One thing Stage C left free — POST-RUN
+
+**Asked for by Sergi on 2026-12-06, after he was told what the project leaves
+open.** *What Stage C does not settle*, above, names whether the gain in the
+function is the rule over the space's or the draws', its second item. This
+reading answers it on the records alone, and with it the third item, why v1m
+lost part of `H06` in every run. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m missing.gain`, on 2026-12-06,
+on the branch `missing-gain`.
+- **The expectation came first.** `f42acb2` carries `missing/gain.py` and its
+  five clauses, written and committed before the reading ran.
+- **It ran first from `f42acb2`**, and printed the verdicts below. Its record
+  was committed alone, as `c719c02`.
+- **The module then gained a part read after that run**, in `b88cfc6`: both
+  runs' rounds wherever a chain met a draft left unplaced, and the gap
+  recounted with such a round downstream. It carries no expectation, and no
+  clause was changed. The reading ran again from `b88cfc6` and printed the same
+  verdicts. Apart from `_env` and that part, the two records are the same, key
+  for key.
+- **The second record was committed alone**, as `a7aadff`, and this section
+  reads it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `4b422196610050b6`.
+- **The record is [`gain.json`](gain.json).** Its seven gates passed:
+  - every run's final base, replayed, decides Stage C's `space(B)`, and every
+    rule of it was born at an escalation whose first call drafted its queue and
+    its region;
+  - in every pair the gain less the loss is Stage C's difference in
+    `space(B)`, and in every run the ways partition every queue's points;
+  - at every case of every run the replay gives the row's outcome, and on a
+    decision the row's winner;
+  - each run sent the notice where its record says, and at every impasse both
+    runs of a pair met, their first calls differ by the sentence alone. Each
+    text's bytes are one wherever it was sent, every ask is its text's bytes,
+    and the bridge's digests are `v`'s;
+  - every record pooled kept this plan's request, no answer pooled was served
+    by another provider, and every first call of the six runs is its
+    escalation's round 0, asked once;
+  - the six runs' first-call classes are Stage C's, case by case;
+  - each v1m run holds exactly one rule whose region is the whole space, born
+    at an impasse whose first call carried the sentence, and no v1n run holds
+    one.
+
+### P. Whether the gain in the function is the rule over the space's or the draws'
+
+**What it reads.** Run `k` of either arm reads the same draws, so v1m r`k` and
+v1n r`k` are a pair. Their first calls are sent the same messages everywhere but
+at an impasse. There v1n's carried the impasse notice, `i`, and v1m's the notice
+and the sentence, `n`. Elsewhere both sent v2b's paragraph, `v`.
+- **The gain** under run `k`'s draws is the points of the space v1m r`k`'s base
+  decides right and v1n r`k`'s does not, and **the loss** the converse.
+- **A point's holders** are the rules of its true queue undefeated on it in the
+  run that decides it right. **Its takers** are the rules of other queues
+  undefeated on it in the run that does not. Where the losing run leaves the
+  point unwritten, the holders alone part the runs. In a conflict, or
+  outranked, the holders and the takers do. `reported/gain.py` read both on
+  every point, and the record keeps that reading beside this one, for no
+  clause.
+- **Each holder and taker is classed by its birth, against the other run at its
+  ticket.** *One run alone*: the other run did not escalate the ticket. *Drawn
+  alike*: the other run's first call there drew a draft of the same queue that
+  holds every point the rule stands on. *Drawn*: the same messages, and another
+  draft. *The sentence*: both met an impasse, and they drew otherwise. *Another
+  cause*: one met an impasse and the other did not, and they drew otherwise.
+- **Each parting birth is followed back to its roots.**
+  - *Drawn* and *the sentence* are roots.
+  - A birth of one run alone leads to what decided its ticket in the other run,
+    and one of another cause to what matched it in the run that met no impasse
+    there. Each rule found is classed and followed in turn.
+  - A rule whose region is the whole space, or a draft of one, is *the rule
+    over the space*.
+  - A birth drawn alike is *downstream*: the runs drew the same draft and
+    parted after it. **Where the other run's round left that draft unplaced**,
+    the step leads instead to the rules the round left without a side, each
+    followed in turn.
+- **A root is among a point's roots** when one of its parting births leads to
+  it. **A point is a root's alone** when no other root is among them, and
+  **mixed** when more than one is.
+- **The draws** pooled are every answer, in nine plans' records under this
+  plan's request, to one of the three prompts the six runs sent at a first
+  call: 2,440 of `v`'s bytes, 794 of `i`'s and 408 of `n`'s. Of those, 235, 428
+  and 408 were drawn in December. Three kept after a retry for a failed parse
+  were left out.
+
+**The gap, pair by pair.** The gain less the loss is Stage C's difference in
+`space(B)`, here in points.
+
+| draws | the gain | the loss | the gain less the loss | Stage C's difference |
+|---|---|---|---|---|
+| run 1's | 2,000 | 1,100 | 900 | 0.0067 |
+| run 2's | 4,400 | 2,200 | 2,200 | 0.0164 |
+| run 3's | 3,968 | 2,280 | 1,688 | 0.0126 |
+
+**Where it lies, and how the losing run loses it.** The parts that hold each
+side, and the ways the losing run's base leaves its points. No point of the gap
+is lost at an impasse.
+
+| draws | side | its parts | unwritten | conflict | outranked by an edge | by containment |
+|---|---|---|---|---|---|---|
+| run 1's | the gain | `H04` 640, `H08` 840, `H14` 520 | 0 | 640 | 1,255 | 105 |
+| run 1's | the loss | `H06` 1,100 | 420 | 0 | 520 | 160 |
+| run 2's | the gain | `H03` 40, `H04` 4,200, `H16` 80, `H18` 80 | 4,200 | 0 | 200 | 0 |
+| run 2's | the loss | `H01` 560, `H06` 480, `H13` 640, `H14` 520 | 320 | 0 | 1,720 | 160 |
+| run 3's | the gain | `H01` 3,200, `H08` 768 | 3,200 | 0 | 768 | 0 |
+| run 3's | the loss | `H04` 840, `H06` 640, `H13` 640, `H18` 160 | 1,320 | 0 | 960 | 0 |
+
+**By the roots, as the clauses read them.** No point is the rule over the
+space's alone, or the sentence's, and none is unresolved.
+
+| draws | side | points | among: the rule over the space | drawn | the sentence | downstream | alone: drawn | downstream | mixed |
+|---|---|---|---|---|---|---|---|---|---|
+| run 1's | the gain | 2,000 | 520 | 840 | 0 | 2,000 | 0 | 640 | 1,360 |
+| run 1's | the loss | 1,100 | 260 | 1,100 | 0 | 680 | 420 | 0 | 680 |
+| run 2's | the gain | 4,400 | 4,280 | 4,360 | 0 | 4,320 | 40 | 0 | 4,360 |
+| run 2's | the loss | 2,200 | 520 | 1,040 | 0 | 1,880 | 320 | 1,160 | 720 |
+| run 3's | the gain | 3,968 | 0 | 3,200 | 0 | 768 | 3,200 | 768 | 0 |
+| run 3's | the loss | 2,280 | 0 | 2,280 | 40 | 800 | 1,480 | 0 | 800 |
+
+Summed over the pairs, the gain less the loss is 4,788 points:
+
+| root | among: the gain | the loss | net | alone: the gain | the loss | net |
+|---|---|---|---|---|---|---|
+| the rule over the space | 4,800 | 780 | 4,020 | 0 | 0 | 0 |
+| drawn | 8,400 | 4,420 | 3,980 | 3,240 | 2,220 | 1,020 |
+| the sentence | 0 | 40 | −40 | 0 | 0 | 0 |
+| downstream | 7,088 | 3,360 | 3,728 | 1,408 | 1,160 | 248 |
+| mixed | | | | 5,720 | 2,200 | 3,520 |
+
+- **The rule over the space is among the roots of all 4,200 points of `H04`'s
+  gain under run 2's draws** (P1 holds), and so are drawn and downstream.
+- **Drawn is the only root of all 3,200 points of `H01`'s gain under run 3's
+  draws** (P2 holds). It is among the roots of all 2,220 points of `H06`'s loss
+  over the three pairs (P3 holds).
+- **Among the roots, the rule over the space nets 4,020 points and drawn 3,980**
+  (P4 holds, by 40).
+- **Read as `reported/gain.py` read it, with the takers on every point**, the
+  rule over the space nets 3,440 and drawn 3,980, so P4 would fail. The
+  sentence is then among the roots of 600 points of run 3's gain.
+
+**The rules over the space.** v1m r1 and v1m r2 wrote `severity gte 1` for
+`T1_GENERAL` at case 1, the catch-all's first ticket, which every run met at an
+impasse. v1m r3 wrote it at case 50, the catch-all's second. v1n r3 did not
+escalate case 50: its `R0011` decided it. Each prompt's draws:
+
+| ticket | prompt | draws | over the space | of the right queue | whole | in December: draws, over the space, right queue, whole |
+|---|---|---|---|---|---|---|
+| 1 | `n`, the v1m runs' | 10 | 4 | 9 | 5 | all of them |
+| 1 | `i`, the v1n runs' | 15 | 2 | 11 | 2 | 9, 2, 6, 2 |
+| 50 | `n`, v1m r3's | 7 | 3 | 7 | 3 | all of them |
+
+At case 1, v1n r1's and v1n r2's first calls drew narrower rules of
+`T1_GENERAL`, Stage C's *other*.
+
+**What parted the runs, prompt by prompt.** Every parting birth drawn that
+stands on at least a tenth of its pair's gain or loss. Both runs sent `v`'s
+bytes at its ticket, so the two drafts are two draws of one prompt.
+
+| draws | side | birth | ticket | points | draws of the prompt | of its queue, holding its points | its draft | the other run's draft |
+|---|---|---|---|---|---|---|---|---|
+| run 1's | the gain | v1m r1's `R0029`, `T2_TECHNICAL` | 423 | 840 | 4 | 3 | 2 | 1 |
+| run 1's | the loss | v1n r1's `R0041`, `T3_ENGINEERING` | 941 | 1,100 | 17 | 6 | 6 | 8 |
+| run 2's | the loss | v1n r2's `R0029`, `T3_ENGINEERING` | 513 | 480 | 9 | 3 | 3 | 1 |
+| run 3's | the gain | v1m r3's `R0013`, `SECURITY_INCIDENT` | 44 | 3,200 | 24 | 7 | 1 | 1 |
+| run 3's | the gain | v1m r3's `R0044`, `SECURITY_INCIDENT` | 1264 | 640 | 15 | 9 | 4 | 4 |
+| run 3's | the loss | v1n r3's `R0049`, `ONCALL_ESCALATION` | 1951 | 840 | 41 | 16 | 15 | 6 |
+| run 3's | the loss | v1m r3's `R0026`, `T3_ENGINEERING`, a taker | 271 | 640 | 12 | 9 | 1 | 1 |
+| run 3's | the loss | v1n r3's `R0043`, `T3_ENGINEERING` | 941 | 640 | 17 | 6 | 6 | 2 |
+
+- **Under run 3's draws, v1m r3's first call at case 44 drew `has_security_keyword
+  eq True AND customer_tier eq business`** for `SECURITY_INCIDENT`. It holds
+  3,200 points of `H01`'s part that v1n r3's draft there, a cut by two, does
+  not. Of the prompt's 24 draws, 7 hold them, and each run's draft was drawn
+  once.
+- **`H06`'s loss is v1n's whole drafts**, at case 941 under run 1's and run 3's
+  draws and at case 513 under run 2's. Those prompts drew the region whole 6
+  times in 17 and 3 in 9.
+- **Under run 3's draws, `H04`'s 840 points of the loss are v1n r3's whole draft
+  at case 1951**, which 16 of that prompt's 41 draws hold.
+
+### Where a round parted the runs — added after the first run
+
+**A step through a round left unplaced gathers every rule its answer left
+out.** Under run 2's draws, v1n r2's first calls at `H04`'s tickets 954 and 1951
+drew a draft holding every point v1m r2's births there stand on, so those births
+are drawn alike. v1n r2's rounds left both drafts unplaced, and the step went to
+the rules each left without a side, 17 at 954 and 20 at 1951. Among their roots
+were the rule over the space, drawn and downstream. So this part, read after the
+first run, reads both runs' rounds at every ticket where a chain met a draft
+left unplaced. And it recounts the gap with such a round downstream, where the
+step leads when the other run's draft was born.
+
+**The six rounds.** At six tickets a parting birth's chain met a draft drawn
+alike whose other run's round left it unplaced. Each round is given by its run,
+the escalation's cause, the rules it listed and the rules its answer placed.
+
+| ticket | governs | the round whose draft was born | the round that left its draft unplaced | of the rules listed there, the ticket matches | the parting births whose chains meet it |
+|---|---|---|---|---|---|
+| 954 | `H04` | v1m r2, an error, 18 listed, 18 placed | v1n r2, an error, 19 listed, 2 placed | 2, both placed | v1m r2's `R0036`, 3,200 of the gain |
+| 1951 | `H04` | v1m r2, an error, 19, 19 | v1n r2, an error, 21, 1 | 4, none placed | v1m r2's `R0041`, 1,000 of the gain |
+| 513 | `H06` | v1n r2, an error, 15, 15 | v1m r2, an error, 10, 3 | 3, all placed | v1m r2's `R0035`, 520 of the loss |
+| 3 | `H19` | v1n r3, an impasse, 1, 1 | v1m r3, an impasse, 1, 0 | none | v1m r3's `R0034`, 768 of the gain |
+| 13 | `H20` | v1n r1, an impasse, 1, 1 | v1m r1, an error, 1, 0 | none | v1m r1's `R0011` and v1n r1's `R0016`, 840 of the gain each, and v1m r1's `R0037`, 420 of the loss |
+| 1229 | `H18` | v1n r3, an error, 3, 3 | v1m r3, an error, 2, 0 | none | v1n r3's `R0045`, 120 of the loss |
+
+**What the answers that left a draft unplaced did**, read in the loop records:
+- **At 954 and at 513 the answer placed exactly the listed rules the ticket
+  matches, and left every other.** v1n r2's, at 954, declared its draft above
+  both, and wrote that no rule should beat it for this ticket.
+- **At 1951, v1n r2's answer placed one rule the ticket does not match, and left
+  the four it does.** Those four are rules of the `integrations` product, and
+  the answer wrote that they contain the draft, so the engine settles them by
+  containment. The draft names every product, and a round lists no rule that
+  contains its draft.
+- **At 3 and at 13 the round listed `R0001`, which writes `H13`'s region, and
+  the answer named it `H13`.** v1m r3's declared its draft above it, and v1m
+  r1's below. `H13` is no rule of the base, so the round found no side against
+  `R0001`.
+- **At 1229, v1m r3's answer wrote that the two listed rules do not overlap the
+  draft**, and declared nothing.
+
+**Recounted with the round downstream:**
+
+| draws | side | points | among: the rule over the space | drawn | the sentence | downstream | alone: drawn | downstream | mixed |
+|---|---|---|---|---|---|---|---|---|---|
+| run 1's | the gain | 2,000 | 520 | 840 | 0 | 2,000 | 0 | 640 | 1,360 |
+| run 1's | the loss | 1,100 | 260 | 1,100 | 0 | 680 | 420 | 0 | 680 |
+| run 2's | the gain | 4,400 | 80 | 160 | 0 | 4,320 | 40 | 4,200 | 160 |
+| run 2's | the loss | 2,200 | 0 | 520 | 0 | 1,880 | 320 | 1,680 | 200 |
+| run 3's | the gain | 3,968 | 0 | 3,200 | 0 | 768 | 3,200 | 768 | 0 |
+| run 3's | the loss | 2,280 | 0 | 2,280 | 40 | 800 | 1,480 | 0 | 800 |
+
+Summed over the pairs:
+
+| root | among: the gain | the loss | net | alone: the gain | the loss | net |
+|---|---|---|---|---|---|---|
+| the rule over the space | 600 | 260 | 340 | 0 | 0 | 0 |
+| drawn | 4,200 | 3,900 | 300 | 3,240 | 2,220 | 1,020 |
+| the sentence | 0 | 40 | −40 | 0 | 0 | 0 |
+| downstream | 7,088 | 3,360 | 3,728 | 5,608 | 1,680 | 3,928 |
+| mixed | | | | 1,520 | 1,680 | −160 |
+
+- **Four births change their roots.** v1m r2's `R0036` and `R0041`, 3,200 and
+  1,000 points of the gain, and its `R0035`, 520 of the loss, go from all three
+  roots to downstream. v1n r3's `R0045`, 120 of the loss, goes from drawn and
+  downstream to downstream, and its points keep drawn through other births.
+- **`H04`'s 4,200 points under run 2's draws are then downstream alone.** Both
+  runs drew drafts holding them at 954 and 1951, and parted at the rounds.
+- **The recount takes the same points from the rule over the space and from
+  drawn**, so P4's margin stays 40 points: 340 against 300.
+- **The rule over the space stays among the roots of 860 points**, through three
+  births of one run alone. Each was born at a reported error in v1m, at a ticket
+  v1n's base decided right with a rule written at an earlier impasse. v1m's base
+  had met that impasse's ticket as a decision of its rule over the space, and
+  the channel had not reported it.
+  - **v1m r1's `R0015`**, `H14`'s region, born at case 87, holds 520 points of
+    `H14`'s gain. v1n r1 wrote `H14`'s region at case 55, an impasse, and that
+    rule decided case 87.
+  - **v1m r1's `R0034`**, a slice of `H14`'s region born at case 671, takes 260
+    points of `H06`'s loss. The same rule of v1n r1's decided case 671.
+  - **v1m r2's `R0016`**, born at case 49, holds 80 points of `H16`'s gain. v1n
+    r2 wrote `product eq api` for `T2_TECHNICAL` at case 10, an impasse, and
+    that rule decided case 49.
+
+### The parts' own tickets
+
+`IDEAS.md`'s measure, as `reported/gain.py` read it: how often each arm's first
+call writes the part whole where the gap lies. A first call's pool is every draw
+of its prompt, and its share whole is of the pool's right-queue draws. A run's
+mean weighs its first calls at the part's tickets alike. Every first call below
+was a reported error, sent `v`'s bytes, so at a ticket both runs escalated the
+two share one pool.
+
+| draws | part | v1m's first calls: case, draft, pool whole | v1m's mean | v1n's first calls | v1n's mean | v1m less v1n |
+|---|---|---|---|---|---|---|
+| run 1's | `H06` | 941 cut by one 6/17; 1773 cut by one 1/6 | 0.2598 | 941 whole 6/17 | 0.3529 | −0.0931 |
+| run 2's | `H06` | 513 cut by one, unplaced, 3/9; 941 cut by two 6/17; 1113 cut by one 2/10; 1397 cut by one 0/2 | 0.2216 | 513 whole 3/9 | 0.3333 | −0.1118 |
+| run 3's | `H06` | 941 cut by one 6/17 | 0.3529 | 941 whole 6/17 | 0.3529 | 0 |
+| run 2's | `H04` | 954 cut by one 12/27; 1951 whole 16/41 | 0.4173 | 954 whole, unplaced, 12/27; 1951 whole, unplaced, 16/41 | 0.4173 | 0 |
+| run 3's | `H01` | 44 other 6/24; 1264 cut by one 4/15; 1802 other 5/11 | 0.3237 | 44 cut by two 6/24; 1264 other 4/15; 1704 cut by one 3/11 | 0.2631 | 0.0606 |
+
+At the other parts that hold a tenth of a pair's gain or loss, v1m's mean less
+v1n's is 0 at `H04`, −0.0380 at `H08` and −0.3 at `H14` under run 1's draws. It
+is −0.1118 at `H01`, 0 at `H13` and 0.2647 at `H14` under run 2's, and 0 at
+`H04`, −0.1087 at `H08` and −0.0885 at `H13` under run 3's.
+
+- **In every pair, v1n's first call at `H06`'s first escalated ticket drew the
+  region whole, and v1m's cut.** That ticket was 941 under run 1's and run 3's
+  draws and 513 under run 2's, and both runs were sent the same bytes there.
+  Those prompts drew the region whole 6 times in 17 and 3 in 9. v1n met no
+  later ticket of `H06` at an escalation. Under run 1's and run 2's draws,
+  v1m's cuts left later tickets to be reported, and its first calls there cut
+  again (P5 holds).
+- **At `H04`'s two tickets under run 2's draws the two runs shared both
+  pools**, and v1n r2's drafts held every point v1m r2's births there stand on.
+  The runs parted at the rounds.
+
+### The expectation
+
+| clause | what it says | the reading | verdict |
+|---|---|---|---|
+| P1 | under run 2's draws, the rule over the space among the roots on at least half of the gain's points in `H04`'s part | 4,200 of 4,200 | **holds** |
+| P2 | under run 3's draws, drawn among the roots on at least half of the gain's points in `H01`'s part | 3,200 of 3,200 | **holds** |
+| P3 | summed over the three pairs, drawn among the roots on at least half of the loss's points in `H06`'s part | 2,220 of 2,220 | **holds** |
+| P4 | summed over the three pairs, the gain's points with the rule over the space among their roots less the loss's, above the same for drawn | 4,020 against 3,980 | **holds** |
+| P5 | under each pair's draws, v1m's mean share whole at `H06`'s tickets below 1/2 | 0.2598, 0.2216 and 0.3529 | **holds** |
+
+**The drafter expected all five to hold, and all five did.** It trusted P5
+most, and P5 held. Its bet was P3: that v1n's whole drafts of `H06` were drawn
+where v1m's first call, sent the same messages, cut. P3 held, and three runs
+drew the rarer draft. Read after the run, two clauses held by their letter and
+missed their account.
+- **P1's account was one rule left without a side**, born at a later impasse of
+  v1n's that v1m met through its rule over the space. v1n r2's rounds left 17
+  rules and 20, and the step gathered every root among them. Recounted with
+  those rounds downstream, the rule over the space is among the roots of none
+  of `H04`'s points.
+- **P4's account rested on P1's 4,200 points, and on `H08`'s gain leading to the
+  rule over the space.** Under run 1's draws `H08`'s 840 points are drawn and
+  downstream, and under run 3's its 768 are downstream. P4 holds by 40 points in
+  both readings, and fails when the takers are read on every point.
+
+### What it says
+
+- **The gain is not the rule over the space's.** It is the only root of no
+  point. Among the roots it nets 4,020 points, but 4,200 of the gain reached it
+  through v1n r2's two rounds at `H04`'s tickets, and 520 of the loss through
+  v1m r2's round at case 513. At each, the step to the rules the round left
+  without a side gathered most of the list. Recounted with those rounds
+  downstream, it nets 340.
+- **Most of the net lies downstream, where the two runs drew the same draft and
+  parted after it.** Recounted, the points downstream alone net 3,928 of the
+  4,788. Most of them are `H04`'s 4,200 under run 2's draws. Both runs drew
+  drafts holding them at 954 and 1951. v1m r2's answers placed every listed rule
+  and its drafts were born, and v1n r2's left nearly every listed rule without a
+  side.
+- **The first calls' draws went both ways.** Recounted, the points with a draw
+  among their roots net 300, and those with a draw alone 1,020. v1m r3's first
+  call at case 44 wrote a part of `H01`'s region that v1n r3's did not, 3,200
+  points. v1n's first calls wrote `H06`'s region whole at its first escalated
+  ticket in every pair, 2,220 points of the loss, and v1n r3's wrote `H04`'s
+  whole at case 1951, 840 more.
+- **v1m lost part of `H06` in every run to a draw at the part's first escalated
+  ticket.** Both runs were sent v2b's paragraph there. v1n's drew the region
+  whole three times in three, which those prompts draw about one time in three,
+  and v1n met no later ticket of the part. v1m's cut, and under run 1's and run
+  2's draws cut again at the later tickets reported.
+- **The row.** `MS-c` holds while v1m's median base decides at least 1,344
+  points of the space more than v1n's. Both medians are run 3's bases, 1,688
+  points apart, and the rule over the space is among the roots of none of those
+  points.
+  - **The points with a draw alone net 1,720 of them.** v1m r3's births at
+    cases 44 and 1264 hold 3,200 points of the gain, and v1n r3's at 941 and
+    1951 hold 1,480 of the loss.
+  - **Those downstream alone net 768**, and the mixed ones −800.
+  - **So the row rests on draws the records name**, at four first calls, and
+    not on the rule over the space. It still rests on three runs an arm, and it
+    is thin both ways.
+- **Three of the six rounds that left a draft unplaced set the listed rules the
+  ticket matches apart from the rest.** Two placed exactly those, and one took
+  them for rules that contain the draft. Two named the one listed rule by the
+  manual's identifier, which is no rule of the base. One judged that its two
+  listed rules do not overlap the draft.
+
+### What it does not settle
+
+- **Whether the list or the round's draw left v1n r2's drafts of `H04`
+  unplaced.** The two runs' rounds at 954 and 1951 were sent different lists,
+  and a round's answer is a draw too. Which listed rules differ, and where each
+  was born, is free on the records. Whether the answers would set the rules the
+  ticket matches apart again needs v1n r2's two rounds asked again, and v1m
+  r2's. Calls.
+- **How often a v1c round's answer sets the listed rules the ticket matches
+  apart from the rest.** Every v1c round of `PLAN_PLACEMENT.md`,
+  `PLAN_WHOLE.md`, `PLAN_IMPASSE.md`, `PLAN_REPORTED.md` and this plan is
+  recorded with its list and its answer. Free.
+- **Why the answer at case 1951 took the rules the ticket matches for rules that
+  contain the draft.** The draft names every product, and each of the four names
+  one. Its reasoning is recorded whole. Free.
 
 ---
 
@@ -957,13 +1373,16 @@ holds.
 | [`loop_smoke.json`](loop_smoke.json) | the smoke run, 30 cases under v1m |
 | [`loop_v1m_r1.json`](loop_v1m_r1.json) to [`loop_v1n_r3.json`](loop_v1n_r3.json) | the six runs, in §2.3's order |
 | [`score.json`](score.json) | Stage C: the six verdicts and `MS-g` |
+| [`gain.json`](gain.json) | POST-RUN: whether the gain in the function is the rule over the space's or the draws': each pair's gain and loss by part, by the way the losing run loses them and by the roots of the births that parted the runs, every parting birth with its class and its roots, the rules over the space and their prompts' draws, the prompts' draws where a draw parted the runs, each arm's share whole at the parts that carry the gap, and, added after the first run, both rounds wherever a chain met a draft left unplaced and the gap recounted with such a round downstream |
 | `FINDINGS_MISSING.md` | this record |
 
 The code is `missing/`: `plan.py`, `protocol.py`, `references.py`, `gates.py`,
-`run.py`, `sample.py` and `score.py`, with `tests/test_missing.py`.
+`run.py`, `sample.py` and `score.py`, with `tests/test_missing.py`; and the
+POST-RUN reading `gain.py`, with `tests/test_missing_gain.py`.
 
     python3 -m missing.run --dry-run                                    # MS-g1..MS-g3; must pass first
     PYTHONHASHSEED=0 python3 -m missing.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m missing.score                           # Stage C, free, from the runs
+    PYTHONHASHSEED=0 python3 -m missing.gain                            # POST-RUN: whether the gain is the rule over the space's or the draws'
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --arm v1m --rep 1  # then §2.3's order, never side by side
