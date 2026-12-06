@@ -57,6 +57,16 @@ space's or the draws', which Stage C left free.
   Its `_env` says `git_dirty`, for the same files, and `code_dirty` is false. The
   modules Stage C ran did not change.
 
+**[NOTE 2026-12-06, later] And a second.** [`rounds.json`](rounds.json) is the
+POST-RUN reading of how often a v1c round's answer sets the listed rules the
+ticket matches apart from the rest, which the first left free.
+- **It was written from `8318e5c`**, on the branch `missing-rounds`: the commit
+  that adds the part the reading read after its first run. The first run's
+  record, from `5a1bec9`, went in as `56ad1e1`.
+- **Its code digest is `a5b4ee33f4799f47`**, because `missing/rounds.py` was
+  added after the first reading. Its `_env` says `git_dirty`, for the same
+  files, and `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **Stages A and B ran on 2026-12-05, and Stage C on 2026-12-06. Five of the six
@@ -1368,9 +1378,240 @@ missed their account.
   apart from the rest.** Every v1c round of `PLAN_PLACEMENT.md`,
   `PLAN_WHOLE.md`, `PLAN_IMPASSE.md`, `PLAN_REPORTED.md` and this plan is
   recorded with its list and its answer. Free.
+
+  **[NOTE 2026-12-06, later] Read POST-RUN: about a quarter of the refusals.**
+  Over the 27 runs whose round is v1c's, 36 of the 140 answers that left a
+  draft unplaced set the ticket's rules apart, nearly all by placing exactly
+  the rules the ticket matches, with the draft above them. 77 listed one kind
+  alone. A list that holds the ticket's rules was refused more often at
+  reported errors, at every length. A fifth of the refusals named the base's
+  first rule by the manual's identifier, `H13`. *How often a v1c round's answer
+  sets the listed rules the ticket matches apart from the rest*, below.
 - **Why the answer at case 1951 took the rules the ticket matches for rules that
   contain the draft.** The draft names every product, and each of the four names
   one. Its reasoning is recorded whole. Free.
+
+---
+
+## How often a v1c round's answer sets the listed rules the ticket matches apart from the rest — POST-RUN
+
+**Asked for by Sergi on 2026-12-06, after he was told what the project leaves
+open.** *What it does not settle*, under *One thing Stage C left free*, above,
+names how often a v1c round's answer sets the listed rules the ticket matches
+apart from the rest, its second item. This reading answers it on the records
+alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m missing.rounds`, on 2026-12-06,
+on the branch `missing-rounds`.
+- **The expectation came first.** `8380210` carries `missing/rounds.py` and its
+  five clauses, written and committed before the reading ran.
+- **Two docstrings were corrected before it ran**, in `5a1bec9`. One said a
+  helper tallied the unplaced answers, where it tallies every round that listed
+  both kinds; the other gave the five plans' length bands to five FINDINGS,
+  where four read them. No clause, no line of the drafter's account and no code
+  changed.
+- **It ran first from `5a1bec9`**, and printed the verdicts below. Its record
+  was committed alone, as `56ad1e1`.
+- **The module then gained a part read after that run**, in `8318e5c`: each run's
+  first rule, the rounds that listed it, and the identifiers of the manual the
+  unplaced answers cited. It carries no expectation, and no clause was changed.
+  The reading ran again from `8318e5c` and printed the same verdicts. Apart from
+  `_env` and that part, the two records are the same, key for key.
+- **The second record was committed alone**, as `3d517df`, and this section reads
+  it.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `a5b4ee33f4799f47`.
+- **The record is [`rounds.json`](rounds.json).** Its five gates passed:
+  - the 27 runs are the five plans' runs of the arms whose round is v1c's, three
+    of `PLAN_PLACEMENT.md`'s and six of each other plan's; each is its arm's
+    protocol, and its plan's Stage C rebuilt each from its record;
+  - at every round the escalation's list is its first call's, and v1c's kept
+    rules are the list's. At every answered round the rules its answer left
+    without a side, recomputed from its payload, are the record's, and its
+    verdict is *born* exactly where it leaves none. No round without an answer
+    is born;
+  - every listed rule is a rule of the base born before the ticket, of another
+    queue than the draft, crossing the draft or equal to it, and listed once;
+  - at an impasse the ticket matches no listed rule;
+  - at the six tickets `gain.json`'s added part read, both runs' rounds give the
+    lists, the ticket's rules, the rules placed and those left without a side
+    that `gain.json` keeps.
+
+### Q. How often a v1c round's answer sets the listed rules the ticket matches apart from the rest
+
+**What it reads.** Every placement round of the 27 runs whose round is v1c's:
+`PLAN_PLACEMENT.md`'s v1c, `PLAN_WHOLE.md`'s v1c and v1d, `PLAN_IMPASSE.md`'s
+v1c and v1n, `PLAN_REPORTED.md`'s v1c and v1r, and this plan's v1n and v1m,
+three runs an arm. v1d, v1n, v1r and v1m change the first call and not the
+round. v1b's runs and the smoke runs are left out.
+- **The ticket's rules** are the listed rules whose conditions match the
+  escalated ticket, and **the others** the rest of the list. A list holds
+  **both kinds** when it holds at least one of each.
+- **A listed rule is placed** when the answer cites it in `beats` or in
+  `loses_to`. **An unplaced answer** leaves at least one listed rule without a
+  side, and the round refuses its draft.
+- **An unplaced answer's class**: *the ticket's rules alone*, where both kinds
+  were listed and it placed exactly the ticket's rules; *the others alone*, the
+  same with the others; *none placed*; or *some placed*. The first two **set the
+  ticket's rules apart**.
+- **It reads no truth and no text.** A class says what an answer placed, not
+  why. v1n r2's answer at case 1951, which the section above read by its text,
+  is *some placed* here.
+
+**The rounds.** The 27 runs sent 1,400 rounds, and 1,377 answers came back with
+the same rule. Of the 23 without one, 22 were refused by the validator and one
+changed the rule, all in `PLAN_PLACEMENT.md`'s and `PLAN_WHOLE.md`'s runs. 140
+answers left a listed rule without a side. Run by run, and pooled by the list's
+length, the rounds sent and the unplaced answers are the counts the five
+FINDINGS table.
+
+| plan, arms | rounds sent | answered | unplaced | of which listed both kinds | the ticket's rules alone | the others alone | none placed | some placed |
+|---|---|---|---|---|---|---|---|---|
+| `PLAN_PLACEMENT.md`, v1c | 226 | 218 | 22 | 7 | 2 | 1 | 7 | 12 |
+| `PLAN_WHOLE.md`, v1c and v1d | 350 | 335 | 43 | 19 | 11 | 1 | 19 | 12 |
+| `PLAN_IMPASSE.md`, v1c and v1n | 276 | 276 | 21 | 11 | 7 | 0 | 5 | 9 |
+| `PLAN_REPORTED.md`, v1c and v1r | 300 | 300 | 33 | 18 | 9 | 0 | 10 | 14 |
+| this plan, v1n and v1m | 248 | 248 | 21 | 8 | 5 | 0 | 10 | 6 |
+| **all** | **1,400** | **1,377** | **140** | **63** | **34** | **2** | **51** | **53** |
+
+| cause | rounds sent | answered | unplaced | of which listed both kinds | the ticket's rules alone | the others alone | none placed | some placed |
+|---|---|---|---|---|---|---|---|---|
+| an impasse | 438 | 434 | 45 | 0 | 0 | 0 | 35 | 10 |
+| a conflict | 98 | 97 | 12 | 9 | 4 | 1 | 2 | 5 |
+| a reported error | 864 | 846 | 83 | 54 | 30 | 1 | 14 | 38 |
+
+| rules listed | rounds sent | answered | unplaced | of which listed both kinds | the ticket's rules alone | the others alone | none placed | some placed |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 237 | 236 | 36 | 0 | 0 | 0 | 36 | 0 |
+| 2 to 5 | 583 | 570 | 44 | 14 | 7 | 1 | 14 | 22 |
+| 6 to 10 | 335 | 331 | 32 | 23 | 15 | 0 | 0 | 17 |
+| 11 or more | 245 | 240 | 28 | 26 | 12 | 1 | 1 | 14 |
+
+- **36 of the 140 unplaced answers set the ticket's rules apart**, in all five
+  plans: 34 placed exactly the ticket's rules, and 2 exactly the others. One
+  run, `PLAN_WHOLE.md`'s v1c r3, holds 7 of the 34.
+- **77 listed one kind alone, and could not.** 45 of them came at impasses,
+  where no listed rule matches the ticket.
+- **Of the 63 that listed both kinds, 36 set the ticket's rules apart.** At
+  lists of six rules or more, 28 of 49 did.
+- **The rounds that listed both kinds were 530**, 515 of them answered, and 63
+  of those answers were unplaced. The rounds that listed the others only were
+  853, 845 of them answered, and 76 of those answers were unplaced.
+
+**The rules placed.** Pooled over the 63 unplaced answers that listed both
+kinds, the answers placed 95 of the 126 listed rules the ticket matches, 0.7540,
+and 125 of the 588 others, 0.2126.
+- **The more of the ticket's rules a list held, the less often an answer placed
+  exactly those.** Where it held one, 20 of the 34 unplaced answers did; two, 9
+  of 14; three or more, 5 of 15, and 9 of those 15 placed some.
+
+**What the answers that set the ticket's rules apart declared.**
+- **The 34 that placed the ticket's rules alone declared the draft above every
+  rule they placed**, 54 rules, and below none. The 2 that placed the others
+  alone put the draft above 7 and below 7.
+- **At a reported error the rule that decided matches the ticket**, so where the
+  round lists it, it is one of the ticket's rules. The rounds listed it at 406
+  of the 864 reported errors, 0.4699. It was listed in 26 of the 30 answers
+  there that placed the ticket's rules alone, which declared the draft above it;
+  in 4 of the 14 that placed none; and in 17 of the 38 that placed some.
+
+**The share unplaced at reported errors, by what the list holds.** Of the
+answered rounds at reported errors that listed two rules or more:
+
+| the list holds | unplaced, all lengths | 2 to 5 rules | 6 to 10 | 11 or more |
+|---|---|---|---|---|
+| both kinds | 54 of 448, 0.1205 | 11 of 109, 0.1009 | 21 of 166, 0.1265 | 22 of 173, 0.1272 |
+| the others only | 22 of 328, 0.0671 | 13 of 232, 0.0560 | 7 of 73, 0.0959 | 2 of 23, 0.0870 |
+| the ticket's rules only | 0 of 2 | 0 of 2 | none | none |
+
+- **A list that holds the ticket's rules was refused more often at every
+  length.** Lists of both kinds are the longer ones, and in both rows the share
+  is higher at six rules or more than at two to five. The longer bands of the
+  others only rest on 73 and 23 rounds.
+
+**The answers that placed none.** 51 placed no listed rule: 36 at lists of one
+rule, and 35 at impasses. 30 of them cited an identifier of the manual, `H01` to
+`H29`, and so did 5 other unplaced answers. No unplaced answer cited anything
+else outside its list: no rule of the base the round did not list, and nothing
+that is not an identifier.
+
+**Added after the first run: each run's first rule.**
+- **In 26 of the 27 runs the first rule, born at case 0, is `ACCOUNT_MANAGER`
+  where `customer_tier` is `enterprise` and `prior_tickets_30d` is 5 or more.**
+  Those are the conditions `H13`'s line gives in the manual level 3 hands the
+  proposer, `manual/texts/rules.txt`. In `PLAN_REPORTED.md`'s v1c r2 the first
+  rule adds `product` `dashboard`.
+- **The rounds listed it 695 times, and 686 came back.** 56 answers left it
+  without a side, 0.0816. 29 of those 56 cited an identifier of the manual, and
+  every one of the 29 cited `H13`: 12 put the draft above `H13`, and 17 below.
+  The other 27 cited none.
+- **The 29 placed no listed rule.** They fall in 15 runs of all five plans, all
+  by case 58: 26 at lists of one rule and 3 at lists of two to five, 24 at
+  impasses and 5 at reported errors.
+- **Over the 35 unplaced answers that cited an identifier of the manual, `H13`
+  was cited in 30**, and 18 other identifiers in 1 to 6 answers each.
+
+### The expectation
+
+| clause | what it says | the reading | verdict |
+|---|---|---|---|
+| Q1 | of the unplaced answers that listed both kinds, at least a third set the ticket's rules apart | 36 of 63, 0.5714 | **holds** |
+| Q2 | pooled over those answers, the share of the ticket's rules placed above the share of the others placed | 95 of 126, 0.7540, against 125 of 588, 0.2126 | **holds** |
+| Q3 | at least four of the five plans hold an answer that sets the ticket's rules apart | all five | **holds** |
+| Q4 | of every unplaced answer, fewer than half set the ticket's rules apart | 36 of 140, 0.2571 | **holds** |
+| Q5 | at reported errors, of the answered rounds that listed two rules or more, the share unplaced higher where both kinds were listed than where the ticket matches none of the listed rules | 54 of 448, 0.1205, against 22 of 328, 0.0671 | **holds** |
+
+**The drafter expected all five to hold, and all five did.** It trusted Q4
+most, and Q4 held with room: fewer than half of the unplaced answers listed both
+kinds at all, 63 of 140, as its account expected. Its bet was Q5, and Q5 held
+pooled and in each band of the list's length. Q1's account expected fewer than
+two in three and at least a third, and the reading is four in seven.
+- **Q5's account said the five plans' tables did not show the unplaced share
+  rising with the list's length.** Over every band they do not: lists of one
+  rule were refused most, 36 of 237 rounds sent. From two rules on, pooled over
+  the 27 runs, they do: 44 of 583, 32 of 335 and 28 of 245. This was read in
+  the tables while the expectation's commit ran its checks, before the reading
+  ran. Lists of both kinds are the longer ones, so the bet could have held by
+  length alone, and the reading split it by length: it held in each band.
+
+### What it says
+
+- **About a quarter of the round's refusals set the ticket's rules apart, and
+  most of the rest could not.** 36 of the 140 unplaced answers did, in all five
+  plans, nearly all by placing exactly the rules the ticket matches. 77 listed
+  one kind alone. Where the list held both kinds, four unplaced answers in seven
+  set the ticket's rules apart.
+- **What such an answer placed is what its own ticket needs.** It declared its
+  draft above every listed rule the ticket matches, and at a reported error the
+  rule that decided the ticket was mostly among them. The rules it left without
+  a side cross the draft away from the ticket.
+- **A list that holds the ticket's rules is refused more often than one that
+  holds none of them**, at reported errors and at every length of the list.
+  Where the list held none of them, the answers placed every rule more often.
+- **A fifth of the refusals named the base's first rule by the manual's
+  identifier.** 29 of the 140 cited `H13` and left `R0001` without a side: 26 of
+  the 36 refusals at lists of one rule. `R0001` writes `H13`'s line whole in 26
+  of the 27 runs, and `H13` is no rule of the base, so the round found no side
+  against it. `PLAN_MANUAL.md` found the loop's proposer citing the manual's
+  numbers, and its engine dropped every such declaration; v1c's round refuses
+  the draft instead.
+- **Two of the six rounds the section above read set the ticket's rules apart
+  here**, at 954 and 513. The answer at 1951 is *some placed*, and the two at 3
+  and 13 that named `R0001` `H13` are among the 29.
+
+### What it does not settle
+
+- **Why an answer leaves out the listed rules its ticket does not match.** A
+  class says what an answer placed, not why. The notes and the reasoning of
+  every answer are recorded whole, and no stage codes them. Free on the records.
+- **What a round that read an identifier of the manual as the listed rule that
+  writes its line would have let be born.** How many of the 29 drafts it would
+  have let be born is free on the records, beside the manual's lines. What the
+  loops would have done after them takes calls.
+- **Whether a round that asked for a side against the ticket's rules apart from
+  the others would be refused less**, or one that showed each listed rule's
+  region shared with the draft. Either is a change of protocol. Calls.
 
 ---
 
@@ -1383,15 +1624,18 @@ missed their account.
 | [`loop_v1m_r1.json`](loop_v1m_r1.json) to [`loop_v1n_r3.json`](loop_v1n_r3.json) | the six runs, in §2.3's order |
 | [`score.json`](score.json) | Stage C: the six verdicts and `MS-g` |
 | [`gain.json`](gain.json) | POST-RUN: whether the gain in the function is the rule over the space's or the draws': each pair's gain and loss by part, by the way the losing run loses them and by the roots of the births that parted the runs, every parting birth with its class and its roots, the rules over the space and their prompts' draws, the prompts' draws where a draw parted the runs, each arm's share whole at the parts that carry the gap, and, added after the first run, both rounds wherever a chain met a draft left unplaced and the gap recounted with such a round downstream |
+| [`rounds.json`](rounds.json) | POST-RUN: how often a v1c round's answer sets the listed rules the ticket matches apart from the rest: every placement round of the 27 runs whose round is v1c's, each unplaced answer classed by the rules it placed, by plan, arm, run, cause, the list's length and the kinds it lists, the rules placed, the share unplaced at reported errors by the kinds listed, the rule that decided, the sides, the citations outside the list, and, added after the first run, each run's first rule, the rounds that listed it and the identifiers of the manual the answers cited |
 | `FINDINGS_MISSING.md` | this record |
 
 The code is `missing/`: `plan.py`, `protocol.py`, `references.py`, `gates.py`,
 `run.py`, `sample.py` and `score.py`, with `tests/test_missing.py`; and the
-POST-RUN reading `gain.py`, with `tests/test_missing_gain.py`.
+POST-RUN readings `gain.py`, with `tests/test_missing_gain.py`, and `rounds.py`,
+with `tests/test_missing_rounds.py`.
 
     python3 -m missing.run --dry-run                                    # MS-g1..MS-g3; must pass first
     PYTHONHASHSEED=0 python3 -m missing.sample                          # Stage A, free
     PYTHONHASHSEED=0 python3 -m missing.score                           # Stage C, free, from the runs
     PYTHONHASHSEED=0 python3 -m missing.gain                            # POST-RUN: whether the gain is the rule over the space's or the draws'
+    PYTHONHASHSEED=0 python3 -m missing.rounds                          # POST-RUN: how often a round sets the ticket's rules apart
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke            # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m missing.run --arm v1m --rep 1  # then §2.3's order, never side by side
