@@ -7,6 +7,8 @@ its own: `312a994` on `main`.
   runs** reached `main` in #336, merged on 2026-12-05 at Sergi's word.
 - **Stage C, this record, the banner that closes the plan and the indexes**
   reached it in #337, merged on 2026-12-06 at Sergi's word.
+- **The POST-RUN reading of whether the gain in the function is the rule over
+  the space's or the draws'** reaches it in #340.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -45,9 +47,9 @@ throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as in
 **[NOTE 2026-12-06] And one POST-RUN record.** [`gain.json`](gain.json) is the
 POST-RUN reading of whether the gain in the function is the rule over the
 space's or the draws', which Stage C left free.
-- **It was written from `b88cfc6`**, on the branch `missing-gain`: the commit
-  that adds the part the reading read after its first run. The first run's
-  record, from `f42acb2`, went in as `c719c02`.
+- **It was written from `b88cfc6`**, on the branch of #340: the commit that
+  adds the part the reading read after its first run. The first run's record,
+  from `f42acb2`, went in as `c719c02`.
 - **Its code digest is `4b422196610050b6`**, because `missing/gain.py` was added
   after Stage C. Its `_env` says `git_dirty`, for the same files, and
   `code_dirty` is false. The modules Stage C ran did not change.
@@ -991,7 +993,7 @@ reading answers it on the records alone, and with it the third item, why v1m
 lost part of `H06` in every run. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m missing.gain`, on 2026-12-06,
-on the branch `missing-gain`.
+on the branch of #340.
 - **The expectation came first.** `f42acb2` carries `missing/gain.py` and its
   five clauses, written and committed before the reading ran.
 - **It ran first from `f42acb2`**, and printed the verdicts below. Its record
