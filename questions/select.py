@@ -46,9 +46,11 @@ same cell again, ticket after ticket, since its value would not have moved
 either.
 
 THE DRAWN ARMS ask in the order of one seeded shuffle of the pool's tickets,
-for labels, or of every pair of a ticket and a queue of its cell, for yes or
-no, skipping a pair whose ticket already had a *yes*. A draw's first `k`
-questions are the same at every larger budget.
+for labels, or of every pair of a ticket and a queue of its cell that some
+ranking decides there, for yes or no, skipping a pair whose ticket already had
+a *yes*. A pair about a queue no ranking decides would move no ranking against
+another, whatever its answer, and the chosen arm never asks one either. A
+draw's first `k` questions are the same at every larger budget.
 """
 
 from __future__ import annotations
@@ -346,11 +348,13 @@ def seed_of(pool: str, kind: str, d: int) -> int:
 
 def sequence(board: Board, pool: Pool, kind: str, d: int) -> list[tuple[int, str | None]]:
     """Draw `d`'s one shuffle: of the tickets, or of every pair of a ticket and
-    a queue of its cell, by the pool's order and then `ACTIONS`' order."""
+    a queue of its cell that some ranking decides there, by the pool's order
+    and then `ACTIONS`' order."""
     if kind == "label":
         seq: list[tuple[int, str | None]] = [(t, None) for t in range(len(pool.points))]
     else:
-        seq = [(t, q) for t in range(len(pool.points)) for q in board.queues(pool.cell[t])]
+        seq = [(t, q) for t in range(len(pool.points))
+               for q, m in board.split[pool.cell[t]] if m]
     random.Random(seed_of(pool.name, kind, d)).shuffle(seq)
     return seq
 
@@ -410,6 +414,8 @@ def askable_throughout(board: Board, pool: Pool, kind: str, asked: Sequence[Aske
         else:
             if a.about not in queues:
                 problems.append(f"question {k} asks about a queue not of its cell")
+            elif a.about not in decided_by_some(board, a.cell):
+                problems.append(f"question {k} asks about a queue no ranking decides there")
             if a.ticket in yes:
                 problems.append(f"question {k} asks after a yes")
             if a.about in at.get(a.ticket, ()):
