@@ -248,6 +248,29 @@ run's draws:
 | run 3's draws | 23: 2 impasses and 21 errors | 42 | 134,380 | 1,999 of 2,000 | 1 |
 | the smoke run's draws, 60 cases | 9: 2 impasses and 7 errors | 16 | 49,420 | 1,107 of 2,000 | 0 |
 
+> **[ERRATUM 2026-12-06] The last row is the transcriber over the smoke draws'
+> first 30 cases, not 60.** Its label, *the smoke run's draws, 60 cases*, gives
+> the length of this plan's smoke run (§2.4), and not the row's.
+> - **What the row is.** [`sample.json`](sample.json) keeps it as
+>   `references/transcriber/v1c_smoke`. `reported/references.py` takes it,
+>   through `whole/references.py`, from `placement/references.py`'s
+>   transcriber, called, as §5.5 says. That transcriber runs the smoke draws
+>   over the first `SMOKE_N` cases, `placement/plan.py`'s 30, the length of
+>   `PLAN_PLACEMENT.md`'s smoke run. Recomputed on 2026-12-06,
+>   `placement.references.transcriber("v1c", None)` ran 30 cases and gave back
+>   every figure of the row.
+> - **The record keeps no count of the cases.** Its `corpus` reads the base they
+>   leave over all 2,000 arrivals, as every row of the table does.
+> - **The same figures are labelled 30 cases** in Stage A of
+>   [`FINDINGS_PLACEMENT.md`](../results_placement/FINDINGS_PLACEMENT.md),
+>   [`FINDINGS_WHOLE.md`](../results_whole/FINDINGS_WHOLE.md) and
+>   [`FINDINGS_IMPASSE.md`](../results_impasse/FINDINGS_IMPASSE.md).
+> - **Nothing reads the row.** No check of Stage A compares it with a declared
+>   figure, and `reported/score.py` reads the transcriber under run 1's to run
+>   3's draws alone. This record never sets the row beside the smoke run's own
+>   figures, which Stage B gives over its 60 cases. No figure and no verdict
+>   moves.
+
 **The draws are `PLAN_CHANNEL.md`'s.** Each stream is 2,000 floats from a string
 seed through SHA-512.
 
