@@ -11,7 +11,8 @@ its own: `312a994` on `main`.
   the space's or the draws'** reached it in #340, merged by auto-merge on
   2026-12-06 once CI was green, at Sergi's word.
 - **The POST-RUN reading of how often a v1c round's answer sets the listed
-  rules the ticket matches apart from the rest** reaches it in #342.
+  rules the ticket matches apart from the rest** reached it in #342, merged by
+  auto-merge on 2026-12-06 once CI was green, at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -62,12 +63,14 @@ space's or the draws', which Stage C left free.
 **[NOTE 2026-12-06, later] And a second.** [`rounds.json`](rounds.json) is the
 POST-RUN reading of how often a v1c round's answer sets the listed rules the
 ticket matches apart from the rest, which the first left free.
-- **It was written from `8318e5c`**, on the branch of #342: the commit that
-  adds the part the reading read after its first run. The first run's record,
-  from `5a1bec9`, went in as `56ad1e1`.
+- **It was written from `8318e5c`**, on the branch of #342, which is `11a222c` on
+  `main`: the commit that adds the part the reading read after its first run.
+  The first run's record, from `5a1bec9`, `9c8bff2` on `main`, went in as
+  `120c0dc` on `main`.
 - **Its code digest is `a5b4ee33f4799f47`**, because `missing/rounds.py` was
-  added after the first reading. Its `_env` says `git_dirty`, for the same
-  files, and `code_dirty` is false. The modules Stage C ran did not change.
+  added after the first reading. `main` computes it at `11a222c`, and still at
+  the merge of #342. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C ran did not change.
 
 **This record owns every figure in it.**
 
@@ -1405,22 +1408,28 @@ alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m missing.rounds`, on 2026-12-06,
 on the branch of #342.
-- **The expectation came first.** `8380210` carries `missing/rounds.py` and its
-  five clauses, written and committed before the reading ran.
-- **Two docstrings were corrected before it ran**, in `5a1bec9`. One said a
-  helper tallied the unplaced answers, where it tallies every round that listed
-  both kinds; the other gave the five plans' length bands to five FINDINGS,
-  where four read them. No clause, no line of the drafter's account and no code
-  changed.
-- **It ran first from `5a1bec9`**, and printed the verdicts below. Its record
-  was committed alone, as `56ad1e1`.
-- **The module then gained a part read after that run**, in `8318e5c`: each run's
-  first rule, the rounds that listed it, and the identifiers of the manual the
-  unplaced answers cited. It carries no expectation, and no clause was changed.
-  The reading ran again from `8318e5c` and printed the same verdicts. Apart from
-  `_env` and that part, the two records are the same, key for key.
-- **The second record was committed alone**, as `3d517df`, and this section
-  reads it.
+- **The expectation came first.** `9e65d87` on `main` carries
+  `missing/rounds.py` and its five clauses, written and committed before the
+  reading ran.
+- **Two docstrings were corrected before it ran**, in `5a1bec9`, `9c8bff2` on
+  `main`. One said a helper tallied the unplaced answers, where it tallies every
+  round that listed both kinds; the other gave the five plans' length bands to
+  five FINDINGS, where four read them. No clause, no line of the drafter's
+  account and no code changed.
+- **It ran first from `5a1bec9`**, `9c8bff2` on `main`, and printed the verdicts
+  below. Its record was committed alone, as `120c0dc` on `main`.
+- **The module then gained a part read after that run**, in `8318e5c`, `11a222c`
+  on `main`: each run's first rule, the rounds that listed it, and the
+  identifiers of the manual the unplaced answers cited. It carries no
+  expectation, and no clause was changed. The reading ran again from `8318e5c`
+  and printed the same verdicts. Apart from `_env` and that part, the two
+  records are the same, key for key.
+- **The second record was committed alone**, as `af0ff0b` on `main`, and this
+  section reads it.
+- **On #342's branch the eight commits were `8380210`, `5a1bec9`, `56ad1e1`,
+  `8318e5c`, `3d517df`, `e126dd1`, `58368c4` and `b3479cb`.** Each pair has the
+  same subject, the same tree and the same `git patch-id --stable`, and the
+  GitHub API names #342 behind the eight `main` commits.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `a5b4ee33f4799f47`.
