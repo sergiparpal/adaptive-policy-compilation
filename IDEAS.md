@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 5, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 6, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -174,7 +174,10 @@ default written whole closed on December 4, 2026**: `PLAN_DEFAULT.md`, seven
 signed rows, three held, three refuted and one reported, written up in
 `results_default/`. The item it answers is struck in place. **Two things its
 Stage C left free were read POST-RUN on December 5, 2026**, and the two items
-they answer are struck in place.
+they answer are struck in place. **The loop that sends the notice's sentence at
+its impasses closed on December 6, 2026**: `PLAN_MISSING.md`, seven signed rows,
+four held, one refuted, one with no value and one reported, written up in
+`results_missing/`. The item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -186,6 +189,20 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The loop that sends the notice's sentence at its impasses.** December 6,
+  2026, `PLAN_MISSING.md`, forty-three cents. `PLAN_IMPASSE.md`'s v1n ran at
+  level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage
+  1/2, beside v1m: v1n with `PLAN_DEFAULT.md`'s sentence after the impasse
+  notice. Three runs an arm, alternating.
+  - **The sentence got the catch-all written over the space at its first
+    tickets**, where §0 expected it not to, and the loop met almost no impasse
+    after it.
+  - **So it never met a default that crosses other rules**, and the row that
+    reads them has no value.
+  - **The whole defaults it drew were born, and the base decided more of the
+    function**, thinly.
+
+  What it leaves is in its own section below. `results_missing/`.
 - **A first-call text that gets a missing default written whole.** December 4,
   2026, `PLAN_DEFAULT.md`, a dollar and forty-six cents. The loop's first call
   was asked alone, with level 3's manual and reasoning on, pinned to DeepInfra,
@@ -682,6 +699,68 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_MISSING.md` opens and does not resolve
+
+Closed December 6, 2026. It ran `PLAN_IMPASSE.md`'s v1n at level 3 with
+reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside
+v1m: v1n with `PLAN_DEFAULT.md`'s sentence after the impasse notice, at the
+first call of each impasse, asking for a missing rule that holds others to be
+written whole. Three runs an arm, alternating, run `k` of each under
+`PLAN_CHANNEL.md`'s draws of c r`k`.
+
+Told at the impasse to write the missing rule whole, the loop's first call wrote
+the catch-all over the space at its first ticket in two runs and its second in
+the third, and the loop met almost no impasse after it. So the sentence never
+met a default that crosses other rules, and the row that reads them has no
+value. The whole defaults it drew were born, with no round to send, and the
+base decided more of the function under every draw, thinly. After the catch-all,
+every ticket met the base as a decision, and what the loop compiled came
+through the reported errors, where both arms send v1c's text. What that leaves:
+
+- **Whether the sentence writes the defaults that cross whole in the loop.**
+  v1m never met an impasse at `H08` or `H28`. Asked alone it wrote them whole
+  more often (`DF-c` holds, thin). A loop meets the catch-all's first ticket
+  before theirs, so a loop that sends the sentence at every impasse asks it
+  there only when its first call at case 1 does not write the space. Calls.
+- **Whether the gain in the function is the rule over the space's or the
+  draws'.** It is thin both ways, and it rests on regions one arm lost and the
+  other kept: v1n r2's `H04` and v1n r3's `H01`, against v1m's `H06`.
+  `reported/gain.py` read such a question for `PLAN_REPORTED.md`'s pairs, part
+  by part and draw by draw. Free on the records.
+- **Why v1m lost part of `H06` in every run, and v1n none.** Every ticket of
+  `H06` that escalated under v1m was a reported error, and every right-queue
+  first call there cut the region. Free on the records.
+- **Why the round left v1n r2's two whole drafts of `H04` unplaced.** Each left
+  a crossing rule without a side, and the rarest queue lost two thirds of its
+  region behind them. Free on the records.
+- **Why v1m r3's engine refused 16 edges for closing a cycle**, 12 of them right
+  over the space, where the other runs refused 0 to 4. Free on the records.
+
+Lessons it leaves:
+
+- **§0's rule for a row without material did its work.** It said a rule over
+  the space born at case 1 would take the defaults' impasses away, and gave the
+  row no value if an arm met too few of them. Two runs wrote that rule at case
+  1. A plan that sends a text at one cause should say in §0 what a draft that
+  ends the cause does to the rows that read the cause later.
+- **A verdict asked alone can turn in the loop at the ticket the loop meets
+  first.** `MS-b` replicated `DF-e`'s verdict, read over the catch-all's tickets
+  asked alone. The loop meets the catch-all's first ticket first, the asks had
+  parted the two texts most there, and what was born there decided the rest. A
+  plan that carries a row asked alone into a loop should read the row at the
+  tickets the loop meets first, beside the pool.
+- **A rule over the space turns impasses into reported errors.** After it,
+  every ticket meets the base as a decision, and a wrong one escalates only
+  where the channel hears of it. v1m asked about as often as v1n, and mostly at
+  reported errors. A plan whose text acts at the impasses should count, beside
+  the impasses it saves, what the base it leaves decides unasked.
+- **A row on what a round lets be born can hold with nothing to refuse.** The
+  catch-all crosses no rule, so no round was sent for it. A plan that bands
+  what a round lets be born should count in §0 the drafts whose round has
+  nothing to list.
+
+---
+
 ## What `PLAN_DEFAULT.md` opens and does not resolve
 
 Closed December 4, 2026. It asked the loop's first call alone, with level 3's
@@ -747,10 +826,16 @@ and the impasse notice itself wrote the region less often than in
   of what it did not write whole at `H29`'s tickets cut the region by the
   ticket's own values. Pass 1's words parted the reaches by hand, and no pattern
   was frozen. Free on the records.
-- **The loop that sends the notice's sentence at its impasses**, beside v1n or
-  v1c, under the channel. Whether a whole default is born, what its round asks
-  of the rules it crosses, and whether the base decides more of the function.
-  Calls.
+- ~~**The loop that sends the notice's sentence at its impasses**~~, beside v1n
+  or v1c, under the channel. Whether a whole default is born, what its round
+  asks of the rules it crosses, and whether the base decides more of the
+  function. Calls. **Run beside v1n by `PLAN_MISSING.md`, closed on
+  2026-12-06.** The sentence got the catch-all written over the space at its
+  first tickets (`MS-b` refuted), and the loop met almost no impasse after it
+  (`MS-e` holds), so it never met a default that crosses other rules. The whole
+  defaults it drew were born with no round to send (`MS-f` holds), and the base
+  decided more of the function (`MS-c` holds, thin; `MS-d` holds). See *What
+  `PLAN_MISSING.md` opens*.
 - **The instruction or the place.** `n` and `s` differ in where the text stands
   and in whether it asks for breadth. The notice's sentence without its
   instruction, or the instruction in the system prompt, would separate the two.
