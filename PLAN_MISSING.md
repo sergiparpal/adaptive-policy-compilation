@@ -1,5 +1,30 @@
 # PLAN_MISSING — the loop whose first call is told, at an impasse, to write a missing rule that holds others whole, beside v1n, under half the errors reported
 
+> **[CLOSED 2026-12-06] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-05, before any figure of the plan existed. Five of the six rows were
+> adjudicated on 2026-12-06.
+> - **`MS-d`, `MS-e` and `MS-f` hold, and `MS-c` holds, thinly**, against the
+>   drafter's bet.
+> - **`MS-b` is refuted.**
+> - **`MS-a` is unadjudicable**, by §0's own rule. v1m's runs met no impasse at
+>   a default that crosses other rules: the catch-all, written over the space at
+>   its first tickets, left no impasse after it.
+> - `MS-g` is reported.
+>
+> **The figures are owned by
+> [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **One thing went otherwise than this file says.** The findings give it.
+> - **The runs took less time than §1 priced**: four hours between them,
+>   against five to ten. §1's money held.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-05. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-05, completed against its package the
 same day, unsigned.** Under hard rule 2 of `CLAUDE.md` a model may draft a band
 and may not sign it. **Nothing runs and no record is written until Sergi has
