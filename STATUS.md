@@ -3718,6 +3718,34 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
      refused 16 edges for closing a cycle, are free on the records.
 
    [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md), *One thing Stage C left free*.
+   **[NOTE 2026-12-06, last] How often a v1c round sets the listed rules the
+   ticket matches apart from the rest, read POST-RUN.** Every placement round of
+   the 27 runs whose round is v1c's, in five plans, was read with its list and
+   its answer, and each answer that left a listed rule without a side was
+   classed by what it placed.
+   - **About a quarter of the refusals set the ticket's rules apart**: 36 of the
+     140, nearly all by placing exactly the rules the ticket matches, with the
+     draft above every one of them. 77 listed one kind alone, most of them at
+     impasses, where no listed rule matches the ticket.
+   - **A list that holds the ticket's rules was refused more often**: at
+     reported errors, of the answered rounds that listed two rules or more, 54
+     of 448 where the list held both kinds, against 22 of 328 where it held none
+     of the ticket's rules, and in each band of the list's length.
+   - **A fifth of the refusals named the base's first rule by the manual's
+     identifier.** In 26 of the 27 runs that rule writes `H13`'s line whole. 29
+     answers cited `H13`, which is no rule of the base, and left the rule
+     without a side: 26 of the 36 refusals at lists of one rule.
+   - **What is open now** is the sentence at the defaults that cross other
+     rules, inside the loop, whether the list or the draw left v1n r2's drafts
+     of `H04` unplaced, and a round that asks for a side against the ticket's
+     rules apart from the others. All three take calls. Why an answer leaves out
+     the listed rules its ticket does not match, why the answer at case 1951
+     took the rules its ticket matches for rules that contain its draft, how
+     many drafts a round that read a cited identifier as the rule that writes
+     its line would have let be born, and why v1m r3's engine refused 16 edges
+     for closing a cycle, are free on the records.
+
+   [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md), *How often a v1c round's answer sets the listed rules the ticket matches apart from the rest*.
 3. **~~ILP as a competitor.~~ Run on 2026-08-30**, opened by Sergi and
    pre-registered as `PLAN_ILP.md`. Not Popper or ILASP — neither is installable
    here — but sequential covering over a declared language, gated by an `I-g1`

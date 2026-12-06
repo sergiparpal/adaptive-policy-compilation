@@ -1417,8 +1417,8 @@ on the branch `missing-rounds`.
   unplaced answers cited. It carries no expectation, and no clause was changed.
   The reading ran again from `8318e5c` and printed the same verdicts. Apart from
   `_env` and that part, the two records are the same, key for key.
-- **The second record was committed alone**, as `3d517df`, and this section reads
-  it.
+- **The second record was committed alone**, as `3d517df`, and this section
+  reads it.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `a5b4ee33f4799f47`.
@@ -1582,10 +1582,11 @@ two in three and at least a third, and the reading is four in seven.
   plans, nearly all by placing exactly the rules the ticket matches. 77 listed
   one kind alone. Where the list held both kinds, four unplaced answers in seven
   set the ticket's rules apart.
-- **What such an answer placed is what its own ticket needs.** It declared its
-  draft above every listed rule the ticket matches, and at a reported error the
-  rule that decided the ticket was mostly among them. The rules it left without
-  a side cross the draft away from the ticket.
+- **An answer that placed exactly the ticket's rules placed what its own ticket
+  needs.** Each of the 34 declared its draft above every listed rule the ticket
+  matches, and at a reported error the rule that decided the ticket was mostly
+  among them. The rules it left without a side cross the draft away from the
+  ticket.
 - **A list that holds the ticket's rules is refused more often than one that
   holds none of them**, at reported errors and at every length of the list.
   Where the list held none of them, the answers placed every rule more often.
