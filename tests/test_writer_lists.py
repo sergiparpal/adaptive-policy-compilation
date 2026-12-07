@@ -37,6 +37,13 @@ a record some other way would slip past; that is a known limit of the check and
 not a new one, and `test_the_pattern_finds_what_it_claims_to` pins the pattern
 against a module known to match.
 
+**Since 2026-12-07 it also reads `write_text(dumps(...))`**, a module's own
+JSON writer. `erring/score.py` writes its tables one row a line, as §8 of
+`PLAN_ERRING.md` asks, through a `dumps` of its own, and the narrower pattern let
+it slip past this module and the provenance check both. Its README row then had
+no writer behind it, and that is how the suite found it, before the plan's
+signature. The two patterns were widened together, and are still one pattern.
+
 --------------------------------------------------------------------------
 `run_experiment.py` IS ONE FILE WITH TWO ANSWERS
 --------------------------------------------------------------------------
@@ -63,7 +70,7 @@ REPO = Path(__file__).resolve().parent.parent
 # copy of this tuple is the defect this module exists to close.
 from harness.provenance import CODE_ROOTS  # noqa: E402
 
-WRITES_JSON = re.compile(r"write_text\(\s*json\.dumps")
+WRITES_JSON = re.compile(r"write_text\(\s*(?:json\.)?dumps")
 
 # The one module that defines the guard rather than using it.
 GUARD_MODULE = "harness/record_guard.py"
@@ -231,6 +238,8 @@ class TestTheDerivationItself(unittest.TestCase):
     def test_the_pattern_finds_what_it_claims_to(self):
         self.assertIn("rung3/order_search.py", writers())
         self.assertNotIn("harness/dsl.py", writers())
+        # A module's own JSON writer, since 2026-12-07: see the docstring.
+        self.assertIn("erring/score.py", writers())
 
     def test_it_walks_the_roots_the_digest_hashes(self):
         """If a new package produced figures and were not in `CODE_ROOTS`, its
