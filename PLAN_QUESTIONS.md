@@ -220,7 +220,7 @@ any figure.**
 | **QU-f** | **Asked anywhere, fifty chosen yes-or-no questions order the loop's rules better than at once.** | exhaustive space, in L r1 and in L r2: the chosen yes-or-no arm on the space's pool, the top set's median share after 50 questions | **> 0.7584 in L r1 and > 0.6252 in L r2** | **≤ in either** |
 | **QU-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm at every budget on both surfaces, with each draw; the top sets whole; the answers they contradict; the selections' make-up; each pool's headroom; the run's labels scored as the questions are; one ranking out of each top set; the rankings on record | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-07)**
 
 `QU-e`'s lines are the best ranking's shares, 0.7796, 0.7091 and 0.6173, less
 half a point, 0.005.
