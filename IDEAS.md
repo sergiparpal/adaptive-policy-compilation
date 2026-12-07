@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 6, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 7, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -180,7 +180,11 @@ four held, one refuted, one with no value and one reported, written up in
 `results_missing/`. The item it answers is struck in place. **One thing its
 Stage C left free was read POST-RUN the same day**, and the two items it
 answers are struck in place. **One thing that one left free was read POST-RUN
-the same day too**, and the item it answers is struck in place.
+the same day too**, and the item it answers is struck in place. **Questions
+chosen to split the rankings of the loop's own rules closed on December 7,
+2026**: `PLAN_QUESTIONS.md`, seven signed rows, two held, four refuted and one
+reported, written up in `results_questions/`. The item it answers is struck in
+place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -192,6 +196,21 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **Questions chosen to split the rankings of the loop's own rules.** December
+  7, 2026, `PLAN_QUESTIONS.md`, free. Every ranking of the eight queues, made
+  into an order of `PLAN_CORRECTIONS.md`'s three L final bases, was scored by
+  the hidden policy's answers at tickets chosen where the leading rankings
+  split. Drawn tickets were scored beside them, at the optimizer audit's label
+  budgets.
+  - **Fifty chosen yes-or-no answers at arriving tickets came close to at once
+    and to the declared ranking**, and missed each in one run by under a
+    hundredth. Choosing beat drawing there.
+  - **251 labels came within half a point of the best ranking**, and in one run
+    lost the rarest queue doing so.
+  - **Over the space the chosen arm asked the same cells again**, and drawing
+    beat it.
+
+  What it leaves is in its own section below. `results_questions/`.
 - **The loop that sends the notice's sentence at its impasses.** December 6,
   2026, `PLAN_MISSING.md`, forty-three cents. `PLAN_IMPASSE.md`'s v1n ran at
   level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage
@@ -699,6 +718,96 @@ against, a threshold a next run would have to clear.
   feedback recovers far more of what full supervision does than rung 4 credited
   (see the erratum in `FINDINGS4.md` §1), so "it would only degrade things
   further" now rests on a smaller margin than when it was written.
+
+---
+
+## What `PLAN_QUESTIONS.md` opens and does not resolve
+
+Closed December 7, 2026. It scored every ranking of the eight queues by the
+hidden policy's answers at chosen tickets. Each ranking was made into an order
+of `PLAN_CORRECTIONS.md`'s three L final bases by `corrections/hierarchy.py`'s
+pulled construction.
+- **The arms.** The chosen arm asked where its leading rankings split, weighted
+  by the cell. Twenty-five nested draws for each pool and kind asked at random.
+- **The questions.** There were two pools, the arrivals' contested tickets and
+  every contested point of the space. There were two kinds, a yes or no and a
+  label, read at 10, 50, 100 and 251 questions. Free.
+
+At the arriving tickets, fifty chosen yes-or-no answers came within a hundredth
+of at once and of the declared ranking. They missed each in one run. Choosing
+beat drawing there at fifty in every run, though in two runs a few draws did
+better, and ten answers pointed the wrong way in one run. 251 labels came within
+half a point of the best ranking in every run, and in one run lost the rarest
+queue doing so. Over the space the
+chosen arm asked a few heavy cells again and again, and drawing beat it. From
+fifty answers on, every chosen top set decides the keyword half as the best
+ranking does, and what they miss lies outside it. What that leaves:
+
+- **A selector that does not ask a cell again.** The space's chosen arm valued
+  a question by its cell's weight, and by how evenly it split a committee.
+  Once its top set could not be split, the committee widened, and the arm asked
+  the heaviest cells again at other points. Its top set never changed after
+  fifty. A selector that values only the unasked part of a cell, or stops when
+  its top set cannot be split, is not run. Free.
+- **Why ten answers in L r2 put `T2_TECHNICAL` first.** Every ranking left after
+  ten answers at arriving tickets puts it first, and decides little of the
+  keyword half. The record keeps every question and its answer, and counts the
+  queues contesting the asked tickets, but not which queues contest each cell.
+  Free.
+- **The rarest queue beside the share.** In L r1 the 251 labels' top set lies
+  within half a point of the best ranking. It puts `ONCALL_ESCALATION` sixth to
+  eighth, and its median ranking recalls almost none of that queue over the
+  space. A plan that chooses a ranking by answers should band the rarest
+  queue's recall beside the share. Free.
+- **Answers and the loop's votes together.** At ten yes-or-no answers at the
+  arriving tickets, the declared votes' pick inside the top set decided near the
+  best ranking's share in two runs of three. No row read it. Free.
+- **What §11 of the plan declared, none of which ran.**
+  - **A reviewer who errs**: the oracle's answers, flipped at a fixed rate.
+    Free.
+  - **The model as reviewer**, with the catalogue or with the manual. Calls.
+  - **Questions asked inside the loop**, with the order chosen again as they
+    come, while the base grows. Calls.
+  - **The second lever**: each rule nested in a rule of another queue, kept or
+    set aside, asked where the nested rule and its container disagree. Free.
+  - **A generator of repairs.** The December reading's repairs were new rules in
+    the DSL, and here no rule is written. Free.
+  - **Other classes of order**, such as waiting or a ranking for each layer,
+    **and other bases**, `PLAN_RANKED.md`'s or rung 1's. Free.
+
+Lessons it leaves:
+
+- **A selector that values a cell by its weight asks it again.** The space's
+  pool lets a heavy cell be asked at many points, and each answer there weighs
+  again.
+  - Under the policy, the chosen arm spent most of its budget confirming a top
+    set it could not split.
+  - §0 declared that concentration under the stand-ins, before the signature,
+    and the bet leaned the other way.
+  - A plan whose selector can ask a cell again should band what a cell asked
+    again buys.
+- **A finite pool spreads its questions by itself.** At the arriving tickets a
+  cell holds only the tickets that arrived in it, and a ticket is labelled once.
+  The arrivals' arm spread its 251 questions over 87 to 111 cells, and at fifty
+  it did better than the space's in every run.
+- **A share near the best can hide the rarest queue.** `QU-e` held on a share.
+  In L r1 its top set put `ONCALL_ESCALATION` sixth to eighth, and recalled
+  almost none of it. A row that bands a share of the space should band the
+  rarest queues beside it.
+- **The arm the drafter bet on fell short by where it asked, not by how many
+  questions it had.** Over the space, 10 of 25 draws of fifty cleared at once in
+  L r1, and the chosen arm did not.
+- **The refutation the drafter trusted most did not come.** In L r3 the
+  arrivals' pool never asks where `SECURITY_INCIDENT` parts from
+  `T3_ENGINEERING` or from `ACCOUNT_MANAGER`. The labels reached the best
+  ranking's share there by fifty answers all the same. A pair a pool never asks
+  need not be a pair its answers leave open: before betting on one, read what
+  the answers the pool does ask order around it.
+- **A refutation read as too many rankings left standing can be the wrong ones
+  left standing.** In L r2 ten answers left fifteen rankings, all of one wrong
+  kind, and §0 had read the refutation otherwise. A plan that bands a top set
+  after few answers should read what its rankings share, not only how many
+  there are.
 
 ---
 
@@ -4168,11 +4277,23 @@ Jansen), and `PLAN_REPORTED.md`'s nested births wrote such corrections unasked.
 **What is new, and is left here: questions chosen to split the orders the
 records point at.** Free, on records already kept.
 - **The candidates are the levers the records name, not free rewrites.**
-  - **The ranking of the queues**, under the pulled construction.
+  - ~~**The ranking of the queues**, under the pulled construction.~~ **Run on
+    2026-12-07 as `PLAN_QUESTIONS.md`, free** (`FINDINGS_QUESTIONS.md`).
     `corrections/hierarchy.py` reads all 40,320 on each L base. Ordered by its
     best ranking, chosen with the truth, an L base beats at once in two runs of
     three. The rankings that fit the run's own labels best do not, at their
     median (`FINDINGS_CORRECTIONS.md`, *A ranking of the queues as the order*).
+    - **Asked where the leading rankings split**, fifty yes-or-no answers at
+      arriving tickets missed at once in one run and the declared ranking in
+      another, each by under a hundredth (`QU-a` and `QU-b` refuted).
+    - **Choosing beat drawing there** (`QU-c` holds, thin), and 251 labels came
+      within half a point of the best ranking (`QU-e` holds).
+    - **Over the space the chosen arm did worse** (`QU-f` refuted).
+    - **Every ranking left after fifty answers at the arriving tickets puts
+      `ACCOUNT_MANAGER` above `T3_ENGINEERING`**, the pair the declared ranking
+      turns the other way.
+
+    What it leaves is in *What `PLAN_QUESTIONS.md` opens*.
   - **Each rule nested in a rule of another queue, kept or set aside.** The
     replayed guard could not tell the loop's exceptions from its errors
     without the truth. An answer where the nested rule and its container

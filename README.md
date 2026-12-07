@@ -70,6 +70,7 @@ up in four places at once.
 | **RP** · the rule notice in the loop | `PLAN_PLACEMENT.md`'s v1c at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1r, which is v1c with `PLAN_DECIDED.md`'s rule notice at the first call of each reported error, filled by the loop with the queue and the rule that decided, three runs an arm, alternating, to see whether a loop that tells its first call what its base decided compiles more of the function and the rarest queue — closed 2026-12-02 | [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md) |
 | **DF** · a text for the missing default | the loop's first call alone, at level 3 with reasoning on, pinned to DeepInfra, at `PLAN_HALVES.md`'s 136 tickets, under `PLAN_CAUSE.md`'s impasse notice and empty base, the notice with a sentence asking for a missing rule that holds others to be written whole, and the notice under a system prompt that says what containment does for such a rule, to see whether a text gets the defaults written whole — closed 2026-12-04 | [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md) |
 | **MS** · the sentence in the loop | `PLAN_IMPASSE.md`'s v1n at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1m, which is v1n with `PLAN_DEFAULT.md`'s sentence after the impasse notice, asking for a missing rule that holds others to be written whole, three runs an arm, alternating, to see whether a loop that sends it gets the defaults written whole, lets them be born, and compiles more of the function — closed 2026-12-06 | [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md) |
+| **QU** · questions chosen to split the rankings | every ranking of the eight queues, made into an order of `PLAN_CORRECTIONS.md`'s three L final bases by `corrections/hierarchy.py`'s pulled construction, scored by the hidden policy's answers, a yes or no about a queue or a label, at tickets chosen where the leading rankings split, beside 25 seeded draws from the same pool, at the arriving tickets and over the space, at 10 to 251 questions and zero calls, to see whether a reviewer's few answers pick a ranking that beats compiling at once and the loop's own votes — closed 2026-12-07 | [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1297,6 +1298,33 @@ PYTHONHASHSEED=0 python3 -m missing.gain                            # POST-RUN �
 PYTHONHASHSEED=0 python3 -m missing.rounds                          # POST-RUN · how often a v1c round's answer sets the listed rules the ticket matches apart from the rest
 PYTHONHASHSEED=0 .venv/bin/python -m missing.run --smoke            # Stage B · spends · only on Sergi's say
 PYTHONHASHSEED=0 .venv/bin/python -m missing.run --arm v1m --rep 1  # then §2.3's order, one run at a time
+```
+
+**[`PLAN_QUESTIONS.md`](PLAN_QUESTIONS.md) closed on 2026-12-07**: questions
+chosen to split the rankings of the loop's own rules, answered by the hidden
+policy. Sergi signed §0 on 2026-12-07, before any of its figures existed.
+- **What it scored.** Every ranking of the eight queues, made into an order of
+  `PLAN_CORRECTIONS.md`'s three L final bases by `corrections/hierarchy.py`'s
+  pulled construction. Each was scored by the hidden policy's answers, a yes or
+  no about a queue or a label, at tickets chosen where the leading rankings
+  split, beside 25 seeded draws from the same pool. There were two pools, the
+  arrivals' contested tickets and every contested point of the space, read at
+  10, 50, 100 and 251 questions.
+- **Why.** Read POST-RUN in `PLAN_CORRECTIONS.md`, the order an L base lacks is
+  mostly one ranking of the queues, which neither the run's labels nor the
+  model's stated rankings find. Whether a reviewer's answers, asked where the
+  rankings split, find it was the question.
+
+Its record is [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its one writer. `corrections/`, `manual/`, `escalations/`, `reuse/` and
+`rung2/` are called by it and not edited. **Everything in it is free**, and it
+reproduces from the committed records in about five minutes, most of it the
+suite inside its first check.
+
+```bash
+python3 -m questions.score --dry-run              # QU-g1..QU-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m questions.score       # Stage C · QU-a to QU-f, and QU-g
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -2850,6 +2878,7 @@ adaptive-policy-compilation/
     results_reasoned_loop/  results_channel/  results_placement/  results_whole/  results_halves/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
+    results_questions/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:
