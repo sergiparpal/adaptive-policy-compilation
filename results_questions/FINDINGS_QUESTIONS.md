@@ -2,20 +2,26 @@
 
 Record opened on December 7, 2026, under [`PLAN_QUESTIONS.md`](../PLAN_QUESTIONS.md).
 Sergi signed §0 on 2026-12-07, before any figure below existed, in a commit of
-its own: `4167d5a`, on the branch of #344.
+its own: `4167d5a` on the branch of #344, which is `8e5449f` on `main`.
 - **The plan, its package, the signature, Stage C, this record, the banner that
-  closes the plan and the indexes** travel in #344, which had not merged when
-  this was written.
+  closes the plan and the indexes** reached `main` in #344, merged on
+  2026-12-07 at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
-it was written from: `4167d5a`, the signature's commit.
+it was written from: `4167d5a`, the signature's commit on the branch of #344.
+On `main` that commit is `8e5449f`, with the same subject, `git patch-id
+--stable` and tree.
 - **Its code digest is `9a525a54ca7d3c2d`, and `code_dirty` is false.** The
   digest reads the code's Python files. The signature's commit changes one line
-  of the plan and no code, so the package's last commit, `b7c170f`, computes
-  the same digest. So does the record's own commit, `90c8ecc`.
+  of the plan and no code, so the package's last commit computes the same
+  digest: `b7c170f` on the branch, `5fa6753` on `main`.
+  - **So does the record's own commit**, `90c8ecc` on the branch and `7d3bdb5`
+    on `main`.
+  - **So does the merge of #344**, `bd2a0fd`. No file the digest reads changed
+    from the package's last commit through it.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as in `PLAN_MISSING.md`'s records. No
@@ -151,12 +157,13 @@ is thin, and a refutation when every run that refutes it is.
 ## What was run
 
 `PYTHONHASHSEED=0 python3 -m questions.score`, on 2026-12-07, from `4167d5a`,
-the signature's commit, on the branch of #344.
+the signature's commit on the branch of #344, `8e5449f` on `main`.
 - **It wrote its record at 07:38**, about ten minutes after the signature's
   commit, in 321.5 seconds. The suite inside the first check took 255.2 of them. The
   three runs were then scored in three processes, about 65 seconds each.
-- **The record** is [`score.json`](score.json), committed alone as `90c8ecc`.
-  Zero API calls.
+- **The record** is [`score.json`](score.json), committed alone as `90c8ecc` on
+  the branch of #344. On `main` that commit is `7d3bdb5`, with the same subject
+  and `git patch-id --stable`. Zero API calls.
 
 **The blocking checks passed again before anything was written.**
 - **`QU-g1`.** The suite is green: 4,469 tests, 5 skipped.
