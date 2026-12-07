@@ -71,6 +71,7 @@ up in four places at once.
 | **DF** · a text for the missing default | the loop's first call alone, at level 3 with reasoning on, pinned to DeepInfra, at `PLAN_HALVES.md`'s 136 tickets, under `PLAN_CAUSE.md`'s impasse notice and empty base, the notice with a sentence asking for a missing rule that holds others to be written whole, and the notice under a system prompt that says what containment does for such a rule, to see whether a text gets the defaults written whole — closed 2026-12-04 | [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md) |
 | **MS** · the sentence in the loop | `PLAN_IMPASSE.md`'s v1n at level 3 with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, beside v1m, which is v1n with `PLAN_DEFAULT.md`'s sentence after the impasse notice, asking for a missing rule that holds others to be written whole, three runs an arm, alternating, to see whether a loop that sends it gets the defaults written whole, lets them be born, and compiles more of the function — closed 2026-12-06 | [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md) |
 | **QU** · questions chosen to split the rankings | every ranking of the eight queues, made into an order of `PLAN_CORRECTIONS.md`'s three L final bases by `corrections/hierarchy.py`'s pulled construction, scored by the hidden policy's answers, a yes or no about a queue or a label, at tickets chosen where the leading rankings split, beside 25 seeded draws from the same pool, at the arriving tickets and over the space, at 10 to 251 questions and zero calls, to see whether a reviewer's few answers pick a ranking that beats compiling at once and the loop's own votes — closed 2026-12-07 | [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md) |
+| **NE** · nested rules kept or set aside by answers | the rules of `PLAN_CORRECTIONS.md`'s three L final bases nested in a rule of a queue the declared ranking puts above their own, grouped in units and kept unless the hidden policy's answers in their reach speak against them, a label or a yes or no about the base's own decision, at tickets chosen in the units' reaches, beside 25 seeded draws from the same pool, at the arriving tickets and over the space, at 10 to 251 questions and zero calls, to see whether a reviewer's few answers tell the loop's exceptions from its errors better than keeping them all, setting them all aside, any ranking of the queues and compiling at once — closed 2026-12-07 | [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1325,6 +1326,35 @@ suite inside its first check.
 ```bash
 python3 -m questions.score --dry-run              # QU-g1..QU-g3, blocking; writes nothing
 PYTHONHASHSEED=0 python3 -m questions.score       # Stage C · QU-a to QU-f, and QU-g
+```
+
+**[`PLAN_NESTED.md`](PLAN_NESTED.md) closed on 2026-12-07**: a reviewer's
+answers decide which of the loop's nested rules it keeps. Sergi signed §0 on
+2026-12-07, before any of its figures existed.
+- **What it scored.** The rules of `PLAN_CORRECTIONS.md`'s three L final bases
+  that lie strictly inside a rule of a queue the declared ranking puts above
+  their own, grouped in units of one queue and one extension. Broadest first, a
+  unit was kept unless the hidden policy's answers in its reach spoke against
+  it: a label, or a yes or no about the base's own decision. The tickets were
+  chosen in the units' reaches, beside 25 seeded draws from the same pool.
+  There were two pools, the arriving tickets some candidate matches and every
+  point some candidate matches, read at 10, 50, 100 and 251 questions.
+- **Why.** Read POST-RUN in `PLAN_CORRECTIONS.md`, a guard that set aside every
+  such rule gave `SECURITY_INCIDENT` back what containment held, took the loop's
+  own exception with it, and lost more than it gained in two runs of three.
+  Whether a reviewer's few answers tell the exceptions from the errors was the
+  question.
+
+Its record is [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its one writer. `corrections/`, `questions/`, `manual/`, `escalations/`,
+`blind/`, `reuse/` and `rung2/` are called by it and not edited. **Everything in
+it is free**, and it reproduces from the committed records in about five and a
+half minutes, most of it the suite inside its first check.
+
+```bash
+python3 -m nested.score --dry-run                 # NE-g1..NE-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m nested.score          # Stage C · NE-a to NE-f, and NE-g
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -2889,7 +2919,7 @@ adaptive-policy-compilation/
     results_reasoned_loop/  results_channel/  results_placement/  results_whole/  results_halves/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
-    results_questions/
+    results_questions/  results_nested/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

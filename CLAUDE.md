@@ -2499,6 +2499,73 @@ it does see order around it.
 sandbox.** Its placeholder files sit untracked in the root and set `git_dirty`.
 A plan's §10 should ask for `code_dirty` false.
 
+**`PLAN_NESTED.md` closed on 2026-12-07: a reviewer's answers decide which of
+the loop's nested rules it keeps.** Six signed rows adjudicated, five held and
+one refuted, and one reported. Sergi signed §0 on 2026-12-07, before any figure
+it governs existed.
+- **What it asked.** It took the rules of `PLAN_CORRECTIONS.md`'s three L final
+  bases that lie inside a rule of a queue the declared ranking puts above their
+  own, grouped them in units, and kept each unit unless the hidden policy's
+  answers in its reach spoke against it.
+  - **The kinds** are a label, and a yes or no about the base's own decision.
+    **The pools** are the arriving tickets such a rule matches and every point
+    one matches.
+  - **Beside the chosen arm** stand seeded draws from the same pool, at the
+    optimizer audit's label budgets, and as many units set aside at random.
+- **Where it is written up.** The record is
+  `results_nested/FINDINGS_NESTED.md`, and `STATUS.md` indexes its figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_NESTED.md` and no other plan, and counts every
+  such line.
+- **What it calls.** `corrections/`, `questions/`, `manual/`, `escalations/`,
+  `blind/`, `reuse/` and `rung2/` are called by it and not edited.
+  `nested/material.py`, `build.py` and `select.py` name no truth and import only
+  what they are handed, and a test pins it. Every configuration the stage reads
+  is installed into a fresh rung 2 engine first.
+
+The first command is blocking and writes nothing:
+
+    python3 -m nested.score --dry-run          # NE-g1..NE-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m nested.score   # NE-a to NE-f, the readings of NE-g
+
+**Fifty answers on the loop's nested rules beat keeping them all and setting
+them all aside, in every run** (`NE-a` and `NE-b` hold), **beat drawing**
+(`NE-c` holds), **and beat any ranking of the queues and compiling at once**
+(`NE-d` holds). In two runs they kept the loop's rule for the policy's
+exception, which the guard had set aside with the rest. **They gain outside the
+keyword half too** (`NE-e` holds, the bet), **and leave the rarest queue where
+keep has it** (`NE-f` refuted).
+
+**Setting rules aside is not an order.** In one run the configuration decided
+more than the bound on every order of the base's rules. A plan that sets a
+lever on which rules stand beside a bound on orders should say in §0 that the
+bound does not cap it, as this one did.
+
+**A ticket speaks for its cell.** In one run the chosen arm kept a broad rule
+whose reach holds the policy's exception beside the security queue's tickets:
+its first answers there named the exception's queue. Drawn tickets over the
+space set the rule aside, and did better. A selector that asks each cell once,
+at one point, should say in §0 what it does where a unit's reach holds two of
+the policy's queues.
+
+**The arriving tickets hold too few of the rarest queue's points to move it.**
+In one run the rule that held the queue back was set aside only where the space
+was asked. A plan that bands the rarest queue on answers at arriving tickets
+should count, before signature, how few arriving tickets fall in the reaches it
+needs.
+
+**A drafter who has read the policy is not betting on what it reads.** §0 said
+the drafter had read the hidden policy, so its expectations for the keyword
+half were a reading, and its bet lay outside it. A plan whose drafter has read
+the truth should say so in §0, and bet where the reading does not reach.
+
+**A record whose rows keep only fractions written as text cannot be checked in
+bold.** `tests/test_prose_tables.py` reads a bold figure in a verdict table
+against the numbers its row holds, and this record's shares are strings, so its
+table bolds nothing and says why. A scorer should write a decimal beside each
+exact fraction it adjudicates.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
