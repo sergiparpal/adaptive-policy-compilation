@@ -1,5 +1,29 @@
 # PLAN_ERRING — the nested rules' lever, answered by a reviewer who errs
 
+> **[CLOSED 2026-12-08] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-07, before any figure of the plan existed. The six rows were
+> adjudicated the same day.
+> - **`ER-a`, `ER-b`, `ER-e` and `ER-f` hold.** None of the four holds thinly.
+> - **`ER-c` is refuted**, the drafter's bet, **and so is `ER-d`**, as the
+>   drafter expected. Neither is refuted thinly.
+> - `ER-g` is reported.
+>
+> **The figures are owned by
+> [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **One thing went otherwise than this file argues.** The findings give it.
+> - **§0 bet on `ER-c`, and L r2 refuted it by the road §0 named.** Reviewers
+>   whose answer at `R0265`'s heavier ticket erred kept the unit, whose cost
+>   exceeds the run's margin. More of them did so than §0's arithmetic made
+>   likely.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-07. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-07, unsigned.** Sergi accepted §2's
 eight choices the same day. The package was then written, and its blocking
 checks run, before the signature (§0, *What writing the package showed*). Under
