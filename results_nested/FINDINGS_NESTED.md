@@ -2,20 +2,25 @@
 
 Record opened on December 7, 2026, under [`PLAN_NESTED.md`](../PLAN_NESTED.md).
 Sergi signed §0 on 2026-12-07, before any figure below existed, in a commit of
-its own: `b378a5e`, on the branch `plan-nested`.
+its own: `b378a5e` on the branch of #346, which is `1d70d81` on `main`.
 - **The plan, its package, the signature, Stage C, this record, the banner that
-  closes the plan and the indexes** are on that branch, which had not been
-  pushed when this was written.
+  closes the plan and the indexes** reached `main` in #346, merged on
+  2026-12-07 at Sergi's word.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
-it was written from: `b378a5e`, the signature's commit.
+it was written from: `b378a5e`, the signature's commit on the branch of #346.
+On `main` that commit is `1d70d81`, with the same subject, `git patch-id
+--stable` and tree.
 - **Its code digest is `37f726c4b454bc94`, and `code_dirty` is false.** The
   digest reads the code's Python files. No Python file changed from the
-  package's commit, `3f2e65e`, through the record's own, `744044d`, so each of
-  them computes the same digest.
+  package's commit through the record's own, so each of them computes the same
+  digest: `3f2e65e` to `744044d` on the branch, `6844aa9` to `8a1110a` on
+  `main`.
+  - **So does the merge of #346**, `5c344b8`. No file the digest reads changed
+    from the package's commit through it.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as §10 of the plan foresaw. No module
@@ -134,7 +139,7 @@ a refutation when every run that refutes it is.
 ## What was run
 
 `PYTHONHASHSEED=0 python3 -m nested.score`, on 2026-12-07, from `b378a5e`, the
-signature's commit, on the branch `plan-nested`.
+signature's commit on the branch of #346, `1d70d81` on `main`.
 - **It wrote its record at 14:59**, about ten minutes after the signature's
   commit, in 327.2 seconds. The suite inside the first check took 242.2 of
   them. The three runs were then scored in three processes, in 84.8, 74.3 and
@@ -143,8 +148,9 @@ signature's commit, on the branch `plan-nested`.
   engine: 340, 346 and 181 distinct configurations, and three a run under the
   best ranking. Every edge was accepted, and the engine decided every point as
   the builder did. Every chosen arm replayed.
-- **The record** is [`score.json`](score.json), committed alone as `744044d`.
-  Zero API calls.
+- **The record** is [`score.json`](score.json), committed alone as `744044d` on
+  the branch of #346. On `main` that commit is `8a1110a`, with the same subject
+  and `git patch-id --stable`. Zero API calls.
 
 **The blocking checks passed again before anything was written.**
 - **`NE-g1`.** The suite is green: 4,523 tests, 5 skipped.
