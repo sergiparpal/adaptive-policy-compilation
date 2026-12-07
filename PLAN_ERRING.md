@@ -219,7 +219,7 @@ reviewers.
 | **ER-f** | **A reviewer whose errors take the base's side still lets the yes or no beat both blind choices.** | the same, for the 25 reviewers erring toward keep at 1/4 and the chosen yes-or-no arm | **20 or more in every run** | **19 or fewer in any** |
 | **ER-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every shape, rate, kind and budget, with each reviewer; the draws answered by the same reviewers; the units each configuration moves from `PLAN_NESTED.md`'s; the realized rates; the answers each configuration decides against | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-07)**
 
 `NE-a`'s line is keep in L r1 and L r2, and the guard in L r3. `NE-d`'s is the
 best ranking in L r1 and L r2, and at once in L r3.
