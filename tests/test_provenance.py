@@ -246,7 +246,10 @@ class TestEveryWriterRecordsEnvironment(unittest.TestCase):
 
     def test_no_JSON_writer_is_left_without_env(self):
         """Discovers NEW writers: any `write_text(json.dumps(...))` in the code
-        must carry its `_env` block alongside."""
+        must carry its `_env` block alongside. Since 2026-12-07 so must any
+        `write_text(dumps(...))`, a module's own JSON writer, as
+        `erring/score.py` has; `tests/test_writer_lists.py` says why, and its
+        pattern is this one."""
         without_env = []
         for root in CODE_ROOTS:
             p = REPO / root
@@ -254,7 +257,7 @@ class TestEveryWriterRecordsEnvironment(unittest.TestCase):
                 f for f in p.rglob("*.py") if "__pycache__" not in f.parts]
             for f in files:
                 src = f.read_text()
-                if re.search(r"write_text\(\s*json\.dumps", src) and '"_env"' not in src:
+                if re.search(r"write_text\(\s*(?:json\.)?dumps", src) and '"_env"' not in src:
                     without_env.append(str(f.relative_to(REPO)))
         self.assertEqual(without_env, [], f"escriben JSON sin procedencia: {without_env}")
 
