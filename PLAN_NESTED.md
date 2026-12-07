@@ -1,5 +1,30 @@
 # PLAN_NESTED — a reviewer's answers decide which of the loop's nested rules it keeps
 
+> **[CLOSED 2026-12-07] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-07, before any figure of the plan existed. The six rows were
+> adjudicated the same day.
+> - **`NE-a`, `NE-b`, `NE-c` and `NE-d` hold, and so does `NE-e`**, the
+>   drafter's bet. None of the five holds thinly.
+> - **`NE-f` is refuted**, as the drafter expected.
+> - `NE-g` is reported.
+>
+> **The figures are owned by
+> [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **One thing went otherwise than this file argues.** The findings give it.
+> - **§0 argued `NE-f`'s refutation from L r2**, where keep already recalls most
+>   of the queue. It tied in all three runs. In L r1 the recall could have
+>   risen: with every point labelled, the builder sets aside the
+>   `T3_ENGINEERING` unit that holds the queue back, and the answers at the
+>   arriving tickets kept it.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-07. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-07, unsigned.** Under hard rule 2 of
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored and
 no record is written until Sergi has signed §0.** The signature has to land
