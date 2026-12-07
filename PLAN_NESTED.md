@@ -184,7 +184,7 @@ of sample for bases whose runs read every arrival.
 | **NE-f** | **The rarest queue gains with them.** | exhaustive space, in every L run: `ONCALL_ESCALATION`'s recall under `NE-a`'s configuration, against keep's | **> 7/15, 13/15 and 47/60** | **≤ in any** |
 | **NE-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm at every budget, on both surfaces and both halves, with each draw; the units each configuration sets aside, and the answers behind each; the selections' make-up; the headroom; the first lever beside it; units set aside at random; the two levers together | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-07)**
 
 `NE-a`'s and `NE-b`'s lines are the higher of keep and the guard: keep in L r1
 and L r2, the guard in L r3. `NE-d`'s are the best ranking in L r1 and L r2, and
