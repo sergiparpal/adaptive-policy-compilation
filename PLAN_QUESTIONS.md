@@ -1,5 +1,32 @@
 # PLAN_QUESTIONS — questions chosen to split the rankings of the loop's own rules
 
+> **[CLOSED 2026-12-07] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-07, before any figure of the plan existed. The six rows were
+> adjudicated the same day.
+> - **`QU-e` holds**, against the refutation the drafter trusted most, **and
+>   `QU-c` holds, thinly.**
+> - **`QU-a`, `QU-b` and `QU-d` are refuted, and so is `QU-f`**, the drafter's
+>   bet.
+> - `QU-g` is reported.
+>
+> **The figures are owned by
+> [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Two things went otherwise than this file says.** The findings give them.
+> - **§10 asks for a record produced from a clean tree.** The code was clean,
+>   and untracked placeholder files in the repository's root made `git_dirty`
+>   true.
+> - **§0 read `QU-d`'s refutation as ten answers leaving too many rankings
+>   standing.** In L r2, the run that refuted it, they left few, all of one
+>   wrong kind: every one puts `T2_TECHNICAL` first.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-07. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-06, unsigned.** Sergi accepted §2's
 nine choices the same day. The package was then written, and its blocking checks
 run, before the signature (§0, *What writing the package showed*). He then chose
