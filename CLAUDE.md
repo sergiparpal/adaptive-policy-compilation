@@ -2566,6 +2566,75 @@ against the numbers its row holds, and this record's shares are strings, so its
 table bolds nothing and says why. A scorer should write a decimal beside each
 exact fraction it adjudicates.
 
+**`PLAN_ERRING.md` closed on 2026-12-08: `PLAN_NESTED.md`'s lever, answered by
+a reviewer who errs.** Six signed rows adjudicated, four held and two refuted,
+and one reported. Sergi signed §0 on 2026-12-07, before any figure it governs
+existed.
+- **What it asked.** It ran `PLAN_NESTED.md`'s lever again, unchanged, on
+  `PLAN_CORRECTIONS.md`'s three L final bases, with the hidden policy's answers
+  given by seeded reviewers who err at fixed rates.
+  - **The shapes** are at random, toward the guard's decision and toward keep's.
+    Each reviewer is one belief per point, read by both kinds of question.
+  - **The rows** count the reviewers whose chosen arm, after fifty answers at
+    the arriving tickets, builds a configuration above one of `PLAN_NESTED.md`'s
+    lines.
+- **Where it is written up.** The record is
+  `results_erring/FINDINGS_ERRING.md`, and `STATUS.md` indexes its figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_ERRING.md` and no other plan, and counts every
+  such line.
+- **What it calls.** `nested/` and `reuse/` are called by it and not edited.
+  `erring/noise.py` names no truth, and a test pins it. Every configuration the
+  stage reads is installed into a fresh rung 2 engine first.
+
+The first command is blocking and writes nothing:
+
+    python3 -m erring.score --dry-run          # ER-g1..ER-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m erring.score   # ER-a to ER-f, the readings of ER-g
+
+**Erring at random a quarter of the time, fifty chosen answers still beat both
+blind choices** (`ER-a` and `ER-b` hold), **and errors toward either blind
+choice leave them above both** (`ER-e` and `ER-f` hold). **They no longer beat
+any ranking of the queues and compiling at once for four reviewers in five**
+(`ER-c` refuted, the bet, and `ER-d` refuted).
+
+**A lever that asks each cell once bets a heavy unit on one answer.** Where one
+answered cell outweighs the rest of a unit's reach, a wrong answer there moves
+the unit whole, or leaves it to the lighter cells when it names neither side.
+Such answers carried most of the refuting run. More answers repaired a unit
+whose other cells could outvote the wrong answer, and not one that one cell
+decides. A selector that asks a heavy cell again, or a builder that sets a unit
+aside only on a margin, is another lever, with its own plan.
+
+**A margin smaller than one unit's cost is one error wide.** In the refuting
+run the margin above the best ranking and at once was smaller than what one
+keyword unit costs. A plan that counts reviewers above a line should set each
+run's margin beside the units that can cross it, and count in §1, before
+signature, the units one answer decides. This one did both, and §0 named the
+units that refuted it.
+
+**An alarm built on errors that share a lean agrees with them.** A
+configuration never abstains, so the answers it decides against are its only
+alarm. At random they rose with the rate. Toward keep, at the highest rate,
+they fell below a reviewer who never errs. A plan that reads them as an alarm
+should say in §0 what it reads where the errors lean one way.
+
+**An error can help.** A few reviewers' wrong answers set aside the unit that
+holds the rarest queue back, which the right answers at the arriving tickets
+keep. A count above a line says where reviewers land, not why: read the units
+each configuration moves.
+
+**A record that keeps its counts as numbers can be checked in bold.** The
+scorer wrote each run's count as an integer, as `PLAN_NESTED.md`'s lesson asked,
+so `tests/test_prose_tables.py` reads the verdict table's bold counts against
+the record. Its shares are still fractions written as text, and the table does
+not bold them.
+
+**A free stage can outlive the harness too.** Stage C scored its three runs
+side by side, in three processes, and still ran for most of an hour. It was
+launched detached from the agent's harness, as the paid sessions are.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17

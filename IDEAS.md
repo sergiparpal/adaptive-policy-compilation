@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 7, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 8, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -187,7 +187,11 @@ reported, written up in `results_questions/`. The item it answers is struck in
 place. **A reviewer's answers deciding which of the loop's nested rules it keeps
 closed the same day**: `PLAN_NESTED.md`, seven signed rows, five held, one
 refuted and one reported, written up in `results_nested/`. The two items it
-answers are struck in place.
+answers are struck in place. **That lever, answered by a reviewer who errs,
+closed on December 8, 2026**: `PLAN_ERRING.md`, seven signed rows, four held,
+two refuted and one reported, written up in `results_erring/`. The two items it
+answers are struck in place, and the three that name it beside other work carry
+a note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -199,6 +203,19 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **That lever, answered by a reviewer who errs.** December 8, 2026,
+  `PLAN_ERRING.md`, free. `PLAN_NESTED.md`'s lever ran again on the same three
+  bases, its answers given by 25 seeded reviewers who err at fixed rates: at
+  random, toward the guard and toward keep. The rows read a quarter, after
+  fifty chosen answers at arriving tickets.
+  - **Erring at random, labels and yes-or-no answers alike stayed above keep
+    and the guard** for nearly every reviewer, in every run.
+  - **Neither stayed above the best ranking and at once for four reviewers in
+    five.** Wrong answers at a unit's heavier cell kept or set aside units that
+    cost more than the margin.
+  - **Errors toward either blind choice left the arm above both.**
+
+  What it leaves is in its own section below. `results_erring/`.
 - **A reviewer's answers deciding which of the loop's nested rules it keeps.**
   December 7, 2026, `PLAN_NESTED.md`, free. The rules of
   `PLAN_CORRECTIONS.md`'s three L final bases nested in a rule of a queue the
@@ -739,6 +756,81 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_ERRING.md` opens and does not resolve
+
+Closed December 8, 2026. It ran `PLAN_NESTED.md`'s lever again on
+`PLAN_CORRECTIONS.md`'s three L final bases, with the hidden policy's answers
+given by a reviewer who errs.
+- **The reviewers.** Twenty-five, each one seeded belief per point, erring at
+  ten rates from 1/20 to 3/4. At random an error is one of the seven other
+  queues. Toward the guard it is the guard's decision, and toward keep, keep's.
+- **The arms.** `PLAN_NESTED.md`'s chosen arm on the arrivals' pool, with labels
+  and with yes or no, beside its draws at a quarter and a half. Free.
+
+At a quarter, erring at random, fifty chosen answers left the configuration
+above keep and the guard for nearly every reviewer in every run, and errors
+toward either blind choice did too. Above the best ranking and at once they did
+not, for four reviewers in five. In L r2 most label reviewers below that line
+kept one keyword unit, because their answer at its heavier ticket erred, and
+the yes-or-no reviewers below it mostly set aside a unit outside the keyword
+half on one flipped answer. More answers repaired a unit whose other cells
+could outvote the wrong answer, and not one that one answered cell decides.
+What that leaves:
+
+- **A selector that asks a heavy cell again, or a builder that sets a unit
+  aside only on a margin.** The chosen arm asks each cell once. Where a unit's
+  heaviest cell outweighs the rest of its reach, a wrong answer there that
+  names the other side is never outvoted. In L r2 wrong answers at `R0265`'s
+  heavier cell carried most of `ER-c`'s refutation, and more answers repaired
+  few of them. Each is another lever, with its own plan (§11.3 of the plan).
+  Free.
+- **Other seeds.** In L r2 the count of reviewers who kept `R0265` lies far in
+  the tail of what §0's arithmetic gave a reviewer erring at a quarter. Another
+  25 seeds would say whether 25 reviewers drew what the rate implies. Free.
+- **What the alarm can tell.** A configuration never abstains, so the answers
+  it decides against are the only signal. At random they rise with the rate,
+  and toward keep they can fall below a reviewer who never errs. A deployment
+  knows neither its reviewer's rate nor its shape, and no line is set on the
+  alarm (§11.4 of the plan). Free.
+- **What §11 of the plan declared, none of which ran.**
+  - **The model as reviewer.** Calls.
+  - **Errors that hold across a region**: a misreading repeated at every ticket
+    that reads one condition. Free.
+  - **What an answer costs**: a label may cost a reviewer more than a bit.
+  - **The space's pool**, which `PLAN_NESTED.md` read and these rows do not.
+    Free.
+  - **The births and the loop**: a loop that asks a reviewer who errs as it
+    goes. Calls.
+  - **Both levers with a reviewer who errs**: a ranking chosen by answers, and
+    units kept or set aside by them. Free.
+  - **Other bases**: `PLAN_RANKED.md`'s K bases, and rung 1's. Free.
+
+Lessons it leaves:
+
+- **A lever that asks each cell once bets a heavy unit on one answer.** Where a
+  unit's heaviest askable cell outweighs the rest of its reach, a wrong answer
+  there that names the other side moves the unit whole, and no later answer
+  outvotes it. One that names neither side leaves the unit to its lighter
+  cells. §1 of the plan counted those units before the signature. In L r2 one
+  of them, `R0265`, carried most of the label reviewers below the best ranking
+  and at once.
+- **A margin smaller than one unit's cost is one error wide.** In L r2 the
+  labels' margin above the best ranking and at once was smaller than what
+  keeping one keyword unit costs. A plan that counts reviewers above a line
+  should set each run's margin beside the units that can cross it, as §0 did.
+- **An alarm built on errors that share a lean agrees with them.** Toward keep
+  at three quarters, the configurations decided against fewer answers than
+  under a reviewer who never errs. A plan that reads the answers decided
+  against as an alarm should say in §0 what it reads where the errors lean one
+  way.
+- **An error can help.** In L r1 a few reviewers' wrong answers set aside the
+  unit that holds `ONCALL_ESCALATION` back, which the right answers at the
+  arriving tickets keep, and their configurations recalled more of the queue.
+  A count above a line says where reviewers land, not why, so the readings name
+  the units each configuration moves.
+
+---
+
 ## What `PLAN_NESTED.md` opens and does not resolve
 
 Closed December 7, 2026. It kept or set aside the rules of
@@ -778,8 +870,13 @@ queue's recall tied keep's in every run. What that leaves:
   with every arriving ticket labelled. A selector that weighs the rarest queue's
   points, or a pool that reaches them, is not run. Free.
 - **What §11 of the plan declared, none of which ran.**
-  - **A reviewer who errs**: the oracle's answers, flipped at a fixed rate.
-    Free.
+  - ~~**A reviewer who errs**: the oracle's answers, flipped at a fixed rate.~~
+    **Run by `PLAN_ERRING.md`, closed on 2026-12-08, free**
+    (`FINDINGS_ERRING.md`). Erring at random a quarter of the time, fifty
+    chosen answers stayed above keep and the guard (`ER-a` and `ER-b` hold),
+    and not above the best ranking and at once (`ER-c` and `ER-d` refuted).
+    Errors toward either blind choice left them above both (`ER-e` and `ER-f`
+    hold). What it leaves is in *What `PLAN_ERRING.md` opens*.
   - **The model as reviewer**, with level 3's manual. Calls.
   - **The births**: a loop that keeps such a rule from being born, or asks as it
     goes. Calls, and a plan.
@@ -856,8 +953,13 @@ ranking does, and what they miss lies outside it. What that leaves:
   arriving tickets, the declared votes' pick inside the top set decided near the
   best ranking's share in two runs of three. No row read it. Free.
 - **What §11 of the plan declared, none of which ran.**
-  - **A reviewer who errs**: the oracle's answers, flipped at a fixed rate.
-    Free.
+  - ~~**A reviewer who errs**: the oracle's answers, flipped at a fixed rate.~~
+    **Run by `PLAN_ERRING.md`, closed on 2026-12-08, free**
+    (`FINDINGS_ERRING.md`), on `PLAN_NESTED.md`'s lever and not on a ranking.
+    Erring at random a quarter of the time, fifty chosen answers stayed above
+    keep and the guard (`ER-a` and `ER-b` hold), and not above the best
+    ranking and at once (`ER-c` and `ER-d` refuted). A ranking chosen by
+    answers from a reviewer who errs is not run.
   - **The model as reviewer**, with the catalogue or with the manual. Calls.
   - **Questions asked inside the loop**, with the order chosen again as they
     come, while the base grows. Calls.
@@ -3400,6 +3502,11 @@ leaves:
 - **The online loop, and a reviewer who errs.** As for the escalations: the
   order was searched once, on the final base, and the reviewer was the truth
   (§11.1 and §11.2 of the plan).
+  **[NOTE 2026-12-08] A reviewer who errs was run on another lever.**
+  `PLAN_ERRING.md` ran one on `PLAN_NESTED.md`'s nested rules, kept or set aside
+  on the final bases of `PLAN_CORRECTIONS.md`, and not on this search
+  (`FINDINGS_ERRING.md`). The search under such a reviewer, and the online
+  loop, are not run.
 - **A median of five draws can fall between two clusters.** `N-c`'s line, 9,
   lay between orders right on 0 to 2 cases and orders right on 13 to 19, so the
   verdict says which cluster the middle draw fell in. A plan that bands a
@@ -3443,6 +3550,11 @@ first lose to a random draw. What that leaves:
   `PLAN_UNREACHED.md` opens*, above.
 - **The online loop, and a reviewer who errs.** The order was searched once, on
   the final base, and the reviewer was the truth (§11.1 and §11.2 of the plan).
+  **[NOTE 2026-12-08] A reviewer who errs was run on another lever.**
+  `PLAN_ERRING.md` ran one on `PLAN_NESTED.md`'s nested rules, kept or set aside
+  on the final bases of `PLAN_CORRECTIONS.md`, and not on this search
+  (`FINDINGS_ERRING.md`). The search under such a reviewer, and the online
+  loop, are not run.
 - **A thin label read on draws from populations of different sizes is
   lopsided.** At 251 of 316, any two draws of escalations share most of their
   cases, so their five orders barely spread. §0's label asks each median to lie
@@ -4434,6 +4546,11 @@ records point at.** Free, on records already kept.
   answer writes them (`G-a` holds), and asked ticket by ticket with reasoning
   on it is right on every escalated decision (`FM-e` holds). A noisy reviewer
   is free as well: flip the oracle's answers at a fixed rate.
+  **[NOTE 2026-12-08] Run by `PLAN_ERRING.md` on the second lever, free**
+  (`FINDINGS_ERRING.md`). Erring at random a quarter of the time, fifty chosen
+  answers on the nested rules stayed above keep and the guard (`ER-a` and
+  `ER-b` hold), and not above the best ranking and at once (`ER-c` and `ER-d`
+  refuted). The model as reviewer still takes calls.
 - **With the catalogue, one ask is the bar.** Compiled at once without a label,
   the catalogue decides more of the space than any L base
   (`FINDINGS_CORRECTIONS.md`, *At once, and the learners, on the same labels*).
