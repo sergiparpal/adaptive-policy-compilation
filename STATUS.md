@@ -38,8 +38,9 @@ What is known, as of December 7, 2026. **Not a history** — that is the four
 [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md),
 [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md),
 [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
-[`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md) and
-[`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
+[`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md),
+[`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md) and
+[`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -110,7 +111,8 @@ impasse, to write a missing rule that holds others whole, beside the impasse
 notice's loop, in `PLAN_MISSING.md`**: seven more, closed on 2026-12-06 —
 plus **questions chosen to split the rankings of the loop's own rules, answered
 by the hidden policy, in `PLAN_QUESTIONS.md`**: seven more, closed on
-2026-12-07.
+2026-12-07 — plus **a reviewer's answers deciding which of the loop's nested
+rules it keeps, in `PLAN_NESTED.md`**: seven more, closed on 2026-12-07.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -805,6 +807,30 @@ third recovers 61% of what full supervision buys, on corpus test.
 > does, from fifty on. What they miss lies outside it, and a share near the best
 > can hide the rarest queue.
 > [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md).
+>
+> **[NOTE 2026-12-07, later] Fifty answers on the loop's nested rules decide
+> more of the space than any ranking of its queues, and leave the rarest queue
+> where it was.** [`PLAN_NESTED.md`](PLAN_NESTED.md) kept or set aside the rules
+> of `PLAN_CORRECTIONS.md`'s three L final bases that lie inside a rule of a
+> queue the declared ranking puts above their own. It did so by the hidden
+> policy's answers at tickets chosen in their reaches, and scored drawn tickets
+> beside them. Free.
+> - **Fifty chosen labels at arriving tickets** decide 0.8386, 0.7286 and 0.8549
+>   of the space, against keep's 0.7495, 0.6861 and 0.5987 and the guard's
+>   0.6547, 0.6781 and 0.6783 (`NE-a` holds). Fifty yes-or-no answers about the
+>   base's own decisions do as well (`NE-b` holds).
+> - **Choosing beat drawing in every run** (`NE-c` holds).
+> - **They beat the best ranking in L r1 and L r2, and at once in L r3** (`NE-d`
+>   holds), by 0.0590, 0.0195 and 0.0824.
+> - **They gain outside the keyword half too** (`NE-e` holds, the bet), by
+>   3,575, 2,360 and 830 points.
+> - **`ONCALL_ESCALATION`'s recall ties keep's in every run** (`NE-f` refuted).
+>
+> Most of the gain is the keyword half's. In L r3 the configuration decides more
+> than the bound on every order of the base's rules, 0.7192, since setting a
+> rule aside is not an order. In L r2 the answers kept `R0120`, and over the
+> space the drawn tickets that set it aside did better than the chosen arm.
+> [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md).
 
 ---
 
@@ -853,7 +879,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and fifty-two rows have been signed before the figures they name existed. This
+**Two hundred and fifty-nine rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -923,7 +949,8 @@ a count behind it.
 | **DF** · a text for the missing default (§0 of `PLAN_DEFAULT.md`) — *one row replicates a closed thread's figure* | 7 | 6 | **3** | 0 | 3 | 1 |
 | **MS** · the sentence in the loop (§0 of `PLAN_MISSING.md`) — *one row replicates a closed thread's verdict* | 7 | 5 | **1** | 0 | 4 | 1 |
 | **QU** · questions chosen to split the rankings (§0 of `PLAN_QUESTIONS.md`) | 7 | 6 | **4** | 0 | 2 | 1 |
-| **total** | **252** | **211** | **80** | **2** | **129** | **37** |
+| **NE** · nested rules kept or set aside by answers (§0 of `PLAN_NESTED.md`) | 7 | 6 | **1** | 0 | 5 | 1 |
+| **total** | **259** | **217** | **81** | **2** | **134** | **38** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -933,7 +960,7 @@ a count behind it.
 `QA-d`, `QA-e`, `FM-b`, `RR-d`, `RL-b`, `RL-e`, `RL-f`, `CH-c`, `PL-e`,
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
 `CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`,
-`MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`.
+`MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -947,11 +974,11 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `RK-c`, `RK-d`, `RK-e`, `CA-a`, `CA-b`, `CA-c`, `CA-f`, `IM-a`, `IM-b`, `IM-d`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
 `RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
-`QU-e`.
+`QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
-`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`.
+`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -986,16 +1013,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 80 of 211 = **37.9%**
-refuted; without them, 78 of 205 = **38.0%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 81 of 217 = **37.3%**
+refuted; without them, 79 of 211 = **37.4%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 80 of 204 = **39.2%** and 78
-of 198 = **39.4%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 81 of 210 = **38.6%** and 79
+of 204 = **38.7%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1308,6 +1335,15 @@ of 198 = **39.4%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is still 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-07, later] Recomputed with the `NE` thread, in the same commit
+> as its row.** Seven rows were signed and six adjudicated: five held, none
+> thinly, and one refuted. One was reported. None of its bands was set on a
+> development set, and none replicates a closed row.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is still 0.1 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1387,6 +1423,8 @@ which owns all seven; and `MS` from
 [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md),
 which owns all seven; and `QU` from
 [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
+which owns all seven; and `NE` from
+[`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
 which owns all seven.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
@@ -4541,6 +4579,23 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
        calls.
 
      [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md).
+     **[NOTE 2026-12-07, later] And the guard's nested rules, kept or set aside
+     by a reviewer's answers, measured by `PLAN_NESTED.md`.** On the same three
+     bases and the declared ranking, each rule nested in a rule of a
+     higher-ranked queue was kept unless the answers in its reach spoke against
+     it.
+     - **Fifty chosen answers at arriving tickets beat keep and the guard**
+       (`NE-a` and `NE-b` hold), **beat drawing** (`NE-c` holds), **and beat
+       the best ranking and at once** (`NE-d` holds). In two runs they kept the
+       loop's rule for the exception, which the guard had set aside with the
+       rest.
+     - **They gain outside the keyword half too** (`NE-e` holds), **and leave
+       `ONCALL_ESCALATION` where keep has it** (`NE-f` refuted).
+     - **What is open now**: a reviewer who errs, both levers chosen by answers
+       together, and other bases are free. The model as reviewer, and a loop
+       that asks before such a rule is born, take calls.
+
+     [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md).
 
    All three are read above.
 

@@ -184,7 +184,10 @@ the same day too**, and the item it answers is struck in place. **Questions
 chosen to split the rankings of the loop's own rules closed on December 7,
 2026**: `PLAN_QUESTIONS.md`, seven signed rows, two held, four refuted and one
 reported, written up in `results_questions/`. The item it answers is struck in
-place.
+place. **A reviewer's answers deciding which of the loop's nested rules it keeps
+closed the same day**: `PLAN_NESTED.md`, seven signed rows, five held, one
+refuted and one reported, written up in `results_nested/`. The two items it
+answers are struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -196,6 +199,21 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A reviewer's answers deciding which of the loop's nested rules it keeps.**
+  December 7, 2026, `PLAN_NESTED.md`, free. The rules of
+  `PLAN_CORRECTIONS.md`'s three L final bases nested in a rule of a queue the
+  declared ranking puts above their own were grouped in units. Each unit was
+  kept unless the hidden policy's answers in its reach spoke against it. The
+  tickets were chosen in the units' reaches, beside drawn tickets, at the
+  optimizer audit's label budgets.
+  - **Fifty chosen answers at arriving tickets beat keeping every such rule and
+    setting them all aside**, in every run, labels and yes-or-no answers alike.
+  - **They beat drawing, any ranking of the queues and compiling at once**, in
+    every run.
+  - **They gained outside the keyword half too, and left the rarest queue where
+    keep has it.**
+
+  What it leaves is in its own section below. `results_nested/`.
 - **Questions chosen to split the rankings of the loop's own rules.** December
   7, 2026, `PLAN_QUESTIONS.md`, free. Every ranking of the eight queues, made
   into an order of `PLAN_CORRECTIONS.md`'s three L final bases, was scored by
@@ -721,6 +739,81 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_NESTED.md` opens and does not resolve
+
+Closed December 7, 2026. It kept or set aside the rules of
+`PLAN_CORRECTIONS.md`'s three L final bases that lie inside a rule of a queue
+the declared ranking puts above their own, by the hidden policy's answers.
+- **The units.** Such rules were grouped by queue and extension. Broadest
+  first, a unit was set aside when the answers in its reach, weighed by their
+  cells, spoke against it, and kept otherwise.
+- **The arms.** The chosen arm asked in the reach of the unit it had asked
+  least, at its heaviest cell not yet asked. Twenty-five nested draws for each
+  pool and kind asked at random.
+- **The questions.** There were two pools, the arriving tickets such a rule
+  matches and every point one matches. There were two kinds, a label and a yes
+  or no about the base's own decision, read at 10, 50, 100 and 251 questions.
+  Free.
+
+Fifty chosen answers at arriving tickets beat keeping every such rule and
+setting them all aside, in every run, labels and yes-or-no answers alike. They
+beat drawing, the best ranking and compiling at once, and gained outside the
+keyword half too. Most of the gain lies in the keyword half. In two runs of
+three the answers kept the loop's rule for the exception there, and set aside
+the rules that took the security queue's points. In the third they kept a broad
+rule whose reach holds the exception beside the security queue's tickets, and
+over the space the drawn tickets that set it aside did better. The rarest
+queue's recall tied keep's in every run. What that leaves:
+
+- **Whether a unit's cells hold points of two queues.** In L r2 `R0120`'s reach
+  holds the exception's pro tickets beside business and enterprise ones. The
+  chosen arm asked each cell once, at one point, and its first answers there
+  named the exception's queue. The record keeps each question's ticket and
+  answer, not the queues inside a cell. Free.
+- **A selector that asks a cell again where its answers could disagree.** Over
+  the space in L r2, drawing beat the chosen arm from fifty answers on, and the
+  draws that set `R0120` aside decided more than every draw that kept it. Free.
+- **The rarest queue at the arriving tickets.** In L r1 the unit that holds
+  `ONCALL_ESCALATION` back is set aside by 251 answers over the space, and kept
+  with every arriving ticket labelled. A selector that weighs the rarest queue's
+  points, or a pool that reaches them, is not run. Free.
+- **What §11 of the plan declared, none of which ran.**
+  - **A reviewer who errs**: the oracle's answers, flipped at a fixed rate.
+    Free.
+  - **The model as reviewer**, with level 3's manual. Calls.
+  - **The births**: a loop that keeps such a rule from being born, or asks as it
+    goes. Calls, and a plan.
+  - **Both levers chosen by answers**: a ranking from `PLAN_QUESTIONS.md`'s
+    questions and units from these. Only their ceiling, read with the truth at
+    every point, is read. Free.
+  - **Less than a rule.** Setting a rule aside on part of its region is writing
+    a new rule.
+  - **Other bases**: `PLAN_RANKED.md`'s K bases, where containment is what is
+    left, and rung 1's. Free.
+  - **The best set of units.** The builder is greedy, and a search over sets,
+    capped by a bound of its own, is not run. Free.
+  - **A guard without the truth**, whose line still has to be set before it is
+    read. Free.
+
+Lessons it leaves:
+
+- **Setting a rule aside is not an order.** In L r3 every chosen configuration
+  decides more than the bound on every order of the base's rules. A lever on
+  which rules stand is capped by its own headroom, not by the orders' bound.
+- **A ticket speaks for its cell.** §6.4 named `R0120` before the signature.
+  `NE-a` held in L r2 all the same, and the readings show where the unit cost.
+- **The arriving tickets hold too few of the rarest queue's points.** The rows
+  read the space, and the answers came from the arrivals. A plan that bands a
+  rare queue on answers at arriving tickets should count, before signature, how
+  few fall in the reaches it needs.
+- **The expectation for the keyword half was a reading of the policy.** §0 said
+  the drafter had read `harness/hidden_policy.py`, and its bet lay outside the
+  keyword half. All six rows came out as expected.
+- **A record that keeps its fractions only as text cannot be checked in bold.**
+  A scorer should write a decimal beside each exact fraction it adjudicates.
+
+---
+
 ## What `PLAN_QUESTIONS.md` opens and does not resolve
 
 Closed December 7, 2026. It scored every ranking of the eight queues by the
@@ -768,8 +861,11 @@ ranking does, and what they miss lies outside it. What that leaves:
   - **The model as reviewer**, with the catalogue or with the manual. Calls.
   - **Questions asked inside the loop**, with the order chosen again as they
     come, while the base grows. Calls.
-  - **The second lever**: each rule nested in a rule of another queue, kept or
-    set aside, asked where the nested rule and its container disagree. Free.
+  - ~~**The second lever**: each rule nested in a rule of another queue, kept or
+    set aside, asked where the nested rule and its container disagree.~~ **Run
+    on 2026-12-07 as `PLAN_NESTED.md`, free** (`FINDINGS_NESTED.md`). Fifty
+    chosen answers beat keep, the guard, drawing, any ranking of the queues and
+    at once, in every run (`NE-a`, `NE-b`, `NE-c` and `NE-d` hold).
   - **A generator of repairs.** The December reading's repairs were new rules in
     the DSL, and here no rule is written. Free.
   - **Other classes of order**, such as waiting or a ranking for each layer,
@@ -2222,6 +2318,11 @@ learner of the labels alone matched the loop. What that leaves:
   **[NOTE 2026-12-02] With a few chosen bits of truth instead**, a guard could
   ask where a nested rule and its container disagree: *What the outside reading
   of December 2026 proposes*, below.
+  **[NOTE 2026-12-07] Those bits were asked by `PLAN_NESTED.md`.** Fifty chosen
+  answers beat keep and the guard in every run. In two runs they kept the
+  loop's rule for the exception, which the guard set aside
+  (`FINDINGS_NESTED.md`). A guard without the truth is still open here, and its
+  line still has to be set before it is read.
 - **What the rules the guard set aside outside the keyword decided.** The
   largest group was `T1_GENERAL`'s. Free on the records.
 - ~~**Why the declarations put `BILLING_SPECIALIST` low.**~~ **Read POST-RUN on
@@ -4294,10 +4395,20 @@ records point at.** Free, on records already kept.
       turns the other way.
 
     What it leaves is in *What `PLAN_QUESTIONS.md` opens*.
-  - **Each rule nested in a rule of another queue, kept or set aside.** The
-    replayed guard could not tell the loop's exceptions from its errors
+  - ~~**Each rule nested in a rule of another queue, kept or set aside.**~~
+    **Run on 2026-12-07 as `PLAN_NESTED.md`, free** (`FINDINGS_NESTED.md`).
+    The replayed guard could not tell the loop's exceptions from its errors
     without the truth. An answer where the nested rule and its container
     disagree can.
+    - **Fifty chosen answers at arriving tickets beat keep and the guard in
+      every run** (`NE-a` and `NE-b` hold), **and beat drawing** (`NE-c`
+      holds).
+    - **They beat the best ranking and at once** (`NE-d` holds). In one run
+      they decide more than any order of the base's rules.
+    - **They gain outside the keyword half** (`NE-e` holds), **and leave the
+      rarest queue where keep has it** (`NE-f` refuted).
+
+    What it leaves is in *What `PLAN_NESTED.md` opens*.
 - **Why the question matters there.** One pair carries most of what the loop's
   declared ranking lacks, `T3_ENGINEERING` against `ACCOUNT_MANAGER`. Most
   strict votes for the first named the worse rule, its votes outnumbered the
