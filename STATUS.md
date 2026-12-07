@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 6, 2026. **Not a history** — that is the four
+What is known, as of December 7, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -37,8 +37,9 @@ What is known, as of December 6, 2026. **Not a history** — that is the four
 [`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md),
 [`results_decided/FINDINGS_DECIDED.md`](results_decided/FINDINGS_DECIDED.md),
 [`results_reported/FINDINGS_REPORTED.md`](results_reported/FINDINGS_REPORTED.md),
-[`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md) and
-[`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md),
+[`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
+[`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md) and
+[`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -106,7 +107,10 @@ in `PLAN_REPORTED.md`**: seven more, closed on 2026-12-02 — plus **a first-cal
 text that gets a missing default written whole, in `PLAN_DEFAULT.md`**: seven
 more, closed on 2026-12-04 — plus **the loop that tells its first call, at an
 impasse, to write a missing rule that holds others whole, beside the impasse
-notice's loop, in `PLAN_MISSING.md`**: seven more, closed on 2026-12-06.
+notice's loop, in `PLAN_MISSING.md`**: seven more, closed on 2026-12-06 —
+plus **questions chosen to split the rankings of the loop's own rules, answered
+by the hidden policy, in `PLAN_QUESTIONS.md`**: seven more, closed on
+2026-12-07.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -774,6 +778,33 @@ third recovers 61% of what full supervision buys, on corpus test.
 >
 > The row stays as signed, and still rests on three runs an arm.
 > [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md), *One thing Stage C left free*.
+>
+> **[NOTE 2026-12-07] A reviewer's answers at chosen arriving tickets come close
+> to the order the loop lacks, and fall short of a comparator in one run each.**
+> [`PLAN_QUESTIONS.md`](PLAN_QUESTIONS.md) scored every ranking of the eight
+> queues, made into an order of `PLAN_CORRECTIONS.md`'s three L final bases, by
+> the hidden policy's answers at tickets chosen where the leading rankings
+> split. Drawn tickets were scored beside them. Free.
+> - **Fifty chosen yes-or-no answers at arriving tickets** decide 0.7553, 0.6792
+>   and 0.6173 of the space. That is 0.0031 below at once in L r1 (`QU-a`
+>   refuted), and 0.0069 below the declared ranking in L r2 (`QU-b` refuted).
+> - **Choosing beat drawing there at fifty, in every run** (`QU-c` holds,
+>   thin).
+> - **Ten answers pointed the wrong way in L r2** (`QU-d` refuted). Every
+>   ranking they left puts `T2_TECHNICAL` first.
+> - **251 labels at arriving tickets came within half a point of the best
+>   ranking** (`QU-e` holds). In L r1 their top set's median ranking puts
+>   `ONCALL_ESCALATION` last. It recalls 0.0159 of that queue over the space,
+>   where the best ranking recalls 0.4667.
+> - **Asked anywhere, the chosen yes or no did worse than at the arriving
+>   tickets** (`QU-f` refuted, the bet). It asked a few heavy cells again and
+>   again, and its top set never changed after fifty. Drawn questions over the
+>   space beat it.
+>
+> So answers at chosen tickets decide the keyword half as the best ranking
+> does, from fifty on. What they miss lies outside it, and a share near the best
+> can hide the rarest queue.
+> [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md).
 
 ---
 
@@ -822,7 +853,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and forty-five rows have been signed before the figures they name existed. This
+**Two hundred and fifty-two rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -891,7 +922,8 @@ a count behind it.
 | **RP** · the rule notice in the loop (§0 of `PLAN_REPORTED.md`) — *one row replicates a closed thread's figure* | 7 | 6 | **2** | 0 | 4 | 1 |
 | **DF** · a text for the missing default (§0 of `PLAN_DEFAULT.md`) — *one row replicates a closed thread's figure* | 7 | 6 | **3** | 0 | 3 | 1 |
 | **MS** · the sentence in the loop (§0 of `PLAN_MISSING.md`) — *one row replicates a closed thread's verdict* | 7 | 5 | **1** | 0 | 4 | 1 |
-| **total** | **245** | **205** | **76** | **2** | **127** | **36** |
+| **QU** · questions chosen to split the rankings (§0 of `PLAN_QUESTIONS.md`) | 7 | 6 | **4** | 0 | 2 | 1 |
+| **total** | **252** | **211** | **80** | **2** | **129** | **37** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -901,7 +933,7 @@ a count behind it.
 `QA-d`, `QA-e`, `FM-b`, `RR-d`, `RL-b`, `RL-e`, `RL-f`, `CH-c`, `PL-e`,
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
 `CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`,
-`MS-b`.
+`MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -914,11 +946,12 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `WR-e`, `HV-a`, `HV-b`, `HV-d`, `HV-e`, `CR-a`, `CR-c`, `CR-d`, `RK-a`, `RK-b`,
 `RK-c`, `RK-d`, `RK-e`, `CA-a`, `CA-b`, `CA-c`, `CA-f`, `IM-a`, `IM-b`, `IM-d`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
-`RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`.
+`RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
+`QU-e`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
-`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`.
+`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -953,16 +986,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 76 of 205 = **37.1%**
-refuted; without them, 74 of 199 = **37.2%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 80 of 211 = **37.9%**
+refuted; without them, 78 of 205 = **38.0%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 76 of 198 = **38.4%** and 74
-of 192 = **38.5%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 80 of 204 = **39.2%** and 78
+of 198 = **39.4%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1266,6 +1299,15 @@ of 192 = **38.5%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is still 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-07] Recomputed with the `QU` thread, in the same commit as its
+> row.** Seven rows were signed and six adjudicated: four refuted and two held,
+> one of the two thinly. One was reported. None of its bands was set on a
+> development set, and none replicates a closed row.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is still 0.1 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1343,6 +1385,8 @@ which owns all seven; and `DF` from
 [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
 which owns all seven; and `MS` from
 [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md),
+which owns all seven; and `QU` from
+[`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
 which owns all seven.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
@@ -4480,6 +4524,23 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
 
      [`results_ranked/FINDINGS_RANKED.md`](results_ranked/FINDINGS_RANKED.md),
      *One thing L r2's loss left free*.
+     **[NOTE 2026-12-07] And the ranking found by a reviewer's answers, measured
+     by `PLAN_QUESTIONS.md`.** Every ranking of the eight queues was scored by
+     the hidden policy's answers at tickets chosen where the leading rankings
+     split, on the three L final bases.
+     - **Fifty yes-or-no answers at arriving tickets** missed at once in L r1,
+       by 0.0031, and the declared ranking in L r2, by 0.0069 (`QU-a` and
+       `QU-b` refuted). Choosing beat drawing there (`QU-c` holds, thin).
+     - **251 labels came within half a point of the best ranking** (`QU-e`
+       holds), and in L r1 lost `ONCALL_ESCALATION` doing so.
+     - **Over the space the chosen arm asked the same cells again**, and did
+       worse than at the arriving tickets (`QU-f` refuted).
+     - **What is open now**: a selector that does not ask a cell again, and the
+       rarest queue's recall beside the share, are free. A reviewer who errs is
+       free. The model as reviewer, and questions asked inside the loop, take
+       calls.
+
+     [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md).
 
    All three are read above.
 

@@ -2437,6 +2437,68 @@ one pull request. No run met a refusal for the rate or an outage. A watch, at
 Sergi's request, read the supervisor's log and pid alone and told him as each
 run ended. The merge waited for Sergi's word.
 
+**`PLAN_QUESTIONS.md` closed on 2026-12-07: questions chosen to split the
+rankings of the loop's own rules.** Six signed rows adjudicated, two held and
+four refuted, and one reported. Sergi signed §0 on 2026-12-07, before any figure
+it governs existed.
+- **What it asked.** It scored every ranking of the eight queues, each made into
+  an order of `PLAN_CORRECTIONS.md`'s three L final bases by
+  `corrections/hierarchy.py`'s pulled construction, by the hidden policy's
+  answers at tickets chosen where the leading rankings split.
+  - **The kinds** are a yes or no about a queue, and a label. **The pools** are
+    the arrivals' contested tickets and every contested point of the space.
+  - **Beside the chosen arm** stand seeded draws from the same pool, at the
+    optimizer audit's label budgets.
+- **Where it is written up.** The record is
+  `results_questions/FINDINGS_QUESTIONS.md`, and `STATUS.md` indexes its
+  figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_QUESTIONS.md` and no other plan, and counts every
+  such line.
+- **What it calls.** `corrections/`, `manual/`, `escalations/`, `reuse/` and
+  `rung2/` are called by it and not edited. `questions/select.py` names no truth
+  and imports only what it is handed, and a test pins it.
+
+The first command is blocking and writes nothing:
+
+    python3 -m questions.score --dry-run          # QU-g1..QU-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m questions.score   # QU-a to QU-f, the readings of QU-g
+
+**Asked where the leading rankings split, a few answers at the arriving tickets
+came close to compiling at once and to the loop's own votes, and missed each in
+one run** (`QU-a` and `QU-b` refuted). **Choosing beat drawing there** (`QU-c`
+holds, thin), **and labels came near the best ranking** (`QU-e` holds). The
+policy is no ranking: in two runs its answers at every arriving ticket point a
+little away from the best.
+
+**Over the space the chosen arm did worse** (`QU-f` refuted, the drafter's bet).
+Its selector valued a question by its cell's weight, and a cell of the space can
+be asked at many points. So it asked the heaviest cells again, its top set
+stopped changing early, and drawing did better. §0 had seen that concentration
+under stand-ins and bet against it. A selector that can ask a cell again should
+band what a cell asked again buys.
+
+**A share near the best can hide the rarest queue.** In one run the top set that
+held `QU-e` put `ONCALL_ESCALATION` near the bottom, and recalled almost none of
+it. A plan that bands a share of the space should band the rarest queue's recall
+beside it.
+
+**Few answers can leave the wrong rankings standing, not too many.** §0 read
+`QU-d`'s refutation as ten answers leaving too many rankings. In the run that
+refuted it they left few, all with one wrong queue first. A plan that bands a
+top set after few answers should read what its rankings share.
+
+**A pair a pool never asks need not be one its answers leave open.** §0 trusted
+`QU-e`'s refutation most, on a run whose arriving tickets never part
+`SECURITY_INCIDENT` from two queues. The pairs the pool does ask ordered them
+all the same. Before betting on a pair a pool cannot see, read what the pairs
+it does see order around it.
+
+**A definition of done that asks for a clean tree cannot be met in Sergi's
+sandbox.** Its placeholder files sit untracked in the root and set `git_dirty`.
+A plan's §10 should ask for `code_dirty` false.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
