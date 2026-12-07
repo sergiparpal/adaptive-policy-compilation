@@ -1,10 +1,13 @@
 # PLAN_ERRING — the nested rules' lever, answered by a reviewer who errs
 
-**Status: drafted by Claude on 2026-12-07, unsigned.** Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored and
-no record is written until Sergi has signed §0.** The signature has to land
-before any figure named here exists, in its own commit, staged by name. Nothing
-here costs a call, and §9 says why the gate binds anyway.
+**Status: drafted by Claude on 2026-12-07, unsigned.** Sergi accepted §2's
+eight choices the same day. The package was then written, and its blocking
+checks run, before the signature (§0, *What writing the package showed*). Under
+hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it.
+**Nothing is scored and no record is written until Sergi has signed §0.** The
+signature has to land before any figure named here exists, in its own commit,
+staged by name. Nothing here costs a call, and §9 says why the gate binds
+anyway.
 
 **This plan exists because `PLAN_NESTED.md` left its reviewer perfect, and said
 so.**
@@ -82,6 +85,63 @@ pre-registrable, although it costs nothing.
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
+
+**[Added before signature, 2026-12-07] What writing the package showed.** Sergi
+accepted §2's eight choices on 2026-12-07, and the package was written the same
+day. Its checks were run before the signature.
+
+- **`ER-g1` to `ER-g3` pass**, with the suite green, in `python3 -m
+  erring.score --dry-run`. Its first launch failed `ER-g1` on the suite alone:
+  the README's row for `erring/score.py` had no writer behind it, since the
+  pattern by which the suite finds the tree's writers did not read the scorer's
+  own `dumps`. §9 widens it. The second launch passed, in seven and a half
+  minutes, the suite's length. The checks print whether each passes, the
+  published figures they reproduce where one disagrees, §1's counts, and what
+  the stand-ins' arms took.
+- **At rate 0 every shape's reviewer is `PLAN_NESTED.md`'s.** In every run, the
+  chosen arm of each kind under each shape asked the record's questions and got
+  its answers. It and the 25 draws of each kind set aside the record's units,
+  with its shares, at every budget: 56 arms a run.
+- **§1's units came back as the drafter read them**, in every run, and
+  `erring/plan.py` pins them.
+- **§1's count of the units one answer decides did not.**
+  - The draft counted seven units whose heaviest askable cell only ties the
+    rest. A tie keeps, so one answer there decides nothing alone.
+  - §1's table now counts 9, 11 and 8 units, where it said 12, 14 and 9. The
+    keyword units among them are unchanged.
+  - `ER-g1`'s recount found it, on its first launch.
+- **The reviewers err as §3 says**, on stand-in codes that read no truth.
+  - Every draw is a whole number of 2**-53, and the draws are the same drawn
+    twice and under three `PYTHONHASHSEED` values.
+  - Every reviewer, at every rate and in every shape, errs exactly where §3 says
+    and names what it says. At random it errs within 0.01 of its rate over the
+    space.
+- **In L r3 no rule of the base matches 50 points.**
+  - Neither lean decides a queue there, so a reviewer leaning either way cannot
+    err there, and answers the policy's queue (§3).
+  - No ticket of the arrivals' pool lies at one. §6.8 now says so.
+- **Every configuration installs.** Under two stand-in truths, keep's decisions
+  and the guard's, reviewers 0 to 4 answered at every rate above 0 and in every
+  shape, both kinds: 600 chosen arms a run. Every configuration they built, at
+  every budget, installed into a fresh rung 2 engine with every edge accepted.
+  The engine decided every point as the builder did.
+- **The stage ran end to end on an answer key that is not the policy's**: the
+  guard's decision at every point, which reads no truth. Its figures are that
+  key's, and none is a figure of this plan. It took 34 to 66 minutes a run,
+  the three runs side by side, and installed 7,422 to 13,481 configurations a
+  run into a fresh rung 2 engine, every edge accepted and every point decided
+  as the builder did. §1 carries the cost.
+- **What was printed while writing it, and is read by no line**: §1's units and
+  counts, the stand-ins' arms' counts and seconds, the points no rule matches,
+  and the stage's seconds, configurations and size under the guard's key, with
+  where a profiled slice of it spent its seconds.
+- **Passages of the draft were made exact**, none in a row or a band:
+  - §3 says how a draw is read, and what a reviewer answers toward a lean that
+    decides nothing;
+  - §6.8 says a configuration decides every point some rule matches;
+  - §7 says what `ER-g1` to `ER-g3` check;
+  - §8 says what the stage keeps and what one move costs;
+  - §9 names the constants the package adds, and every line the plumbing adds.
 
 **Every row names its statistic, its denominator and its surface here, before
 any figure.**
@@ -474,9 +534,17 @@ answers and each line, on the exhaustive space.
 
 | run | units with an askable reach under keep | their reaches | units one cell decides | their reaches | keyword units among them |
 |---|---|---|---|---|---|
-| L r1 | 29 | 35,555 | 12 | 6,435 | none |
-| L r2 | 31 | 40,360 | 14 | 15,145 | `R0265`, 10,080; `R0048`, 2,520 |
-| L r3 | 17 | 27,215 | 9 | 1,740 | none |
+| L r1 | 29 | 35,555 | 9 | 5,625 | none |
+| L r2 | 31 | 40,360 | 11 | 14,125 | `R0265`, 10,080; `R0048`, 2,520 |
+| L r3 | 17 | 27,215 | 8 | 1,690 | none |
+
+- **[Corrected before signature, 2026-12-07] The draft counted ties.**
+  - It said 12, 14 and 9 units, of 6,435, 15,145 and 1,740 points.
+  - Seven of those units have a heaviest askable cell that only ties the rest:
+    `R0046`, `R0263` and `R0218` in L r1; `R0209`, `R0134` and `R0175` in
+    L r2; `R0080` in L r3.
+  - A tie keeps, so one answer there decides nothing alone.
+  - `ER-g1`'s recount found it. The keyword units are unchanged.
 
 - **Along `PLAN_NESTED.md`'s published configuration**, L r3's `R0016` is one
   too. Its heaviest askable cell weighs 75, against 60 for its four others.
@@ -501,12 +569,38 @@ answers and each line, on the exhaustive space.
   1/4, it took a tenth of a second for 203 label questions. It took three tenths
   for 210 yes-or-no questions.
 - **The chosen arms** number 3 shapes × 10 rates × 25 reviewers × 2 kinds, 1,500
-  a run. Each rebuilds after every answer.
+  a run. Each rebuilds after every answer. [Made exact before signature,
+  2026-12-07: the ten are the rates above 0. At rate 0 every reviewer is
+  `PLAN_NESTED.md`'s, so the stage builds that arm once a kind, 1,502 chosen
+  arms a run in all.]
 - **The drawn arms** are answered at 1/4 and 1/2 alone: 3 × 2 × 25 × 2 × 25,
   7,500 a run, each built at four budgets.
-- **The estimate.** The drafter puts it at about a quarter of an hour a run. It
-  will be measured with the package written, with stand-ins for the reviewer,
-  before signature.
+- **The estimate.** The drafter put it at about a quarter of an hour a run, to
+  be measured with the package written, with stand-ins for the reviewer, before
+  signature.
+
+**[Added before signature, 2026-12-07] Measured, with the package written.**
+- **The dry run** took seven and a half minutes, the suite's length. Its checks
+  took two to six and a half minutes a run beside the suite. `ER-g3`'s 600
+  chosen arms a run took 36 to 183 seconds, and installing the 225 to 646
+  configurations they reached took 75 to 178.
+- **The stage** was run end to end with the guard's decision at every point
+  standing in for the policy's queue, to time it and to check that it installs.
+  It took 34 to 66 minutes a run, the three runs side by side: between twice
+  and four and a half times the estimate.
+- **The time is the installs.**
+  - The stage installed 7,422 to 13,481 distinct configurations a run, at a
+    quarter to a third of a second each. Every edge was accepted, and the engine
+    decided every point as the builder did.
+  - The drawn arms ask every reviewer the same tickets, so each reviewer's
+    answers there build configurations of their own.
+  - In a slice of L r3 profiled under the same key, 200 drawn arms and 8 chosen
+    ones reached 438 configurations, and installing them took nine tenths of
+    the time.
+- **Its record** under that key would hold about 8 MB, the three runs together,
+  a table row a line.
+- No figure of that run was printed. Read against a stand-in, its shares say
+  nothing of the policy.
 
 ---
 
@@ -658,6 +752,15 @@ for r in 0 .. 24:
 
 They are drawn once, and every run, shape and rate reads them.
 
+**[Added before signature, 2026-12-07] Read exactly.** `random.random()` draws a
+whole number of 2**-53, and `erring/noise.py` reads each draw as that number:
+- a coin's twentieth is `floor(20 * coin)`, and a pick's seventh is
+  `floor(7 * pick)`, both computed on the whole number, so no float rounds;
+- every rate of §9 is a whole number `a` of twentieths, so `coin < p` exactly
+  when the twentieth is below `a`.
+
+`ER-g2` checks that every draw is such a number.
+
 **The reviewer** `(shape, p, r)` of a run answers at point `x`. Let `t` be the
 policy's queue at `x`:
 
@@ -674,6 +777,13 @@ A configuration's decision at `x` is its decision at `x`'s cell, as
 
 - **At `p` = 0** it answers `t` everywhere, which is `PLAN_NESTED.md`'s reviewer.
 - **Toward a lean**, where the lean's decision is `t`, the reviewer answers `t`.
+- **[Added before signature, 2026-12-07] Toward a lean that decides nothing**,
+  the reviewer answers `t` too. Where no rule of the base matches a point,
+  neither configuration decides a queue there, and the reviewer has no other
+  queue to name.
+  - That is 50 points of L r3, and none of L r1 or L r2.
+  - No ticket of the arrivals' pool lies at one: the pool's cells are those
+    some candidate matches.
 
 **The questions** are `nested.select.question`'s:
 - a label answers the reviewer's queue at the ticket;
@@ -696,10 +806,19 @@ A configuration's decision at `x` is its decision at `x`'s cell, as
 - **What a configuration moves**: the units it sets aside that `PLAN_NESTED.md`'s
   configuration at the same budget keeps, and the units it keeps that that one
   sets aside.
+  - **[Added before signature, 2026-12-07] What one move costs.** Each unit
+    some configuration moves is also moved alone, from `PLAN_NESTED.md`'s
+    configuration at the same kind and budget.
+  - The points that one move gains or loses are read over the space, in each
+    half and on the arrivals.
 
 **The sets read**, for each run:
 - **the chosen arms**: 3 shapes × 10 rates × 25 reviewers × 2 kinds, 1,500. Each
   is read at 10, 50, 100 and 251 answers, or where it stopped;
+  - [added before signature, 2026-12-07] each is replayed, as `NE-g2` replays
+    the stand-ins';
+  - `PLAN_NESTED.md`'s chosen arm of each kind, the reviewer at rate 0, is read
+    once beside them, and every move is read from its configurations;
 - **the drawn arms**: at 1/4 and 1/2, 3 × 2 × 25 × 2 × 25, 7,500. Each is read at
   the same four budgets.
 
@@ -832,8 +951,10 @@ unit's answers would err together (§11).
   units each configuration moves.
 
 **6.8 — A configuration never abstains.**
-- Every point is decided, so every error is silent
+- Every point some rule matches is decided, so every error is silent
   ([`ARBITRATION_REPORT.md`](ARBITRATION_REPORT.md) §0 and §3, level 3).
+  [Made exact before signature, 2026-12-07: in L r3 no rule matches 50 points,
+  and no ticket of the pool lies there.]
 - The answers each configuration decides against are the only alarm this plan
   has. Under a reviewer who errs, they also count the errors it overrules.
 - `ER-g` sets them beside the realized rate.
@@ -869,9 +990,17 @@ figure exists**.
     same shares.
   - The lines of §0 are `nested/plan.py`'s.
   - The units of §1's table carry §1's weights and answers.
+  - [Added before signature, 2026-12-07] **§1's counts recompute**, without the
+    truth: the units with an askable reach under keep, the units one answer
+    decides, their reaches, and the keyword units among them.
 - **ER-g2 — The reviewers err as §3 says, and the arms read no truth.**
+  - [Added before signature, 2026-12-07] **On stand-in codes.** Every check of
+    the reviewers is handed a seeded string of queues, drawn from
+    `random.Random(21999)`, which reads no truth, under each run's two leans,
+    for every reviewer, rate and shape.
   - **The coins.** Drawn twice, and under three `PYTHONHASHSEED` values, they are
-    equal.
+    equal. Each of the three runs in a process of its own, and the draws are
+    compared by a digest. Every draw is a whole number of 2**-53.
   - **The rates nest.** Wherever a reviewer errs at a rate, it errs at every
     higher one, and at random it names the same queue.
   - **At random**, an error never names the policy's queue. The share of the
@@ -882,15 +1011,21 @@ figure exists**.
   - **No truth by name.** `erring/noise.py` names no truth, in a name or in a
     string literal. It answers from the codes it is handed.
   - **Determinism.** Given the same reviewer, the chosen arm asks the same
-    questions twice.
+    questions twice, with a fresh builder each time, and replays.
 - **ER-g3 — Every configuration installs, and the builder decides as the
   engine.**
   - **The stand-ins.** Two stand-in truths: keep's decisions and the guard's.
     Each runs with errors at every rate and in every shape.
-  - **The check.** Every configuration the chosen arms build at 50 and at 251
-    installs into a fresh rung 2 engine, with every edge accepted. The engine
-    decides every point as the builder does. That is `NE-g3`'s installation,
-    `nested/gates.py`'s `installs`, called.
+    - [Added before signature, 2026-12-07] Reviewers 0 to 4 answer at every
+      rate above 0 and in every shape, both kinds: 600 chosen arms a run.
+    - Where no rule of the base matches a point, the stand-in truth is
+      `ER-g2`'s seeded queue.
+  - **The check.** Every configuration the chosen arms build at every budget,
+    10, 50, 100 and 251, installs into a fresh rung 2 engine, with every edge
+    accepted. The engine decides every point as the builder does. That is
+    `NE-g3`'s installation, `nested/gates.py`'s `installs`, called. [Made exact
+    before signature, 2026-12-07: the draft named 50 and 251 alone.]
+  - Every reach the builder met lies inside its unit's extension.
 - **ER-g4 — The signature**, §9.
 
 ---
@@ -911,6 +1046,23 @@ Then, for each run:
 
 Then `ER-a` to `ER-f`, each with its label.
 
+**[Added before signature, 2026-12-07] What the stage keeps, and what stops it.**
+- **Every configuration the stage reads is installed first**, into a fresh rung
+  2 engine, through `nested/score.py`'s `Installed`, as `PLAN_NESTED.md`'s stage
+  installed its own. One refused, or decided otherwise than the builder, stops
+  the stage before it writes: that is an instrument failure, not a row.
+- **Every chosen arm is replayed**, and one that does not replay stops the
+  stage.
+- **The record keeps every configuration once**, in a table per run: the units
+  it sets aside, and the points it decides right over the space, in each half,
+  on the arrivals and by queue.
+- **Every arm is a row**: where it stopped, and at each budget its
+  configuration's place in that table, the answers asked, those wrong, and
+  those the configuration decides against.
+- **The chosen arms at 1/4 keep their first 50 questions**, with the unit each
+  was for and its answer.
+- Tables are written one row a line.
+
 **ER-g, reported:**
 
 - **Every shape, rate, kind and budget**, each run:
@@ -924,7 +1076,9 @@ Then `ER-a` to `ER-f`, each with its label.
   count of reviewers above, at every budget.
 - **What each configuration moves** from `PLAN_NESTED.md`'s at the same budget:
   - the units, and how many reviewers move each;
-  - the points each move costs or gains.
+  - the points each move costs or gains. [Made exact before signature,
+    2026-12-07: each configuration's points against `PLAN_NESTED.md`'s, and
+    each unit moved alone from `PLAN_NESTED.md`'s configuration, §3.]
 - **The realized rate** on the asked tickets, by shape, kind and rate, beside the
   rate over the space.
 - **The answers each configuration decides against**, beside its realized rate:
@@ -976,6 +1130,15 @@ pinned by tests:**
   - `ER-e`: toward the guard, labels, `NE-a`'s line.
   - `ER-f`: toward keep, yes or no, `NE-a`'s line.
 - **`ER-g2`'s tolerance** on a reviewer's rate over the space: `0.01`.
+- **[Added before signature, 2026-12-07] The package's own.**
+  - `TWENTIETHS = 20`: every rate is a whole number of twentieths (§3).
+  - `THIN_COUNTS = (19, 20)`: §0's thin label.
+  - `ER-g3`'s stand-in truths, `STAND_INS = ("keep", "guard")`, answered by
+    reviewers 0 to 4, `STAND_IN_REVIEWERS = 5`.
+  - `ER-g2`'s stand-in codes, drawn from `random.Random(21999)`, the seed below
+    the reviewers'.
+  - §1's units, `UNITS_TABLE`, and its counts, `ONE_CELL`, which `ER-g1`
+    reads again.
 
 **The layout**, built before signature so that the checks can run first. The
 naming is Sergi's to overrule:
@@ -995,7 +1158,13 @@ results_erring/FINDINGS_ERRING.md
 - `erring` joins `CODE_ROOTS` in `harness/provenance.py`, and the roots the
   oracle scan walks in `tests/test_oracle_separation.py`.
 - The README's table of writers gains `erring/score.py`'s row, and its list of
-  dry runs gains the command.
+  dry runs gains the command. [Made exact before signature, 2026-12-07: its
+  tree and its table of tests gain their lines too.]
+- [Added before signature, 2026-12-07.] **The pattern by which the suite finds
+  the tree's writers reads a module's own `dumps` too**, in
+  `tests/test_writer_lists.py` and `tests/test_provenance.py` alike.
+  `erring/score.py` writes its tables one row a line through a `dumps` of its
+  own, and the narrower pattern did not see it.
 - **The list of modules allowed to see the oracle does not grow.**
 
 ---
