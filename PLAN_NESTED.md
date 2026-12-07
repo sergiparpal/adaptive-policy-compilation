@@ -313,6 +313,12 @@ auditable.**
   - `manual/instrument.py` and `questions/candidates.py`;
   - `reuse/plan.py`, for the form of a free plan's gate;
   - the threads of `tests/test_prose_tables.py`.
+- **Counted on 2026-12-07, after the expectations below were written and before
+  signature** (§1): the selections' make-up under the two stand-in reviewers,
+  and the stage's cost with the guard's decisions standing in for the reviewer.
+  Neither reads the truth. The drafter also checked that the best ranking,
+  nothing set aside, reproduces `hierarchy.json`'s published share, which
+  `NE-g1` now checks. The expectations were not revised after them.
 - **Not seen, because nobody has computed them**:
   - any configuration built from any answer, in any arm, pool or run;
   - which queue the truth gives at any point of any reach, beyond the keyword
@@ -499,26 +505,116 @@ arrivals there.
 | L r2 | 1,122 | 63 | 499 | 46 | 30,220 | 10, 30, 90, 820 |
 | L r3 | 1,076 | 70 | 425 | 55 | 30,928 | 10, 30, 87, 1,640 |
 
-**The selections' make-up, not counted yet.**
-- **Why it is not counted.** `PLAN_ESCALATIONS.md`'s `J-d` was banded on a
-  selection whose make-up nobody had counted, and `IDEAS.md` asks a plan to
-  count in §1 what its selector selects. The chosen arm reads the answers, so
-  its make-up under the reviewer reads the truth, and cannot be counted before
-  signature.
-- **What can be counted.** Once §2's choices are settled, the package's dry run
-  counts the following, and they are entered here, dated, before signature:
-  - each run's, pool's and kind's first chosen question, which reads no answer;
-  - the chosen arm's first 251 questions, with the answers coming from two
-    stand-in reviewers that read no truth. One answers with keep's decision, the
-    other with the guard's. For each stand-in:
-    - the questions' tickets in the keyword half;
-    - the units asked, and how many questions each got;
-    - their cells' weights;
-    - the *yes* among the yes or no;
-    - the answers that bore on no unit when they were asked;
-    - the units its configuration sets aside;
-  - the drawn arms' make-up, which reads no answer: their tickets in the keyword
-    half, and in some unit's reach under keep.
+**The selections' make-up, counted on 2026-12-07, before signature.**
+- **Why the reviewer's is not counted.** `PLAN_ESCALATIONS.md`'s `J-d` was
+  banded on a selection whose make-up nobody had counted, and `IDEAS.md` asks a
+  plan to count in §1 what its selector selects. The chosen arm reads the
+  answers, so its make-up under the reviewer reads the truth, and cannot be
+  counted before signature.
+- **What was counted instead.** The package's dry run counted what follows,
+  without the truth. Two stand-in reviewers answered the chosen arms, one with
+  keep's decision at the ticket and the other with the guard's. Neither is the
+  reviewer: the counts say what the selector does with answers of each shape,
+  not what it will ask under the policy.
+
+**The first question reads no answer**, so it is the reviewer's too. In every
+run and pool it lies in the keyword half, at the unit with the largest reach
+under keep: `R0061`, `R0120` and `R0104`. In L r1, `R0061` ties with `R0085`
+and comes first in the units' order. As a yes or no it asks about
+`T2_TECHNICAL`, the queue keep decides there.
+
+| run | pool | ticket | its cell's weight | unit |
+|---|---|---|---|---|
+| L r1 | the arrivals' | 131,880 | 150 | `R0061` |
+| L r1 | the space's | 129,460 | 400 | `R0061` |
+| L r2 | the arrivals' | 107,731 | 315 | `R0120` |
+| L r2 | the space's | 108,410 | 320 | `R0120` |
+| L r3 | the arrivals' | 85,054 | 315 | `R0104` |
+| L r3 | the space's | 86,520 | 1,015 | `R0104` |
+
+**The chosen arms after 50 answers.** *Both* marks a stand-in under which the
+label arm and the yes-or-no arm asked the same tickets and set aside the same
+units; its *yes* is the yes-or-no arm's. A cell's weight is its count of
+points.
+
+| run | pool | stand-in | kind | keyword tickets | units asked | most questions on one unit | cells' weight: median, most, sum | *yes* | units set aside |
+|---|---|---|---|---|---|---|---|---|---|
+| L r1 | the arrivals' | keep | both | 4 | 29 | 2 | 120, 840, 9,415 | 50 | 0 |
+| L r1 | the arrivals' | guard | yes or no | 4 | 33 | 2 | 125, 840, 9,770 | 0 | 33 |
+| L r1 | the arrivals' | guard | label | 4 | 34 | 2 | 150, 840, 10,020 | — | 32 |
+| L r1 | the space's | keep | both | 4 | 30 | 2 | 200, 840, 10,550 | 50 | 0 |
+| L r1 | the space's | guard | yes or no | 4 | 33 | 2 | 200, 840, 10,580 | 0 | 33 |
+| L r1 | the space's | guard | label | 4 | 34 | 2 | 200, 840, 10,910 | — | 32 |
+| L r2 | the arrivals' | keep | both | 8 | 31 | 2 | 60, 820, 6,200 | 50 | 0 |
+| L r2 | the arrivals' | guard | yes or no | 8 | 36 | 2 | 60, 820, 6,515 | 0 | 36 |
+| L r2 | the arrivals' | guard | label | 8 | 36 | 2 | 60, 820, 6,530 | — | 30 |
+| L r2 | the space's | keep | both | 8 | 32 | 2 | 65, 820, 7,015 | 50 | 0 |
+| L r2 | the space's | guard | yes or no | 8 | 38 | 2 | 60, 820, 6,885 | 0 | 38 |
+| L r2 | the space's | guard | label | 8 | 38 | 2 | 60, 820, 6,895 | — | 31 |
+| L r3 | the arrivals' | keep | both | 5 | 17 | 5 | 90, 420, 6,409 | 50 | 0 |
+| L r3 | the arrivals' | guard | both | 9 | 21 | 3 | 90, 1,640, 9,451 | 0 | 21 |
+| L r3 | the space's | keep | both | 4 | 17 | 4 | 75, 1,015, 7,324 | 50 | 0 |
+| L r3 | the space's | guard | both | 9 | 21 | 3 | 105, 1,640, 12,979 | 0 | 21 |
+
+**The same after 251 answers, or where the arm stopped.**
+
+| run | pool | stand-in | kind | stopped at | keyword tickets | units asked | most questions on one unit | cells' weight: median, most, sum | *yes* | units set aside |
+|---|---|---|---|---|---|---|---|---|---|---|
+| L r1 | the arrivals' | keep | both | 203 | 18 | 29 | 36 | 30, 840, 15,785 | 203 | 0 |
+| L r1 | the arrivals' | guard | yes or no | — | 38 | 33 | 35 | 30, 840, 18,785 | 0 | 33 |
+| L r1 | the arrivals' | guard | label | — | 36 | 34 | 33 | 30, 840, 19,365 | — | 32 |
+| L r1 | the space's | keep | both | — | 33 | 30 | 17 | 60, 840, 25,975 | 251 | 0 |
+| L r1 | the space's | guard | yes or no | — | 24 | 33 | 12 | 55, 840, 26,275 | 0 | 33 |
+| L r1 | the space's | guard | label | — | 24 | 34 | 12 | 60, 840, 26,840 | — | 32 |
+| L r2 | the arrivals' | keep | both | 192 | 27 | 31 | 46 | 25, 820, 10,720 | 192 | 0 |
+| L r2 | the arrivals' | guard | yes or no | 233 | 39 | 36 | 46 | 20, 820, 12,645 | 0 | 36 |
+| L r2 | the arrivals' | guard | label | 231 | 39 | 36 | 46 | 20, 820, 12,655 | — | 30 |
+| L r2 | the space's | keep | both | — | 52 | 32 | 13 | 40, 820, 20,160 | 251 | 0 |
+| L r2 | the space's | guard | yes or no | — | 44 | 38 | 11 | 35, 820, 20,125 | 0 | 38 |
+| L r2 | the space's | guard | label | — | 44 | 38 | 11 | 35, 820, 20,180 | — | 31 |
+| L r3 | the arrivals' | keep | both | 76 | 10 | 17 | 11 | 75, 420, 8,329 | 76 | 0 |
+| L r3 | the arrivals' | guard | both | 135 | 52 | 21 | 37 | 75, 1,640, 16,275 | 0 | 21 |
+| L r3 | the space's | keep | both | — | 78 | 17 | 78 | 75, 1,015, 24,400 | 251 | 0 |
+| L r3 | the space's | guard | both | — | 76 | 21 | 26 | 75, 1,640, 36,413 | 0 | 21 |
+
+- **The arm spreads its first fifty questions over the units.** After 50, no
+  unit had more than two questions in L r1 and L r2, or more than five in L r3.
+- **Under keep's answers nothing is set aside, at any budget.** The arms on the
+  arrivals' pool stop at 203, 192 and 76 answers, once no reach under keep holds
+  a cell the pool can still ask.
+- **Under the guard's answers**, the yes-or-no arms set aside every unit they
+  asked. The label arms set aside fewer: 32 of 34 units in L r1, on either
+  pool; 30 of 36 and 31 of 38 in L r2, on the arrivals' pool and the space's;
+  and all 21 in L r3. On the arrivals' pool the arms stop at 231 to 233
+  answers in L r2, and at 135 in L r3.
+- **No *yes* under the guard's answers**, at any budget: every ticket those
+  arms asked lies where keep and the guard decide apart. Under keep's, every
+  answer is a *yes* by construction.
+- **Every chosen question bore on a unit when it was asked**, under both
+  stand-ins, in every arm: the chosen arm asks only inside a reach of the
+  configuration it has built. That count is read on the draws.
+
+**The drawn arms**, which read no answer. Each entry gives the least, the
+median and the most over the 25 draws.
+
+| run | pool | kind | keyword tickets after 50 | after 251 | tickets in some unit's reach under keep, after 50 | after 251 |
+|---|---|---|---|---|---|---|
+| L r1 | the arrivals' | label | 1, 3, 5 | 7, 11, 19 | 13, 21, 28 | 90, 104, 116 |
+| L r1 | the arrivals' | yes or no | 0, 2, 6 | 5, 11, 16 | 13, 21, 29 | 87, 102, 114 |
+| L r1 | the space's | label | 15, 23, 32 | 98, 118, 129 | 11, 20, 26 | 85, 100, 119 |
+| L r1 | the space's | yes or no | 14, 23, 31 | 98, 118, 132 | 13, 19, 27 | 82, 101, 118 |
+| L r2 | the arrivals' | label | 0, 3, 7 | 8, 14, 22 | 12, 19, 23 | 82, 95, 105 |
+| L r2 | the arrivals' | yes or no | 1, 3, 5 | 8, 14, 19 | 10, 20, 25 | 83, 99, 113 |
+| L r2 | the space's | label | 19, 26, 32 | 113, 131, 148 | 14, 23, 28 | 97, 112, 125 |
+| L r2 | the space's | yes or no | 20, 26, 32 | 114, 132, 147 | 13, 22, 26 | 91, 110, 127 |
+| L r3 | the arrivals' | label | 0, 3, 10 | 8, 16, 21 | 2, 7, 11 | 25, 36, 47 |
+| L r3 | the arrivals' | yes or no | 1, 3, 6 | 11, 17, 24 | 3, 7, 12 | 28, 39, 53 |
+| L r3 | the space's | label | 25, 32, 38 | 147, 160, 174 | 9, 14, 20 | 51, 72, 84 |
+| L r3 | the space's | yes or no | 24, 31, 40 | 145, 161, 181 | 9, 15, 18 | 67, 76, 86 |
+
+- **A draw of fifty arriving tickets** holds two or three keyword tickets in the
+  median draw. It holds 19 to 21 tickets in some unit's reach under keep in
+  L r1 and L r2, and 7 in L r3. A chosen arm asks all fifty inside a reach.
 
 **The truth** enters only to answer, to score and to reproduce. It comes through
 `manual/instrument.py`'s `space_truth`, which reaches it through
@@ -534,6 +630,19 @@ which never names the truth. No module of this plan imports the oracle.
 - **The thin label** needs 300 more.
 
 That is about an hour and a quarter in all, before any caching.
+
+**Measured on 2026-12-07, with the package written.** The package keeps each
+configuration's decisions, and decides again only the moved unit's cells where
+the other rules' order stays put.
+- The dry run's checks took under a minute a run, beside the suite.
+- The stage was run end to end with the guard's decisions standing in for the
+  reviewer, to time it and to check that it installs. It took 84 to 127 seconds
+  a run, the three runs side by side.
+- It installed 355 to 454 distinct configurations a run into a fresh rung 2
+  engine, and three a run under the best ranking. Every edge was accepted, and
+  the engine decided every point as the builder did.
+- No figure of that run was printed. Read against a stand-in, its shares say
+  nothing of the policy.
 
 ---
 
@@ -918,6 +1027,8 @@ figure exists**.
     its recall by queue.
   - The guard reproduces `guard.json`'s share, and the points it gained and lost
     by queue.
+  - The best ranking's pulled order, nothing set aside, reproduces
+    `hierarchy.json`'s share, its right points and its halves, and installs.
   - §1's material recomputes.
   - The records hold §4's figures.
 - **NE-g2 — The selections read no truth.**
