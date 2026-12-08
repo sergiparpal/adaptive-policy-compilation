@@ -1,5 +1,35 @@
 # PLAN_AGAIN — the nested rules' lever, asked again where one answer decides a unit
 
+> **[CLOSED 2026-12-08] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-08, before any figure of the plan existed. The six rows were
+> adjudicated the same day.
+> - **`AG-c` holds, thinly.**
+> - **`AG-a`, `AG-b`, `AG-d`, `AG-e` and `AG-f` are refuted**, none of them
+>   thinly. `AG-b` was the drafter's bet, refuted by the road §0 named.
+> - `AG-g` is reported.
+>
+> **The figures are owned by
+> [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Two things went otherwise than this file argues.** The findings give them.
+> - **The two verdicts §0 trusted most both went the other way.**
+>   - `AG-c` holds. In L r3 no reviewer's spread moved `R0104`, whose 200 cell
+>     §0 expected it to displace. In L r2 two reviewers carry the run, whose
+>     wrong answers set aside `R0120`.
+>   - `AG-d` is refuted by L r1, through `R0085` and `R0097`.
+>   - §0's arithmetic read each arm's path at rate 0, where spread's trigger
+>     reaches neither `R0085` in L r1 nor `R0120` in L r2. Under the errors it
+>     reached both, as §6.7 warned a wrong answer could.
+> - **`AG-f` is refuted by L r1, not by L r2.** It carries `AG-d`'s losses
+>   there, and in L r2 spread's bits gain over repeat's, mostly by `R0120`.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-08. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-08, unsigned.** Sergi accepted §2's
 nine choices the same day. The package was then written, and its blocking
 checks run, before the signature (§0, *What writing the package showed*). Under
