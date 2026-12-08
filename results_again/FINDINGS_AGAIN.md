@@ -2,23 +2,27 @@
 
 Record opened on December 8, 2026, under [`PLAN_AGAIN.md`](../PLAN_AGAIN.md).
 Sergi signed §0 on 2026-12-08, before any figure below existed, in a commit of
-its own: `6077d6e`, on the branch `again-stage`.
+its own: `6077d6e` on the branch of #351, which is `05a3aeb` on `main`.
 - **The plan and its package reached `main` before the signature**, in #350:
   the draft as `6125222`, the package as `0b107b3` and the plan's notes as
   `b2099d3`.
 - **The signature, Stage C, this record, the banner that closes the plan and
-  the indexes** are on `again-stage`, which branched from `b2099d3` and had not
-  been pushed when this was written.
+  the indexes** reached `main` in #351, merged by rebase on 2026-12-08 at
+  Sergi's word, once CI was green. Its branch had been cut from `b2099d3`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
-it was written from: `6077d6e`, the signature's commit.
+it was written from: `6077d6e`, the signature's commit on the branch of #351.
+On `main` that commit is `05a3aeb`, with the same subject, `git patch-id
+--stable` and tree.
 - **Its code digest is `c27e6f4a6d5ea68b`, and `code_dirty` is false.** The
   digest reads the code's Python files. No Python file changed from the
-  package's commit, `0b107b3`, through the record's own, `78d21ed`, so each of
-  them computes the same digest.
+  package's commit, `0b107b3`, through the record's own, so each of them
+  computes the same digest: `78d21ed` on the branch, `ebb18a5` on `main`.
+  - **So does the merge of #351**, `0829dc1`. No file the digest reads changed
+    from the package's commit through it.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as §10 of the plan foresaw. No module
@@ -196,7 +200,8 @@ not above it.
 ## What was run
 
 `PYTHONHASHSEED=0 python3 -m again.score`, on 2026-12-08, from `6077d6e`, the
-signature's commit. It ran detached from the agent's harness.
+signature's commit on the branch of #351, `05a3aeb` on `main`. It ran detached
+from the agent's harness.
 - **It started at 21:06**, about five minutes after the signature's commit,
   **and wrote its record at 21:39**, in 2,023.2 seconds.
   - The checks took 505.2 of them, the suite among them 369.1.
@@ -207,7 +212,8 @@ signature's commit. It ran detached from the agent's harness.
   accepted, and the engine decided every point as the builder did. Every arm
   replayed.
 - **The record** is [`score.json`](score.json), 12.7 MB, committed alone as
-  `78d21ed`. Zero API calls.
+  `78d21ed` on the branch of #351. On `main` that commit is `ebb18a5`, with the
+  same subject and `git patch-id --stable`. Zero API calls.
 
 **The blocking checks passed again before anything was written.**
 - **`AG-g1`.** The suite is green: 4,656 tests, 5 skipped.
