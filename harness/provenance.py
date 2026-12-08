@@ -76,7 +76,8 @@ REPO = Path(__file__).resolve().parent.parent
 # PLAN_DECIDED.md's, `reported` 2026-12-01 with PLAN_REPORTED.md's, `default`
 # 2026-12-03 with PLAN_DEFAULT.md's, `missing` 2026-12-05 with PLAN_MISSING.md's,
 # `questions` 2026-12-06 with PLAN_QUESTIONS.md's, `nested` 2026-12-07 with
-# PLAN_NESTED.md's, and `erring` 2026-12-07 with PLAN_ERRING.md's.
+# PLAN_NESTED.md's, `erring` 2026-12-07 with PLAN_ERRING.md's, and `again`
+# 2026-12-08 with PLAN_AGAIN.md's.
 CODE_ROOTS = ("harness", "rung2", "rung3", "rung4", "sensitivity", "ilp",
               "reuse", "fidelity", "edges", "primacy", "why", "authorship",
               "overlap", "blind", "screen", "bound", "ranking", "students",
@@ -84,7 +85,7 @@ CODE_ROOTS = ("harness", "rung2", "rung3", "rung4", "sensitivity", "ilp",
               "queue_alone", "first_match", "reasoned_rule", "reasoned_loop",
               "channel", "placement", "whole", "halves", "corrections", "ranked",
               "cause", "impasse", "decided", "reported", "default", "missing",
-              "questions", "nested", "erring", "run_experiment.py")
+              "questions", "nested", "erring", "again", "run_experiment.py")
 
 DIGEST_CHARS = 16
 
