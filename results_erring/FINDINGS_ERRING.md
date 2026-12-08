@@ -2,20 +2,25 @@
 
 Record opened on December 7, 2026, under [`PLAN_ERRING.md`](../PLAN_ERRING.md).
 Sergi signed §0 on 2026-12-07, before any figure below existed, in a commit of
-its own: `6e12928`, on the branch `plan-erring`.
+its own: `6e12928` on the branch of #348, which is `366b5b6` on `main`.
 - **The plan, its package, the signature, Stage C, this record, the banner that
-  closes the plan and the indexes** are on that branch, which had not been
-  pushed when this was written.
+  closes the plan and the indexes** reached `main` in #348, merged on
+  2026-12-08 at Sergi's word, by auto-merge once CI was green.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
-it was written from: `6e12928`, the signature's commit.
+it was written from: `6e12928`, the signature's commit on the branch of #348.
+On `main` that commit is `366b5b6`, with the same subject, `git patch-id
+--stable` and tree.
 - **Its code digest is `0d32dfc83fc87db5`, and `code_dirty` is false.** The
   digest reads the code's Python files. No Python file changed from the
-  package's commit, `0ddee24`, through the record's own, `f4abc60`, so each of
-  them computes the same digest.
+  package's commit through the record's own, so each of them computes the same
+  digest: `0ddee24` to `f4abc60` on the branch, `6c6d9ab` to `cd14349` on
+  `main`.
+  - **So does the merge of #348**, `0bdece1`. No file the digest reads changed
+    from the package's commit through it.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as §10 of the plan foresaw. No module
@@ -152,7 +157,8 @@ thin, and a refutation when every run that refutes it is.
 ## What was run
 
 `PYTHONHASHSEED=0 python3 -m erring.score`, on 2026-12-07, from `6e12928`, the
-signature's commit. It ran detached from the agent's harness.
+signature's commit on the branch of #348, `366b5b6` on `main`. It ran detached
+from the agent's harness.
 - **It started at 22:02**, about four minutes after the signature's commit,
   **and wrote its record at 22:57**, in 3,296.1 seconds. The suite inside the
   first check took 269.6 of them. The three runs were then scored side by side,
@@ -162,7 +168,8 @@ signature's commit. It ran detached from the agent's harness.
   accepted, and the engine decided every point as the builder did. Every chosen
   arm replayed.
 - **The record** is [`score.json`](score.json), 7.3 MB, committed alone as
-  `f4abc60`. Zero API calls.
+  `f4abc60` on the branch of #348. On `main` that commit is `cd14349`, with the
+  same subject and `git patch-id --stable`. Zero API calls.
 
 **The blocking checks passed again before anything was written.**
 - **`ER-g1`.** The suite is green: 4,572 tests, 5 skipped.
