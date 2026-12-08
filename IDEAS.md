@@ -191,6 +191,10 @@ answers are struck in place. **That lever, answered by a reviewer who errs,
 closed on December 8, 2026**: `PLAN_ERRING.md`, seven signed rows, four held,
 two refuted and one reported, written up in `results_erring/`. The two items it
 answers are struck in place, and the three that name it beside other work carry
+a note. **That lever, asked again where one answer decides a unit, closed the
+same day**: `PLAN_AGAIN.md`, seven signed rows, one held, five refuted and one
+reported, written up in `results_again/`. One item it answers is struck in
+place, and half of another, and the one that names it beside other work carries
 a note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
@@ -203,6 +207,23 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **That lever, asked again where one answer decides a unit.** December 8,
+  2026, `PLAN_AGAIN.md`, free. `PLAN_ERRING.md`'s lever ran again on the same
+  three bases, under 200 new seeds of its reviewer erring at random a quarter
+  of the time, with two selectors beside `PLAN_NESTED.md`'s. Where one answer,
+  changed, would turn a unit, one asks that cell again at another arriving
+  ticket, and the other asks the unit's heaviest cell not yet asked. The rows
+  read each arm's mean gain over another after fifty answers.
+  - **Asking the cell again did not gain in every run**, with labels or with
+    yes or no. Its second answers displaced new cells, and in one run its
+    second yes-or-no answers turned two thin units by a wrong answer far more
+    often than by a right one.
+  - **Asking another cell of the unit gained in every run with labels**,
+    thinly, **and not with yes or no**, whose wrong answers set aside the rule
+    of the policy's exception.
+  - **Neither selector beat the other in every run.**
+
+  What it leaves is in its own section below. `results_again/`.
 - **That lever, answered by a reviewer who errs.** December 8, 2026,
   `PLAN_ERRING.md`, free. `PLAN_NESTED.md`'s lever ran again on the same three
   bases, its answers given by 25 seeded reviewers who err at fixed rates: at
@@ -756,6 +777,97 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_AGAIN.md` opens and does not resolve
+
+Closed December 8, 2026. It ran `PLAN_ERRING.md`'s lever again on
+`PLAN_CORRECTIONS.md`'s three L final bases, with two selectors beside
+`PLAN_NESTED.md`'s chosen arm, *plain*.
+- **The trigger.** A unit *hangs* on an answered cell of its reach when one
+  answer there, changed, would turn it. Once a unit has two answered cells, the
+  trigger may act after each answer, at most twice a unit, and its answers count
+  toward the budget. *Repeat* asks the heaviest cell the unit hangs on again, at
+  another arriving ticket, and *spread* asks the unit's heaviest cell not yet
+  asked.
+- **The reviewers.** Two hundred new seeds of `PLAN_ERRING.md`'s reviewer,
+  erring at random a quarter of the time. That plan's 25 at every rate, and 25
+  who answer a cell's tickets alike, were read beside the rows. Free.
+
+Asked again, a cell a unit hangs on did not leave fifty answers deciding more
+in every run. With labels its second answers repaired `R0265` in L r2, the unit
+the item came from, and in L r3 they pushed past fifty the cells at which
+plain's answers set two keyword units aside. With yes or no, in L r1, its
+second answers turned two thin units by a wrong answer far more often than by a
+right one. Asked at another cell of the unit, labels gained in every run,
+thinly: in L r2 two reviewers carry it, whose wrong answers set aside `R0120`,
+which the arriving tickets keep and the space does not. Yes or no lost in L r1,
+where cells asked early set aside the rule of the policy's exception on wrong
+answers, and `R0097` on right ones. At as many new cells as plain asked, asking
+again gained in five run-and-kind pairs of six. Asking another cell is an order
+of plain's cells, and its gain was nearly gone by a hundred answers. On the 200
+seeds, plain's labels lay above the best ranking and at once for more than four
+reviewers in five in every run. What that leaves:
+
+- **The builder's half of the item.** A builder that sets a unit aside only on
+  a margin, and a majority reading of a cell's answers (§11.1 of the plan).
+  Each changes what every answer decides. Free.
+- **A selector that asks again without displacing.** Asking again gained once
+  the cells its second answers displaced were asked too. A budget that
+  counts second answers apart, or a trigger that waits until a unit's cells are
+  asked, is another lever. Free.
+- **What the cells between fifty and a hundred answers do in L r1.** Plain's
+  yes-or-no answers set the rule of the exception and `R0097` aside more often
+  at a hundred than at fifty. Which cells turn them, and whether their answers
+  erred, was not read. Free on the record.
+- **Whether a lever should trust what the arrivals say of `R0120`.** Errors
+  that set it aside carry `AG-c`'s L r2 and most of `AG-d`'s. A configuration
+  that decides the space better than `PLAN_NESTED.md`'s own is an error at the
+  arriving tickets, as it was in `PLAN_ERRING.md`.
+- **What §11 of the plan declared, none of which ran.**
+  - **Errors that hold across a region.** The reviewers by cell stand for a
+    misreading held across one cell, and only as a bound. One held across a
+    condition is not drawn. Free.
+  - **Errors toward a lean**, which `PLAN_ERRING.md`'s rows read and the
+    trigger was not asked of. Free.
+  - **The model as reviewer.** Calls.
+  - **The space's pool**, where a cell holds as many tickets as points. Free.
+  - **What an answer costs**: a cell's second ticket may cost a reviewer less
+    than a new one, or more.
+  - **The births and the loop**: a loop that asks again as it goes. Calls.
+  - **Other bases**: `PLAN_RANKED.md`'s K bases, and rung 1's. Free.
+  - **A reviewer whose rate is unknown.** The trigger acts where the answers
+    disagree, which a deployment can read, and no line is set on it as an
+    alarm.
+
+Lessons it leaves:
+
+- **A selector that acts on its answers goes where its errors send it.** §0's
+  arithmetic followed each arm's path at rate 0, and the rows of the selector
+  that asks another cell missed their sign in three runs of six. Under the
+  errors its trigger acted at units it does not reach at rate 0: `R0085` in
+  L r1 and `R0120` in L r2. §6.7 of the plan had warned that a wrong answer
+  moves the path. A plan whose selector reads its own answers should draw its
+  expectations under the errors it bands, and not along the path at rate 0.
+- **A second answer counted in the budget displaces a new one.** By fifty
+  answers repeat had asked fewer new cells than plain. In L r3 the cells it
+  pushed past fifty were those at which plain's answers set two keyword units
+  aside, and with as many new cells as plain had asked it gained in five pairs
+  of six. A plan that bands asking again at a fixed budget bands what the
+  second answers displace beside what they repair, and should read both, as
+  `AG-g` did.
+- **An order of the same cells moves only what the budget cuts.** Spread asks
+  plain's cells sooner, so its gain over plain is nearly gone by a hundred
+  answers and gone at 251. In L r1 its yes-or-no answers turned units aside at
+  fifty that plain's turn by a hundred. A plan that bands an order should say
+  in §0 at which budgets the arms can still differ.
+- **A thin hold can rest on errors that help.** `AG-c`'s L r2 is two reviewers
+  whose wrong answers set aside a unit the arriving tickets keep and the space
+  does not. Without them the run's sum is below zero. The thin label caught it,
+  and §6.9 of the plan had named the unit. A plan that reads a mean gain under
+  errors should name in §0 the units where its pool and its surface disagree,
+  and read each run without the reviewers who move them.
+
+---
+
 ## What `PLAN_ERRING.md` opens and does not resolve
 
 Closed December 8, 2026. It ran `PLAN_NESTED.md`'s lever again on
@@ -777,16 +889,29 @@ half on one flipped answer. More answers repaired a unit whose other cells
 could outvote the wrong answer, and not one that one answered cell decides.
 What that leaves:
 
-- **A selector that asks a heavy cell again, or a builder that sets a unit
-  aside only on a margin.** The chosen arm asks each cell once. Where a unit's
-  heaviest cell outweighs the rest of its reach, a wrong answer there that
-  names the other side is never outvoted. In L r2 wrong answers at `R0265`'s
-  heavier cell carried most of `ER-c`'s refutation, and more answers repaired
-  few of them. Each is another lever, with its own plan (§11.3 of the plan).
-  Free.
-- **Other seeds.** In L r2 the count of reviewers who kept `R0265` lies far in
-  the tail of what §0's arithmetic gave a reviewer erring at a quarter. Another
-  25 seeds would say whether 25 reviewers drew what the rate implies. Free.
+- ~~**A selector that asks a heavy cell again**~~, or a builder that sets a
+  unit aside only on a margin. The chosen arm asks each cell once. Where a
+  unit's heaviest cell outweighs the rest of its reach, a wrong answer there
+  that names the other side is never outvoted. In L r2 wrong answers at
+  `R0265`'s heavier cell carried most of `ER-c`'s refutation, and more answers
+  repaired few of them. Each is another lever, with its own plan (§11.3 of the
+  plan). Free. **The selector was run by `PLAN_AGAIN.md`, closed on
+  2026-12-08, free** (`FINDINGS_AGAIN.md`). Asked again at another arriving
+  ticket, the cell a unit hangs on repaired `R0265` in L r2, and did not leave
+  fifty answers deciding more in every run (`AG-a` and `AG-b` refuted). Asked
+  at the unit's heaviest cell not yet asked, labels gained in every run
+  (`AG-c` holds, thin) and yes or no did not (`AG-d` refuted). The builder is
+  not run: see *What `PLAN_AGAIN.md` opens*.
+- ~~**Other seeds.**~~ In L r2 the count of reviewers who kept `R0265` lies far
+  in the tail of what §0's arithmetic gave a reviewer erring at a quarter.
+  Another 25 seeds would say whether 25 reviewers drew what the rate implies.
+  Free. **Read by `PLAN_AGAIN.md`'s `AG-g`, on 200 new seeds**
+  (`FINDINGS_AGAIN.md`). Plain's labels kept `R0265` in L r2 about as often as
+  §0's arithmetic gave a reviewer, so the 25 had drawn its tail. On the 200,
+  plain's labels lie above the best ranking and at once for more than four
+  reviewers in five in every run, and its yes-or-no answers do not, in two
+  runs. A reading on other seeds, not a verdict: `ER-c` and `ER-d` stay
+  refuted as signed.
 - **What the alarm can tell.** A configuration never abstains, so the answers
   it decides against are the only signal. At random they rise with the rate,
   and toward keep they can fall below a reviewer who never errs. A deployment
@@ -865,6 +990,11 @@ queue's recall tied keep's in every run. What that leaves:
 - **A selector that asks a cell again where its answers could disagree.** Over
   the space in L r2, drawing beat the chosen arm from fifty answers on, and the
   draws that set `R0120` aside decided more than every draw that kept it. Free.
+  **[NOTE 2026-12-08] One was run at the arriving tickets, under a reviewer who
+  errs, by `PLAN_AGAIN.md`** (`FINDINGS_AGAIN.md`). It asked a cell again where
+  one answer, changed, would turn a unit, and did not gain in every run
+  (`AG-a` and `AG-b` refuted). With the policy's own answers, no ticket it
+  asked again was answered otherwise. Over the space it is not run.
 - **The rarest queue at the arriving tickets.** In L r1 the unit that holds
   `ONCALL_ESCALATION` back is set aside by 251 answers over the space, and kept
   with every arriving ticket labelled. A selector that weighs the rarest queue's

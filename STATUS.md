@@ -40,8 +40,9 @@ What is known, as of December 8, 2026. **Not a history** — that is the four
 [`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
 [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md),
 [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
-[`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md) and
-[`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
+[`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
+[`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md) and
+[`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -115,7 +116,8 @@ by the hidden policy, in `PLAN_QUESTIONS.md`**: seven more, closed on
 2026-12-07 — plus **a reviewer's answers deciding which of the loop's nested
 rules it keeps, in `PLAN_NESTED.md`**: seven more, closed on 2026-12-07 — plus
 **that lever, answered by a reviewer who errs, in `PLAN_ERRING.md`**: seven
-more, closed on 2026-12-08.
+more, closed on 2026-12-08 — plus **that lever, asked again where one answer
+decides a unit, in `PLAN_AGAIN.md`**: seven more, closed on 2026-12-08.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -858,6 +860,35 @@ third recovers 61% of what full supervision buys, on corpus test.
 > More answers repaired a unit whose other cells could outvote the wrong one,
 > and not one that one answered cell decides.
 > [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md).
+>
+> **[NOTE 2026-12-08, later] Asked again where one answer decides a unit, that
+> lever gains in every run only with labels, at the unit's other cells.**
+> [`PLAN_AGAIN.md`](PLAN_AGAIN.md) ran `PLAN_ERRING.md`'s lever again on the
+> same three bases, with two selectors beside `PLAN_NESTED.md`'s, *plain*.
+> Where one answer, changed, would turn a unit, *repeat* asks that cell again
+> at another arriving ticket, and *spread* asks the unit's heaviest cell not
+> yet asked. A row reads one arm's mean gain over another after fifty answers,
+> under 200 reviewers who err at random a quarter of the time, and holds when
+> it is above zero in every run. Free.
+> - **Repeat does not beat plain in every run.** Its labels lose 1,167.925
+>   points of the space a reviewer in L r3 (`AG-a` refuted), through the new
+>   cells its trigger answers pushed past fifty. Its bits lose 479.925 in L r1
+>   (`AG-b` refuted, the bet), where its second bits turned two units 112
+>   times, 101 of them by a wrong answer.
+> - **Spread beats plain in every run with labels** (`AG-c` holds, thin), by
+>   314.225, 7.05 and 304.625 points a reviewer. Two reviewers carry L r2, by
+>   wrong answers that set aside a unit `PLAN_NESTED.md` keeps. **With the bit
+>   it does not**: it loses 1,925.5 in L r1 (`AG-d` refuted), most of it where
+>   wrong bits set aside `R0085`, the rule of the policy's exception.
+> - **Spread does not beat repeat in every run**, with labels or with the bit
+>   (`AG-e` and `AG-f` refuted).
+>
+> By fifty answers repeat has asked 35 to 44 new cells. At as many new cells as
+> plain asked, it gains over plain in five run-and-kind pairs of six, and at
+> 251 answers in all six. Under the 200 reviewers, plain's labels lie above
+> `NE-d`'s line for 188, 179 and 183, where `PLAN_ERRING.md`'s 25 had put 20,
+> 18 and 21 (`ER-c` refuted).
+> [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md).
 
 ---
 
@@ -906,7 +937,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and sixty-six rows have been signed before the figures they name existed. This
+**Two hundred and seventy-three rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -978,7 +1009,8 @@ a count behind it.
 | **QU** · questions chosen to split the rankings (§0 of `PLAN_QUESTIONS.md`) | 7 | 6 | **4** | 0 | 2 | 1 |
 | **NE** · nested rules kept or set aside by answers (§0 of `PLAN_NESTED.md`) | 7 | 6 | **1** | 0 | 5 | 1 |
 | **ER** · the nested rules' lever, answered by a reviewer who errs (§0 of `PLAN_ERRING.md`) | 7 | 6 | **2** | 0 | 4 | 1 |
-| **total** | **266** | **223** | **83** | **2** | **138** | **39** |
+| **AG** · the nested rules' lever, asked again where one answer decides a unit (§0 of `PLAN_AGAIN.md`) | 7 | 6 | **5** | 0 | 1 | 1 |
+| **total** | **273** | **229** | **88** | **2** | **139** | **40** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -988,7 +1020,8 @@ a count behind it.
 `QA-d`, `QA-e`, `FM-b`, `RR-d`, `RL-b`, `RL-e`, `RL-f`, `CH-c`, `PL-e`,
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
 `CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`,
-`MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`, `ER-c`, `ER-d`.
+`MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`, `ER-c`, `ER-d`, `AG-a`,
+`AG-b`, `AG-d`, `AG-e`, `AG-f`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1003,11 +1036,11 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
 `RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
 `QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`, `ER-a`, `ER-b`, `ER-e`,
-`ER-f`.
+`ER-f`, `AG-c`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
-`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`.
+`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1042,16 +1075,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 83 of 223 = **37.2%**
-refuted; without them, 81 of 217 = **37.3%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 88 of 229 = **38.4%**
+refuted; without them, 86 of 223 = **38.6%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
-0.1 points the flattering way, which is exactly why saying so is not optional.
+0.2 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 83 of 216 = **38.4%** and 81
-of 210 = **38.6%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 88 of 222 = **39.6%** and 86
+of 216 = **39.8%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1382,6 +1415,15 @@ of 210 = **38.6%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is still 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-08, later] Recomputed with the `AG` thread, in the same commit
+> as its row.** Seven rows were signed and six adjudicated: one held, thinly,
+> and five refuted, none thinly. One was reported. None of its bands was set on
+> a development set, and none replicates a closed row.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is now 0.2 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1465,6 +1507,8 @@ which owns all seven; and `NE` from
 [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
 which owns all seven; and `ER` from
 [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
+which owns all seven; and `AG` from
+[`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
 which owns all seven.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
@@ -4653,6 +4697,26 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
        that asks a reviewer who errs as it goes, take calls.
 
      [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md).
+     **[NOTE 2026-12-08, later] And a selector that asks again where one answer
+     decides a unit, measured by `PLAN_AGAIN.md`.** On the same three bases,
+     under 200 reviewers erring at random a quarter of the time, two selectors
+     stood beside `PLAN_NESTED.md`'s: one asks the cell a unit hangs on again,
+     at another arriving ticket, and one asks the unit's heaviest cell not yet
+     asked.
+     - **Asked again, the cell does not leave fifty answers deciding more in
+       every run** (`AG-a` refuted, and `AG-b` refuted, the bet). The second
+       answers displaced new cells, and at a thin unit a second bit erred
+       again more often than it repaired.
+     - **Asked at another cell, labels gain in every run** (`AG-c` holds,
+       thin), **and the bit does not** (`AG-d` refuted): its wrong bits set
+       aside the rule of the policy's exception. **Neither selector beats the
+       other in every run** (`AG-e` and `AG-f` refuted).
+     - **What is open now**: a builder that sets a unit aside only on a margin,
+       a selector that asks again without displacing a new cell, errors that
+       hold across a region, other bases and the space's pool are free. The
+       model as reviewer, and a loop that asks again as it goes, take calls.
+
+     [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md).
 
    All three are read above.
 
