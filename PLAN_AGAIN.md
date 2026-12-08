@@ -1,13 +1,13 @@
 # PLAN_AGAIN — the nested rules' lever, asked again where one answer decides a unit
 
-**Status: drafted by Claude on 2026-12-08, unsigned.** §2's nine choices wait
-for Sergi's word. Once he accepts them, the package is written and its blocking
-checks are run before the signature, and §0 gains a dated *What writing the
-package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft a band and
-may not sign it. **Nothing is scored and no record is written until Sergi has
-signed §0.** The signature has to land before any figure named here exists, in
-its own commit, staged by name. Nothing here costs a call, and §9 says why the
-gate binds anyway.
+**Status: drafted by Claude on 2026-12-08, unsigned.** Sergi accepted §2's
+nine choices the same day. The package was then written, and its blocking
+checks run, before the signature (§0, *What writing the package showed*). Under
+hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it.
+**Nothing is scored and no record is written until Sergi has signed §0.** The
+signature has to land before any figure named here exists, in its own commit,
+staged by name. Nothing here costs a call, and §9 says why the gate binds
+anyway.
 
 **This plan exists because `PLAN_ERRING.md`'s lever asks each cell once, and a
 wrong answer at a heavy cell carried its refutation.**
@@ -100,6 +100,82 @@ pre-registrable, although it costs nothing.
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
+
+**[Added before signature, 2026-12-08] What writing the package showed.** Sergi
+accepted §2's nine choices on 2026-12-08, and the package was written the same
+day. Its checks were run before the signature.
+
+- **`AG-g1` to `AG-g3` pass**, with the suite green, in `python3 -m
+  again.score --dry-run`, at its first launch, in eight minutes. The checks
+  print whether each passes, the published figures they reproduce where one
+  disagrees, §1's counts and carriers, the trigger's steps, the identity's new
+  cells, and what the stand-ins' arms took.
+- **Plain is both records' arm.**
+  - At rate 0, in every run, plain of each kind asked
+    `results_nested/score.json`'s questions and got its answers. At every budget
+    it set aside that record's units, with its shares.
+  - Under `PLAN_ERRING.md`'s 25 reviewers at random, at its ten rates above 0,
+    both kinds, 500 arms a run, plain built `results_erring/score.json`'s
+    configuration at every budget and stopped where that record's arm stopped.
+    At 1/4 its first fifty questions and answers were the record's.
+- **§1's counts and carriers came back as the drafter counted them**, in every
+  run, and `again/plan.py` pins them.
+- **The reviewers err as §3 says**, on stand-in codes that read no truth.
+  - Each of the 200 draws what `erring/noise.py`'s reviewer `1000 + r` draws,
+    and its first 2,000 draws are the exact floors of `random.Random(23000 +
+    r)`'s. The draws are the same drawn twice and under three `PYTHONHASHSEED`
+    values.
+  - Each errs exactly where its coin falls below a quarter, never naming the
+    code there, on a share of the space within 0.01 of a quarter.
+- **The trigger is the builder's.** Along repeat's and spread's arms under
+  reviewers 0 to 4 on the stand-in codes, both kinds, 4,991, 4,632 and 2,676
+  steps in the runs' order, with 761, 807 and 412 trigger answers:
+  - at every step a unit hung exactly where the builder, handed the tally with
+    one answer changed, turned it;
+  - no unit with one answered cell hung, and no unit drew more than two trigger
+    answers;
+  - repeat's trigger asked only answered cells, at tickets not yet asked, and
+    spread asked only new cells;
+  - where no unit hung, each arm asked what `nested.select.choose` asks.
+
+  Every arm replayed, and asked the same questions twice with a fresh builder.
+- **§2.7's identity held** under the 25 reviewers by cell, both kinds, at
+  10,693, 10,415 and 6,325 new cells. Its three premises held apart.
+- **Every configuration installs.** Under keep's and the guard's decisions as
+  stand-in truths, reviewers 0 to 4 answered at every rate above 0 in the three
+  arms, both kinds: 600 arms a run. The 640, 635 and 304 configurations they
+  reached at every budget, at the stop and at matched new cells installed into
+  a fresh rung 2 engine with every edge accepted. The engine decided every
+  point as the builder did.
+- **A check of the gate failed first on itself.** A smoke run of the checks on
+  L r3, before the first dry run, found `AG-g2`'s reading of
+  `nested.select.choose` counting the names in its annotations as names it
+  reads. The check now reads the function's body alone, and `choose` reads
+  nothing it is not handed.
+- **The stage ran end to end on an answer key that is not the policy's**: the
+  guard's decision at every point, with `AG-g2`'s seeded queue where no rule of
+  the base matches. That key reads no truth, and its figures are not this
+  plan's. It took 9 to 27 minutes a run, the three runs side by side, and
+  installed 1,292 to 3,428 configurations a run into a fresh rung 2 engine,
+  every edge accepted and every point decided as the builder did. Every arm
+  replayed. §1 carries the cost.
+- **`tests/test_again.py`** pins the constants and §1's counts, and builds two
+  bases by hand on which every question of each arm is pinned: 84 tests,
+  green on 3.10 and 3.12.
+- **What was printed while writing it, and is read by no line**: §1's counts and
+  carriers, the trigger's steps and answers and the identity's new cells on
+  stand-in codes, the stand-ins' arms' counts and seconds, and the stage's
+  seconds, configurations, size and trigger answers under the guard's key. No
+  share under that key was printed or read.
+- **Passages of the draft were made exact**, none in a row or a band:
+  - §7 says where the trigger is checked: on two bases built by hand in the
+    suite, and at every step of the stand-ins' arms through the builder. It
+    also says that each reviewer's first draws are recomputed, how `choose`'s
+    reads are read, and which modules beside `trigger.py` name no truth;
+  - §8 says what the record keeps of each arm and of each trigger answer, and
+    reads the cost of moving a unit beside the units an arm moves;
+  - §9 names the constants the package adds, and how the scorer's writer is
+    found.
 
 **Every row names its statistic, its denominator and its surface here, before
 any figure.**
@@ -615,6 +691,25 @@ positive where a move gains.
   stage was. It is to be measured with the package written, under a stand-in,
   before signature.
 
+**[Added before signature, 2026-12-08] Measured, with the package written.**
+- **The dry run** took eight minutes, the length of L r1's checks, with two
+  runs of the stage's timing beside it on sixteen cores. The suite took under
+  six of them. The checks took three to eight minutes a run beside the suite.
+  `AG-g3`'s 600 arms a run took 35 to 132 seconds, and installing the 304 to
+  640 configurations they reached took 78 to 137.
+- **The stage** was run end to end with the guard's decision at every point
+  standing in for the policy's queue, to time it and to check that it installs.
+  It took 9 to 27 minutes a run, the three runs side by side: under half the
+  estimate.
+- **The installs.** The stage installed 1,292 to 3,428 distinct configurations a
+  run, against `PLAN_ERRING.md`'s 7,422 to 13,481. Every edge was accepted,
+  and the engine decided every point as the builder did.
+- **Its record** under that key would hold about 13 MB, the three runs
+  together, a table row a line. The largest of the three processes held about
+  360 MB at its peak.
+- No figure of that run was printed. Read against a stand-in, its shares say
+  nothing of the policy.
+
 ---
 
 ## 2. The choices that have to be made at signature time
@@ -1060,6 +1155,9 @@ figure exists**.
     reviewer `1000 + r` draws. Each errs where §3 says, never names the policy's
     queue when it errs, and errs within 0.01 of 1/4 over the space. Drawn twice,
     and under three `PYTHONHASHSEED` values, the draws are equal.
+    [Made exact before signature, 2026-12-08: each of the 200 is checked, and
+    its first 2,000 draws are recomputed from `random.Random(23000 + r)` as
+    exact floors.]
   - **The trigger**, on answers built by hand:
     - a unit with one answered cell never hangs;
     - a unit hangs exactly where §3's test says;
@@ -1067,6 +1165,15 @@ figure exists**.
     - repeat asks only answered cells, at tickets not yet asked;
     - spread asks only cells not yet asked;
     - an arm with no hanging unit asks what `nested.select.choose` asks.
+
+    [Made exact before signature, 2026-12-08.] The answers built by hand are two
+    bases built in `tests/test_again.py`, which `AG-g1`'s suite runs, where each
+    arm's every question is pinned. `AG-g2` checks the same six at every step
+    of repeat's and spread's arms under this plan's reviewers 0 to 4 on the
+    stand-in codes, both kinds, in every run. There "where §3's test says" is
+    read through the builder: at every answered cell of the unit's reach, the
+    tally with one answer changed is handed to `nested/build.py`, and the unit
+    hangs exactly where its evidence turns. Every such arm is replayed.
   - **The identity of §2.7**, under every reviewer by cell, on the stand-in codes:
     - repeat's configuration after its `j`-th new cell is plain's after `j`
       answers, at every `j` to the stop;
@@ -1076,9 +1183,14 @@ figure exists**.
     Its three premises are checked apart: a reviewer by cell answers a cell's
     tickets alike; a cell's score is the mean of its answers' scores;
     `nested.select.choose` reads nothing but the configuration and the cells
-    asked.
+    asked. [Made exact before signature, 2026-12-08: the third is read off
+    `choose`'s source. Of what it is handed it reads only the cells' weights,
+    the configuration's steps, the pool's first tickets and the cells asked,
+    and it names nothing else.]
   - **No truth by name.** `again/trigger.py` names no truth, in a name or in a
-    string literal.
+    string literal. [Made exact before signature, 2026-12-08: nor do the
+    modules its arms run, `nested/`'s `material.py`, `build.py` and `select.py`
+    and `erring/noise.py`.]
   - **Determinism.** Given the same reviewer, each arm asks the same questions
     twice, with a fresh builder each time, and replays.
 - **AG-g3 — Every configuration installs, and the builder decides as the
@@ -1124,9 +1236,16 @@ Then `AG-a` to `AG-f`, each with its label.
   on the arrivals and by queue.
 - **Every arm is a row**: where it stopped, and at each budget its
   configuration's place in that table, the answers asked, those wrong, those
-  the configuration decides against, and the trigger's answers.
+  the configuration decides against, and the trigger's answers. [Made exact
+  before signature, 2026-12-08: the same at matched new cells, and at each
+  point the distinct cells asked.]
 - **The arms of the 200 reviewers keep their first fifty questions**, each with
-  the unit it was for, whether the trigger asked it, and its answer.
+  the unit it was for, whether the trigger asked it, and its answer. [Made
+  exact before signature, 2026-12-08: each with its ticket and its cell. They
+  keep repeat's and spread's every trigger answer too, to the stop: where it
+  fell among the answers, its unit and cell, whether it erred, whether it
+  turned its unit, and, where it moved the configuration, the configurations
+  before and after it.]
 - **Every adjudicated mean is written as an exact fraction and as a decimal
   beside it**, so that `tests/test_prose_tables.py` can read the verdict
   table's bold figures against the record. `CLAUDE.md` keeps that lesson from
@@ -1165,8 +1284,15 @@ Then `AG-a` to `AG-f`, each with its label.
   and ten yes-or-no reviewers below `NE-d`'s line come first.
 - **The trigger**: how many answers it draws, at which units, how often a
   trigger answer erred, and how often it turned its unit, rightly or wrongly.
+  [Made exact before signature, 2026-12-08: by fifty answers and to the stop.
+  "Rightly or wrongly" is read on the space: whether the configuration the
+  answer moved decides more points right after it, fewer, or as many.]
 - **The units each arm moves** from plain's configuration under the same
   reviewer, and how many reviewers move each, with §1's eight first.
+  [Added before signature, 2026-12-08: beside them, what moving each of those
+  units alone costs, over the space, in each half and on the arrivals. The
+  cost is read from plain's configuration at rate 0 after fifty answers, which
+  is `PLAN_NESTED.md`'s, as `PLAN_ERRING.md`'s record read it.]
 - **The realized rate** on the asked tickets, by arm and kind.
 - **The answers each configuration decides against**, beside its realized rate:
   §6.11's alarm.
@@ -1224,6 +1350,21 @@ pinned by tests:**
     reviewers 0 to 4, `STAND_IN_REVIEWERS = 5`.
   - §1's counts and units, `CELL_COUNTS` and `CARRIERS`, which `AG-g1` reads
     again.
+- **[Added before signature, 2026-12-08] The package's own.**
+  - `TRIGGERED = ("repeat", "spread")`, the arms whose trigger acts. Plain is
+    `nested.select.chosen`, called, and `again/trigger.py` refuses to run a
+    trigger for it.
+  - `LINE = 0`, every row's line: a run holds when its mean paired gain is
+    above it, and a tie refutes.
+  - `AG-g2`'s tolerance on a reviewer's share of errors over the space,
+    `TOLERANCE = 1/100`, `ER-g2`'s.
+  - `AG-g2`'s `EXACT_POINTS = 2000`, each reviewer's first draws recomputed as
+    exact floors, and its `HASH_SEEDS = ("0", "1", "2")`.
+  - `AG-g2`'s `CHOOSE_READS`: what `nested.select.choose` may read off what it
+    is handed (§7).
+  - The stage's `POINTS`, the four budgets and matched new cells; its record's
+    `COLUMNS`; and `PAIRS`, the pairs of arms its readings set side by side:
+    repeat and spread over plain, and spread over repeat.
 
 **The layout**, built before signature so that the checks can run first. The
 naming is Sergi's to overrule:
@@ -1244,6 +1385,10 @@ results_again/FINDINGS_AGAIN.md
   oracle scan walks in `tests/test_oracle_separation.py`.
 - The README's table of writers gains `again/score.py`'s row, and its list of
   dry runs gains the command. Its tree and its table of tests gain their lines.
+- [Added before signature, 2026-12-08.] **`again/score.py` writes through
+  `erring/score.py`'s `dumps`, bound to a name of its own**, so that the pattern
+  by which the suite finds the tree's writers, `write_text(dumps(...))`, sees
+  it. The pattern does not change.
 - **The list of modules allowed to see the oracle does not grow.**
 
 ---
