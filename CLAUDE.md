@@ -2635,6 +2635,74 @@ not bold them.
 side by side, in three processes, and still ran for most of an hour. It was
 launched detached from the agent's harness, as the paid sessions are.
 
+**`PLAN_AGAIN.md` closed on 2026-12-08: `PLAN_ERRING.md`'s lever, with a
+selector that asks again where one answer decides a unit.** Six signed rows
+adjudicated, one held and five refuted, and one reported. Sergi signed §0 on
+2026-12-08, before any figure it governs existed.
+- **What it asked.** It ran `PLAN_NESTED.md`'s lever again on
+  `PLAN_CORRECTIONS.md`'s three L final bases, under new seeds of
+  `PLAN_ERRING.md`'s reviewer erring at random a quarter of the time, with two
+  selectors beside `PLAN_NESTED.md`'s, *plain*.
+  - **The trigger** acts where a unit hangs: where one answer, changed, would
+    turn it. **Repeat** asks that cell again at another arriving ticket, and
+    **spread** asks the unit's heaviest cell not yet asked. A trigger answer
+    counts toward the budget.
+  - **The rows** read one arm's mean gain over another after fifty answers at
+    the arriving tickets, labels or yes or no, and hold when it is above zero
+    in every run.
+- **Where it is written up.** The record is `results_again/FINDINGS_AGAIN.md`,
+  and `STATUS.md` indexes its figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_AGAIN.md` and no other plan, and counts every such
+  line.
+- **What it calls.** `nested/`, `erring/` and `reuse/` are called by it and not
+  edited. `again/trigger.py` names no truth, and a test pins it. Every
+  configuration the stage reads is installed into a fresh rung 2 engine first.
+
+The first command is blocking and writes nothing:
+
+    python3 -m again.score --dry-run          # AG-g1..AG-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m again.score   # AG-a to AG-f, the readings of AG-g
+
+**Asking again the cell a unit hangs on does not leave fifty answers deciding
+more in every run** (`AG-a` refuted, and `AG-b` refuted, the bet). **Asking
+another cell of the unit does with labels, thinly** (`AG-c` holds, thin),
+**and not with yes or no** (`AG-d` refuted). **Neither selector beats the
+other in every run** (`AG-e` and `AG-f` refuted).
+
+**A selector that acts on its answers goes where its errors send it.** §0's
+arithmetic followed each arm's path at rate 0, and the rows of the selector
+that asks another cell missed their sign in half their runs. In two of them,
+under errors, its trigger acted at units it does not reach at rate 0. The plan
+had warned that a wrong answer moves the path. A plan whose selector reads its
+own answers should draw its expectations under the errors it bands, not along
+the path at rate 0.
+
+**A second answer counted in the budget displaces a new one.** By fifty answers
+the selector that asks again had asked fewer new cells than plain, and in one
+run the cells it pushed past fifty were those that set two keyword units
+aside. At as many new cells as plain asked, it gained in most run-and-kind
+pairs. A plan that bands asking again at a fixed budget should read it at
+matched new cells too, as this one's reported row did.
+
+**An order of the same cells moves only what the budget cuts.** Spread asks
+plain's cells sooner, and its gain over plain was nearly gone by a hundred
+answers. A plan that bands an order should say in §0 at which budgets the arms
+can still differ.
+
+**A thin hold can rest on errors that help.** In one run the row that held
+rests on two reviewers whose wrong answers set aside a unit the arriving
+tickets keep and the space does not. The thin label caught it, and §6.9 of the
+plan had named the unit. A plan that reads a mean gain under errors should name
+in §0 the units where its pool and its surface disagree, and read each run
+without the reviewers who move them.
+
+**A record that keeps a decimal beside each fraction can be checked in bold.**
+The scorer kept each run's mean as an exact fraction, its decimal and its
+points, as `PLAN_NESTED.md`'s lesson asked, so `tests/test_prose_tables.py`
+reads every bold mean of the verdict table against the record.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17

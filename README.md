@@ -73,6 +73,7 @@ up in four places at once.
 | **QU** · questions chosen to split the rankings | every ranking of the eight queues, made into an order of `PLAN_CORRECTIONS.md`'s three L final bases by `corrections/hierarchy.py`'s pulled construction, scored by the hidden policy's answers, a yes or no about a queue or a label, at tickets chosen where the leading rankings split, beside 25 seeded draws from the same pool, at the arriving tickets and over the space, at 10 to 251 questions and zero calls, to see whether a reviewer's few answers pick a ranking that beats compiling at once and the loop's own votes — closed 2026-12-07 | [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md) |
 | **NE** · nested rules kept or set aside by answers | the rules of `PLAN_CORRECTIONS.md`'s three L final bases nested in a rule of a queue the declared ranking puts above their own, grouped in units and kept unless the hidden policy's answers in their reach speak against them, a label or a yes or no about the base's own decision, at tickets chosen in the units' reaches, beside 25 seeded draws from the same pool, at the arriving tickets and over the space, at 10 to 251 questions and zero calls, to see whether a reviewer's few answers tell the loop's exceptions from its errors better than keeping them all, setting them all aside, any ranking of the queues and compiling at once — closed 2026-12-07 | [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md) |
 | **ER** · the nested rules' lever, answered by a reviewer who errs | `PLAN_NESTED.md`'s lever, unchanged, on the same three L final bases, its answers given by 25 seeded reviewers who err at fixed rates from 1/20 to 3/4, at random, toward the guard's decision or toward keep's, a label or a yes or no, read after 50 chosen answers at the arriving tickets against `PLAN_NESTED.md`'s lines, at zero calls, to see how much of the lever survives a reviewer who errs, and which errors cost it — closed 2026-12-08 | [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md) |
+| **AG** · the nested rules' lever, asked again where one answer decides a unit | `PLAN_ERRING.md`'s lever on the same three L final bases, under 200 new seeds of its reviewer erring at random a quarter of the time, with two selectors beside `PLAN_NESTED.md`'s: where one answer, changed, would turn a unit, one asks that cell again at another arriving ticket, and the other asks the unit's heaviest cell not yet asked, a label or a yes or no, each arm read by its mean gain over another after 50 answers at the arriving tickets, at zero calls, to see whether a second look where one answer decides a unit repairs what the errors cost — closed 2026-12-08 | [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1383,6 +1384,35 @@ side in three processes.
 ```bash
 python3 -m erring.score --dry-run                 # ER-g1..ER-g3, blocking; writes nothing
 PYTHONHASHSEED=0 python3 -m erring.score          # Stage C · ER-a to ER-f, and ER-g
+```
+
+**[`PLAN_AGAIN.md`](PLAN_AGAIN.md) closed on 2026-12-08**: `PLAN_ERRING.md`'s
+lever, with a selector that asks again where one answer decides a unit. Sergi
+signed §0 on 2026-12-08, before any of its figures existed.
+- **What it scored.** `PLAN_NESTED.md`'s lever on `PLAN_CORRECTIONS.md`'s three
+  L final bases, with its units, builder, pool and budgets, under 200 new seeds
+  of `PLAN_ERRING.md`'s reviewer erring at random a quarter of the time. Beside
+  `PLAN_NESTED.md`'s selector, *plain*, two act where a unit hangs, where one
+  answer, changed, would turn it: *repeat* asks that cell again at another
+  arriving ticket, and *spread* asks the unit's heaviest cell not yet asked.
+  Each row reads one arm's mean gain over another after fifty answers, labels
+  or yes or no, and holds when it is above zero in every run.
+- **Why.** Under `PLAN_ERRING.md`'s reviewers, a wrong answer at a unit's heavy
+  cell moved the unit whole, and more answers repaired few such units. That
+  plan's §11 named a selector that asks a heavy cell again as another lever,
+  free and not run.
+
+Its record is [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its one writer. `nested/`, `erring/` and `reuse/` are called by it and not
+edited, and through `nested/` so are the packages `PLAN_NESTED.md` calls.
+**Everything in it is free**, and it reproduces from the committed records in
+about thirty-five minutes: the suite inside its first check, then the three
+runs scored side by side in three processes.
+
+```bash
+python3 -m again.score --dry-run                  # AG-g1..AG-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m again.score           # Stage C · AG-a to AG-f, and AG-g
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -2965,7 +2995,7 @@ adaptive-policy-compilation/
     results_reasoned_loop/  results_channel/  results_placement/  results_whole/  results_halves/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
-    results_questions/  results_nested/  results_erring/
+    results_questions/  results_nested/  results_erring/  results_again/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:
