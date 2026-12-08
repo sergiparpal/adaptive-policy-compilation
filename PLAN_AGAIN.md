@@ -266,7 +266,7 @@ the same reviewer, over 134,400.
 | **AG-f** | **So it does with yes or no.** | the same, for the yes-or-no arms | **above 0 in every run** | **0 or below in any** |
 | **AG-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm, kind and budget, the stop and the arms at matched new cells; how the paired gains spread, and how many reviewers gain and lose; rate 0; the reviewers by cell; `PLAN_ERRING.md`'s reviewers at every rate; the trigger's answers; the units each arm moves; the 200 reviewers' counts above `NE-a`'s and `NE-d`'s lines | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal Torné (date: 2026-12-08)**
 
 **One label, and it does not change a verdict.** A run's mean rests on 200
 reviewers, and one reviewer whose arms part by a heavy unit can carry it.
