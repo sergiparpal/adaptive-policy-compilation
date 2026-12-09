@@ -1,13 +1,14 @@
 # PLAN_REVIEWER — the model as reviewer, on the nested rules' lever
 
-**Status: drafted by Claude on 2026-12-09, unsigned.** Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
-record is written until Sergi has signed §0.** The signature has to land before
-any figure named here exists, in its own commit, staged by name. That includes
-Stage A, which spends nothing: §10 says why. **§2 carries the drafter's
-recommendations, and none is chosen yet.** The package, `reviewer/`, is written
-after Sergi has chosen them, and §§5 to 11 describe it as planned. Each later
-correction is dated in place.
+**Status: drafted by Claude on 2026-12-09, unsigned.** Sergi accepted §2's
+recommendations the same day, and keeps §2.7, where the sessions are launched,
+for his choice before Stage B. The package, `reviewer/`, was then written, and
+its blocking checks run, before the signature (§0, *What writing the package
+showed*). Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not
+sign it. **Nothing runs and no record is written until Sergi has signed §0.**
+The signature has to land before any figure named here exists, in its own
+commit, staged by name. That includes Stage A, which spends nothing: §10 says
+why. Each later correction is dated in place.
 
 **Asked for by Sergi on 2026-12-09**, the day the drafter proposed it, after a
 reading of what the project leaves open. [`STATUS.md`](STATUS.md)'s *What is
@@ -449,7 +450,120 @@ queue. `RV-g3` recomputes figures 1, 2 and 4, and Stage A records them.
   its layers and its exception.
 - **No answer of the model at level 1 with reasoning on exists.** No compiled
   reviewer and no shuffled reviewer has been run through the lever, and no
-  configuration a row reads has been built.
+  configuration a row reads has been built. [Made exact before signature,
+  2026-12-09: no shuffled reviewer with an error. The runs of Stage C's stage
+  before the signature built the shuffled reviewers at the count of a reviewer
+  that errs nowhere, where each is the hidden policy, and stood reviewers that
+  abstain at every ticket in for the compiled ones (*What writing the package
+  showed*, below).]
+- **[Added before signature, 2026-12-09] While writing the package**: the
+  modules §10 names, in the parts the package calls, and earlier packages' code
+  and tests for their patterns. Of the records, their keys and shapes, and what
+  the checks give back.
+
+**[Added before signature, 2026-12-09] What writing the package showed.** Sergi
+accepted §2's recommendations on 2026-12-09, and the package was written the
+same day, against this draft. Its checks, and Stage C's stage on stand-ins, were
+run before the signature.
+
+- **`RV-g1` to `RV-g3` pass**, with the suite green, in `python3 -m
+  reviewer.ask --dry-run`, in four minutes, the suite and the three runs' checks
+  side by side. They print whether each check passes, and no figure.
+- **The lever gives back `PLAN_NESTED.md`'s record under the hidden policy,
+  built as the model's reviewer is built.** Handed an answer at every ticket,
+  the policy's queue at the ticket's point, and read through
+  `reviewer/reviewers.py`'s `beliefs` as a pass's answers are, the chosen arm
+  and its 25 draws on the arrivals' pool asked that record's questions and
+  built its configurations at every budget, in both kinds and every run: 52
+  arms a run. No pool ticket abstained.
+- **The compiled reviewers give back `PLAN_CORRECTIONS.md`'s record.** Each of
+  its five at-once answers with no label, installed by `manual.compile.install`,
+  decides the space as that record scored it, fraction for fraction, and §0's
+  figure 4 came back.
+- **The shuffled reviewer is §0's, on stand-ins that read no truth**: a seeded
+  queue at every point of the space and 537 seeded askable points, at 0, 1, 60
+  and 537 errors. Each errs at exactly its count, only at askable points, where
+  §0's procedure, written again in the check, puts its errors, naming the queue
+  it draws there. Drawn twice it is the same. The 25 of one run and pass differ,
+  and so do the six streams of runs and passes. The digest of every run's and
+  pass's 25 is the same under three `PYTHONHASHSEED` values. More errors than
+  askable points stop it.
+- **§0's figures 1, 2 and 4 came back as declared.** Every askable ticket is an
+  arrival. The smoke run's eight tickets, drawn again from the 291 arrivals in
+  no pool, came back.
+- **The request is the loop's.** `placement.protocol.request_with` with
+  DeepInfra's pin builds §2.1's request on the first attempt, and the same
+  without `response_format` on a retry. `PLAN_CORRECTIONS.md`'s three L runs'
+  records carry the same model, temperature, settings, pin and level.
+- **The asker's flag is §0's**, through `reviewer/plan.py`'s `valid`, the one
+  function the asker and the scorer both call. Built by the asker's own row
+  builder, an answer naming one of the eight queues from the pinned provider is
+  valid. An empty object, a ninth queue, a failed call, a payload that is not an
+  object, another provider's answer and an answer no provider served are not.
+- **Stage C's stage ran before the signature, on stand-ins whose figures a
+  record already publishes**, to test the code. Nothing was written to
+  `results_reviewer/`.
+  - **What stood in.** Both passes were session records written by the asker's
+    own `row_of` and `record`, under this protocol, each answer the hidden
+    policy's queue at its ticket, from the pinned provider. They stood behind a
+    stand-in Stage A record holding the design and `PLAN_QUEUE_ALONE.md`'s
+    answers. Five reviewers that abstain at every ticket, and so name keep's
+    queue at every pool ticket, stood in for the compiled ones.
+  - **So the figures the rows read are ones a record publishes**:
+    `PLAN_NESTED.md`'s arms and draws, the shuffled reviewers at no error, which
+    are the hidden policy, and keep. The readings of `RV-f` computed others,
+    from closed records and the stand-ins, and printed none.
+  - **What ran.** Every step of Stage C's `main` after the checks, from
+    `read_sessions` to the record's text read back, on the three runs side by
+    side, but two. The compiled reviewers' answers are built by the functions
+    `RV-g2` runs on the five bases. The match with Stage A's record was run
+    apart, on a stand-in record that held the design and on one whose pass 2
+    order was reversed, which it refused. The model's configuration at fifty was
+    `PLAN_NESTED.md`'s in both passes and every run, and the stand-ins for the
+    compiled reviewers built keep. Every row read its runs, and the readings of
+    `RV-f` read every run, pass, ticket and session.
+  - **What it printed**, in two launches, the first a run at a time and the
+    second whole: whether each check agreed; its seconds, 20 to 46 a run and 47
+    for the whole; the configurations it installed into a fresh rung 2 engine,
+    158, 175 and 88 in L r1, L r2 and L r3, at both launches; and the size of
+    the record it would write, 0.3 MB.
+  - **Under the model's answers the stage installs more.** It runs the same 169
+    arms a run, and the drawn, shuffled and compiled arms then build their own
+    configurations. Each arm is read at the four budgets, so a run installs at
+    most four an arm and the leave-one-out's fifty, about 730. At the pace
+    `PLAN_AGAIN.md` measured, that is several minutes a run, and §9's fallback
+    stands.
+- **`tests/test_reviewer.py`** pins the package: 64 tests, green on 3.10 and
+  3.12. It builds the compiled and shuffled reviewers on stand-ins, and runs
+  the scorer's rows on runs written by hand, with no figure of the plan.
+- **Three faults were found and fixed before the package's commit**, the first
+  two before the dry run and the third after it. The third changed comments
+  alone, and the commit's hook ran the suite on it.
+  - **`reviewer/score.py`'s writer called `erring/score.py`'s `dumps` through
+    its module**, which the suite's pattern for the tree's writers does not
+    see. `tests/test_writer_lists.py` failed on the README's row, which named a
+    writer the pattern could not find. It now binds `dumps` to a name of its
+    own, as `again/score.py` does.
+  - **`reviewer/score.py --dry-run` asked for Stage A's record**, which cannot
+    exist before the signature. It now runs the checks and returns, as the other
+    two dry runs do.
+  - **The package cited a *rule B***, as earlier packages cite their plans' rule
+    on labels. This plan's §4 letters no rule, and the citations now point at
+    §0, *Which side had the labels*.
+- **Which side had the label was checked against the code**, as §0 asks, and
+  the account stands.
+  - `reviewer/prompts.py`'s builders take a ticket's name, its case and a
+    re-ask's number, and `RV-g1` pins their parameters.
+  - `RV-g2` reads `plan.py`, `prompts.py`, `population.py` and `ask.py` for a
+    name of the truth, in a name or a string literal, and finds none.
+  - `tests/test_oracle_separation.py` watches `prompts.py` and `ask.py` as the
+    authority channel, and the list of modules allowed to see the oracle does
+    not grow.
+- **No row, band or line of §0 changed.** §§5 to 10 are made exact where the
+  package settled them, each change dated.
+- **What was printed while writing it, and is read by no row**: the checks' pass
+  lines, the dry run's minutes, the stand-in stage's pass lines, seconds,
+  configurations and size, and the keys of the records the package reads.
 
 ---
 
@@ -503,6 +617,10 @@ and each is his to overrule at signature. A choice that changes a row is a
 change to §0, and belongs in the same signed commit. The name, the package's
 and the rows' letters are the drafter's: `RV` names no thread yet, in the tree
 or in `tests/test_prose_tables.py`.
+
+**[Added before signature, 2026-12-09] Sergi accepted every recommendation of
+this section on 2026-12-09.** §2.7 carries none, and stays his to choose before
+Stage B.
 
 ### 2.1 The reviewer is the loop's own model, with the loop's own knowledge — the drafter recommends it
 
@@ -710,15 +828,23 @@ Untouched. It is rung 1's, and Sergi's.
 - **Check the asker's validity flag against §0's before the first pass**
   (`PLAN_HALVES.md`'s lesson). An empty object, a ninth queue and another
   provider's answer are invalid, and a test runs the flag over each before
-  signature.
+  signature. [Made exact before signature, 2026-12-09: so are a failed call, a
+  payload that is not an object and an answer no provider served. The tests run
+  the flag over each, and `RV-g3` runs it again before any record.]
 - **A shared classifier can meet an input no closed record held**
   (`PLAN_DEFAULT.md`'s lesson). The scorer runs before signature on a pass with
   an invalid answer, an abstention among the fifty, and a run with no value.
+  [Made exact before signature, 2026-12-09: the tests run the rows on runs
+  written by hand, and the whole stage after the checks ran on stand-ins (§0,
+  *What writing the package showed*).]
 - **A scorer's word for no value must be one the prose test reads**
   (`PLAN_CAUSE.md`'s lesson): `unadjudicable`.
 - **A scorer tested on closed records prints figures.** Before signature the
   tests build the compiled and shuffled reviewers on stand-ins, and no test
-  runs either through the lever on a real base.
+  runs either through the lever on a real base. [Made exact before signature,
+  2026-12-09: nor did the runs of Stage C's stage before the signature, but at
+  no error, where a shuffled reviewer is the hidden policy. They printed whether
+  each check agreed, and no figure.]
 - **A record that keeps a decimal beside each fraction can be checked in bold**
   (`PLAN_AGAIN.md`'s lesson).
 - **A console that prints answers is read** (`PLAN_DECIDED.md`'s lesson). The
@@ -738,6 +864,23 @@ Untouched. It is rung 1's, and Sergi's.
 - **A sandbox's placeholder files set `git_dirty`** (`PLAN_QUESTIONS.md`'s
   lesson). The definition of done asks for `code_dirty` false.
 
+**[Added before signature, 2026-12-09] Found writing the package.**
+
+- **A rule cited by its letter must be one the plan letters.** The package
+  first cited a *rule B*, as earlier packages cite their plans' rule on labels,
+  and this plan's §4 letters no rule. The citations now point at §0, *Which side
+  had the labels*.
+- **A writer called through its module is not seen.** The suite finds the
+  tree's writers by `write_text(dumps(...))`, and `ES.dumps(...)` escaped it,
+  so the README named a writer the suite could not find. `reviewer/score.py`
+  binds `dumps` to a name of its own, as `again/score.py` does.
+- **A dry run must not read what only the signature lets exist.** The scorer's
+  dry run first asked for Stage A's record. It now runs the checks and returns.
+- **A draft's claim about a test must be read against the test.** §10 said that
+  `tests/test_call_record.py` classifies a new call site. That test reads only
+  the modules that call `chat.completions.create(`, and `reviewer/ask.py` is not
+  one: its calls are `first_match/ask.py`'s, already classified.
+
 ---
 
 ## 6. Blocking checks, before any record is written
@@ -749,40 +892,63 @@ passes, and no figure of any plan.
 - **`RV-g1`, the texts.**
   - **The question is `PLAN_QUEUE_ALONE.md`'s.** At each of its 81 level-1 plain
     asks, the digest its Stage A record froze; at every ticket, the system
-    prompt `ce1c518c9a34eb7a`.
+    prompt `ce1c518c9a34eb7a`. [Made exact before signature, 2026-12-09: also
+    at the rows its two passes asked at those asks, each by its digest. That
+    record's system prompt, text and digest, is this plan's, of 2,210
+    characters.]
   - **The user message is the ticket alone**: *"TICKET:"* and the eight
-    attributes, with no label, base, rule or decision.
+    attributes, with no label, base, rule or decision. [Made exact before
+    signature, 2026-12-09: written again in the check from the case, as
+    `json.dumps` writes it. It names no queue and no rule's identifier, and no
+    builder's parameters take a row.]
   - **The digests have teeth**: a changed character moves one.
   - **The suite is green.**
 - **`RV-g2`, the request, the asker and the instrument.**
   - **The request is the loop's**: `placement.protocol.request_with` with
     DeepInfra's pin, on the first attempt and on a retry, with the model,
     temperature, reasoning and budget of `PLAN_CORRECTIONS.md`'s L runs, read
-    from `corrections/plan.py`.
+    from `corrections/plan.py`. [Made exact before signature, 2026-12-09: and
+    the three L runs' records carry the same model, temperature, settings, pin
+    and level.]
   - **No module on the asker's path names a label**, in a name or a string
     literal, as `N-g2` reads them.
   - **The lever gives back `PLAN_NESTED.md`'s record.** With the hidden policy
     as reviewer, `nested/`'s chosen and drawn arms on the arrivals' pool give
     back its questions and configurations at every budget, in both kinds and
-    every run.
+    every run. [Made exact before signature, 2026-12-09: the hidden policy is
+    built as the model's reviewer is, from an answer at every ticket read
+    through `reviewer/reviewers.py`'s `beliefs`, and no pool ticket may abstain:
+    52 arms a run.]
   - **The compiled reviewers give back `PLAN_CORRECTIONS.md`'s record.** Each of
     the five bases, installed, decides the space as that record scored it,
     fraction for fraction.
   - **The shuffled reviewer is what §0 says**, on stand-ins: the count kept,
     the places seeded among the askable tickets, every wrong queue seeded among
-    the seven others, and the truth everywhere else.
+    the seven others, and the truth everywhere else. [Made exact before
+    signature, 2026-12-09: the stand-ins are a seeded queue at every point of
+    the space and 537 seeded askable points, at 0, 1, 60 and 537 errors, against
+    §0's procedure written again in the check. The 25 of one run and pass
+    differ, and so do the six streams of runs and passes. Every run's and pass's
+    25 are the same under `PYTHONHASHSEED` 0, 1 and 2, and more errors than
+    askable points are refused.]
 - **`RV-g3`, the design.**
   - **The tickets** are the 1,743 distinct arrivals, each asked at its first
     arrival's case.
   - **The sessions.** Each pass asks every ticket once, in its order rebuilt
     from its seed. The smoke run's eight tickets lie in no pool. The re-asks
-    follow §1.
-  - **§0's figures 1, 2 and 4 come back.**
+    follow §1. [Made exact before signature, 2026-12-09: the two passes'
+    orders differ. Drawn again from the 291 arrivals in no pool at the smoke
+    run's stream, the eight tickets come back. A re-ask sends its ticket's
+    messages again under its own id, at most twice, and a round asks again
+    exactly the asks of the round before whose answer was not valid.]
+  - **§0's figures 1, 2 and 4 come back.** [Made exact before signature,
+    2026-12-09: and every askable ticket is an arrival.]
   - **The partial files are ignored by git.**
   - **The asker's validity flag is §0's.** Built by the asker's own row
     builder, an answer naming one of the eight queues from the pinned provider
     is valid; an empty object, a ninth queue, a failed call and another
-    provider's answer are not.
+    provider's answer are not. [Made exact before signature, 2026-12-09: nor
+    are a payload that is not an object and an answer no provider served.]
 - **`RV-g4`, the signature.** The gate reads `PLAN_REVIEWER.md` and no other
   plan, and counts every signature line. It does not block a dry run, which
   writes nothing; it blocks every write.
@@ -798,7 +964,14 @@ interrupted pass resumes where it stopped, every kept answer with its own
 seconds; that an outage, or a rate limit through every wait, stops a pass
 unrecorded; the re-asks; the abstention; and Stage C's statistics, thin and
 no-value rules, on rows written by hand, with the prose test's reader run on a
-record built by hand.
+record built by hand. [Made exact before signature, 2026-12-09: 64 tests, green
+on 3.10 and 3.12. The flag is run over six invalid answers, the four above and
+the two §5 adds. They also pin the shuffled reviewers' counts, queues and
+streams on stand-ins, and the compiled reviewers' reading of each ask's first
+valid answer. They check the hidden policy, built as a reviewer, against
+`PLAN_NESTED.md`'s chosen label arm in L r3, and that `reviewer/reviewers.py`
+names no truth and opens no record. And a session record is checked before
+Stage C reads it, each departure caught.]
 
 ---
 
@@ -806,16 +979,27 @@ record built by hand.
 
 `reviewer/sample.py` writes `results_reviewer/sample.json`. It reads the bases,
 the corpus and the closed records, asks nothing, and reads no point's queue.
+[Made exact before signature, 2026-12-09: it runs `RV-g1` to `RV-g3` first, and
+writes nothing if one fails. Its record carries their summary.]
 
 - **The design**: the 1,743 tickets, every ask with its digest, the smoke run's
   tickets, and each pass's order.
 - **The material**: each run's pool, cells, units and reach, and the units of
-  §0's figure 3.
+  §0's figure 3. [Made exact before signature, 2026-12-09: each unit with its
+  queue, its points, its rules, its conditions and its reach under keep, the
+  askable cells among it, largest first, so that §0's figure 3 heads the list.]
 - **The comparators**: §0's lines and the oracle's arms, copied from
   `PLAN_NESTED.md`'s record with its hash; the five compiled bases, installed,
-  with their coverage.
+  with their coverage. [Made exact before signature, 2026-12-09: the oracle's
+  arms with their questions, where each stopped, each budget's share and the
+  units set aside, and their draws' shares. Each compiled base with its rules,
+  those rejected, how many of the tickets it decides and with which queue, never
+  whether rightly. And the catalogue at once, the five asks' shares as
+  `PLAN_CORRECTIONS.md`'s record scored them, with its hash.]
 - **The references**: `PLAN_QUEUE_ALONE.md`'s 81 level-1 asks, their digests,
-  and their answers' queues, for `RV-f`.
+  and their answers' queues, for `RV-f`. [Made exact before signature,
+  2026-12-09: in both of that plan's passes, with whether each answer was valid
+  and who served it.]
 - **§0's figures, recomputed**, and which of them did not come back.
 
       python3 -m reviewer.sample --dry-run
@@ -832,6 +1016,14 @@ then pass 1 and pass 2, through `harness/ask_pool.py`.
   reasoned and ended `stop`; the key, read off OpenRouter's key endpoint, a
   management key refused; `RV-g1` to `RV-g3`; Stage A's record holding the
   design the checks rebuilt; the record guard; and only then the clients.
+  [Made exact before signature, 2026-12-09: the smoke check asks for a valid
+  answer at each of its eight tickets, its re-asks included, so a ticket whose
+  first answer is invalid passes on a valid re-ask. Every attempt that reached
+  the model counts, re-asks included. An attempt refused for the rate did not
+  reach the model: it is counted and not read, and sends the passes to one ask
+  at a time. Each pass also needs the record of the session before it, under
+  this protocol. Stage A's record must hold the same tickets, digests and
+  sessions.]
 - **The workers.** Four, each with its own asker, client and recorder, or one
   if the smoke record holds a refusal for the rate.
 - **A pass that dies keeps what it paid for**, in its partial file, and the
@@ -839,7 +1031,10 @@ then pass 1 and pass 2, through `harness/ask_pool.py`.
   rate through every wait, stop it unrecorded.
 - **The re-asks.** After a pass's asks, every ticket whose answer is invalid is
   asked again, with the same messages, at most twice. The record keeps every
-  attempt, and marks the answer the reviewer reads.
+  attempt, and marks the answer the reviewer reads. [Made exact before
+  signature, 2026-12-09: the first valid answer in re-ask order. The record
+  lists the tickets with none, which abstain, and counts the asks of each
+  round.]
 - **Who launches them** is Sergi's choice (§2.7). Through a supervisor, it runs
   the sessions one at a time and commits each record alone, through the
   pre-commit hook. It pushes each record to one pull request, opened on
@@ -849,7 +1044,15 @@ then pass 1 and pass 2, through `harness/ask_pool.py`.
   -p`, apart from the command that launches it, and its messages tell a launch
   a blocking check refused from one that resumed.
 - **What the commits may show**: each session's asks, failures, re-asks and
-  seconds, and no queue, count of a queue, share or row.
+  seconds, and no queue, count of a queue, share or row. [Made exact before
+  signature, 2026-12-09: while a session runs, the console prints the answers
+  kept, of how many, the re-ask round, how many were invalid, and the hour.
+  At its end it prints the session's asks, valid answers, failed calls,
+  answers served elsewhere, re-asks and abstentions, over all its tickets and
+  never by run, pool or queue. A supervisor's commits may show those counts.
+  They are part of what `RV-f` reports. The abstentions also bear on §0's
+  no-value rule, which counts them in each run's pool. No adjudicated row's
+  statistic is among them.]
 
       python3 -m reviewer.ask --dry-run
       PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session smoke
@@ -860,7 +1063,18 @@ then pass 1 and pass 2, through `harness/ask_pool.py`.
 
 `reviewer/score.py` writes `results_reviewer/score.json`. It reads the
 sessions' records, each under this protocol and holding its session's asks,
-and Stage A's record, whose design they must hold.
+and Stage A's record, whose design they must hold. [Made exact before
+signature, 2026-12-09. A pass's record is refused, and nothing written, if any
+of these fails:
+- it is under this protocol, and the record of its own session;
+- it was written behind Stage A's record as it stands, by its hash;
+- its first asks are the session's;
+- every row is the design's ask, by prompt, ticket and digest, at a re-ask of
+  at most two;
+- every validity flag is §0's;
+- the answers it marks read are the ones the reviewer reads.
+
+It runs `RV-g1` to `RV-g3` first.]
 
 - **The reviewers.** Each pass's answers, the abstentions read as §0 says; the
   25 shuffled reviewers of each run and pass; the five compiled reviewers.
@@ -868,9 +1082,23 @@ and Stage A's record, whose design they must hold.
   pool, at every budget and in both kinds, under each pass's reviewer; the
   chosen label arm under each shuffled and compiled reviewer. Each
   configuration is installed into a fresh rung 2 engine and read on the space,
-  both halves and the arrivals, by `nested/`'s own functions.
+  both halves and the arrivals, by `nested/`'s own functions. [Made exact
+  before signature, 2026-12-09:
+  - **Beside them**, `PLAN_AGAIN.md`'s repeat and spread under each pass's
+    reviewer, in both kinds, and `PLAN_NESTED.md`'s oracle's chosen arms.
+  - **Every arm is replayed**, and every answer is checked to be its
+    reviewer's.
+  - **The model's configuration** is pass 1's chosen label arm at fifty
+    answers, built again from those answers and checked against the arm's.
+    The leave-one-out builds it fifty times more.
+  - **The installs** go through `erring/score.py`'s `Table`, which calls
+    `nested/score.py`'s `Installed`. The stage stops before it writes if a
+    configuration is refused, or if the engine decides a point otherwise than
+    the builder.]
 - **`RV-a` to `RV-e`** by §0's statistics, thin and no-value rules; **`RV-f`**,
-  everything §0's last row lists.
+  everything §0's last row lists. [Made exact before signature, 2026-12-09:
+  the bill is not in the record. It is read by generation id, from the
+  attempts each row keeps.]
 - **Every adjudicated value is kept as an exact fraction, its decimal and its
   points.**
 
@@ -878,7 +1106,13 @@ and Stage A's record, whose design they must hold.
       PYTHONHASHSEED=0 python3 -m reviewer.score
 
 The scoring replays a few hundred arms a run. If it outlives the harness, it is
-launched detached, as `PLAN_ERRING.md`'s Stage C was.
+launched detached, as `PLAN_ERRING.md`'s Stage C was. [Made exact before
+signature, 2026-12-09: 169 arms a run, and the leave-one-out's fifty
+configurations. Run before the signature on stand-ins it took 47 seconds, the
+three runs side by side. Under the model's answers it installs more, about 730
+configurations a run at most (§0, *What writing the package showed*). The dry
+run reads no session and no Stage A record, since before the signature neither
+exists.]
 
 ---
 
@@ -888,7 +1122,10 @@ A package of its own, `reviewer/`. It calls `nested/`, `erring/`, `again/`,
 `corrections/`, `manual/`, `queue_alone/`, `placement/`, `reasoned_loop/`,
 `first_match/`, `questions/`, `reuse/` and `rung2/`, and edits none of them.
 Level 1's catalogue reaches it through `queue_alone/prompts.py`, from
-`manual/`.
+`manual/`. [Made exact before signature, 2026-12-09: and `authorship/`, for
+its `Outage`. `reasoned_loop/protocol.py` raises a call refused for the rate
+through every wait as a subclass of it, and the asker stops there as it stops on
+`first_match/ask.py`'s, a run of failed asks.]
 
 | module | what it holds | on the asker's path |
 |---|---|---|
@@ -917,9 +1154,29 @@ Level 1's catalogue reaches it through `queue_alone/prompts.py`, from
   classifies the new call site. `.gitignore` ignores the partial files. The
   README's tables and tree carry the package, and
   `tests/test_prose_tables.py`'s `THREADS` takes `RV` when the thread closes.
+  [Corrected before signature, 2026-12-09: there is no new call site.
+  `reviewer/ask.py` makes no call of its own. Its calls are
+  `first_match/ask.py`'s, through `placement/protocol.py`'s asker, and
+  `tests/test_call_record.py` already classifies that module. Each row keeps
+  its call's attempts, as that asker's recorder hands them over.]
 - **The seeds**, for the orders, the smoke run and the shuffled reviewers, are
   fixed when the package is written, before any is drawn, and none is a seed
-  the tree already uses.
+  the tree already uses. [Made exact before signature, 2026-12-09:
+  - **`ORDER_SEED = 167`**, the prime after `PLAN_MISSING.md`'s 163. It gives
+    one stream a session, from the string seed
+    `PLAN_REVIEWER/order/167/<session>`: the smoke run's draw and each pass's
+    order.
+  - **`SHUFFLE_SEED = 24000`**, above every integer seed of `PLAN_NESTED.md`,
+    `PLAN_ERRING.md` and `PLAN_AGAIN.md`. The largest is 23,199, from which
+    `PLAN_AGAIN.md`'s last reviewer draws. It gives one stream a run, pass and
+    shuffled reviewer, from `PLAN_REVIEWER/shuffled/24000/<run>/<pass>/<s>`.
+  - **CPython seeds a string through SHA-512**, not through `hash()`, so no draw
+    depends on `PYTHONHASHSEED`.
+  - **The smoke run's eight tickets**, drawn once from the 291 arrivals in no
+    pool, are frozen in `reviewer/plan.py` as `SMOKE`, and `RV-g3` draws them
+    again.
+  - **The stand-ins of `RV-g2`** draw from `PLAN_REVIEWER/stand-in/24000`, and
+    no row reads them.]
 
 ---
 
