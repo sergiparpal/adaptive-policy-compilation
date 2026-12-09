@@ -2741,6 +2741,7 @@ The first command is blocking and writes nothing:
     python3 -m reviewer.ask --dry-run                                  # RV-g1..RV-g3; must pass first
     PYTHONHASHSEED=0 python3 -m reviewer.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m reviewer.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m reviewer.names                         # POST-RUN: why the model names what it names
     PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session pass1  # then pass2, never side by side
 
@@ -2771,6 +2772,19 @@ the loop's first call on the same pin, and cited beside it that the plain
 question had reasoned little at level 3. At level 1 it reasoned little too,
 and the passes cost a fraction of §1's estimate and took a fraction of its
 time.
+
+**Read POST-RUN, the model reviews by the line an attribute evokes, and reads
+nothing the catalogue does not say.** At the policy's exception it cited
+security's line and set aside the attributes the exception reads. At
+`T3_ENGINEERING`'s tickets it said it could not tell a bug from the ticket, and
+named `T2_TECHNICAL`. It said the same at `T2_TECHNICAL`'s tickets of the same
+severity, where `T2_TECHNICAL` is right: the policy parts the two by product,
+which no line names. A plan that asks a model to review by a text should count,
+before signature, which of the policy's partitions the text can name. **And a
+reason is a draw where its answer is not**: asked the same prompts again, the
+model named the same queue at T3's tickets, and drew its doubt at other
+tickets. A codebook read on a second pass says which reasons recur, not which
+tickets carry them.
 
 **Its sessions were launched by the agent, as §2.7 let Sergi choose.** The
 agent ran the smoke run, and a supervisor ran the two passes one at a time. It

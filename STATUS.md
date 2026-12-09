@@ -4777,6 +4777,28 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
        the manual, and a loop that asks its reviewer as it goes take calls.
 
      [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md).
+     **[NOTE 2026-12-09, later] Why the model names what it names, read
+     POST-RUN.** A codebook frozen on pass 1 read the reasoning of pass 2.
+     - **At the policy's exception it read the keyword by security's line, and
+       set aside the attributes the exception reads.** It cited the line in
+       49 of the 51 answers at `H03`'s tickets, set the severity or the tier
+       aside in 46, and named `SECURITY_INCIDENT` at all 51, on both passes.
+       The catalogue states no exception.
+     - **At `T3_ENGINEERING`'s tickets it said it could not tell a bug, and
+       named `T2_TECHNICAL`**: 51 and 78 of the 80 answers. It said so as often
+       at `T2_TECHNICAL`'s tickets of the same severity, which the policy parts
+       from T3's by product, and no line of the catalogue names a product.
+       Which tickets draw the doubt is the draw's: the passes agree on them
+       with a kappa of 0.0117.
+     - **At the churn tickets it said no risk was indicated**, in 48 of the 74
+       answers that named another queue than `ACCOUNT_MANAGER`.
+     - **What is open now**: what each unit's move is worth, other bases and
+       the space's pool are free. Another model, deference asked beside the
+       open answer, another level of the manual, and a loop that asks its
+       reviewer as it goes take calls.
+
+     [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
+     *One thing Stage C left free*.
 
    All three are read above.
 

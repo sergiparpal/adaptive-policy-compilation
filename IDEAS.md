@@ -198,7 +198,9 @@ place, and half of another, and the one that names it beside other work carries
 a note. **The model as its own reviewer on that lever closed on December 9,
 2026**: `PLAN_REVIEWER.md`, six signed rows, one held, four refuted and one
 reported, written up in `results_reviewer/`. The item it answers is struck in
-place, and the four that name it beside other work carry a note.
+place, and the four that name it beside other work carry a note. **One thing
+its Stage C left free was read POST-RUN the same day**, and the item it answers
+is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -826,6 +828,9 @@ than half, and almost never at those of `T3_ENGINEERING`, `ACCOUNT_MANAGER` and
 - **Another level of the manual.** Level 3's rules make the model the oracle at
   a price (`FM-e` holds). A text that states the exception, short of the rules,
   is not asked, and it is what the line on security leaves open. Calls.
+  **[NOTE 2026-12-09, later]** Read POST-RUN, the catalogue also leaves out
+  what parts `T3_ENGINEERING`'s tickets from `T2_TECHNICAL`'s: a product, which
+  no line names. Such a text could state both.
 - **Deference.** The yes or no was derived from the open answer and never
   asked. A question that names keep's queue may move the answer, as this
   tree's prompts have moved it (`FINDINGS_PRIMACY.md`, `FINDINGS_CAUSE.md`,
@@ -834,10 +839,15 @@ than half, and almost never at those of `T3_ENGINEERING`, `ACCOUNT_MANAGER` and
 - **Another model.** The plan read self-review. A reviewer of another family,
   under the same catalogue, would say whether the reading of the line on
   security is the catalogue's or the model's. Calls.
-- **Why the model names what it names.** Each attempt's reasoning is kept,
-  whole and uncoded. Whether it read the keyword tickets by the catalogue's
-  line on security, and why it named `T2_TECHNICAL` at most of
-  `T3_ENGINEERING`'s tickets, is a reading of those texts. Free.
+- ~~**Why the model names what it names.**~~ **Read POST-RUN on 2026-12-09,
+  and free** (`FINDINGS_REVIEWER.md`, *One thing Stage C left free*). By the
+  line an attribute evokes, and nothing the catalogue does not say. At the
+  policy's exception the model cited security's line and set aside the
+  attributes the exception reads. At `T3_ENGINEERING`'s tickets it said it
+  could not tell a bug from the ticket, and named `T2_TECHNICAL`. It said so as
+  often at `T2_TECHNICAL`'s tickets of the same severity, which the policy
+  parts from T3's by a product no line names, and which tickets draw the doubt
+  is the draw's. At the churn tickets it said no risk was indicated.
 - **What each unit's move is worth.** The record keeps every configuration it
   built, and none that moves a single unit from the model's. Which units carry
   the gap to keep outside the keyword half is a reading over the closed bases.

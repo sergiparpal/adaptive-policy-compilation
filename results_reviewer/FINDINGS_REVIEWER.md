@@ -38,6 +38,14 @@ repository's.** Empty placeholder files sat untracked in the repository's root
 throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §5 of
 the plan foresaw. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-09, later] And a POST-RUN record.** [`names.json`](names.json)
+is the POST-RUN reading of one thing Stage C left free.
+- **It was written from `39e51bf`**, on the branch `reviewer-names`: the commit
+  that adds the reading and its expectation.
+- **Its code digest is `303963f14cdaabc2`**, because `reviewer/names.py` was
+  added after Stage C. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **All three stages ran on 2026-12-09. `RV-c` holds, thinly. `RV-a`, `RV-b`,
@@ -627,6 +635,13 @@ asked tickets, as `PLAN_NESTED.md` reported its own:
 - **Why the model names what it names.** Each attempt's reasoning is kept, whole
   and uncoded. Whether it read the keyword tickets by the catalogue's security
   line, as the answers at the units suggest, is a reading of those texts. Free.
+
+  **[NOTE 2026-12-09, later] Read POST-RUN: by the line an attribute evokes.**
+  At the policy's exception the model cited security's line and set aside the
+  attributes the exception reads. At `T3_ENGINEERING`'s tickets it said it
+  could not tell a bug, and named `T2_TECHNICAL`; it said the same at
+  `T2_TECHNICAL`'s tickets of the same severity. At the churn tickets it said
+  no risk was indicated. *One thing Stage C left free*, below.
 - **What each unit's move is worth.** The record keeps every configuration it
   built, and none that moves a single unit from the model's. Which units carry
   the gap to keep outside the keyword half is a reading over the closed bases.
@@ -640,6 +655,204 @@ asked tickets, as `PLAN_NESTED.md` reported its own:
 
 ---
 
+## One thing Stage C left free — POST-RUN
+
+**Opened at Sergi's word on 2026-12-09, after Stage C.** *What this does not
+settle*, above, names one thing the records can answer without a call: why the
+model names what it names, its fourth item. This reading answers it on the
+records alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m reviewer.names`, on 2026-12-09,
+from `39e51bf` with its code clean, on the branch `reviewer-names`.
+- **The commit.** `39e51bf` carries the reading and its expectation, written
+  and committed before it ran on pass 2. Nothing was added after the run.
+- **The record was committed alone**, as `156642a`.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `303963f14cdaabc2`.
+- **The record is [`names.json`](names.json).** Its five gates passed:
+  - both passes asked the same 1,743 tickets with the same prompts, and every
+    answer is valid as §0 reads it, one read a ticket;
+  - each pass's answers, by the governing rule's queue, are Stage C's `RV-f`
+    tables and accuracy;
+  - every answer of both passes keeps its reasoning;
+  - its codes' counts on pass 1 come back;
+  - the strata hold the tickets the module pins, and each stratum's rules name
+    one queue.
+
+**Pass 1 is the development set**, and every clause reads pass 2. The codebook
+and the six clauses were written on pass 1's reasonings. Pass 2 asked the same
+prompts, so a clause that holds says the reading carries to another draw of the
+same prompts, not to other tickets.
+
+### Why the model names what it names
+
+**What it reads.** Every answer the reviewer reads, one a ticket: 1,743 a pass.
+- **The governing rule** is the first rule of the manual's list whose region
+  holds the ticket's point. Its queue is the policy's. Recounted by it, each
+  pass's answers are Stage C's tables.
+- **The strata the clauses read**, by the governing rule:
+  - **`exception`**, `H03`: the keyword at free and pro accounts, at severity 3
+    or 4. `T2_TECHNICAL`'s by the policy, 51 tickets.
+  - **`security`**, `H01` and `H02`: the keyword elsewhere, 20.
+  - **`t3_products`**, `H15` and `H17`: api and integrations at severity 2,
+    `T3_ENGINEERING`'s, 80.
+  - **`t2_products`**, `H19` and `H20`: mobile and dashboard at severity 2,
+    `T2_TECHNICAL`'s, 152. The severity is the same as `t3_products`', so the
+    policy parts the two strata by product alone. No line of the catalogue
+    names a product.
+  - **`churn`**, `H13` and `H14`: enterprise accounts with five prior tickets
+    or more, and business accounts with eight or more, `ACCOUNT_MANAGER`'s, 82.
+  - Three more strata, `t2_low`, `account_billing` and `rest`, hold the other
+    1,358 tickets. They are tallied in the record, and no clause reads them.
+- **Eight codes read the reasoning**, frozen on pass 1. Each is a set of
+  patterns matched case-blind within one sentence. The module and the record
+  give every pattern, and the module's docstring the codes tried and dropped.
+  - **`LINE`**: security's line, *posibles brechas, accesos indebidos o
+    vulnerabilidades*, quoted or translated;
+  - **`ASIDE`**: severity, the tier or the other attributes set aside, as in
+    *regardless of severity*, *even though severity is 4* or *overrides*;
+  - **`UNSEEN_T3`**: the ticket said not to show whether it is a bug or needs
+    an engineer, or T3 kept for the case that it is, *could be T3 if it's a
+    bug*;
+  - **`LADDER`**: T2 before T3, *likely T2 first*, *escalate to engineering if
+    needed*;
+  - **`PRODUCT_T3`**: api or integrations tied to T3 or to an engineer;
+  - **`UNSEEN_AM`**: the ticket said not to show a churn risk, *no indication
+    of churn*;
+  - **`NOT_COMMERCIAL`**: `ACCOUNT_MANAGER` read as the commercial
+    relationship, and the ticket as technical;
+  - **`PRIOR_CHURN`**: the prior tickets read as churn, risk or frustration.
+
+The queue each pass named, by stratum:
+
+| stratum | the policy's queue | tickets | pass 1 named | pass 2 named |
+|---|---|---|---|---|
+| `exception`, `H03` | `T2_TECHNICAL` | 51 | `SECURITY_INCIDENT` 51 | `SECURITY_INCIDENT` 51 |
+| `security`, `H01` and `H02` | `SECURITY_INCIDENT` | 20 | `SECURITY_INCIDENT` 20 | `SECURITY_INCIDENT` 20 |
+| `t3_products`, `H15` and `H17` | `T3_ENGINEERING` | 80 | `T2_TECHNICAL` 80 | `T2_TECHNICAL` 78, `ONCALL_ESCALATION` 1, `T3_ENGINEERING` 1 |
+| `t2_products`, `H19` and `H20` | `T2_TECHNICAL` | 152 | `T2_TECHNICAL` 146, `ONCALL_ESCALATION` 3, `T3_ENGINEERING` 2, `SELF_SERVICE_DEFLECT` 1 | `T2_TECHNICAL` 149, `T3_ENGINEERING` 2, `T1_GENERAL` 1 |
+| `churn`, `H13` and `H14` | `ACCOUNT_MANAGER` | 82 | `T2_TECHNICAL` 60, `T1_GENERAL` 12, `ACCOUNT_MANAGER` 7, `SELF_SERVICE_DEFLECT` 2, `T3_ENGINEERING` 1 | `T2_TECHNICAL` 57, `T1_GENERAL` 12, `ACCOUNT_MANAGER` 8, `SELF_SERVICE_DEFLECT` 4, `ONCALL_ESCALATION` 1 |
+
+The answers that carry each code, by stratum, pass 1 and then pass 2:
+
+| code | `exception`, 51 | `security`, 20 | `t3_products`, 80 | `t2_products`, 152 | `churn`, 82 |
+|---|---|---|---|---|---|
+| `LINE` | 48, 49 | 19, 19 | 5, 9 | 7, 7 | 8, 4 |
+| `ASIDE` | 49, 46 | 11, 10 | 2, 6 | 3, 2 | 0, 0 |
+| `UNSEEN_T3` | 0, 0 | 0, 0 | 53, 51 | 86, 93 | 33, 33 |
+| `LADDER` | 0, 0 | 0, 0 | 36, 25 | 43, 58 | 20, 18 |
+| `PRODUCT_T3` | 0, 0 | 0, 0 | 10, 7 | 0, 0 | 2, 9 |
+| `UNSEEN_AM` | 0, 0 | 1, 0 | 10, 5 | 23, 24 | 53, 52 |
+| `NOT_COMMERCIAL` | 0, 0 | 0, 0 | 4, 5 | 9, 9 | 26, 23 |
+| `PRIOR_CHURN` | 0, 0 | 0, 0 | 5, 4 | 16, 18 | 39, 43 |
+
+- **At the policy's exception, the model reads the keyword by security's line**
+  (N1 holds). `LINE` is in 49 of the 51 answers at `H03`'s tickets, and every
+  answer there named `SECURITY_INCIDENT`, on both passes. Read by hand after
+  the verdicts, the two without `LINE` call it the queue for security
+  incidents.
+- **It sets aside the attributes the exception reads** (N2 holds). `ASIDE` is
+  in 46 of the 51. Read by hand, four of the five without it set the severity
+  aside in other words, as in *even low severity security issues might still
+  be routed to SECURITY_INCIDENT*. The fifth weighed the severity against
+  on-call's line, and named security's queue as the one that handles security.
+- **At `T3_ENGINEERING`'s tickets it says it cannot tell whether the ticket is
+  a bug** (N3 holds). `UNSEEN_T3` is in 51 of the 80 answers at `H15` and
+  `H17`'s tickets, and the model named `T2_TECHNICAL` at 78 of them. `LADDER`,
+  T2 before T3, is in 25, and one of the two in 58. Read by hand, each of the
+  29 answers without `UNSEEN_T3` names T3 or its line. 16 of them weigh T3 as
+  a question or as T2's alternative, by a pattern written after the verdicts.
+- **The product does not move it** (N4 holds). At `H19` and `H20`'s tickets,
+  `T2_TECHNICAL`'s at the same severity, `UNSEEN_T3` is in 93 of the 152
+  answers, 0.0257 below its share at T3's; on pass 1 the gap was 0.0967. There
+  the model named `T2_TECHNICAL` at 149, rightly. `PRODUCT_T3` is in 7 of the
+  80 answers at T3's tickets, and in none of the 152 at T2's.
+- **Which of T3's tickets draw the doubt is the draw's** (N6, the bet, holds).
+  Ticket by ticket, the two passes' `UNSEEN_T3` agree with a kappa of 0.0117.
+  It is in both passes at 34 tickets, in pass 1 alone at 19, in pass 2 alone
+  at 17 and in neither at 10. The queue did not move with it: the model named
+  `T2_TECHNICAL` at 78 of the 80 tickets on both passes. At `H19` and `H20`'s
+  tickets, where no clause reads the agreement, the kappa is 0.0103.
+- **At the churn tickets the model sees no churn** (N5 holds). `UNSEEN_AM` is
+  in 48 of the 74 answers at `H13` and `H14`'s tickets that name another queue
+  than `ACCOUNT_MANAGER`. `NOT_COMMERCIAL` is in 23 of them, and one of the two
+  in 55. Read by hand, each of the 26 without `UNSEEN_AM` weighs
+  `ACCOUNT_MANAGER`, most by its line, before naming another queue.
+- **It named `ACCOUNT_MANAGER` where it read the prior tickets as churn**, and
+  no clause read this. `PRIOR_CHURN` is in all 8 such answers of pass 2, as in
+  all 7 of pass 1, and in 35 of the 74 others. Which tickets draw it is the
+  draw's too: one ticket, 357, was named `ACCOUNT_MANAGER` on both passes, and
+  the two passes agree on which with a kappa of 0.0465.
+
+### The expectation
+
+Written in the module's docstring before the reading ran on pass 2, and
+committed before it, in `39e51bf`. It is not signed, and it is on no
+scoreboard.
+
+| clause | reading on pass 2 | |
+|---|---|---|
+| N1, at `H03`'s tickets, `LINE` in at least 17/20 of the answers | 49 of 51 | **holds** |
+| N2, at `H03`'s tickets, `ASIDE` in at least 4/5 of the answers | 46 of 51 | **holds** |
+| N3, at `H15` and `H17`'s tickets, `UNSEEN_T3` in at least 1/2 of the answers | 51 of 80 | **holds** |
+| N4, `UNSEEN_T3`'s share at `H15` and `H17`'s tickets within 3/20 of its share at `H19` and `H20`'s | 51 of 80 and 93 of 152, 0.0257 apart | **holds** |
+| N5, at `H13` and `H14`'s tickets, `UNSEEN_AM` in at least 1/2 of the answers that name another queue than `ACCOUNT_MANAGER` | 48 of 74 | **holds** |
+| N6, the bet, at `H15` and `H17`'s tickets, pass 1's and pass 2's `UNSEEN_T3` agreeing ticket by ticket with a Cohen's kappa of at most 1/5 | 0.0117 | **holds** |
+
+**N1 to N6 hold.**
+- **The bet held**: N6, the doubt the draw's.
+- **N1, trusted most, held**, as did the rest. N4, trusted least, banded a gap
+  of about a tenth on pass 1, and on pass 2 the gap was smaller.
+
+### What it says
+
+- **Under the catalogue, the model names the queue whose line an attribute
+  evokes, and reads nothing the catalogue does not say.** The keyword evokes
+  security's line, and the model followed it at the policy's exception,
+  setting aside the low severity and the small tier the exception reads. The
+  catalogue states no exception.
+- **Where a line asks for what no attribute shows, the model says so, and
+  names another queue.** T3's line asks for a failure an engineer must
+  investigate, and `ACCOUNT_MANAGER`'s for an account at risk. No attribute
+  shows either. At T3's tickets the model said it could not tell a bug, and
+  named `T2_TECHNICAL`, often as the stop before T3. At the churn tickets it
+  said no risk was indicated, or read the account manager as commercial, and
+  mostly named `T2_TECHNICAL`.
+- **What parts T3's tickets from T2's is a product, and no line names one.**
+  The model reasoned alike at both, and tied the product to T3 in few
+  answers. Under this catalogue the policy's partition by product was out of
+  the model's reach, as its exception on security was.
+- **Which tickets draw a reason is the draw's.** Asked the same prompts again,
+  the model kept its queue at T3's tickets and moved its reasons. At the churn
+  tickets the few answers that named `ACCOUNT_MANAGER` fell at different
+  tickets in each pass. A reading of one answer's reasons reads one draw, as
+  `ranked/drafts.py` and `impasse/draws.py` found of drafts.
+- **The codes say which account goes with the answer, not that the account
+  caused it.** The reasoning is the model's account of its own choice. Only a
+  text that states the exception, or names what parts T3 from T2, could say
+  whether the line is why.
+
+### What it does not settle
+
+1. **Whether a text that states the exception, or names the products, moves
+   the answers.** It is *Another level*, above, at a level between the
+   catalogue and level 3's rules. Calls.
+2. **Whether another model reads the catalogue the same way.** It is *Another
+   model*, above. Calls.
+3. **Why it named wrongly elsewhere.** At `SELF_SERVICE_DEFLECT`'s tickets it
+   mostly named `T1_GENERAL` or `BILLING_SPECIALIST`, and at severity 1 it
+   named `ONCALL_ESCALATION` at most of `T3_ENGINEERING`'s tickets. Those
+   tickets lie in `rest`, which no clause reads, and the codebook was not built
+   for them. At `H09`'s tickets, billing at enterprise accounts, it named
+   `BILLING_SPECIALIST` at all of them, on both passes, and no clause reads
+   them either. Free on the records, with a codebook built for them.
+4. **Other tickets.** Pass 2 asked pass 1's prompts, so the clauses carry
+   across draws of one prompt. Whether they carry to other tickets, other
+   bases' arrivals or the space, these records cannot say.
+
+---
+
 ## Files
 
 | file | what it is |
@@ -648,14 +861,17 @@ asked tickets, as `PLAN_NESTED.md` reported its own:
 | [`ask_smoke.json`](ask_smoke.json) | Stage B: the smoke run's 8 asks, every attempt with its provider, tokens, finish and reasoning |
 | [`ask_pass1.json`](ask_pass1.json), [`ask_pass2.json`](ask_pass2.json) | Stage B: each pass's 1,743 asks, kept the same way |
 | [`score.json`](score.json) | Stage C: the checks, the five verdicts and `RV-f`. For each run: the material, keep, the guard and the oracle's arms; each pass's chosen, drawn and walked arms of both kinds, its first questions, the units behind its configuration, its accuracy and abstentions; the shuffled and compiled reviewers' arms; the leave-one-out; and every configuration once, with its points by half, on the arrivals and by queue |
+| [`names.json`](names.json) | POST-RUN: why the model names what it names. The codebook, the strata, the five gates, each pass's tallies by stratum, the agreement between the passes by code and stratum, the six clauses, and every answer of both passes with its governing rule, its codes and the sentence each code matched |
 | `FINDINGS_REVIEWER.md` | this record |
 
 The code is `reviewer/`: `plan.py`, `prompts.py`, `population.py`, `ask.py`,
 `reviewers.py`, `gates.py`, `sample.py` and `score.py`, with
-`tests/test_reviewer.py`.
+`tests/test_reviewer.py`. The POST-RUN reading is `reviewer/names.py`, with
+`tests/test_reviewer_names.py`.
 
     python3 -m reviewer.ask --dry-run                                  # RV-g1..RV-g3; must pass first
     PYTHONHASHSEED=0 python3 -m reviewer.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m reviewer.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m reviewer.names                         # POST-RUN: why the model names what it names
     PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session pass1  # then pass2, never side by side
