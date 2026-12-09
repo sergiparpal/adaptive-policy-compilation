@@ -2963,7 +2963,8 @@ adaptive-policy-compilation/
 │   ├── reviewers.py         the pass's, the shuffled and the compiled reviewers · handed rows, codes or answers, names no record
 │   ├── gates.py             RV-g1..RV-g4 · blocking; PLAN_NESTED.md's arms given back with the oracle built as the model's reviewer is, and PLAN_CORRECTIONS.md's compiled bases given back
 │   ├── sample.py            Stage A · the design, the material, the comparators and the references; reads no point's queue
-│   └── score.py             Stage C · RV-a to RV-e and RV-f, gated on PLAN_REVIEWER.md; every configuration it reads installed first
+│   ├── score.py             Stage C · RV-a to RV-e and RV-f, gated on PLAN_REVIEWER.md; every configuration it reads installed first
+│   └── names.py             POST-RUN · why the model names what it names: each answer's governing rule and stratum, and its reasoning's eight codes, frozen on pass 1 and read on pass 2
 │
 ├── edges/                W · what the edges declared at write time bought
 │   ├── plan.py              the gate and §8's constants; §0's three lines
