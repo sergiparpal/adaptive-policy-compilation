@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 8, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 9, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -195,7 +195,10 @@ a note. **That lever, asked again where one answer decides a unit, closed the
 same day**: `PLAN_AGAIN.md`, seven signed rows, one held, five refuted and one
 reported, written up in `results_again/`. One item it answers is struck in
 place, and half of another, and the one that names it beside other work carries
-a note.
+a note. **The model as its own reviewer on that lever closed on December 9,
+2026**: `PLAN_REVIEWER.md`, six signed rows, one held, four refuted and one
+reported, written up in `results_reviewer/`. The item it answers is struck in
+place, and the four that name it beside other work carry a note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -207,6 +210,21 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The model as its own reviewer, on that lever.** December 9, 2026,
+  `PLAN_REVIEWER.md`, $0.4234. The loop's own model, under level 1's catalogue
+  and with reasoning on, was asked the queue of each of the 1,743 arriving
+  tickets, twice, and its answers stood where the hidden policy's had on
+  `PLAN_NESTED.md`'s lever, on the same three bases.
+  - **Fifty of its answers beat the higher of keep and the guard in no run, nor
+    the higher of the best ranking and at once.** In the keyword half they decide as many points as
+    setting every nested rule aside. At every heavy unit an answer reached, the
+    model named `SECURITY_INCIDENT`, as the catalogue's one line on security
+    reads, and so set aside the rule of the policy's exception in two runs.
+  - **Its errors cost more than as many placed at random**, thinly, **and the
+    same catalogue compiled in one answer, read as a reviewer, did better.**
+  - **Outside the keyword half its answers gain nothing over keep.**
+
+  What it leaves is in its own section below. `results_reviewer/`.
 - **That lever, asked again where one answer decides a unit.** December 8,
   2026, `PLAN_AGAIN.md`, free. `PLAN_ERRING.md`'s lever ran again on the same
   three bases, under 200 new seeds of its reviewer erring at random a quarter
@@ -777,6 +795,86 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REVIEWER.md` opens and does not resolve
+
+Closed December 9, 2026. It asked the loop's own model, pinned to DeepInfra's
+fp8 endpoint with reasoning on, `PLAN_QUEUE_ALONE.md`'s plain question at level
+1 for each of the 1,743 arriving tickets, in two passes. It read pass 1's
+answers through `PLAN_NESTED.md`'s lever on `PLAN_CORRECTIONS.md`'s three L
+final bases, where the hidden policy's answers had stood.
+- **The comparators.** Keep, the guard, the best ranking and at once, as
+  `PLAN_NESTED.md` read them. Twenty-five shuffled reviewers a run and pass:
+  the hidden policy, wrong at as many askable tickets as the model, at random.
+  And `PLAN_CORRECTIONS.md`'s five at-once asks with no label, each read as a
+  reviewer through the lever.
+- **The bill** was $0.4234 for 3,494 asks, and each pass took 27 minutes.
+
+Fifty of the model's answers built about what setting every nested rule aside
+builds: under the higher of keep and the guard in every run, and under the
+higher of the best ranking and at once. At every heavy unit an answer reached,
+the model named `SECURITY_INCIDENT`, as the catalogue's one line on security
+reads, and so set aside the loop's rule for the policy's exception in L r1 and
+L r3, which the oracle kept. Its errors cost the lever more than as many placed
+at random, thinly, and outside the keyword half its answers gained nothing over
+keep. The bet, that a ticket asked alone is read whole where a compile decides
+contested cells by its list's order, lost: every compiled reviewer was wrong
+less often at the askable tickets, and their median decided more of the space in
+every run. Over the arriving tickets the model named the policy's queue at fewer
+than half, and almost never at those of `T3_ENGINEERING`, `ACCOUNT_MANAGER` and
+`SELF_SERVICE_DEFLECT`. What that leaves:
+
+- **Another level of the manual.** Level 3's rules make the model the oracle at
+  a price (`FM-e` holds). A text that states the exception, short of the rules,
+  is not asked, and it is what the line on security leaves open. Calls.
+- **Deference.** The yes or no was derived from the open answer and never
+  asked. A question that names keep's queue may move the answer, as this
+  tree's prompts have moved it (`FINDINGS_PRIMACY.md`, `FINDINGS_CAUSE.md`,
+  `FINDINGS_DECIDED.md`). Whether the model defers to it is a plan of its own.
+  Calls.
+- **Another model.** The plan read self-review. A reviewer of another family,
+  under the same catalogue, would say whether the reading of the line on
+  security is the catalogue's or the model's. Calls.
+- **Why the model names what it names.** Each attempt's reasoning is kept,
+  whole and uncoded. Whether it read the keyword tickets by the catalogue's
+  line on security, and why it named `T2_TECHNICAL` at most of
+  `T3_ENGINEERING`'s tickets, is a reading of those texts. Free.
+- **What each unit's move is worth.** The record keeps every configuration it
+  built, and none that moves a single unit from the model's. Which units carry
+  the gap to keep outside the keyword half is a reading over the closed bases.
+  Free.
+- **A loop that asks its reviewer as it goes.** No base grows here. Calls.
+- **The space's pool and other bases.** The answers are at every arriving
+  ticket, so other bases' pools of arriving tickets, `PLAN_RANKED.md`'s K bases
+  and rung 1's, can be read with them. Free.
+- **Whether its answer is the queue its rule-writing call drafts** at the same
+  ticket. The loops' records hold first calls at some of these tickets. Free.
+
+Lessons it leaves:
+
+- **A reviewer reads its text.** The catalogue gives security one line, and the
+  model applied it at the policy's exception as everywhere else in the keyword's
+  region. §0's first reading, the drafter's, was the model's. A plan that asks a
+  model to review where the policy makes an exception should say in §0 whether
+  the model's text states it.
+- **A compile already paid for can be the bar.** `PLAN_CORRECTIONS.md`'s five
+  at-once asks, each one answer, read as reviewers through the lever, were
+  wrong less often at the askable tickets than 1,743 asks ticket by ticket. A
+  plan that buys a reviewer ask by ask should set beside it the compiles the
+  tree already holds, as this one did.
+- **A median of draws that fall in clusters says which cluster its middle draw
+  fell in.** In L r3 the shuffled reviewers' medians for the two passes fell in
+  different clusters, 0.7284 and 0.6041, while the model's two configurations
+  lay 105 points apart. `PLAN_SPOTCHECK.md` had said so of a quantity got all at
+  once or not at all. A plan that bands a median of such draws should band how
+  many draws lie above the value, and say so in §0.
+- **Price an ask from the records of the same question.** §1 priced each ask
+  from the loop's first call, and expected one to three dollars and five to ten
+  hours. It cited beside it that the plain question with reasoning on had
+  reasoned a few hundred tokens at level 3. At level 1 it reasoned a median of
+  about 520, both passes cost $0.4222, and each took 27 minutes.
+
+---
+
 ## What `PLAN_AGAIN.md` opens and does not resolve
 
 Closed December 8, 2026. It ran `PLAN_ERRING.md`'s lever again on
@@ -828,7 +926,11 @@ reviewers in five in every run. What that leaves:
     condition is not drawn. Free.
   - **Errors toward a lean**, which `PLAN_ERRING.md`'s rows read and the
     trigger was not asked of. Free.
-  - **The model as reviewer.** Calls.
+  - **The model as reviewer.** Calls. **[NOTE 2026-12-09] Run by
+    `PLAN_REVIEWER.md`, under the catalogue, on plain's selector**
+    (`FINDINGS_REVIEWER.md`): fifty of its answers beat the higher of keep
+    and the guard in no run (`RV-a` refuted). This plan's two selectors, under its
+    answers, are reported there, and moved the configuration little.
   - **The space's pool**, where a cell holds as many tickets as points. Free.
   - **What an answer costs**: a cell's second ticket may cost a reviewer less
     than a new one, or more.
@@ -918,7 +1020,11 @@ What that leaves:
   knows neither its reviewer's rate nor its shape, and no line is set on the
   alarm (§11.4 of the plan). Free.
 - **What §11 of the plan declared, none of which ran.**
-  - **The model as reviewer.** Calls.
+  - **The model as reviewer.** Calls. **[NOTE 2026-12-09] Run by
+    `PLAN_REVIEWER.md`, under the catalogue** (`FINDINGS_REVIEWER.md`). Its
+    errors were not at random: at every heavy unit an answer reached it named
+    `SECURITY_INCIDENT`, as the catalogue's line on security reads. They cost
+    the lever more than as many placed at random (`RV-c` holds, thin).
   - **Errors that hold across a region**: a misreading repeated at every ticket
     that reads one condition. Free.
   - **What an answer costs**: a label may cost a reviewer more than a bit.
@@ -1007,7 +1113,12 @@ queue's recall tied keep's in every run. What that leaves:
     and not above the best ranking and at once (`ER-c` and `ER-d` refuted).
     Errors toward either blind choice left them above both (`ER-e` and `ER-f`
     hold). What it leaves is in *What `PLAN_ERRING.md` opens*.
-  - **The model as reviewer**, with level 3's manual. Calls.
+  - **The model as reviewer**, with level 3's manual. Calls. **[NOTE
+    2026-12-09] Run with level 1's catalogue, not level 3's manual, by
+    `PLAN_REVIEWER.md`** (`FINDINGS_REVIEWER.md`): fifty of its answers beat
+    the higher of keep and the guard in no run, nor the higher of the best
+    ranking and at once (`RV-a` and `RV-b` refuted). With level 3's manual it
+    is not run.
   - **The births**: a loop that keeps such a rule from being born, or asks as it
     goes. Calls, and a plan.
   - **Both levers chosen by answers**: a ranking from `PLAN_QUESTIONS.md`'s
@@ -1091,6 +1202,9 @@ ranking does, and what they miss lies outside it. What that leaves:
     ranking and at once (`ER-c` and `ER-d` refuted). A ranking chosen by
     answers from a reviewer who errs is not run.
   - **The model as reviewer**, with the catalogue or with the manual. Calls.
+    **[NOTE 2026-12-09] Run with the catalogue on `PLAN_NESTED.md`'s lever,
+    not on the rankings, by `PLAN_REVIEWER.md`** (`FINDINGS_REVIEWER.md`). On
+    the rankings, and with the manual, it is not run.
   - **Questions asked inside the loop**, with the order chosen again as they
     come, while the base grows. Calls.
   - ~~**The second lever**: each rule nested in a rule of another queue, kept or
@@ -4671,7 +4785,15 @@ records point at.** Free, on records already kept.
 - **Where containment is what is left**, as in `PLAN_RANKED.md`'s K bases
   (`RK-c` holds, thin), only the second lever can move the figure.
 
-**What it leaves for the model as reviewer.**
+~~**What it leaves for the model as reviewer.**~~ **Run on 2026-12-09 as
+`PLAN_REVIEWER.md`, with the catalogue, $0.4234** (`FINDINGS_REVIEWER.md`). The
+loop's own model answered the nested rules' lever at the arriving tickets.
+Fifty of its answers beat the higher of keep and the guard in no run (`RV-a`
+refuted). At every heavy unit an answer reached it named `SECURITY_INCIDENT`,
+as the catalogue's line on security reads, and set aside the rule of the
+policy's exception in two runs. The catalogue compiled in one answer did
+better (`RV-d` refuted, the bet). What it leaves is in *What
+`PLAN_REVIEWER.md` opens*.
 - **With the manual it is the oracle, at a price.** Shown the 29 rules, one
   answer writes them (`G-a` holds), and asked ticket by ticket with reasoning
   on it is right on every escalated decision (`FM-e` holds). A noisy reviewer
@@ -4687,6 +4809,11 @@ records point at.** Free, on records already kept.
   On its rules' decisions, the model asked afresh was not right more often
   (`F-c` refuted, thin), under prompt v1, without the manual and with reasoning
   off. Self-review pays only if it beats that one ask.
+  **[NOTE 2026-12-09] It did not, on the nested rules' lever**
+  (`FINDINGS_REVIEWER.md`). Read as reviewers through the lever, the five
+  at-once asks with no label decided more of the space than fifty of the
+  model's answers, in their median in every run and each of them in two runs
+  of three (`RV-d` refuted, the bet).
 - **A yes or no saves a model nothing.** A call costs the same whether it
   answers a bit or a queue. And the question names a queue: this tree's
   answers move with what a prompt puts before them (`FINDINGS_PRIMACY.md`,

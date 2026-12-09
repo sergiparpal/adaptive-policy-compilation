@@ -115,6 +115,7 @@ THREADS = {
     "NE": ("results_nested/score.json", ("rows",)),
     "ER": ("results_erring/score.json", ("rows",)),
     "AG": ("results_again/score.json", ("rows",)),
+    "RV": ("results_reviewer/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -173,6 +174,7 @@ TABLES = {
     "results_nested/FINDINGS_NESTED.md": ("NE",),
     "results_erring/FINDINGS_ERRING.md": ("ER",),
     "results_again/FINDINGS_AGAIN.md": ("AG",),
+    "results_reviewer/FINDINGS_REVIEWER.md": ("RV",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {
