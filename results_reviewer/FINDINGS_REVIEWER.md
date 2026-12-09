@@ -10,6 +10,10 @@ its own: `f3f8b79` on the branch of #353, which is `2eb38f8` on `main`.
   reached `main` in #354, merged by rebase on 2026-12-09 at Sergi's word, once
   CI was green. Its branch had been cut from `00547fa`, #353's last commit on
   `main`.
+- **The POST-RUN reading of one thing Stage C left free, its record and the
+  indexes** reached `main` in #356, merged by rebase on 2026-12-09 at Sergi's
+  word, once CI was green. Its branch had been cut from `5a92e33`, #355's commit
+  on `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -40,11 +44,14 @@ the plan foresaw. No module reads them, and no commit staged one.
 
 **[NOTE 2026-12-09, later] And a POST-RUN record.** [`names.json`](names.json)
 is the POST-RUN reading of one thing Stage C left free.
-- **It was written from `39e51bf`**, on the branch `reviewer-names`: the commit
-  that adds the reading and its expectation.
+- **It was written from `39e51bf`**, on the branch of #356: the commit that
+  adds the reading and its expectation. On `main` that commit is `1898c9a`,
+  with the same subject, tree and `git patch-id --stable`.
 - **Its code digest is `303963f14cdaabc2`**, because `reviewer/names.py` was
   added after Stage C. Its `_env` says `git_dirty`, for the same files, and
-  `code_dirty` is false. The modules Stage C ran did not change.
+  `code_dirty` is false. The modules Stage C ran did not change. Rebuilt from
+  git's trees, the digest is the same at `1898c9a` and still at the merge of
+  #356, `cc4deec`: no file it reads changed between them.
 
 **This record owns every figure in it.**
 
@@ -663,10 +670,12 @@ model names what it names, its fourth item. This reading answers it on the
 records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reviewer.names`, on 2026-12-09,
-from `39e51bf` with its code clean, on the branch `reviewer-names`.
+from `39e51bf` with its code clean, on the branch of #356. On `main` that commit
+is `1898c9a`.
 - **The commit.** `39e51bf` carries the reading and its expectation, written
   and committed before it ran on pass 2. Nothing was added after the run.
-- **The record was committed alone**, as `156642a`.
+- **The record was committed alone**, as `156642a` on the branch of #356. On
+  `main` that commit is `0483c9f`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `303963f14cdaabc2`.
@@ -788,8 +797,8 @@ The answers that carry each code, by stratum, pass 1 and then pass 2:
 ### The expectation
 
 Written in the module's docstring before the reading ran on pass 2, and
-committed before it, in `39e51bf`. It is not signed, and it is on no
-scoreboard.
+committed before it, in `39e51bf` on the branch of #356, `1898c9a` on `main`.
+It is not signed, and it is on no scoreboard.
 
 | clause | reading on pass 2 | |
 |---|---|---|
