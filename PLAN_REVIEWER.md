@@ -1,14 +1,15 @@
 # PLAN_REVIEWER — the model as reviewer, on the nested rules' lever
 
 **Status: drafted by Claude on 2026-12-09, unsigned.** Sergi accepted §2's
-recommendations the same day, and keeps §2.7, where the sessions are launched,
-for his choice before Stage B. The package, `reviewer/`, was then written, and
+recommendations the same day. The package, `reviewer/`, was then written, and
 its blocking checks run, before the signature (§0, *What writing the package
-showed*). Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not
-sign it. **Nothing runs and no record is written until Sergi has signed §0.**
-The signature has to land before any figure named here exists, in its own
-commit, staged by name. That includes Stage A, which spends nothing: §10 says
-why. Each later correction is dated in place.
+showed*). **After it, the same day, he chose §2.7, which carried none**: the
+agent launches the sessions, through a supervisor. Under hard rule 2 of
+`CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and
+no record is written until Sergi has signed §0.** The signature has to land
+before any figure named here exists, in its own commit, staged by name. That
+includes Stage A, which spends nothing: §10 says why. Each later correction is
+dated in place.
 
 **Asked for by Sergi on 2026-12-09**, the day the drafter proposed it, after a
 reading of what the project leaves open. [`STATUS.md`](STATUS.md)'s *What is
@@ -619,8 +620,9 @@ and the rows' letters are the drafter's: `RV` names no thread yet, in the tree
 or in `tests/test_prose_tables.py`.
 
 **[Added before signature, 2026-12-09] Sergi accepted every recommendation of
-this section on 2026-12-09.** §2.7 carries none, and stays his to choose before
-Stage B.
+this section on 2026-12-09.** §2.7 carried none. He chose it the same day,
+after the package was written: the agent launches the sessions, through a
+supervisor.
 
 ### 2.1 The reviewer is the loop's own model, with the loop's own knowledge — the drafter recommends it
 
@@ -718,13 +720,14 @@ It checks the pin, the reasoning, the finish, the validity flag, the records,
 the resume and the pool at four workers, and measures the price and the pace.
 No row reads its answers, and pass 1 asks those tickets again.
 
-### 2.7 Where the sessions are launched — Sergi's choice
+### 2.7 Where the sessions are launched — Sergi chose the agent, through a supervisor, on 2026-12-09
 
 By the agent, through a supervisor detached from the agent's harness, as
-`PLAN_CORRECTIONS.md` §2.8 and `PLAN_DEFAULT.md` §2.5 allowed, or in Sergi's
-terminal. A pass outlives a background command of the agent's harness, and a
-detached supervisor dies with WSL. The drafter offers this choice with no
-recommendation. §8 says what a supervisor would do.
+`PLAN_CORRECTIONS.md` §2.8 and `PLAN_DEFAULT.md` §2.5 allowed. A pass outlives
+a background command of the agent's harness, and a detached supervisor dies
+with WSL. The drafter offered this choice with no recommendation, beside
+Sergi's own terminal, and Sergi chose the agent. §8 says what the supervisor
+does.
 
 ### 2.8 The pin is DeepInfra's fp8 endpoint, with no bridge — by the rule agreed on 2026-11-06
 
@@ -1035,14 +1038,25 @@ then pass 1 and pass 2, through `harness/ask_pool.py`.
   signature, 2026-12-09: the first valid answer in re-ask order. The record
   lists the tickets with none, which abstain, and counts the asks of each
   round.]
-- **Who launches them** is Sergi's choice (§2.7). Through a supervisor, it runs
-  the sessions one at a time and commits each record alone, through the
-  pre-commit hook. It pushes each record to one pull request, opened on
-  Sergi's word, retries a push that times out, and goes on if the push still
-  fails. It resumes a pass an outage stopped, never passes the overwrite flag,
-  never skips the hook and never merges. It is checked with `kill -0` or `ps
-  -p`, apart from the command that launches it, and its messages tell a launch
-  a blocking check refused from one that resumed.
+- **Who launches them.** The agent, as Sergi chose on 2026-12-09 (§2.7).
+  - **The smoke run** is launched by the agent itself, detached from its
+    harness. Its record is committed alone, through the pre-commit hook, and
+    its bills are read by generation id before pass 1 starts.
+  - **The passes** are run by a supervisor detached from the agent's harness,
+    pass 1 before pass 2, never side by side. It commits each record alone,
+    through the pre-commit hook.
+  - **Pushing.** It pushes each record to one pull request, opened on Sergi's
+    word. It retries a push that times out, and goes on if the push still
+    fails: the next push carries the commit.
+  - **Resuming.** It resumes a pass an outage stopped. WSL stops the supervisor
+    with the pass. The agent then relaunches it, and the pass resumes from its
+    partial file, every kept answer with its own seconds.
+  - **What it never does.** It never passes the overwrite flag, never skips the
+    hook, and never merges: the merge waits for Sergi's word.
+  - **Checking it is up**, with `kill -0` or `ps -p`, apart from the command
+    that launches it.
+  - **Its messages** tell a launch a blocking check refused, which kept
+    nothing, from one that resumed from the partial file.
 - **What the commits may show**: each session's asks, failures, re-asks and
   seconds, and no queue, count of a queue, share or row. [Made exact before
   signature, 2026-12-09: while a session runs, the console prints the answers
