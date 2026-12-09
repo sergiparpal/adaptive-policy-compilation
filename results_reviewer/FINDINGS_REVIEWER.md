@@ -6,9 +6,10 @@ its own: `f3f8b79` on the branch of #353, which is `2eb38f8` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke run and both
   passes** reached `main` in #353, merged by rebase on 2026-12-09 at Sergi's
   word, once CI was green.
-- **Stage C, this record, the banner that closes the plan and the indexes** are
-  on `reviewer-stage-c`, which branched from `00547fa`, #353's last commit on
-  `main`, and had not been pushed when this was written.
+- **Stage C, this record, the banner that closes the plan and the indexes**
+  reached `main` in #354, merged by rebase on 2026-12-09 at Sergi's word, once
+  CI was green. Its branch had been cut from `00547fa`, #353's last commit on
+  `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -28,7 +29,9 @@ hashes on `main`. Each pair has the same subject, the same tree and the same
 
 **`code_dirty` is false in every record, and all five carry one code digest.**
 The digest reads the code's Python files, and none changed from the package's
-commit, `6bf0918` on `main`, through `00547fa`.
+commit, `6bf0918` on `main`, through `00547fa`. Rebuilt from git's trees, it is
+still the same at the merge of #354, `5951cd6`: no file it reads changed from
+the package's commit through it.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -164,8 +167,8 @@ generation id. No answer was read.
 ## Stage C — the five adjudications
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m reviewer.score`, on 2026-12-09,
-from `00547fa`, after #353 had merged, on the branch `reviewer-stage-c`. It ran
-detached from the agent's harness.
+from `00547fa`, after #353 had merged, on the branch of #354. It ran detached
+from the agent's harness.
 - **It started at 16:55 and wrote its record at 17:02**, in 410.8 seconds.
   - **The checks** ran first, the suite among them, green: 4,720 tests, 5
     skipped.
@@ -177,7 +180,8 @@ detached from the agent's harness.
   answers again and built the same configurations. Each pass's configuration
   at fifty, rebuilt from its answers, was the arm's.
 - **The record** is [`score.json`](score.json), 0.45 MB, committed alone as
-  `19a616e` on `reviewer-stage-c`. Zero API calls.
+  `19a616e` on the branch of #354. On `main` that commit is `7fc685f`, with the
+  same subject, tree and `git patch-id --stable`. Zero API calls.
 
 **No ticket abstained**, so every row has its value in every run, and no run's
 fifty answers hold an abstention.
