@@ -1,5 +1,42 @@
 # PLAN_REVIEWER — the model as reviewer, on the nested rules' lever
 
+> **[CLOSED 2026-12-09] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-09, before any figure of the plan existed. The five rows were
+> adjudicated the same day.
+> - **`RV-c` holds, thinly.**
+> - **`RV-a`, `RV-b`, `RV-d` and `RV-e` are refuted**, none of them thinly.
+>   `RV-d` was the drafter's bet.
+> - `RV-f` is reported.
+>
+> **The figures are owned by
+> [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Four things went otherwise than this file argues.** The findings give them.
+> - **`RV-c` holds, where §0 expected it refuted.** The model read `R0120`'s
+>   ticket by the keyword's line, as §0 supposed, and set the unit aside, an
+>   error that helps. Its configuration in L r2 still lay under the median of
+>   the shuffled reviewers'.
+> - **`RV-d`, the bet, is refuted, and not by the road §0 feared.** In the
+>   keyword half the model and every compile decided as many points, as §0 had
+>   feared they might agree there. Every compile was wrong less often at the
+>   askable tickets, and the median compile decided more outside the keyword
+>   half, in every run.
+> - **`RV-a` is refuted, and not thinly.** L r1 and L r2 refute it, and neither
+>   is thin. L r3 fell under the guard's line, which §0 had expected under its
+>   second reading of the keyword, under the first: the model set `R0104`,
+>   `R0016` and `R0210` aside, and four answers outside the keyword half each
+>   turn the run.
+> - **§1 priced each ask from the loop's first call.** The plain question
+>   reasoned far less, and the passes cost a fraction of what §1 expected and
+>   took a fraction of its time.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-09. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-09, unsigned.** Sergi accepted §2's
 recommendations the same day. The package, `reviewer/`, was then written, and
 its blocking checks run, before the signature (§0, *What writing the package
