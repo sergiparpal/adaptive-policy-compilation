@@ -74,6 +74,7 @@ up in four places at once.
 | **NE** · nested rules kept or set aside by answers | the rules of `PLAN_CORRECTIONS.md`'s three L final bases nested in a rule of a queue the declared ranking puts above their own, grouped in units and kept unless the hidden policy's answers in their reach speak against them, a label or a yes or no about the base's own decision, at tickets chosen in the units' reaches, beside 25 seeded draws from the same pool, at the arriving tickets and over the space, at 10 to 251 questions and zero calls, to see whether a reviewer's few answers tell the loop's exceptions from its errors better than keeping them all, setting them all aside, any ranking of the queues and compiling at once — closed 2026-12-07 | [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md) |
 | **ER** · the nested rules' lever, answered by a reviewer who errs | `PLAN_NESTED.md`'s lever, unchanged, on the same three L final bases, its answers given by 25 seeded reviewers who err at fixed rates from 1/20 to 3/4, at random, toward the guard's decision or toward keep's, a label or a yes or no, read after 50 chosen answers at the arriving tickets against `PLAN_NESTED.md`'s lines, at zero calls, to see how much of the lever survives a reviewer who errs, and which errors cost it — closed 2026-12-08 | [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md) |
 | **AG** · the nested rules' lever, asked again where one answer decides a unit | `PLAN_ERRING.md`'s lever on the same three L final bases, under 200 new seeds of its reviewer erring at random a quarter of the time, with two selectors beside `PLAN_NESTED.md`'s: where one answer, changed, would turn a unit, one asks that cell again at another arriving ticket, and the other asks the unit's heaviest cell not yet asked, a label or a yes or no, each arm read by its mean gain over another after 50 answers at the arriving tickets, at zero calls, to see whether a second look where one answer decides a unit repairs what the errors cost — closed 2026-12-08 | [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md) |
+| **RV** · the nested rules' lever, answered by the loop's own model | the loop's own model, with reasoning on and pinned to DeepInfra, asked `PLAN_QUEUE_ALONE.md`'s plain question at level 1, the catalogue, for the queue of each of the 1,743 arriving tickets in two passes, its answers standing where the hidden policy's stood on `PLAN_NESTED.md`'s lever over the same three L final bases, beside 25 shuffled reviewers wrong at as many tickets at random and `PLAN_CORRECTIONS.md`'s five at-once asks read as reviewers, at 3,494 calls, to see whether the model can tell the loop's exceptions from its errors as the hidden policy's answers did — closed 2026-12-09 | [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1413,6 +1414,46 @@ runs scored side by side in three processes.
 ```bash
 python3 -m again.score --dry-run                  # AG-g1..AG-g3, blocking; writes nothing
 PYTHONHASHSEED=0 python3 -m again.score           # Stage C · AG-a to AG-f, and AG-g
+```
+
+**[`PLAN_REVIEWER.md`](PLAN_REVIEWER.md) closed on 2026-12-09**:
+`PLAN_NESTED.md`'s lever, answered by the loop's own model as its reviewer.
+Sergi signed §0 on 2026-12-09, before any of its figures existed.
+- **What it asked.** The loop's own model, with reasoning on and every call
+  pinned to DeepInfra's fp8 endpoint, asked `PLAN_QUEUE_ALONE.md`'s plain
+  question at level 1, the catalogue, for the queue of each of the 1,743
+  arriving tickets, in two passes, four asks at a time.
+- **What it scored.** Pass 1's answers, standing where the hidden policy's
+  stood, on `PLAN_NESTED.md`'s lever over `PLAN_CORRECTIONS.md`'s three L final
+  bases, against that plan's lines. Beside them stood 25 shuffled reviewers a
+  run and pass, wrong at as many askable tickets at random, and
+  `PLAN_CORRECTIONS.md`'s five at-once asks with no label, read as reviewers.
+  Pass 2 is read beside.
+- **Why.** `PLAN_NESTED.md`'s answers were the hidden policy's, and
+  `PLAN_ERRING.md`'s and `PLAN_AGAIN.md`'s reviewers erred at random or toward
+  a lean. Each named the model as reviewer as taking calls, and not run.
+
+Its record is [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its three writers. `nested/`, `erring/`, `again/`, `questions/`,
+`corrections/`, `queue_alone/`, `placement/`, `reasoned_loop/`,
+`first_match/`, `authorship/`, `manual/`, `reuse/` and `rung2/` are called by
+it and not edited; its asker is the loop's, with `placement/`'s pin.
+
+Stages A and C are free, and each reproduces from the committed records in
+under ten minutes, the suite inside its first check included. **Stage B
+spent**: its records are guarded, and a re-run neither overwrites them nor
+gives the same answers back. A paid session does not start without Sergi
+asking for it. Each pass took 27 minutes on DeepInfra, which refused no call
+for the rate. A session stopped by an outage resumes from its partial file with
+the same command.
+
+```bash
+python3 -m reviewer.ask --dry-run                                  # RV-g1..RV-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m reviewer.sample                        # Stage A · the design and the references
+PYTHONHASHSEED=0 python3 -m reviewer.score                         # Stage C · RV-a to RV-e, and RV-f
+PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session smoke  # Stage B · spends · only on Sergi's say
+PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session pass1  # then pass2, one at a time
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3011,6 +3052,7 @@ adaptive-policy-compilation/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
     results_questions/  results_nested/  results_erring/  results_again/
+    results_reviewer/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

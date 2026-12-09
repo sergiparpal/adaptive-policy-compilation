@@ -185,7 +185,8 @@ the FINDINGS.
 `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25 `cause/ask.py`, and
 since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, and
 since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
-since 2026-12-05 `missing/run.py`, all twenty-eight below. It
+since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, all
+twenty-nine below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -2703,6 +2704,79 @@ The scorer kept each run's mean as an exact fraction, its decimal and its
 points, as `PLAN_NESTED.md`'s lesson asked, so `tests/test_prose_tables.py`
 reads every bold mean of the verdict table against the record.
 
+**`PLAN_REVIEWER.md` closed on 2026-12-09: `PLAN_NESTED.md`'s lever, answered
+by the loop's own model as its reviewer.** Six signed rows: five adjudicated,
+one held and four refuted, and one reported. Sergi signed §0 on 2026-12-09,
+before any figure it governs existed.
+- **What it asked.** It asked the loop's own model, with level 1's catalogue
+  and reasoning on, `PLAN_QUEUE_ALONE.md`'s plain question for the queue of
+  every arriving ticket, in two passes. Pass 1's answers stood where the hidden
+  policy's had on `PLAN_NESTED.md`'s lever, on `PLAN_CORRECTIONS.md`'s three L
+  final bases.
+  - **Beside them** stood shuffled reviewers, the hidden policy wrong at as
+    many askable tickets as the model, at random, and `PLAN_CORRECTIONS.md`'s
+    at-once asks with no label, each read as a reviewer through the lever.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_reviewer/FINDINGS_REVIEWER.md`, and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same answers back, so a paid session does not
+  start without Sergi asking for it.
+- **The gate.** Every writer in `reviewer/` refuses while the plan carries a
+  blank signature line. The gate reads `PLAN_REVIEWER.md` and no other plan,
+  and counts every such line.
+- **What it calls.** `nested/`, `erring/`, `again/`, `questions/`,
+  `corrections/`, `queue_alone/`, `placement/`, `reasoned_loop/`,
+  `first_match/`, `authorship/`, `manual/`, `reuse/` and `rung2/` are called by
+  it and not edited. Its asker is the loop's, with `placement/`'s pin.
+  `reviewer/reviewers.py` names no truth, and a test pins it.
+- **It sends the manual's texts again**, level 1's catalogue, so its
+  proposer-path modules are watched as the authority channel in
+  `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m reviewer.ask --dry-run                                  # RV-g1..RV-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m reviewer.sample                        # Stage A, free
+    PYTHONHASHSEED=0 python3 -m reviewer.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session smoke  # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session pass1  # then pass2, never side by side
+
+**Under the catalogue, the model's answers built about what setting every
+nested rule aside builds** (`RV-a` and `RV-b` refuted). In the keyword's region
+it reviewed by the line the catalogue gives security: at the policy's exception
+it named the security queue, as everywhere else in that region, and set the
+loop's rule for the exception aside. Outside that region its answers gained
+nothing over keeping every rule (`RV-e` refuted). A plan that asks a model to
+review where the policy makes an exception should say in §0 whether the
+model's text states it.
+
+**Its errors cost the lever more than as many placed at random** (`RV-c` holds,
+thin), **and the same catalogue compiled in one answer reviewed better** (`RV-d`
+refuted, the bet). Those compiles had been paid for by `PLAN_CORRECTIONS.md`. A
+plan that buys a reviewer ask by ask should set beside it the compiles the tree
+already holds, read as reviewers, as this one did.
+
+**A median of draws that fall in clusters says which cluster its middle draw
+fell in.** The shuffled reviewers fell in clusters by what they decide of the
+keyword half, and in one run the two passes' medians fell in different
+clusters, with the model's two configurations close together. The thin label
+caught it. `PLAN_SPOTCHECK.md`'s lesson holds for draws of reviewers too: band
+how many draws lie above the value, and say so in §0.
+
+**Price an ask from the records of the same question.** §1 priced the asks from
+the loop's first call on the same pin, and cited beside it that the plain
+question had reasoned little at level 3. At level 1 it reasoned little too,
+and the passes cost a fraction of §1's estimate and took a fraction of its
+time.
+
+**Its sessions were launched by the agent, as §2.7 let Sergi choose.** The
+agent ran the smoke run, and a supervisor ran the two passes one at a time. It
+committed each record alone and pushed it to one pull request. No session met
+a refusal for the rate or an outage. The merge waited for Sergi's word.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -2715,7 +2789,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py` and `missing/run.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -2812,7 +2886,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 2026-11-18, `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25,
 `cause/ask.py`, and since 2026-11-28, `impasse/run.py`, and since 2026-11-30,
 `decided/ask.py`, and since 2026-12-02, `reported/run.py`, and since 2026-12-03,
-`default/ask.py`, and since 2026-12-05, `missing/run.py`.
+`default/ask.py`, and since 2026-12-05, `missing/run.py`, and since 2026-12-09,
+`reviewer/ask.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 8, 2026. **Not a history** — that is the four
+What is known, as of December 9, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -41,8 +41,9 @@ What is known, as of December 8, 2026. **Not a history** — that is the four
 [`results_missing/FINDINGS_MISSING.md`](results_missing/FINDINGS_MISSING.md),
 [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
 [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
-[`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md) and
-[`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
+[`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
+[`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md) and
+[`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -117,7 +118,9 @@ by the hidden policy, in `PLAN_QUESTIONS.md`**: seven more, closed on
 rules it keeps, in `PLAN_NESTED.md`**: seven more, closed on 2026-12-07 — plus
 **that lever, answered by a reviewer who errs, in `PLAN_ERRING.md`**: seven
 more, closed on 2026-12-08 — plus **that lever, asked again where one answer
-decides a unit, in `PLAN_AGAIN.md`**: seven more, closed on 2026-12-08.
+decides a unit, in `PLAN_AGAIN.md`**: seven more, closed on 2026-12-08 — plus
+**that lever, answered by the loop's own model as its reviewer, in
+`PLAN_REVIEWER.md`**: six more, closed on 2026-12-09.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -889,6 +892,30 @@ third recovers 61% of what full supervision buys, on corpus test.
 > `NE-d`'s line for 188, 179 and 183, where `PLAN_ERRING.md`'s 25 had put 20,
 > 18 and 21 (`ER-c` refuted).
 > [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md).
+>
+> **[NOTE 2026-12-09] Answered by the loop's own model, under the catalogue the
+> loop wrote its rules under, that lever builds about what the guard builds.**
+> [`PLAN_REVIEWER.md`](PLAN_REVIEWER.md) asked `deepseek-v4-flash`, with
+> reasoning on and level 1's catalogue, the queue of each of the 1,743 arriving
+> tickets, in two passes, and read pass 1's answers through `PLAN_NESTED.md`'s
+> lever on the same three bases. The 3,494 asks, the smoke run's eight
+> included, cost $0.4234.
+> - **Fifty of its answers beat the higher of keep and the guard in no run**
+>   (`RV-a` refuted): 0.6567, 0.6827 and 0.6757 of the space, against 0.7495,
+>   0.6861 and 0.6783. **Nor do they reach the higher of the best ranking and
+>   at once in any run** (`RV-b` refuted).
+> - **In the keyword half it decides as many points as the guard, 50,400 of
+>   67,200, in every run.** At every heavy unit an answer reached, it named
+>   `SECURITY_INCIDENT`, as the catalogue's one line on security reads, and so
+>   set aside the loop's rule for the policy's exception in L r1 and L r3.
+> - **Its wrong answers cost more than as many placed at random** (`RV-c`
+>   holds, thin). **Asked ticket by ticket, it reviewed worse than the same
+>   catalogue compiled in one answer** (`RV-d` refuted, the bet), **and outside
+>   the keyword half it gains nothing over keep** (`RV-e` refuted).
+>
+> It named the policy's queue at 801 and 807 of the 1,743 tickets in its two
+> passes, and in pass 1 at 11, 13 and 14 of the fifty the lever asked first.
+> [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md).
 
 ---
 
@@ -937,7 +964,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and seventy-three rows have been signed before the figures they name existed. This
+**Two hundred and seventy-nine rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1010,7 +1037,8 @@ a count behind it.
 | **NE** · nested rules kept or set aside by answers (§0 of `PLAN_NESTED.md`) | 7 | 6 | **1** | 0 | 5 | 1 |
 | **ER** · the nested rules' lever, answered by a reviewer who errs (§0 of `PLAN_ERRING.md`) | 7 | 6 | **2** | 0 | 4 | 1 |
 | **AG** · the nested rules' lever, asked again where one answer decides a unit (§0 of `PLAN_AGAIN.md`) | 7 | 6 | **5** | 0 | 1 | 1 |
-| **total** | **273** | **229** | **88** | **2** | **139** | **40** |
+| **RV** · the nested rules' lever, answered by the loop's own model (§0 of `PLAN_REVIEWER.md`) | 6 | 5 | **4** | 0 | 1 | 1 |
+| **total** | **279** | **234** | **92** | **2** | **140** | **41** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1021,7 +1049,7 @@ a count behind it.
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
 `CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`,
 `MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`, `ER-c`, `ER-d`, `AG-a`,
-`AG-b`, `AG-d`, `AG-e`, `AG-f`.
+`AG-b`, `AG-d`, `AG-e`, `AG-f`, `RV-a`, `RV-b`, `RV-d`, `RV-e`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1036,11 +1064,12 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
 `RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
 `QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`, `ER-a`, `ER-b`, `ER-e`,
-`ER-f`, `AG-c`.
+`ER-f`, `AG-c`, `RV-c`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
-`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`.
+`IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
+`RV-f`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1075,16 +1104,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 88 of 229 = **38.4%**
-refuted; without them, 86 of 223 = **38.6%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 92 of 234 = **39.3%**
+refuted; without them, 90 of 228 = **39.5%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.2 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 88 of 222 = **39.6%** and 86
-of 216 = **39.8%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 92 of 227 = **40.5%** and 90
+of 221 = **40.7%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1424,6 +1453,15 @@ of 216 = **39.8%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is now 0.2 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-09] Recomputed with the `RV` thread, in the same commit as its
+> row.** Six rows were signed and five adjudicated: one held, thinly, and four
+> refuted, none thinly. One was reported. None of its bands was set on a
+> development set, and none replicates a closed row.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is still 0.2 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1509,7 +1547,9 @@ which owns all seven; and `ER` from
 [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
 which owns all seven; and `AG` from
 [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
-which owns all seven.
+which owns all seven; and `RV` from
+[`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
+which owns all six.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
 > closed after it, from `H` on 2026-10-17 to `Z` on 2026-10-20, each moved the
@@ -4717,6 +4757,26 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
        model as reviewer, and a loop that asks again as it goes, take calls.
 
      [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md).
+     **[NOTE 2026-12-09] And the model as its own reviewer, measured by
+     `PLAN_REVIEWER.md`.** On the same three bases, the loop's own model,
+     asked each arriving ticket's queue under the catalogue with reasoning on,
+     answered the lever's questions.
+     - **Fifty of its answers beat the higher of keep and the guard in no
+       run, nor the higher of the best ranking and at once** (`RV-a` and
+       `RV-b` refuted). In the keyword half they decide as many points as the
+       guard. At every heavy unit an answer reached, the model named
+       `SECURITY_INCIDENT`, as the catalogue's line on security reads, and so
+       set aside the rule of the policy's exception in two runs.
+     - **Its errors cost more than random ones at the same count** (`RV-c`
+       holds, thin), **the same catalogue compiled in one answer did better**
+       (`RV-d` refuted, the bet), **and outside the keyword half it gains
+       nothing over keep** (`RV-e` refuted).
+     - **What is open now**: why the model names what it names, what each
+       unit's move is worth, other bases and the space's pool are free.
+       Another model, deference asked beside the open answer, another level of
+       the manual, and a loop that asks its reviewer as it goes take calls.
+
+     [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md).
 
    All three are read above.
 
