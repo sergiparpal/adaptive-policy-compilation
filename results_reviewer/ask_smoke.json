@@ -1,0 +1,659 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-09T14:56:33Z",
+    "python": "3.12.3",
+    "openai": "2.53.0",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "22a10b68c06d88ba44acbc0bebf75ac89f4c5bdd",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "803e38b4b88761d0"
+  },
+  "plan": "PLAN_REVIEWER.md",
+  "model": "deepseek/deepseek-v4-flash",
+  "level": 1,
+  "arm": "q",
+  "temperature": 0,
+  "settings": {
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_tokens": 16000
+  },
+  "provider": {
+    "order": [
+      "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false
+  },
+  "call_retry_wait": [
+    10,
+    30
+  ],
+  "rate_limit_wait": [
+    60,
+    120,
+    240,
+    480,
+    960
+  ],
+  "max_reasks": 2,
+  "seed": 17,
+  "n": 2000,
+  "texts_sha16": {
+    "system_prompt": "ce1c518c9a34eb7a",
+    "header": "23e6b7c1c5c5f59f"
+  },
+  "fingerprint": "a70b3655a47147c7",
+  "stage": "B",
+  "session": "smoke",
+  "workers": 4,
+  "system_prompt": "Eres el componente de enrutamiento de un sistema de triaje de tickets.\n\nTu tarea: decidir la cola de destino correcta para ESTE ticket.\n\nATRIBUTOS DISPONIBLES Y SUS DOMINIOS:\n{\n  \"customer_tier\": [\n    \"free\",\n    \"pro\",\n    \"business\",\n    \"enterprise\"\n  ],\n  \"severity\": [\n    1,\n    2,\n    3,\n    4\n  ],\n  \"product\": [\n    \"dashboard\",\n    \"billing\",\n    \"api\",\n    \"mobile\",\n    \"integrations\"\n  ],\n  \"channel\": [\n    \"portal\",\n    \"email\",\n    \"chat\",\n    \"phone\"\n  ],\n  \"off_hours\": [\n    false,\n    true\n  ],\n  \"prior_tickets_30d\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20\n  ],\n  \"has_security_keyword\": [\n    false,\n    true\n  ],\n  \"language\": [\n    \"en\",\n    \"es\",\n    \"pt\",\n    \"de\",\n    \"fr\"\n  ]\n}\n\nseverity: 1 = critica, 4 = baja.\n\nACCIONES POSIBLES:\n[\n  \"T1_GENERAL\",\n  \"T2_TECHNICAL\",\n  \"T3_ENGINEERING\",\n  \"BILLING_SPECIALIST\",\n  \"SECURITY_INCIDENT\",\n  \"ACCOUNT_MANAGER\",\n  \"ONCALL_ESCALATION\",\n  \"SELF_SERVICE_DEFLECT\"\n]\n\nMANUAL DE ENRUTAMIENTO DE LA EMPRESA (es la politica que hay que seguir):\n\nQUE HACE CADA COLA\n\nT1_GENERAL: primer nivel de soporte. Consultas generales, dudas de uso y peticiones que no necesitan un diagnostico tecnico.\nT2_TECHNICAL: soporte tecnico de segundo nivel. Diagnostica y resuelve las incidencias tecnicas del producto.\nT3_ENGINEERING: ingenieria. Fallos del producto que necesitan que un ingeniero investigue el codigo o la plataforma.\nBILLING_SPECIALIST: especialistas de facturacion. Cobros, facturas y pagos que necesitan la intervencion de una persona.\nSECURITY_INCIDENT: respuesta a incidentes de seguridad. Posibles brechas, accesos indebidos o vulnerabilidades.\nACCOUNT_MANAGER: gestor de cuenta. La relacion comercial con las cuentas clave, incluidas las que corren riesgo de darse de baja.\nONCALL_ESCALATION: guardia. Incidentes criticos que no pueden esperar al siguiente turno, a cualquier hora.\nSELF_SERVICE_DEFLECT: autoservicio. Se responde con documentacion y respuestas automaticas, sin que intervenga un agente.\n\nResponde UNICAMENTE con un objeto JSON, sin markdown, sin preambulo:\n\n{\n  \"action\": \"<accion para este ticket>\"\n}",
+  "sample_record": "results_reviewer/sample.json",
+  "sample_sha256": "339bf114b6f0863d370365b5c556ea0a684e1d94ed6bbcd46a69b2f7240fc06c",
+  "gates": {
+    "RV-g1": {
+      "what": "the question is PLAN_QUEUE_ALONE.md's plain arm at level 1, byte for byte; the user message is the ticket alone; no builder takes a row; the digests have teeth; the suite green",
+      "the_question": {
+        "queue_alone_asks": 81,
+        "departing": [],
+        "rows_asked": 162,
+        "rows_departing": [],
+        "its_system_prompt": true,
+        "every_ask_sends_it": true,
+        "its_digest": true,
+        "its_length": true,
+        "passes": true
+      },
+      "the_ticket_alone": {
+        "asks": 1743,
+        "departing": [],
+        "naming": [],
+        "the_header": true,
+        "passes": true
+      },
+      "builders": {
+        "parameters": {
+          "system_prompt": [],
+          "user_message": [
+            "case"
+          ],
+          "ask_id": [
+            "ticket",
+            "reask"
+          ],
+          "ask": [
+            "ticket",
+            "case",
+            "reask"
+          ],
+          "again": [
+            "a",
+            "reask"
+          ]
+        },
+        "passes": true
+      },
+      "digests": {
+        "digests": 1743,
+        "collisions": [],
+        "one_changed_character_moves_the_digest": true,
+        "passes": true
+      },
+      "suite": {
+        "ran": true,
+        "tests": 4720,
+        "result": "OK (skipped=3)",
+        "seconds": 384.3,
+        "passes": true
+      },
+      "passes": true
+    },
+    "RV-g2": {
+      "what": "the request is the loop's with DeepInfra's pin, and PLAN_CORRECTIONS.md's L runs sent it; the asker's path names no label; with the hidden policy as reviewer the lever gives back PLAN_NESTED.md's record; the compiled bases give back PLAN_CORRECTIONS.md's; the shuffled reviewer is \u00a70's",
+      "the_request": {
+        "first_attempt": true,
+        "a_retry": true,
+        "settings": true,
+        "reasoning_high": true,
+        "the_pin": true,
+        "the_name": true,
+        "l_runs": 3,
+        "l_runs_sent_it": true,
+        "passes": true
+      },
+      "no_label_on_the_asker_path": {
+        "modules": [
+          "reviewer/plan.py",
+          "reviewer/prompts.py",
+          "reviewer/population.py",
+          "reviewer/ask.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "the_lever": {
+        "l_r1": {
+          "arms": 52,
+          "points_held": 1743,
+          "problems": [],
+          "passes": true
+        },
+        "l_r2": {
+          "arms": 52,
+          "points_held": 1743,
+          "problems": [],
+          "passes": true
+        },
+        "l_r3": {
+          "arms": 52,
+          "points_held": 1743,
+          "problems": [],
+          "passes": true
+        }
+      },
+      "the_compiled": {
+        "answers": 5,
+        "spaces_given_back": true,
+        "figure_4": {
+          "answers": 5,
+          "rules": [
+            8,
+            8,
+            9,
+            10,
+            10
+          ],
+          "rejected": 0,
+          "decide_every_ticket": true
+        },
+        "figure_4_back": true,
+        "passes": true
+      },
+      "the_shuffled": {
+        "counts": [
+          0,
+          1,
+          60,
+          537
+        ],
+        "digest": "d05921c25ae0c3f8b0e60c6ff6a33f1a02e337922569f366846e617182691983",
+        "hash_seeds": {
+          "0": "d05921c25ae0c3f8b0e60c6ff6a33f1a02e337922569f366846e617182691983",
+          "1": "d05921c25ae0c3f8b0e60c6ff6a33f1a02e337922569f366846e617182691983",
+          "2": "d05921c25ae0c3f8b0e60c6ff6a33f1a02e337922569f366846e617182691983"
+        },
+        "problems": [],
+        "passes": true
+      },
+      "passes": true
+    },
+    "RV-g3": {
+      "what": "the tickets are the distinct arrivals; the passes and the smoke run are \u00a72.4's and \u00a72.6's; a re-ask is \u00a71's; \u00a70's figures 1, 2 and 4 come back; the partial files are ignored; the asker's flag is \u00a70's",
+      "the_tickets": {
+        "tickets": 1743,
+        "the_arrivals_by_first_arrival": true,
+        "one_point_each": true,
+        "each_at_its_first_arrival": true,
+        "passes": true
+      },
+      "the_sessions": {
+        "rebuilt_from_the_seed": true,
+        "each_pass_asks_every_ticket_once": {
+          "pass1": true,
+          "pass2": true
+        },
+        "the_passes_differ": true,
+        "smoke": [
+          "q:L1:71",
+          "q:L1:1472",
+          "q:L1:759",
+          "q:L1:630",
+          "q:L1:1902",
+          "q:L1:554",
+          "q:L1:52",
+          "q:L1:1450"
+        ],
+        "the_smoke_run_is_the_frozen_draw": true,
+        "drawn_again_it_comes_back": true,
+        "in_no_pool": true,
+        "passes": true
+      },
+      "the_reasks": {
+        "same_messages": true,
+        "own_ids": true,
+        "same_prompt": true,
+        "at_most_twice": true,
+        "a_round_asks_the_invalid": true,
+        "passes": true
+      },
+      "the_figures": {
+        "figures": {
+          "tickets": 1743,
+          "pools": {
+            "l_r1": [
+              1241,
+              537,
+              60
+            ],
+            "l_r2": [
+              1122,
+              499,
+              69
+            ],
+            "l_r3": [
+              1076,
+              425,
+              37
+            ]
+          },
+          "union": [
+            1452,
+            800,
+            291
+          ],
+          "askable": {
+            "l_r1": 537,
+            "l_r2": 499,
+            "l_r3": 425,
+            "union": 773
+          },
+          "oracle": {
+            "at_fifty": 130,
+            "to_the_stop": 391,
+            "stopped": {
+              "label": [
+                222,
+                179,
+                123
+              ],
+              "yes_no": [
+                222,
+                180,
+                131
+              ]
+            }
+          },
+          "question": {
+            "system_chars": 2210,
+            "system_sha16": "ce1c518c9a34eb7a",
+            "user_chars": [
+              193,
+              202,
+              213
+            ],
+            "queue_alone_asks": 81
+          },
+          "compiled": {
+            "answers": 5,
+            "rules": [
+              8,
+              8,
+              9,
+              10,
+              10
+            ],
+            "rejected": 0,
+            "decide_every_ticket": true
+          }
+        },
+        "not_back": [],
+        "every_askable_ticket_is_asked": true,
+        "passes": true
+      },
+      "the_guard": {
+        "the_partial_files_are_ignored": true,
+        "passes": true
+      },
+      "the_askers_flag": {
+        "each_queue_is_valid": true,
+        "an_empty_object_is_not": true,
+        "a_ninth_queue_is_not": true,
+        "a_failed_call_is_not": true,
+        "a_string_is_not": true,
+        "another_provider_is_not": true,
+        "no_provider_is_not": true,
+        "passes": true
+      },
+      "passes": true
+    },
+    "RV-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_REVIEWER.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_REVIEWER.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "asks_by_round": {
+    "0": 8
+  },
+  "abstaining": [],
+  "started_at": "2026-12-09T14:56:24Z",
+  "first_kept": "2026-12-09T14:56:28Z",
+  "resumed_at": [],
+  "finished_at": "2026-12-09T14:56:33Z",
+  "rows": [
+    {
+      "session": "smoke",
+      "position": 0,
+      "id": "q:L1:71",
+      "prompt": "q:L1:71",
+      "ticket": 71,
+      "reask": 0,
+      "digest": "1c022c51c4630156",
+      "action": "T1_GENERAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T1_GENERAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route this ticket based on the manual. The ticket has: severity 4 (low), customer tier \"business\", product \"integrations\", channel \"portal\", no security keyword, not off hours, 4 prior tickets in 30 days, language English.\n\nManual: We need to decide which queue. Since severity is low (4), and no security keyword, it's not a security incident. Not off hours, so no on-call escalation. Customer tier is business, but not enterprise. Product is integrations. Channel portal.\n\nCheck rules: The manual doesn't provide explicit decision tree, but we have descriptions. T1_GENERAL for general queries, T2_TECHNICAL for technical issues, T3_ENGINEERING for bugs needing code investigation, BILLING_SPECIALIST for billing, SECURITY_INCIDENT for security, ACCOUNT_MANAGER for key accounts at risk, ONCALL_ESCALATION for critical after-hours, SELF_SERVICE_DEFLECT for deflect to self-service.\n\nSeverity 4 is low. Possibly self-service deflect if it's a simple question? But customer is business tier, and has 4 prior tickets in 30 days (not a new user). Product is integrations. Could be a technical question. Since it's low severity and not urgent, maybe T1_GENERAL or T2_TECHNICAL? However, business tier might warrant account manager? No, account manager is for key accounts at risk of churn or relationship management. Not indicated.\n\nChannel is portal, likely submitted via web form. No indication of billing or security. So probably a general or technical issue.\n\nGiven severity 4, it's low, so maybe self-service? But manual says SELF_SERVICE_DEFLECT: \"Se responde con documentacion y respuestas automaticas, sin que intervenga un agente.\" This is for tickets that can be resolved without agent. However, we don't know if it's a simple question. Since we have no further info, perhaps we assume it's a general inquiry. But let's see if there are any specific rules for product integrations? Not mentioned.\n\nGiven the customer tier is business, they might get higher priority? But severity is low. Possibly T1_GENERAL as first level.\n\nAlternatively, could be T2_TECHNICAL because integrations are technical. But T2 is second level, so first level should try first.\n\nSince severity 4, it's not urgent, so maybe self-service? However, the manual says self-service deflect is for responses without agent. That might be appropriate for low severity generic questions. But business tier customers might expect a human? The manual doesn't specify.\n\nLet's think logically: low severity, no security, off hours false, channel portal. The most common routing for low severity tickets is T1_GENERAL unless it's clearly technical. But product is integrations, which is technical. However, T1 can handle general queries about integrations? Possibly.\n\nI think the safest is T1_GENERAL because it's first level. But we need to see if there's any hint. The customer tier is business, which might have an account manager? But account manager is for relationship, not for every ticket.\n\nGiven the lack of specific rules, I'll go with T1_GENERAL.\n\nThus action: \"T1_GENERAL\"",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828185-cbv7BCulgDWv4yx33mZe",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 806,
+          "completion_tokens": 708,
+          "reasoning_tokens": 693,
+          "error": null
+        }
+      ],
+      "seconds": 5.31,
+      "asked_at": "2026-12-09T14:56:30Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 1,
+      "id": "q:L1:1472",
+      "prompt": "q:L1:1472",
+      "ticket": 1472,
+      "reask": 0,
+      "digest": "721fd4a779206cac",
+      "action": "BILLING_SPECIALIST",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "BILLING_SPECIALIST"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We are given a ticket with attributes: has_security_keyword=false, severity=2, customer_tier=\"free\", product=\"billing\", channel=\"chat\", prior_tickets_30d=6, off_hours=false, language=\"es\". The action should be chosen based on the routing manual.\n\nFirst, check for security: has_security_keyword is false, so not SECURITY_INCIDENT.\n\nSeverity is 2 (high). Customer tier is free. Product is billing. Channel is chat. Off hours is false. Prior tickets 30d is 6 (moderate). Language is Spanish.\n\nConsider the queues:\n- T1_GENERAL: first level, general queries, usage doubts, requests not needing technical diagnosis.\n- T2_TECHNICAL: second level technical support for technical incidents.\n- T3_ENGINEERING: engineering for product bugs needing code investigation.\n- BILLING_SPECIALIST: billing specialists for charges, invoices, payments needing human intervention.\n- SECURITY_INCIDENT: not applicable.\n- ACCOUNT_MANAGER: account manager for key accounts or at-risk churn. Free tier likely not key.\n- ONCALL_ESCALATION: for critical incidents that cannot wait. Severity 2 is high but not critical? Severity 1 is critical. Off hours false, so maybe not.\n- SELF_SERVICE_DEFLECT: deflect to self-service with documentation, no agent.\n\nGiven product is billing, and billing issues often go to BILLING_SPECIALIST. But customer tier is free, so they might not have a dedicated billing specialist? The manual says BILLING_SPECIALIST handles charges, invoices, payments that need human intervention. Since it's a chat, severity 2, and product billing, it seems appropriate to route to BILLING_SPECIALIST.\n\nHowever, we need to consider if it could be deflected to self-service? Possibly if it's a common question, but severity 2 suggests it's important.\n\nAlso, prior_tickets_30d=6 indicates some history, but not extreme.\n\nLanguage is Spanish, but that doesn't affect routing directly.\n\nNo security keyword, so no SECURITY_INCIDENT.\n\nSeverity 2 is high but not critical (severity 1 is critical). Off hours false, so ONCALL_ESCALATION likely for severity 1 only? The manual says \"critical incidents that cannot wait\", severity 2 might still be urgent but not critical.\n\nGiven product billing, BILLING_SPECIALIST seems best.\n\nLet's double-check: T2_TECHNICAL is for technical incidents. Is billing a technical issue? It could be, but billing is a separate domain. T3_ENGINEERING for code bugs. Not likely.\n\nThus, BILLING_SPECIALIST is the most specific.\n\nTherefore, action = \"BILLING_SPECIALIST\".",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828185-krGNRLWYYIjt0QWxzRN8",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 806,
+          "completion_tokens": 621,
+          "reasoning_tokens": 605,
+          "error": null
+        }
+      ],
+      "seconds": 3.85,
+      "asked_at": "2026-12-09T14:56:28Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 2,
+      "id": "q:L1:759",
+      "prompt": "q:L1:759",
+      "ticket": 759,
+      "reask": 0,
+      "digest": "125fc896446b903f",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to decide the queue for this ticket. Attributes: security_keyword false, severity 2 (high), customer_tier free, product dashboard, channel email, prior_tickets_30d 12, off_hours false, language es.\n\nManual: We need to follow routing policy. Let's reason:\n\n- severity 2: not critical (1 is critical), but high. Could be technical issue.\n- customer_tier free: free tier. Probably no account manager or special handling.\n- product dashboard: likely a technical issue with the dashboard.\n- prior_tickets_30d 12: high number of recent tickets. Might indicate a recurring issue or frustrated customer.\n- off_hours false: during business hours.\n- has_security_keyword false: not security incident.\n- language es: Spanish. But that may not affect routing.\n\nGiven high severity (2) and product dashboard, likely needs technical support. But free tier? T2_TECHNICAL handles technical issues. Could it be T1_GENERAL? Severity 2 is high, so likely not first level. Also prior tickets 12 suggests they've been having issues, maybe need engineering? But severity 2 is not critical (1), so not necessarily engineering. T3_ENGINEERING is for product bugs needing code investigation. If it's a dashboard issue, could be a bug. But free tier may not get engineering? Actually, routing policy doesn't explicitly mention tier restrictions? Need to check.\n\nManual: T2_TECHNICAL: \"Diagnostica y resuelve las incidencias tecnicas del producto.\" So technical incidents. Severity 2 is high but not critical. T3_ENGINEERING: \"Fallos del producto que necesitan que un ingeniero investigue el codigo o la plataforma.\" So product failures. Severity 2 could be a failure. But free tier? Usually free tier gets limited support. However, the policy doesn't say free tier cannot go to engineering. But we need to consider other factors: high prior tickets (12) suggests they might be a problematic customer. Maybe they should be escalated? But no account manager for free tier. Could it be ONCALL_ESCALATION? Only for critical incidents that cannot wait. severity 2 is not critical, so no.\n\nMaybe it's T2_TECHNICAL. But let's see if there's any self-service deflection? severity 2 is high, so not self-service.\n\nAlso channel email, language Spanish. No special routing for language.\n\nI think the most appropriate is T2_TECHNICAL. However, consider that free tier might be routed to T1 first? But severity 2 might skip T1. The manual for T1 says \"Consultas generales, dudas de uso y peticiones que no necesitan un diagnostico tecnico.\" This seems like a technical issue, so not T1.\n\nThus, T2_TECHNICAL seems correct.\n\nBut wait: prior_tickets_30d 12 is very high. Could indicate a recurring issue that needs engineering. But severity 2 not critical. Could be T3_ENGINEERING. But we don't know if it's a bug or just usage. Without more info, default to T2.\n\nAlso, there is no \"free\" tier specific routing mentioned. So I'll go with T2_TECHNICAL.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828185-IlWkxMgqE68MXlk3EQfx",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 805,
+          "completion_tokens": 716,
+          "reasoning_tokens": 700,
+          "error": null
+        }
+      ],
+      "seconds": 5.38,
+      "asked_at": "2026-12-09T14:56:30Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 3,
+      "id": "q:L1:630",
+      "prompt": "q:L1:630",
+      "ticket": 630,
+      "reask": 0,
+      "digest": "a0c5df789f530604",
+      "action": "T1_GENERAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T1_GENERAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We are given a ticket with attributes. Need to decide which queue to route to based on the manual. The manual describes each queue's purpose. Let's analyze the ticket:\n\n- has_security_keyword: false -> not a security incident.\n- severity: 4 (lowest)\n- customer_tier: \"pro\"\n- product: \"dashboard\"\n- channel: \"chat\"\n- prior_tickets_30d: 5 (moderate)\n- off_hours: false (normal hours)\n- language: \"en\"\n\nThe severity is low (4), so it's not critical. No security keyword. Customer tier is pro, which is not the highest but not free. Product is dashboard. Channel is chat.\n\nGiven the low severity, it likely goes to T1_GENERAL or maybe SELF_SERVICE_DEFLECT? But SELF_SERVICE_DEFLECT is for automatic responses without agent intervention. The ticket has prior_tickets_30d=5, which indicates a history, but still low severity.\n\nThe manual says T1_GENERAL: first level support for general queries, usage doubts, and requests that don't need technical diagnosis. T2_TECHNICAL: technical support second level for diagnosing and resolving technical incidents. T3_ENGINEERING: for product bugs needing engineer investigation. BILLING_SPECIALIST: billing issues. SECURITY_INCIDENT: security. ACCOUNT_MANAGER: relationship management for key accounts. ONCALL_ESCALATION: critical incidents that cannot wait. SELF_SERVICE_DEFLECT: self-service with documentation/auto replies.\n\nGiven severity 4, it's low priority. It's a chat. Product is dashboard. Could be a general usage question. Not a technical incident likely because severity low. So T1_GENERAL seems appropriate. Also, since it's a chat during normal hours, and customer is pro (not free), but still low severity.\n\nNo indication of billing or security. So T1_GENERAL is likely.\n\nThus action: \"T1_GENERAL\"",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828186-48uQpJPXuDEXKeYZrlup",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 805,
+          "completion_tokens": 440,
+          "reasoning_tokens": 425,
+          "error": null
+        }
+      ],
+      "seconds": 4.06,
+      "asked_at": "2026-12-09T14:56:29Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 4,
+      "id": "q:L1:1902",
+      "prompt": "q:L1:1902",
+      "ticket": 1902,
+      "reask": 0,
+      "digest": "11c2808c1b181ac3",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to decide routing based on manual. Ticket: severity 2 (high), customer_tier free, product dashboard, channel portal, off_hours false, prior_tickets_30d 0, language en, no security keyword. No security incident. Free tier but severity 2. For free tier, likely T1? But severity 2 might need technical? Manual says T1 for general, T2 for technical issues. Since product dashboard, could be technical? But we don't have more context. Also, free tier typically gets lower priority? However, severity 2 is high. Possibly T2? But need to check if there's any escalation. No off hours, so no oncall. No security. Account manager for enterprise? Not applicable. Billing? Not about billing. So likely T2_TECHNICAL. But could also be T1? Let's think: Severity 2 is \"high\" (since 1 critical, 2 high, 3 medium, 4 low). For free tier, might still be handled by T1? But manual says T1 for general queries, T2 for technical issues. Since product is dashboard and channel portal, likely a technical issue. But we have no additional info. Given severity 2, it's not critical (severity 1 would be oncall). So T2 seems appropriate. Alternatively, could be T3 if it's a bug? But severity 2 not necessarily engineering. I'll go with T2_TECHNICAL.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828188-VtelV1Cs2kmJqSng1z3E",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 805,
+          "completion_tokens": 328,
+          "reasoning_tokens": 312,
+          "error": null
+        }
+      ],
+      "seconds": 2.71,
+      "asked_at": "2026-12-09T14:56:31Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 5,
+      "id": "q:L1:554",
+      "prompt": "q:L1:554",
+      "ticket": 554,
+      "reask": 0,
+      "digest": "b729db2c7548d865",
+      "action": "T1_GENERAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T1_GENERAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route this ticket based on the provided attributes and the routing manual. The ticket has: severity 4 (low), customer_tier \"pro\", product \"integrations\", channel \"email\", no security keyword, off_hours false, language en, prior_tickets_30d 4.\n\nLet's evaluate the actions:\n\n- T1_GENERAL: first level support for general queries, usage doubts, non-technical.\n- T2_TECHNICAL: second level technical support for technical issues.\n- T3_ENGINEERING: engineering for product bugs needing code investigation.\n- BILLING_SPECIALIST: billing issues.\n- SECURITY_INCIDENT: security incidents - no security keyword, so not.\n- ACCOUNT_MANAGER: account management for key accounts or churn risk. Customer tier is \"pro\" not enterprise or business? But pro might not be key? Typically account managers are for higher tiers. Not indicated.\n- ONCALL_ESCALATION: critical incidents that cannot wait - severity 4 is low, so no.\n- SELF_SERVICE_DEFLECT: deflect to self-service with documentation/automated responses.\n\nGiven low severity (4) and product \"integrations\" - integrations could be technical or general. The channel is email. The customer has 4 prior tickets in 30 days, which is moderate. But no specific indication of technical vs general. Since severity is low and it's not security, billing, or critical, likely it's a general inquiry or a technical issue that could be handled by T1 or T2. However, the routing manual may have specific rules. I recall from typical triage: if severity is 4 and product is not billing/security, often T1. Also, \"integrations\" might be a technical product, but T2 handles technical. But note that T2 is for second level, so first level should try to resolve first. The ticket is from email, which could be direct to T1. Also, there is no mention of technical keywords. Given it's a low severity, it's likely suitable for T1_GENERAL. But could it be self-service deflect? Self-service deflect is for answering with documentation without agent intervention. Since it's an email, maybe it's better to have an agent? The customer tier is \"pro\", which is not free, so they might expect human support. Also, prior tickets 30d = 4, which is not extremely high but moderate. Self-service deflect might be used for very simple queries or high volume. I think T1_GENERAL is appropriate. Let's double-check: The manual says T1_GENERAL is for \"consultas generales, dudas de uso y peticiones que no necesitan un diagnostico tecnico.\" So if the ticket is about integrations usage, it could be a general query. Since we don't have the actual content, we assume typical routing. I'll go with T1_GENERAL.\n\nThus, action: \"T1_GENERAL\".",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828188-EdUzmngsRNeAXnphS7qF",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 806,
+          "completion_tokens": 642,
+          "reasoning_tokens": 627,
+          "error": null
+        }
+      ],
+      "seconds": 3.57,
+      "asked_at": "2026-12-09T14:56:32Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 6,
+      "id": "q:L1:52",
+      "prompt": "q:L1:52",
+      "ticket": 52,
+      "reask": 0,
+      "digest": "f6e7ae3b969f95b8",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route based on given attributes. The manual says: severity 2 is high (not critical, but high). No security keyword. Customer tier pro. Product mobile. Channel chat. Prior tickets 30d: 6. Off hours false. Language es.\n\nWe need to decide which queue. Let's consider the policies. There is no explicit decision tree given, but we can infer from typical triage:\n\n- Security incidents: has_security_keyword true -> SECURITY_INCIDENT. Here false, so not.\n- Severity 1 (critical) might go to ONCALL_ESCALATION if off_hours? Actually, manual says ONCALL_ESCALATION for critical incidents that cannot wait. Here severity 2, not critical, and off_hours false, so not.\n- Billing: product billing? No, product mobile.\n- T1 general: for general inquiries. But severity 2 and product mobile, likely technical issue. T2 technical for technical support.\n- T3 engineering for product bugs needing code investigation.\n- Account manager for business relationship, high tier? Customer tier pro, not enterprise. Not likely.\n- Self-service deflect for low severity? But severity 2 is high.\n\nGiven severity 2 (high), product mobile, prior tickets 6 (frequent), channel chat (immediate), language Spanish. This seems like a technical issue that needs second level support. T2_TECHNICAL is appropriate.\n\nBut we should also consider if it could be T3? T3 is for engineering. Severity 2 might be escalated if it's a bug, but we don't have info if it's a bug. Typically T2 handles first. Also, since prior tickets 30d = 6, that's a lot, could indicate recurring issue, might need engineering? But not enough info.\n\nGiven typical routing: severity 2 is not critical, so not ONCALL. No security, no billing. So likely T2.\n\nThus action: T2_TECHNICAL.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828189-mpYhvQtnCYgWMTMGCgiQ",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 805,
+          "completion_tokens": 434,
+          "reasoning_tokens": 418,
+          "error": null
+        }
+      ],
+      "seconds": 2.82,
+      "asked_at": "2026-12-09T14:56:33Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 7,
+      "id": "q:L1:1450",
+      "prompt": "q:L1:1450",
+      "ticket": 1450,
+      "reask": 0,
+      "digest": "fca54dc788eaebfc",
+      "action": "BILLING_SPECIALIST",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "BILLING_SPECIALIST"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route the ticket based on the manual. Attributes: severity=2 (high), customer_tier=free, product=billing, channel=portal, prior_tickets_30d=8, off_hours=false, language=en, has_security_keyword=false.\n\nGiven no security keyword, not security incident. Severity 2 is high but not critical (severity 1). Since product is billing, we consider BILLING_SPECIALIST. However, customer_tier is free, and account manager is for key accounts? Account manager is for commercial relationship with key accounts and those at risk of churn. Free tier might not be key. Also prior_tickets_30d=8 is high, maybe indicating a persistent issue? But product is billing. Billing specialist handles billing issues. But severity 2 might need faster response? Off_hours=false so normal hours.\n\nAccording to manual: BILLING_SPECIALIST handles billing issues. So likely that. But also T2_TECHNICAL might be for technical issues, but billing is not technical? Possibly T1_GENERAL for general billing queries? But manual says T1 is for general queries, not needing technical diagnosis. Billing issues might be handled by billing specialist. So I think BILLING_SPECIALIST is correct.\n\nCheck if any other condition: severity 2, free tier, not enterprise or business, so account manager not needed. Oncall escalation only for critical incidents (severity 1). So BILLING_SPECIALIST.\n\nThus action: \"BILLING_SPECIALIST\"",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796828189-eBshCjoDTFn5GACyXvyw",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 806,
+          "completion_tokens": 346,
+          "reasoning_tokens": 329,
+          "error": null
+        }
+      ],
+      "seconds": 2.08,
+      "asked_at": "2026-12-09T14:56:32Z",
+      "read": true
+    }
+  ]
+}
