@@ -276,7 +276,7 @@ answers of pass 1's reviewer**, over the space: *the model's configuration*.
 | **RV-e** | **Outside the keyword half, they gain.** | the 67,200 points outside the keyword half, in every L run: those the model's configuration decides right, against those keep does | **> 41,935, 45,170 and 46,870** | **≤ in any** |
 | **RV-f** | *Reported, not adjudicated.* **What reading the rows needs.** | every arm at every budget, both kinds, both passes, on the space, both halves and the arrivals; the units each configuration sets aside and the answers behind each, beside the oracle's; the model's accuracy over the tickets, the pool and the asked tickets, by queue, against keep's decision, and across passes; the shuffled and compiled reviewers' spread; the rarest queue's recall; the alarm; the shares without the asked tickets; `PLAN_AGAIN.md`'s selectors; `PLAN_QUEUE_ALONE.md`'s answers beside; abstentions, the pin, the tokens, the bill and the pace | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal Torné (date: 2026-12-09)**
 
 **The lines.** `RV-a`'s are `NE-a`'s: the higher of keep and the guard, keep in
 L r1 and L r2 and the guard in L r3. `RV-b`'s are `NE-d`'s: the best ranking in
