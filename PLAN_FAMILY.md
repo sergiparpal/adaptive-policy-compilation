@@ -1,13 +1,14 @@
 # PLAN_FAMILY — three signed asks, asked of a model of another family
 
-**Status: drafted by Claude on 2026-12-10, unsigned.** Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
-record is written until Sergi has signed §0.** The signature has to land before
-any figure named here exists, in its own commit, staged by name. That includes
-Stage A, which spends nothing: §10 says why. **§2 carries the drafter's
-recommendations, and only the model is chosen.** The package, `family/`, is
-written after Sergi has chosen the rest, and §§5 to 11 describe it as planned.
-Each later correction is dated in place.
+**Status: drafted by Claude on 2026-12-10, unsigned.** Sergi accepted §2's
+recommendations the same day, and keeps §2.10, where the sessions are launched,
+for his choice before Stage B. The package, `family/`, was then written, and its
+blocking checks run, before the signature (§0, *What writing the package
+showed*). Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not
+sign it. **Nothing runs and no record is written until Sergi has signed §0.**
+The signature has to land before any figure named here exists, in its own
+commit, staged by name. That includes Stage A, which spends nothing: §10 says
+why. Each later correction is dated in place.
 
 **Asked for by Sergi on 2026-12-10**, after the drafter's reading of what the
 project leaves open and a free inventory of OpenRouter's public listing.
@@ -409,7 +410,136 @@ policy's rules. `FA-g3` recomputes figures 1 to 3, and Stage A records them.
   Earlier sessions of the same drafter read it, and the FINDINGS above describe
   its layers and its exception.
 - **No answer of hy3 exists, and no answer of deepseek on these days.** No
-  configuration a row reads has been built.
+  configuration a row reads has been built. [Made exact before signature,
+  2026-12-10: none from either model's answers on these days. The checks
+  rebuilt `RV-a`'s configurations from deepseek's closed answers, and print only
+  whether they came back. The runs of Stage C's stage before the signature built
+  configurations from answers drawn at random (*What writing the package
+  showed*, below).]
+- **[Added before signature, 2026-12-10] While writing the package**: the
+  modules §10 names, in the parts the package calls, and earlier packages' code
+  and tests for their patterns. Of the records, their keys and shapes, what the
+  checks give back, and, while finding the one fault below, which closed rows
+  came back and a few of their counts, all published.
+
+**[Added before signature, 2026-12-10] What writing the package showed.** Sergi
+accepted §2's recommendations on 2026-12-10, and the package was written the
+same day, against this draft. Its checks, Stage A's record in a temporary
+directory, and Stage C's stage on stand-ins were run before the signature.
+
+- **`FA-g1` to `FA-g3` pass**, with the suite green, in `python3 -m family.ask
+  --dry-run`, in four minutes, the suite and the three runs' checks side by
+  side. They print whether each check passes, and no figure.
+- **The texts are the closed plans', for both models.**
+  - **First match and the reviewer.** At first match's 171 prompts an arm and
+    the reviewer's 1,743 tickets, each ask carries the digest its plan's Stage A
+    record froze, and the same ticket, and at first match the same arm and
+    level. It sends the system prompt that record froze whole.
+  - **The compile.** Its four system prompts are those `PLAN_MANUAL.md`'s Stage
+    A record froze whole and its session says it sent. Each is followed by the
+    41-character user message, at five asks a level and model.
+  - **Both models.** Each prompt's messages are the same for both, and a
+    changed character moves a digest.
+- **The requests are the closed records'.** Built without a client, each lane's
+  request carries, for each model, the settings and the temperature its closed
+  record says it sent. Only the model and the pin are replaced, and
+  `response_format` goes on the first attempt alone. Through the SDK double the
+  client receives the same, on a first attempt and on a retry. A retry after a
+  failed call waits first, and sends the same messages.
+- **The closed rows came back, and no check prints them.** Run on the records,
+  the package's scorer gave back, fraction for fraction:
+  - **`FM-e`'s** value, runs, thin label and verdict, and **`FM-d`'s** value,
+    from first match's passes, read under Baidu's name;
+  - **`G-a`'s** five values, median, thin label and verdict, from the compile's
+    session, read under any provider, as `PLAN_MANUAL.md` read them;
+  - **`RV-a`'s** configurations in both passes, lines, thin labels and verdict,
+    with the answers whose leaving out turns a run, through `FA-e`'s exchange.
+    They come from the reviewer's passes, read under DeepInfra's name.
+- **The lever gives back `PLAN_NESTED.md`'s record with the hidden policy as
+  its reviewer**, through `reviewer/gates.py`'s own check, called: 52 arms a
+  run.
+- **The design.** First match's and the reviewer's designs, rebuilt by their
+  code, equal their Stage A records, and the compile asks five a level, as its
+  session did. §0's figures 1 to 3 came back. Each session asks every prompt of
+  its kind of both models once, in its order rebuilt from its seed. The passes'
+  orders differ.
+- **The seed and the smoke run**, fixed when the package was written (§2.8,
+  §10).
+  - **The seed is 173**, the next prime after `PLAN_REVIEWER.md`'s 167. Each
+    session's order shuffles its sorted asks at `PLAN_FAMILY/order/173/`
+    followed by the session's name.
+  - **The smoke run's draws**, at `PLAN_FAMILY/draw/173`: first match's
+    tickets 1998 and 7, from its 171, and the reviewer's 1876, 1374, 1812 and
+    1793, from the 291 arrivals in no pool. The compile's ask is `C_3`'s first.
+    Drawn again, they come back.
+- **The askers' flag is §0's**, through `family/plan.py`'s `valid`, the one
+  function the asker and the scorer both call. Built by the asker's own row
+  builder, for each model:
+  - **valid**: at first match and the reviewer, an answer naming one of the
+    eight queues from the model's pin; at the compile, a non-empty list of rules
+    from the pin;
+  - **not valid**: an empty object, a ninth queue, a failed call, a payload that
+    is not an object, another provider's answer and an answer no provider
+    served; and at the compile, an empty list and a queue.
+- **Every asker answers through the SDK double**, for both models and every
+  lane. Each answer is served under its pin's name, and the on lanes reason and
+  the off lanes do not.
+- **Stage A's record was built before the signature, in a temporary
+  directory**, to test the code. Nothing was written to `results_family/`. It
+  read back, at 1.4 MB, with none of §0's figures missing. Stage B's match with
+  it passed, and refused it with `rv2`'s order reversed. It printed that, and
+  its keys.
+- **Stage C's stage ran before the signature, on stand-ins drawn at random**, to
+  test the code. Nothing was written to `results_family/`.
+  - **What stood in.** Six session records under this protocol, written by the
+    drafter's script in the asker's row shape, behind a stand-in Stage A record.
+    - **The answers.** At first match and the reviewer, a seeded draw of the
+      eight queues, with a few empty objects. At the reviewer, also a few ninth
+      queues, each asked again, and seeded abstentions.
+    - **The compiles.** A base of one rule, but hy3's five at level 3: two whose
+      one rule the DSL refuses, one of one rule, one mixing both, and one that
+      is not an object.
+    - **The reasoning.** A seeded fifth of hy3's answers in arm `q` carried
+      reasoning tokens.
+  - **So no model's answer bears on what it computed**: answers drawn at random,
+    on the real bases, and compiles of one rule.
+  - **What ran.** Every step of Stage C's `main` after the checks and the match
+    with Stage A's record, which were stood in for. The sessions were read and
+    checked, the three runs scored side by side, and the record written to a
+    temporary directory and read back. It took 139 seconds.
+  - **What it printed**: the stand-in sessions' rows and abstentions, its
+    seconds, the record's keys, and each row's verdict on the stand-ins.
+    - **`FA-b`, `FA-d` and `FA-f` were refuted**, and with them `FA-a`.
+    - **`FA-c` had no value**, under the reasoning the stand-ins gave hy3's off
+      arm.
+    - **`FA-e` held**, on answers drawn at random.
+    - None is a figure of the plan.
+- **`tests/test_family.py`** pins the package: 67 tests, green on 3.10 and
+  3.12. It runs the scorer's rows on statistics written by hand, with no figure
+  of the plan.
+- **One fault was found by the checks, and fixed before the package's
+  commit.** `FA-g2` compared the closed rows' fractions as text, and failed on
+  `FM-e`, `FM-d` and `G-a`. Their records write a whole fraction as `1/1`, and
+  the scorer writes it as `1`, through `nested/gates.py`'s `frac`. It now reads
+  both as fractions.
+- **Which side had the label was checked against the code**, as §0 asks, and
+  the account stands.
+  - `family/prompts.py`'s builders take a model, a lane, a ticket and its case,
+    a level, an ask's number and a re-ask's, and no record's row.
+  - `FA-g2` reads `plan.py`, `prompts.py`, `population.py`, `askers.py` and
+    `ask.py` for a name of the truth, in a name or a string literal, and finds
+    none.
+  - `tests/test_oracle_separation.py` watches `prompts.py`, `askers.py` and
+    `ask.py` as the authority channel, and the list of modules allowed to see
+    the oracle does not grow.
+- **No row, band or line of §0 changed.** §§5 to 10 are made exact where the
+  package settled them, each change dated. Two sentences of the draft are
+  corrected: §5's on a finish of `length`, which said more than §0's validity,
+  and §10's on new call sites, of which there are none.
+- **What was printed while writing it, and is read by no row**: the checks'
+  pass lines, the dry run's minutes, Stage A's and the stand-in stage's lines,
+  the seconds of building the design and loading a run, the SDK double's
+  answers, and the keys and shapes of the records the package reads.
 
 ---
 
@@ -475,6 +605,10 @@ and each is his to overrule at signature. A choice that changes a row is a
 change to §0, and belongs in the same signed commit. The name, the package's
 and the rows' letters are the drafter's: `FA` names no thread yet, in the tree
 or in `tests/test_prose_tables.py`.
+
+**[Added before signature, 2026-12-10] Sergi accepted every recommendation of
+this section on 2026-12-10.** §2.1 was already his choice. §2.10 carries none,
+and stays his to choose before Stage B.
 
 ### 2.1 The model is `tencent/hy3` — Sergi's choice, made on 2026-12-10
 
@@ -568,7 +702,11 @@ at four tickets that lie in no pool, all drawn at a fixed seed when the package
 is written. It checks the pins, the reasoning on both arms, the finish, the
 validity flag, the provider's name, the records, the resume and the pool, and
 measures the price and the pace. No row reads its answers, and the passes ask
-those prompts again.
+those prompts again. [Made exact before signature, 2026-12-10: drawn at
+`PLAN_FAMILY/draw/173`, first match's tickets 1998 and 7, from its 171, and the
+reviewer's 1876, 1374, 1812 and 1793, from the 291 arrivals in no pool. The
+compile's ask is `C_3`'s first. The run's 18 asks go out in a seeded order, at
+`PLAN_FAMILY/order/173/smoke`.]
 
 ### 2.9 The lever and its reading are `PLAN_REVIEWER.md`'s — the drafter recommends it
 
@@ -634,9 +772,14 @@ Untouched. It is rung 1's, and Sergi's.
 - **An off arm may reason.** hy3's reasoning is on by default, so every request
   sends its effort, and §0's rule takes the value of a row whose off arm
   reasoned. The smoke run reads it first.
-- **A reasoning arm can reach its budget.** An answer whose finish is `length`
-  is invalid. The budget is the closed plans', 16,000 tokens, and does not move
-  for hy3.
+- **A reasoning arm can reach its budget.** A reasoning that runs past it
+  leaves no answer to parse, and a call whose every attempt fails is not valid.
+  The budget is the closed plans', 16,000 tokens, and does not move for hy3.
+  [Corrected before signature, 2026-12-10: this said that an answer whose
+  finish is `length` is invalid. §0's validity reads the answer and who served
+  it, not the finish, and the parser reads an answer from its first brace to its
+  last, so an answer cut after its object closed is valid. The smoke check reads
+  the finish, and fails an on arm that ends `length`.]
 - **Temperature 0 with reasoning on may not hold one answer a prompt.** The two
   passes say how often a prompt's draws agree, for each model, and `FA-g`
   reports it.
@@ -652,7 +795,10 @@ Untouched. It is rung 1's, and Sergi's.
 - **Check the askers' validity flag against §0's before the first pass**
   (`PLAN_HALVES.md`'s lesson). An empty object, a ninth queue, a compile with
   no rules and another provider's answer are invalid, and a test runs the flag
-  over each before signature.
+  over each before signature. [Made exact before signature, 2026-12-10: so are
+  a failed call, a payload that is not an object and an answer no provider
+  served, and at the compile an empty object and a queue. The tests run the
+  flag over each, and `FA-g3` runs it again before any record.]
 - **Two models in one pool.** Each call holds its own recorder, and a row's
   `valid` reads its own attempts' provider.
 - **One answer can carry a run** (`RV-a`'s L r3 was decided by one answer), and
@@ -668,12 +814,19 @@ Untouched. It is rung 1's, and Sergi's.
 - **A shared classifier can meet an input no closed record held**
   (`PLAN_DEFAULT.md`'s lesson). The scorer runs before signature on an
   invalid answer, a reasoning off arm, a compile the DSL refuses, an abstention
-  among the fifty and a run with no value.
+  among the fifty and a run with no value. [Made exact before signature,
+  2026-12-10: the tests run the rows on statistics written by hand, and read
+  without a raise five compiles the DSL refuses in part or whole, and one that
+  is not an object. The whole stage after the checks ran on stand-ins (§0,
+  *What writing the package showed*).]
 - **A scorer's word for no value must be one the prose test reads**
   (`PLAN_CAUSE.md`'s lesson): `unadjudicable`.
 - **A scorer tested on closed records prints figures.** Before signature the
   tests read stand-ins, and the closed rows the instrument recomputes are the
-  closed figures, already published.
+  closed figures, already published. [Made exact before signature, 2026-12-10:
+  the checks print whether each came back, never its value. The runs of Stage
+  C's stage before the signature read answers drawn at random, and printed
+  each row's verdict on them, which no model's answer bears on.]
 - **A record that keeps a decimal beside each fraction can be checked in bold**
   (`PLAN_AGAIN.md`'s lesson).
 - **A console that prints answers is read** (`PLAN_DECIDED.md`'s lesson). The
@@ -691,6 +844,20 @@ Untouched. It is rung 1's, and Sergi's.
   lesson), and WSL can stop a supervisor overnight. The definition of done asks
   for `code_dirty` false.
 
+**[Added before signature, 2026-12-10] Found writing the package.**
+
+- **A check that compares a recomputed fraction with a record's must compare
+  fractions, not their text.** The closed records write a whole fraction as
+  `1/1`, and `nested/gates.py`'s `frac`, through which the scorer writes, as
+  `1`. `FA-g2` compared the text, and failed on `FM-e`, `FM-d` and `G-a`, whose
+  values agreed. It now reads both as fractions. It is `PLAN_SCREEN.md`'s lesson
+  in another form: compare what a figure is, not how a record wrote it.
+- **A draft's claim about a test must be read against the test**, and this
+  draft repeated one `PLAN_REVIEWER.md` §5 had corrected. §10 said that
+  `tests/test_call_record.py` classifies the new call sites. There are none:
+  every call of `family/` goes through `first_match/ask.py`'s loop, the
+  compile's included, a call site that test already classifies.
+
 ---
 
 ## 6. Blocking checks, before any record is written
@@ -702,36 +869,63 @@ passes, and no figure of any plan.
 - **`FA-g1`, the texts.**
   - **First match's prompts are `PLAN_FIRST_MATCH.md`'s.** At each of its 171
     level-3 prompts, the digest its Stage A record froze, and the system prompt
-    `32747d4fe8b3c429`.
+    `32747d4fe8b3c429`. [Made exact before signature, 2026-12-10: for both
+    models and both arms, each ask's ticket, arm and level also the record's,
+    and the system prompt the one that record froze whole for both arms.]
   - **The compile's are `PLAN_MANUAL.md`'s**, at each level, by the digests its
-    Stage A record froze.
+    Stage A record froze. [Made exact before signature, 2026-12-10: that record
+    froze the four system prompts whole, and its session says it sent them.
+    Each level's five asks of each model send that prompt and the same user
+    message.]
   - **The reviewer's are `PLAN_REVIEWER.md`'s**, at each of the 1,743 tickets,
-    by the digests its Stage A record froze.
+    by the digests its Stage A record froze. [Made exact before signature,
+    2026-12-10: for both models, at the same tickets.]
+  - **[Added before signature, 2026-12-10] Both models are sent the same
+    messages** at every prompt.
   - **The digests have teeth**: a changed character moves one.
   - **The suite is green.**
 - **`FA-g2`, the requests, the askers and the instrument.**
   - **Each request is its closed plan's** with the model and the pin replaced:
     the effort, the budget, the temperature and the first attempt's
     `response_format`, on a first attempt and on a retry, for each model.
+    [Made exact before signature, 2026-12-10: as each closed record says it was
+    sent. First match's settings and temperature come from its pass 1 record,
+    the compile's from its session, and the reviewer's from its pass 1.]
   - **No module on the askers' path names a label**, in a name or a string
     literal, as `N-g2` reads them.
   - **The closed rows come back.** The package's scorer, run on the records,
     gives back `FM-e`'s and `FM-d`'s figures from first match's passes, `G-a`'s
     from the compile's session, and `RV-a`'s configurations from the reviewer's
-    passes, fraction for fraction.
+    passes, fraction for fraction. [Made exact before signature, 2026-12-10:
+    each read under the providers its record names, first match's under Baidu's,
+    the compile's under any and the reviewer's under DeepInfra's. They are
+    `FM-e`'s value, runs, thin label and verdict, and `FM-d`'s value; `G-a`'s
+    five values, median, thin label and verdict; and `RV-a`'s configurations in
+    both passes, lines, thin labels and verdict, with the answers whose leaving
+    out turns a run, through `FA-e`'s exchange.]
   - **The lever gives back `PLAN_NESTED.md`'s record** with the hidden policy as
-    its reviewer, as `RV-g2` checked it.
+    its reviewer, as `RV-g2` checked it. [Made exact before signature,
+    2026-12-10: through `reviewer/gates.py`'s `the_lever`, called: 52 arms a
+    run.]
 - **`FA-g3`, the design.**
   - **The populations** are the closed plans', rebuilt by their code and equal
     to their Stage A records, and §0's figures 1 to 3 come back.
   - **The sessions.** Each session asks every prompt of both models once, in
     its order rebuilt from its seed. The smoke run's reviewer tickets lie in no
-    pool. The re-asks follow §1.
+    pool. The re-asks follow §1. [Made exact before signature, 2026-12-10: the
+    passes' orders differ, and the smoke run is §2.8's draw, drawn again from
+    the same lists. A re-ask sends its ticket's messages again under its own id,
+    at most twice. A round asks again exactly the reviewer's asks of the round
+    before whose answer was not valid, and first match and the compile are never
+    asked again.]
   - **The partial files are ignored by git.**
   - **The validity flag is §0's.** Built by the askers' own row builders, an
     answer naming one of the eight queues from the model's pin is valid; an
     empty object, a ninth queue, a failed call and another provider's answer
     are not. A compile is valid with a non-empty `rules` from the pin.
+    [Made exact before signature, 2026-12-10: nor are a payload that is not an
+    object and an answer no provider served, and at the compile an empty list,
+    an empty object and a queue.]
 - **`FA-g4`, the signature.** The gate reads `PLAN_FAMILY.md` and no other
   plan, and counts every signature line. It does not block a dry run, which
   writes nothing; it blocks every write.
@@ -747,7 +941,11 @@ that the console prints no queue; that an interrupted session resumes where it
 stopped, every kept answer with its own seconds; that an outage, or a rate
 limit through every wait, stops a session unrecorded; the re-asks; the
 abstention; and Stage C's statistics, thin and no-value rules, on rows written
-by hand, with the prose test's reader run on a record built by hand.
+by hand, with the prose test's reader run on a record built by hand. [Made exact
+before signature, 2026-12-10: 67 tests, green on 3.10 and 3.12. They also run
+the smoke run end to end through the SDK double, read a compile the DSL refuses
+without a raise, and check a session record before Stage C reads it, each
+departure caught.]
 
 ---
 
@@ -765,6 +963,14 @@ queue.
   with its record's hash, and `NE-a`'s lines.
 - **§0's figures, recomputed**, and which of them did not come back.
 
+[Made exact before signature, 2026-12-10: it runs `FA-g1` to `FA-g3` first, with
+the suite, and writes nothing if one fails. Its record carries their summary,
+the smoke run's draws and the texts' digests. Each run's pool is kept by points
+and by tickets, with its cells, its askable tickets and its units. Each
+reference names its record with its hash, and its answers are read under their
+own providers' names. The rows `FA-g2` gives back are copied from the records
+that own them.]
+
       python3 -m family.sample --dry-run
       PYTHONHASHSEED=0 python3 -m family.sample
 
@@ -781,7 +987,13 @@ queue.
   reached a model served by its pin, under the name §0's flag reads; the on
   arms reasoned and ended `stop`. The off arms' reasoning tokens are reported.
   If the check fails, nothing more is asked, and what follows is Sergi's to
-  decide.
+  decide. [Made exact before signature, 2026-12-10: a valid answer of its model
+  at each of the smoke run's prompts, its re-asks included. Every attempt that
+  reached a model counts. An attempt refused for the rate did not reach it: it
+  is counted and not read, and sends the sessions to one ask at a time. Each
+  later session also needs the record of the session before it, under this
+  protocol, and Stage A's record must hold the same asks, digests and
+  sessions.]
 - **The bills** of the smoke run are read by generation id before `fm1`, and §1's
   stop applies.
 - **The workers.** Four, each with an asker, a client and a recorder a model, or
@@ -798,7 +1010,14 @@ queue.
   `ps -p`, apart from the command that launches it, and its messages tell a
   launch a blocking check refused from one that resumed.
 - **What the commits may show**: each session's asks, failures, re-asks and
-  seconds, by model, and no queue, count of a queue, share or row.
+  seconds, by model, and no queue, count of a queue, share or row. [Made exact
+  before signature, 2026-12-10: while a session runs, the console prints the
+  answers kept, of how many, the session, the re-ask round, how many were
+  invalid, and the hour. At its end it prints, by model, the session's asks,
+  invalid answers, failed calls, re-asks, abstentions and seconds, never by
+  run, pool or queue. The smoke run adds the smoke check's line, with each
+  model's off-lane attempts that reasoned. The abstentions bear on §0's
+  no-value rules, and no adjudicated row's statistic is among these counts.]
 
       python3 -m family.ask --dry-run
       PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke
@@ -827,6 +1046,15 @@ A's record, whose design they must hold.
   everything §0's last row lists.
 - **Every adjudicated value is kept as an exact fraction, its decimal and its
   counts.**
+
+[Made exact before signature, 2026-12-10: it runs `FA-g1` to `FA-g3` first, with
+the suite, and Stage A's record must hold the design they rebuilt. Each session
+record is checked before it is read. It must be under this protocol, under its
+session's name and Stage A's hash, and hold every first ask of its session,
+each at the design's digest. Its re-asks must be the reviewer's alone, at most
+two. Every flag must be §0's validity, and every answer it marks read the one
+the reviewer reads. On stand-ins, its stage after the checks took 139 seconds,
+the three runs side by side (§0, *What writing the package showed*).]
 
       python3 -m family.score --dry-run
       PYTHONHASHSEED=0 python3 -m family.score
@@ -867,11 +1095,19 @@ texts reach it through `queue_alone/prompts.py` and `manual/prompts.py`.
   `tests/test_ask_pool.py` reads every module that imports the pool, and
   `family/ask.py` is no loop's runner and imports no engine. Its clients are
   wrapped by `harness/call_record.py`, and `tests/test_call_record.py`
-  classifies the new call sites. `.gitignore` ignores the partial files. The
+  classifies the new call sites. [Corrected before signature, 2026-12-10: there
+  are none. Every call of `family/` goes through `first_match/ask.py`'s loop,
+  the compile's included, a call site that test already classifies.]
+  `.gitignore` ignores the partial files. The
   README's tables and tree carry the package, and
   `tests/test_prose_tables.py`'s `THREADS` takes `FA` when the thread closes.
 - **The seeds**, for the orders and the smoke run, are fixed when the package
   is written, before any is drawn, and none is a seed the tree already uses.
+  [Made exact before signature, 2026-12-10: the seed is 173, the next prime
+  after `PLAN_REVIEWER.md`'s 167, in streams named by the plan:
+  `PLAN_FAMILY/order/173/` and a session's name for each order, and
+  `PLAN_FAMILY/draw/173` for the smoke run's draws. A test reads the seeds
+  below this plan's.]
 
 ---
 
