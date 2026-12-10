@@ -848,6 +848,13 @@ than half, and almost never at those of `T3_ENGINEERING`, `ACCOUNT_MANAGER` and
   often at `T2_TECHNICAL`'s tickets of the same severity, which the policy
   parts from T3's by a product no line names, and which tickets draw the doubt
   is the draw's. At the churn tickets it said no risk was indicated.
+- **Why the model named wrongly elsewhere.** At `SELF_SERVICE_DEFLECT`'s
+  tickets it mostly named `T1_GENERAL` or `BILLING_SPECIALIST`, and at
+  severity 1 it named `ONCALL_ESCALATION` at most of `T3_ENGINEERING`'s
+  tickets. At `H09`'s tickets, billing at enterprise accounts, it named
+  `BILLING_SPECIALIST` at all of them, on both passes. No clause of the reading
+  above reads those tickets, and its codebook was not built for them. Free on
+  the records, with a codebook built for them.
 - **What each unit's move is worth.** The record keeps every configuration it
   built, and none that moves a single unit from the model's. Which units carry
   the gap to keep outside the keyword half is a reading over the closed bases.
