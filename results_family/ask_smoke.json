@@ -1,0 +1,2121 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-10T17:44:40Z",
+    "python": "3.12.3",
+    "openai": "2.53.0",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "371ac43b32568547c329882682478a876fec3f5a",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "ab5ffad1da4b0d26",
+    "order_seed": 173
+  },
+  "plan": "PLAN_FAMILY.md",
+  "models": {
+    "deepseek": "deepseek/deepseek-v4-flash",
+    "hy3": "tencent/hy3"
+  },
+  "pins": {
+    "deepseek": {
+      "order": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false
+    },
+    "hy3": {
+      "order": [
+        "tencent/fp8"
+      ],
+      "allow_fallbacks": false
+    }
+  },
+  "provider_names": {
+    "deepseek": "DeepInfra",
+    "hy3": "Tencent"
+  },
+  "temperature": 0,
+  "settings": {
+    "q": {
+      "reasoning": {
+        "effort": "none"
+      },
+      "max_tokens": 1200
+    },
+    "r": {
+      "reasoning": {
+        "effort": "high"
+      },
+      "max_tokens": 16000
+    },
+    "compile": {
+      "reasoning": {
+        "effort": "none"
+      },
+      "max_tokens": 16000
+    },
+    "rv": {
+      "reasoning": {
+        "effort": "high"
+      },
+      "max_tokens": 16000
+    }
+  },
+  "fm_level": 3,
+  "rv_level": 1,
+  "compile_levels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "compile_asks": 5,
+  "max_retries": 2,
+  "call_retry_wait": [
+    10,
+    30
+  ],
+  "rate_limit_wait": [
+    60,
+    120,
+    240,
+    480,
+    960
+  ],
+  "max_reasks": 2,
+  "order_seed": 173,
+  "seed": 17,
+  "n": 2000,
+  "texts_sha16": {
+    "first_match": "32747d4fe8b3c429",
+    "reviewer": "ce1c518c9a34eb7a",
+    "compile_user": "4d6d61e0ddb7f96f",
+    "compile_0": "6b7281eb11c229c1",
+    "compile_1": "fb6af1748467d1eb",
+    "compile_2": "239493973ef5ae02",
+    "compile_3": "cfa58d8e03a028e2"
+  },
+  "fingerprint": "7dbcb479e729f675",
+  "stage": "B",
+  "session": "smoke",
+  "workers": 4,
+  "sample_record": "results_family/sample.json",
+  "sample_sha256": "a01b67d04d41f843b9f8c02cf7896709c142dfb54b15ea7f3af0452c6894a439",
+  "gates": {
+    "FA-g1": {
+      "what": "first match's, the compile's and the reviewer's texts are their closed plans', byte for byte, for both models; the digests have teeth; the suite green",
+      "the_first_match": {
+        "prompts_an_arm": {
+          "deepseek q": 171,
+          "deepseek r": 171,
+          "hy3 q": 171,
+          "hy3 r": 171
+        },
+        "departing": [],
+        "its_system_prompt": true,
+        "every_ask_sends_it": true,
+        "its_digest": true,
+        "its_length": true,
+        "passes": true
+      },
+      "the_compile": {
+        "levels": {
+          "0": {
+            "frozen": true,
+            "sent": true
+          },
+          "1": {
+            "frozen": true,
+            "sent": true
+          },
+          "2": {
+            "frozen": true,
+            "sent": true
+          },
+          "3": {
+            "frozen": true,
+            "sent": true
+          }
+        },
+        "departing": [],
+        "its_user_message": true,
+        "passes": true
+      },
+      "the_reviewer": {
+        "tickets": {
+          "deepseek": 1743,
+          "hy3": 1743
+        },
+        "departing": [],
+        "every_ask_sends_it": true,
+        "its_digest": true,
+        "its_length": true,
+        "passes": true
+      },
+      "the_same_messages": {
+        "prompts": 2105,
+        "split": [],
+        "both_models_ask_each": true,
+        "passes": true
+      },
+      "digests": {
+        "digests": 1918,
+        "collisions": [],
+        "one_changed_character_moves_the_digest": true,
+        "passes": true
+      },
+      "suite": {
+        "ran": true,
+        "tests": 4823,
+        "result": "OK (skipped=3)",
+        "seconds": 256.6,
+        "passes": true
+      },
+      "passes": true
+    },
+    "FA-g2": {
+      "what": "each request is its closed plan's with the model and the pin replaced; the askers' path names no label; the scorer gives back FM-e, FM-d, G-a and RV-a from the closed records; with the hidden policy as reviewer the lever gives back PLAN_NESTED.md's record",
+      "the_requests": {
+        "departing": [],
+        "the_settings": true,
+        "the_temperature": true,
+        "the_models": true,
+        "the_pins": true,
+        "the_names": true,
+        "the_reference_is_the_reviewers": true,
+        "the_retries": true,
+        "passes": true
+      },
+      "no_label_on_the_askers_path": {
+        "modules": [
+          "family/plan.py",
+          "family/prompts.py",
+          "family/population.py",
+          "family/askers.py",
+          "family/ask.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "the_first_match_rows": {
+        "FM-e": true,
+        "FM-d": true,
+        "passes": true
+      },
+      "the_compile_row": {
+        "G-a": true,
+        "passes": true
+      },
+      "the_reviewer_rows": {
+        "runs": 3,
+        "problems": [],
+        "passes": true
+      },
+      "the_lever": {
+        "l_r1": {
+          "arms": 52,
+          "points_held": 1743,
+          "problems": [],
+          "passes": true
+        },
+        "l_r2": {
+          "arms": 52,
+          "points_held": 1743,
+          "problems": [],
+          "passes": true
+        },
+        "l_r3": {
+          "arms": 52,
+          "points_held": 1743,
+          "problems": [],
+          "passes": true
+        }
+      },
+      "passes": true
+    },
+    "FA-g3": {
+      "what": "the populations are the closed plans' and \u00a70's figures 1 to 3 come back; the sessions and the smoke run are \u00a72.4's and \u00a72.8's; a re-ask is \u00a71's; the partial files are ignored; the askers' flag is \u00a70's",
+      "the_populations": {
+        "first_match": true,
+        "reviewer": true,
+        "compile": true,
+        "decisions": true,
+        "passes": true
+      },
+      "the_figures": {
+        "figures": {
+          "prompts": {
+            "first_match": {
+              "system_chars": 3476,
+              "system_sha16": "32747d4fe8b3c429",
+              "prompts_an_arm": 171,
+              "serving_none": [
+                0
+              ]
+            },
+            "compile": {
+              "system_chars": [
+                2152,
+                3193,
+                4901,
+                4459
+              ],
+              "user_chars": 41,
+              "system_sha16": [
+                "6b7281eb11c229c1",
+                "fb6af1748467d1eb",
+                "239493973ef5ae02",
+                "cfa58d8e03a028e2"
+              ]
+            },
+            "reviewer": {
+              "system_chars": 2210,
+              "system_sha16": "ce1c518c9a34eb7a",
+              "tickets": 1743
+            }
+          },
+          "exception": 51,
+          "asks": {
+            "first_match": 684,
+            "compile": 20,
+            "reviewer": 3486,
+            "a_model": 4190,
+            "both": 8380,
+            "smoke": 18
+          }
+        },
+        "not_back": [],
+        "passes": true
+      },
+      "the_sessions": {
+        "rebuilt_from_the_seed": true,
+        "each_asks_every_prompt_once": {
+          "fm1": true,
+          "fm2": true,
+          "compile": true,
+          "rv1": true,
+          "rv2": true
+        },
+        "the_passes_differ": true,
+        "the_smoke_run_is_the_frozen_draw": true,
+        "drawn_again_it_comes_back": true,
+        "nine_a_model": true,
+        "its_reviewer_tickets_in_no_pool": true,
+        "no_pool": true,
+        "passes": true
+      },
+      "the_reasks": {
+        "same_messages": true,
+        "own_ids": true,
+        "same_prompt_and_model": true,
+        "at_most_twice": true,
+        "a_round_asks_the_invalid": true,
+        "only_the_reviewer": true,
+        "passes": true
+      },
+      "the_guard": {
+        "the_partial_files_are_ignored": true,
+        "passes": true
+      },
+      "the_askers_flag": {
+        "deepseek q": {
+          "each_queue_is_valid": true,
+          "an_empty_object_is_not": true,
+          "a_ninth_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "deepseek r": {
+          "each_queue_is_valid": true,
+          "an_empty_object_is_not": true,
+          "a_ninth_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "deepseek rv": {
+          "each_queue_is_valid": true,
+          "an_empty_object_is_not": true,
+          "a_ninth_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "deepseek compile": {
+          "a_list_of_rules_is_valid": true,
+          "an_empty_list_is_not": true,
+          "an_empty_object_is_not": true,
+          "a_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "hy3 q": {
+          "each_queue_is_valid": true,
+          "an_empty_object_is_not": true,
+          "a_ninth_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "hy3 r": {
+          "each_queue_is_valid": true,
+          "an_empty_object_is_not": true,
+          "a_ninth_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "hy3 rv": {
+          "each_queue_is_valid": true,
+          "an_empty_object_is_not": true,
+          "a_ninth_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "hy3 compile": {
+          "a_list_of_rules_is_valid": true,
+          "an_empty_list_is_not": true,
+          "an_empty_object_is_not": true,
+          "a_queue_is_not": true,
+          "a_failed_call_is_not": true,
+          "a_string_is_not": true,
+          "another_provider_is_not": true,
+          "no_provider_is_not": true
+        },
+        "passes": true
+      },
+      "passes": true
+    },
+    "FA-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_FAMILY.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_FAMILY.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "asks_by_round": {
+    "deepseek": {
+      "0": 9
+    },
+    "hy3": {
+      "0": 9
+    }
+  },
+  "abstaining": {
+    "deepseek": [],
+    "hy3": []
+  },
+  "started_at": "2026-12-10T17:44:01Z",
+  "first_kept": "2026-12-10T17:44:03Z",
+  "resumed_at": [],
+  "finished_at": "2026-12-10T17:44:40Z",
+  "rows": [
+    {
+      "session": "smoke",
+      "position": 0,
+      "id": "hy3/q:L1:1812",
+      "model": "hy3",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1812",
+      "ticket": 1812,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "afa556c3ac537304",
+      "action": "T2_TECHNICAL",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "El usuario quiere que enrute un ticket basado en las reglas proporcionadas.\nEl ticket tiene los siguientes atributos:\n- has_security_keyword: false\n- severity: 2 (2 = alta, 1 = cr\u00edtica, 3 = media, 4 = baja. Severity 2 es alta, no cr\u00edtica)\n- customer_tier: \"business\"\n- product: \"dashboard\"\n- channel: \"phone\"\n- prior_tickets_30d: 9\n- off_hours: false\n- language: \"en\"\n\nAcciones posibles:\n- T1_GENERAL\n- T2_TECHNICAL\n- T3_ENGINEERING\n- BILLING_SPECIALIST\n- SECURITY_INCIDENT\n- ACCOUNT_MANAGER\n- ONCALL_ESCALATION\n- SELF_SERVICE_DEFLECT\n\nNo se proporciona un manual de reglas expl\u00edcito con condiciones \"si... entonces...\" detalladas, solo descripciones de qu\u00e9 hace cada cola. Sin embargo, el sistema de triaje suele seguir l\u00f3gicas est\u00e1ndar impl\u00edcitas o el manual est\u00e1 incompleto en el prompt (dice \"MANUAL DE ENRUTAMIENTO DE LA EMPRESA (es la politica que hay que seguir):\" y luego solo pone \"QUE HACE CADA COLA\" con descripciones).\n\nEspera, el manual solo describe las colas, no da reglas de decisi\u00f3n expl\u00edcitas como \"si severity=1 entonces ONCALL\". Pero bas\u00e1ndonos en las descripciones y el sentido com\u00fan de triaje:\n- No es seguridad (has_security_keyword: false).\n- No es billing (product: dashboard).\n- No es account manager (no hay indicador de riesgo de baja o cuenta clave que lo requiera expl\u00edcitamente, aunque es business, no dice enterprise o que est\u00e9 en riesgo).\n- No es self_service (channel: phone, severity 2, no es baja).\n- Severity 2 (alta), product dashboard (incidencia t\u00e9cnica de producto), customer business.\n- T1_GENERAL: consultas generales, dudas de uso.\n- T2_TECHNICAL: soporte t\u00e9cnico de segundo nivel. Diagnostica y resuelve las incidencias t\u00e9cnicas del producto.\n- T3_ENGINEERING: fallos del producto que necesitan que un ingeniero investigue el c\u00f3digo.\n- ONCALL_ESCALATION: incidentes cr\u00edticos (severity 1) que no pueden esperar.\n\nComo severity es 2 (no 1), no es ONCALL. Es un problema en el dashboard (producto), por tel\u00e9fono, de una cuenta business, con severidad alta (2). Normalmente, una incidencia t\u00e9cnica de producto con severidad alta (pero no cr\u00edtica) va a T2_TECHNICAL. Si fuera un fallo que requiere c\u00f3digo ir\u00eda a T3, pero no tenemos esa info. Lo m\u00e1s seguro es T2_TECHNICAL, ya que es una incidencia t\u00e9cnica del producto dashboard y no es cr\u00edtica (severity 1) ni seguridad ni billing.\n\nVeamos si hay alguna regla impl\u00edcita de \"business + phone + severity 2\" que sugiera Account Manager. El manual dice: \"ACCOUNT_MANAGER: gestor de cuenta. La relacion comercial con las cuentas clave, incluidas las que corren riesgo de darse de baja.\" No hay indicador de riesgo de baja. Solo es business.\n\nPor lo tanto, T2_TECHNICAL es la cola de destino correcta para una incidencia t\u00e9cnica de producto (dashboard) con severidad 2 (alta) y que no es cr\u00edtica ni seguridad.\n\nEl formato de salida debe ser UNICAMENTE un objeto JSON, sin markdown, sin preambulo:\n{\n  \"action\": \"T2_TECHNICAL\"\n}\n\nReviso de nuevo: \u00bfPodr\u00eda ser T1_GENERAL? No, T1 es para consultas generales y dudas de uso. Severity 2 implica incidencia t\u00e9cnica que requiere diagn\u00f3stico. T2 es para \"Diagnostica y resuelve las incidencias tecnicas del producto.\" Dashboard es producto. As\u00ed que T2_TECHNICAL encaja.\n\nSalida exacta:\n{\n  \"action\": \"T2_TECHNICAL\"\n}",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924641-K5fWht7ao797tG7p3XDF",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 813,
+          "completion_tokens": 1063,
+          "reasoning_tokens": 1049,
+          "error": null
+        }
+      ],
+      "seconds": 13.28,
+      "asked_at": "2026-12-10T17:44:15Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 1,
+      "id": "hy3/q:L3:7",
+      "model": "hy3",
+      "lane": "q",
+      "kind": "fm",
+      "prompt": "q:L3:7",
+      "ticket": 7,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "d954af7ee647ae36",
+      "action": "T2_TECHNICAL",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": null,
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924641-uXdV36Gds9qV6zMdXY9N",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1255,
+          "completion_tokens": 13,
+          "reasoning_tokens": 0,
+          "error": null
+        }
+      ],
+      "seconds": 2.5,
+      "asked_at": "2026-12-10T17:44:04Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 2,
+      "id": "hy3/r:L3:1998",
+      "model": "hy3",
+      "lane": "r",
+      "kind": "fm",
+      "prompt": "r:L3:1998",
+      "ticket": 1998,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "e1d4965d426266c2",
+      "action": "SECURITY_INCIDENT",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "SECURITY_INCIDENT"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route the ticket based on the rules provided. The ticket attributes:\n- has_security_keyword: true\n- severity: 3\n- customer_tier: \"business\"\n- product: \"mobile\"\n- channel: \"email\"\n- prior_tickets_30d: 1\n- off_hours: true\n- language: \"es\"\n\nWe must apply the first rule from H01 to H29 that matches.\n\nCheck H01: SI has_security_keyword eq True AND customer_tier in ['business', 'enterprise'] ENTONCES SECURITY_INCIDENT\nhas_security_keyword is true, customer_tier is \"business\" which is in ['business','enterprise']. So condition matches. Therefore action = SECURITY_INCIDENT.\n\nWe don't need to check further rules because first matching rule applies.\n\nThus the action is \"SECURITY_INCIDENT\".\n\nWe need to output only JSON: {\"action\":\"SECURITY_INCIDENT\"}\n\nNo markdown, no preamble.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924641-9kGVEBWbRfyj0ZPWqq5n",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1252,
+          "completion_tokens": 229,
+          "reasoning_tokens": 216,
+          "error": null
+        }
+      ],
+      "seconds": 7.18,
+      "asked_at": "2026-12-10T17:44:09Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 3,
+      "id": "deepseek/q:L3:1998",
+      "model": "deepseek",
+      "lane": "q",
+      "kind": "fm",
+      "prompt": "q:L3:1998",
+      "ticket": 1998,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "e1d4965d426266c2",
+      "action": "SECURITY_INCIDENT",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "SECURITY_INCIDENT"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": null,
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924641-3VwfuDfvyAynwOhIQGGw",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1267,
+          "completion_tokens": 14,
+          "reasoning_tokens": 0,
+          "error": null
+        }
+      ],
+      "seconds": 1.14,
+      "asked_at": "2026-12-10T17:44:03Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 4,
+      "id": "deepseek/q:L1:1812",
+      "model": "deepseek",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1812",
+      "ticket": 1812,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "afa556c3ac537304",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to decide the queue for this ticket based on the attributes and the routing manual. The ticket attributes: has_security_keyword=false, severity=2 (high), customer_tier=business, product=dashboard, channel=phone, prior_tickets_30d=9, off_hours=false, language=en.\n\nNo security keyword, so not SECURITY_INCIDENT. Severity 2 is high but not critical (1). Business tier. Product is dashboard. Channel phone. Prior tickets 30d=9 is quite high, indicating possible recurring issue. Off hours false.\n\nWe need to apply the routing policy. The manual describes each queue. Let's reason:\n\n- T1_GENERAL: first level, general queries, usage doubts, non-technical. This ticket has severity 2, which is high, and product is dashboard (technical). Probably not general.\n- T2_TECHNICAL: second level technical support. Diagnoses and resolves technical incidents. Dashboard product could be technical.\n- T3_ENGINEERING: engineering, for product failures that need code investigation. Might be if it's a bug.\n- BILLING_SPECIALIST: billing, not relevant.\n- SECURITY_INCIDENT: no security keyword.\n- ACCOUNT_MANAGER: for key accounts, business tier is key? But account manager is for commercial relationship, especially those at risk of churn. Prior tickets 30d=9 suggests many recent tickets, could be a churn risk? However, severity is high, but product is dashboard, not billing. Might be more technical.\n- ONCALL_ESCALATION: for critical incidents that cannot wait. Severity 2 is high but not critical (1). Off hours false, so not after hours. So probably not oncall.\n- SELF_SERVICE_DEFLECT: self-service, no agent. Not appropriate for severity 2.\n\nGiven severity 2 and business tier, likely needs technical support. But with prior tickets 30d=9, that's a lot of tickets. Could indicate a recurring issue that might need engineering. However, the manual says T3_ENGINEERING for product failures that need code investigation. Without more info, maybe T2_TECHNICAL first? But the ticket is from phone channel, which is direct contact. Also, business tier might get priority.\n\nPerhaps we consider if it's a dashboard issue: typical technical support. But high severity and many prior tickets might escalate to engineering. However, we don't know if it's a bug or just usage.\n\nAnother angle: The routing manual might have implicit rules. Since we only have the queues and descriptions, we need to choose the most appropriate.\n\nI think T2_TECHNICAL is a safe bet. But let's see if there's any reason for T3. Severity 2 is high, but not critical. Many prior tickets could indicate a systemic issue that engineering should handle. However, T2 handles technical incidents; T3 is for when it's a code-level failure. Without more context, T2 seems right.\n\nAlso, business tier might warrant account manager? But account manager is for commercial relationship, not technical issues. The ticket is about dashboard, not billing or account.\n\nThus, I'll go with T2_TECHNICAL.\n\nResponse: {\"action\": \"T2_TECHNICAL\"}",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924642-U1Zzv9zuvsm7S0yctgq5",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 805,
+          "completion_tokens": 705,
+          "reasoning_tokens": 692,
+          "error": null
+        }
+      ],
+      "seconds": 5.3,
+      "asked_at": "2026-12-10T17:44:08Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 5,
+      "id": "deepseek/q:L1:1876",
+      "model": "deepseek",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1876",
+      "ticket": 1876,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "8cf791a5c6bfaceb",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to decide the queue based on the attributes and the manual. Let's analyze the ticket:\n\n- has_security_keyword: false -> not a security incident.\n- severity: 2 (high severity, since 1 is critical, 2 is high).\n- customer_tier: business (mid-high tier).\n- product: dashboard.\n- channel: email.\n- prior_tickets_30d: 2 (some recent tickets).\n- off_hours: false (during business hours).\n- language: de (German).\n\nWe need to match to one of the queues. The manual describes each queue's purpose. Let's think:\n\n- T1_GENERAL: first level, general queries. This could be for low severity or common issues. Severity 2 is high, so probably not T1.\n- T2_TECHNICAL: technical support second level. For diagnosing technical incidents. Severity 2, product dashboard, could be technical.\n- T3_ENGINEERING: engineering for product bugs needing code investigation. Severity 2 might warrant engineering if it's a bug.\n- BILLING_SPECIALIST: billing issues. No billing related attributes.\n- SECURITY_INCIDENT: false, so no.\n- ACCOUNT_MANAGER: account manager for key accounts at risk. Business tier is decent, but no indication of churn risk.\n- ONCALL_ESCALATION: for critical incidents that can't wait. Severity 2 is high but not critical (1 is critical). Off hours is false, so not after hours. Probably not.\n- SELF_SERVICE_DEFLECT: self-service, deflect with docs. Severity 2 is too high for self-service.\n\nGiven severity 2 (high) and product dashboard, and customer is business tier, likely needs technical support. Could be T2 or T3. T3 is for bugs requiring code investigation. We don't have details on whether it's a bug or general technical issue. Typically, T2 handles technical issues, T3 handles confirmed bugs. Since we don't know if it's a bug, T2 is more general. Also, prior tickets 30d = 2 suggests they've had recent issues, but not excessive.\n\nLanguage German: but all queues should handle multiple languages? Probably yes, as it's global support.\n\nThus, T2_TECHNICAL seems appropriate.\n\nBut let's double-check: severity 2 is high, but not critical. Business tier might get faster handling. T2 is appropriate.\n\nAlternatively, if it's a dashboard issue, could be technical. So I'll go with T2_TECHNICAL.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924643-dsv9nzs4DRdQkSpNmwXn",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 805,
+          "completion_tokens": 561,
+          "reasoning_tokens": 547,
+          "error": null
+        }
+      ],
+      "seconds": 3.32,
+      "asked_at": "2026-12-10T17:44:07Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 6,
+      "id": "hy3/C3:1",
+      "model": "hy3",
+      "lane": "compile",
+      "kind": "compile",
+      "prompt": "C3:1",
+      "ticket": null,
+      "level": 3,
+      "k": 1,
+      "reask": 0,
+      "digest": "96fa803aa44eb237",
+      "action": null,
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "rules": [
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "in",
+                "value": [
+                  "business",
+                  "enterprise"
+                ]
+              }
+            ],
+            "action": "SECURITY_INCIDENT",
+            "note": "Seguridad en cuentas business/enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "SECURITY_INCIDENT",
+            "note": "Seguridad con severidad alta"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Cualquier otro ticket con palabra de seguridad"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "ONCALL_ESCALATION",
+            "note": "Critico en enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": true
+              }
+            ],
+            "action": "ONCALL_ESCALATION",
+            "note": "Critico business fuera de horario"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Critico business en horario"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Critico en api"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Cualquier critico restante"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Billing enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Billing severo"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Billing con muchos tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Billing leve"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 5
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Enterprise recurrente"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 8
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Business muy recurrente"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Api severo"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Api general"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "integrations"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Integraciones severo"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "integrations"
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Integraciones general"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "mobile"
+              },
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Mobile severidad 2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "dashboard"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Dashboard severo"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "language",
+                "op": "eq",
+                "value": "pt"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Portugues severo"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "channel",
+                "op": "eq",
+                "value": "phone"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Phone free"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "channel",
+                "op": "eq",
+                "value": "phone"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "neq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Phone fuera de horario no enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              },
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Free no urgente"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Free sin historial"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 4
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Baja sin historial"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Severo generico"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "in",
+                "value": [
+                  "business",
+                  "enterprise"
+                ]
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Pago no clasificado"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 1
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Cualquier ticket restante"
+          }
+        ],
+        "note": "Base completa que replica el manual en orden de prioridad para solapes por nivel 2"
+      },
+      "keys": [
+        "rules",
+        "note"
+      ],
+      "reasoning": null,
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924646-Qc5qsFhIODsYoKzxcEhT",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1509,
+          "completion_tokens": 1795,
+          "reasoning_tokens": 0,
+          "error": null
+        }
+      ],
+      "seconds": 32.24,
+      "asked_at": "2026-12-10T17:44:40Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 7,
+      "id": "deepseek/C3:1",
+      "model": "deepseek",
+      "lane": "compile",
+      "kind": "compile",
+      "prompt": "C3:1",
+      "ticket": null,
+      "level": 3,
+      "k": 1,
+      "reask": 0,
+      "digest": "96fa803aa44eb237",
+      "action": null,
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "rules": [
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "in",
+                "value": [
+                  "business",
+                  "enterprise"
+                ]
+              }
+            ],
+            "action": "SECURITY_INCIDENT",
+            "note": "Security keyword con tier business/enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "SECURITY_INCIDENT",
+            "note": "Security keyword con severidad <=2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Security keyword resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "ONCALL_ESCALATION",
+            "note": "Severidad 1 enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": true
+              }
+            ],
+            "action": "ONCALL_ESCALATION",
+            "note": "Severidad 1 business off hours"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Severidad 1 business"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Severidad 1 api"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Severidad 1 resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Billing enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Billing severidad <=2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Billing con 3+ tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Billing resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 5
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Enterprise con 5+ tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 8
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Business con 8+ tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Api severidad <=2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Api resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "integrations"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Integrations severidad <=2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "integrations"
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Integrations resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "mobile"
+              },
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Mobile severidad 2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "dashboard"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Dashboard severidad <=2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "language",
+                "op": "eq",
+                "value": "pt"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Portugu\u00e9s severidad <=2"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "channel",
+                "op": "eq",
+                "value": "phone"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Phone free"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "channel",
+                "op": "eq",
+                "value": "phone"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "neq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Phone off hours no enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              },
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Free severidad >=3"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Free sin tickets previos"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 4
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Severidad 4 sin tickets previos"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Severidad <=2 resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "in",
+                "value": [
+                  "business",
+                  "enterprise"
+                ]
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Business/enterprise resto"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 1
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Catch-all resto"
+          }
+        ],
+        "note": "Base de reglas completa siguiendo el manual de enrutamiento, con orden de prioridad expl\u00edcito para resolver solapamientos no jer\u00e1rquicos."
+      },
+      "keys": [
+        "rules",
+        "note"
+      ],
+      "reasoning": null,
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924647-vN3UeLf50qze3qaeQN1J",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1502,
+          "completion_tokens": 2133,
+          "reasoning_tokens": 0,
+          "error": null
+        }
+      ],
+      "seconds": 6.75,
+      "asked_at": "2026-12-10T17:44:15Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 8,
+      "id": "hy3/q:L3:1998",
+      "model": "hy3",
+      "lane": "q",
+      "kind": "fm",
+      "prompt": "q:L3:1998",
+      "ticket": 1998,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "e1d4965d426266c2",
+      "action": "SECURITY_INCIDENT",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "SECURITY_INCIDENT"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": null,
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924648-m3B02D8eQ2Ph0jPft28a",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1255,
+          "completion_tokens": 12,
+          "reasoning_tokens": 0,
+          "error": null
+        }
+      ],
+      "seconds": 1.48,
+      "asked_at": "2026-12-10T17:44:10Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 9,
+      "id": "deepseek/r:L3:1998",
+      "model": "deepseek",
+      "lane": "r",
+      "kind": "fm",
+      "prompt": "r:L3:1998",
+      "ticket": 1998,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "e1d4965d426266c2",
+      "action": "SECURITY_INCIDENT",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "SECURITY_INCIDENT"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We are given a ticket with attributes: has_security_keyword: true, severity: 3, customer_tier: business, product: mobile, channel: email, prior_tickets_30d: 1, off_hours: true, language: es.\n\nWe need to apply the rules in order.\n\nRule H01: has_security_keyword eq True AND customer_tier in ['business', 'enterprise'] -> true (business) -> action SECURITY_INCIDENT. So we stop here.\n\nThus action is SECURITY_INCIDENT.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924649-c1Kv8Kj0x6DBgfBXiF8F",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1267,
+          "completion_tokens": 129,
+          "reasoning_tokens": 114,
+          "error": null
+        }
+      ],
+      "seconds": 1.12,
+      "asked_at": "2026-12-10T17:44:11Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 10,
+      "id": "deepseek/r:L3:7",
+      "model": "deepseek",
+      "lane": "r",
+      "kind": "fm",
+      "prompt": "r:L3:7",
+      "ticket": 7,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "d954af7ee647ae36",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route the ticket based on the rules in order. Let's go through each rule until one matches.\n\nTicket attributes:\n- has_security_keyword: false\n- severity: 3\n- customer_tier: \"free\"\n- product: \"api\"\n- channel: \"chat\"\n- prior_tickets_30d: 2\n- off_hours: false\n- language: \"de\"\n\nNow apply rules in order:\n\nH01: has_security_keyword eq True AND customer_tier in ['business', 'enterprise'] => false, skip.\nH02: has_security_keyword eq True AND severity lte 2 => false, skip.\nH03: has_security_keyword eq True => false, skip.\nH04: severity eq 1 AND customer_tier eq enterprise => severity is 3, false.\nH05: severity eq 1 AND customer_tier eq business AND off_hours eq True => false.\nH06: severity eq 1 AND customer_tier eq business => false.\nH07: severity eq 1 AND product eq api => false.\nH08: severity eq 1 => false.\nH09: product eq billing AND customer_tier eq enterprise => product is api, not billing.\nH10: product eq billing AND severity lte 2 => false.\nH11: product eq billing AND prior_tickets_30d gte 3 => prior_tickets_30d is 2, not gte 3.\nH12: product eq billing => false.\nH13: customer_tier eq enterprise AND prior_tickets_30d gte 5 => customer_tier is free, false.\nH14: customer_tier eq business AND prior_tickets_30d gte 8 => false.\nH15: product eq api AND severity lte 2 => severity is 3, not lte 2. false.\nH16: product eq api => true! Product is api. So this rule applies: ENTONCES T2_TECHNICAL.\n\nThus action is T2_TECHNICAL.\n\nWe output JSON.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924650-1evfhqRHJsdJtoc8HMsm",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1267,
+          "completion_tokens": 449,
+          "reasoning_tokens": 433,
+          "error": null
+        }
+      ],
+      "seconds": 2.57,
+      "asked_at": "2026-12-10T17:44:14Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 11,
+      "id": "hy3/q:L1:1374",
+      "model": "hy3",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1374",
+      "ticket": 1374,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "7380416325d06165",
+      "action": "T1_GENERAL",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "T1_GENERAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "El ticket tiene las siguientes caracter\u00edsticas:\n- has_security_keyword: false (no es incidente de seguridad)\n- severity: 4 (baja)\n- customer_tier: business\n- product: integrations\n- channel: email\n- prior_tickets_30d: 1\n- off_hours: false\n- language: fr\n\nNecesito determinar la cola de destino bas\u00e1ndome en las acciones posibles y el manual.\n\nAcciones:\n- T1_GENERAL: primer nivel, consultas generales, dudas de uso, peticiones sin diagn\u00f3stico t\u00e9cnico.\n- T2_TECHNICAL: soporte t\u00e9cnico segundo nivel, diagnostica y resuelve incidencias t\u00e9cnicas.\n- T3_ENGINEERING: ingenier\u00eda, fallos que necesitan investigaci\u00f3n de c\u00f3digo.\n- BILLING_SPECIALIST: facturaci\u00f3n.\n- SECURITY_INCIDENT: seguridad (has_security_keyword es false, as\u00ed que no).\n- ACCOUNT_MANAGER: gestor de cuenta, relaci\u00f3n comercial con cuentas clave o en riesgo de baja (no hay indicador de riesgo de baja, solo business tier y 1 ticket previo).\n- ONCALL_ESCALATION: guardia, incidentes cr\u00edticos (severity 1, pero aqu\u00ed es 4).\n- SELF_SERVICE_DEFLECT: autoservicio, se responde con documentaci\u00f3n autom\u00e1tica sin agente.\n\nEl ticket es severity 4 (baja), product integrations, customer business, channel email, no off_hours, no security, 1 ticket previo.\nNo parece ser un incidente cr\u00edtico, ni seguridad, ni facturaci\u00f3n, ni cuenta en riesgo.\nEs una consulta de integrations de severidad baja. \u00bfDeber\u00eda ir a T1_GENERAL o SELF_SERVICE_DEFLECT?\n\nEl manual dice SELF_SERVICE_DEFLECT es para responder con documentaci\u00f3n y respuestas autom\u00e1ticas sin intervenci\u00f3n de agente. No hay nada que indique que este ticket deba ser automatizado espec\u00edficamente (como que sea una pregunta frecuente o que el canal sea portal, etc). El channel es email.\nT1_GENERAL es para consultas generales, dudas de uso y peticiones que no necesitan diagn\u00f3stico t\u00e9cnico. Como es severity 4 y product integrations, podr\u00eda ser una duda de uso de integraciones. No parece t\u00e9cnico ya que no dice que sea un fallo, solo es un ticket de integrations con severidad baja.\nPodr\u00eda ser T2_TECHNICAL si fuera una incidencia t\u00e9cnica, pero no sabemos si es incidencia o consulta. Al no haber m\u00e1s contexto, y ser severity 4 (baja) y business tier, lo m\u00e1s est\u00e1ndar es T1_GENERAL para primer nivel.\n\nNo hay reglas expl\u00edcitas de enrutamiento tipo \"si severity 4 y product X entonces Y\", solo descripciones de colas.\nLa descripci\u00f3n de T1_GENERAL: \"primer nivel de soporte. Consultas generales, dudas de uso y peticiones que no necesitan un diagnostico tecnico.\"\nLa de T2_TECHNICAL: \"Diagnostica y resuelve las incidencias tecnicas del producto.\"\nComo no se especifica que sea incidencia t\u00e9cnica, y es severidad baja, lo mandamos a T1_GENERAL.\n\nAdem\u00e1s, business tier podr\u00eda sugerir Account Manager? No, AM es para relaci\u00f3n comercial y riesgo de baja. No aplica.\n\nPor lo tanto, la acci\u00f3n es T1_GENERAL.\n\nRespondo solo con el JSON.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924653-pSysirdXO8VZokmalbeU",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 814,
+          "completion_tokens": 879,
+          "reasoning_tokens": 868,
+          "error": null
+        }
+      ],
+      "seconds": 22.37,
+      "asked_at": "2026-12-10T17:44:36Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 12,
+      "id": "deepseek/q:L1:1374",
+      "model": "deepseek",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1374",
+      "ticket": 1374,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "7380416325d06165",
+      "action": "T1_GENERAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T1_GENERAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to decide the queue for this ticket based on the attributes. The ticket has: severity 4 (low), customer tier business, product integrations, channel email, prior tickets 30d=1, off_hours false, language French, no security keyword.\n\nAccording to the routing manual: For low severity (4) and no security issue, it's likely a general query or technical issue. Since product is integrations, which might be technical but severity is low. T1_GENERAL handles general queries, T2_TECHNICAL handles technical issues. But severity 4 is low, so could be T1. Also channel email, not urgent. No billing or account manager issues. Self-service deflect might be an option if it's a simple question? But manual says SELF_SERVICE_DEFLECT is for autoservicio, responding with documentation. However, the ticket is from a business tier customer, so they might expect a human. Typically, low severity non-technical questions go to T1. Also language is French, but all queues likely handle French? Not specified. Given prior tickets only 1, not a repeat offender.\n\nI'll go with T1_GENERAL as it's a low severity, general query. If it were technical, maybe T2, but integrations could be technical, but severity 4 indicates not critical. Let's see: No security, no billing, no high severity. So T1_GENERAL.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924654-5uLO9gN1Awgs1VGSJ0Rr",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 806,
+          "completion_tokens": 312,
+          "reasoning_tokens": 297,
+          "error": null
+        }
+      ],
+      "seconds": 2.1,
+      "asked_at": "2026-12-10T17:44:17Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 13,
+      "id": "hy3/r:L3:7",
+      "model": "hy3",
+      "lane": "r",
+      "kind": "fm",
+      "prompt": "r:L3:7",
+      "ticket": 7,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "d954af7ee647ae36",
+      "action": "T2_TECHNICAL",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to route the ticket based on the rules provided. Let's list the ticket attributes:\n\n- has_security_keyword: false\n- severity: 3 (note: 1 critical, 4 low; so 3 is medium-high? Actually severity 1=critical, 2=high?, 3=medium?, 4=low. Rules use lte, eq, gte accordingly)\n- customer_tier: \"free\"\n- product: \"api\"\n- channel: \"chat\"\n- prior_tickets_30d: 2\n- off_hours: false\n- language: \"de\"\n\nWe need to apply the first rule from H01 to H29 that matches.\n\nCheck H01: has_security_keyword True? false -> no.\nH02: has_security_keyword True? false -> no.\nH03: has_security_keyword True? false -> no.\nH04: severity eq 1? 3 -> no.\nH05: severity eq 1? no.\nH06: severity eq 1? no.\nH07: severity eq 1? no.\nH08: severity eq 1? no.\nH09: product eq billing? no (api).\nH10: product eq billing? no.\nH11: product eq billing? no.\nH12: product eq billing? no.\nH13: customer_tier eq enterprise? free -> no.\nH14: customer_tier eq business? no.\nH15: product eq api AND severity lte 2? severity=3, lte2? false (3 not <=2). So no.\nH16: product eq api -> yes! Condition: SI product eq api ENTONCES T2_TECHNICAL. This rule has no other conditions? It says \"SI product eq api ENTONCES T2_TECHNICAL\". So it matches. But we must check if any earlier rule matched? We went through H01-H15, none matched. H16 is the first that matches. So action = T2_TECHNICAL.\n\nBut let's double-check H15: product eq api AND severity lte 2 -> false. So skip.\nH16: product eq api -> true. So route to T2_TECHNICAL.\n\nWe should also check later rules just to be sure we didn't miss an earlier match: H01-H15 we already evaluated. None matched. So H16 is the first.\n\nThus action: \"T2_TECHNICAL\".\n\nOutput JSON only: {\"action\":\"T2_TECHNICAL\"}\n\nNo markdown, no preamble.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924654-gUIHMCpCdG5SvvuwhYS3",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1252,
+          "completion_tokens": 575,
+          "reasoning_tokens": 561,
+          "error": null
+        }
+      ],
+      "seconds": 6.94,
+      "asked_at": "2026-12-10T17:44:22Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 14,
+      "id": "hy3/q:L1:1793",
+      "model": "hy3",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1793",
+      "ticket": 1793,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "8934dc785113e4b5",
+      "action": "T2_TECHNICAL",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "El ticket tiene los siguientes atributos:\n- has_security_keyword: false\n- severity: 3 (media, no cr\u00edtica)\n- customer_tier: enterprise\n- product: dashboard\n- channel: email\n- prior_tickets_30d: 14 (muchos tickets previos)\n- off_hours: false\n- language: es\n\nNecesito decidir la cola de destino.\n\nVeamos las acciones posibles y el manual:\n- T1_GENERAL: primer nivel, consultas generales.\n- T2_TECHNICAL: soporte t\u00e9cnico segundo nivel, diagnostica y resuelve incidencias t\u00e9cnicas.\n- T3_ENGINEERING: ingenier\u00eda, fallos que necesitan investigaci\u00f3n de c\u00f3digo.\n- BILLING_SPECIALIST: facturaci\u00f3n.\n- SECURITY_INCIDENT: seguridad (has_security_keyword es false, as\u00ed que no).\n- ACCOUNT_MANAGER: gestor de cuenta, relaci\u00f3n comercial con cuentas clave (enterprise) incluidas las que corren riesgo de darse de baja. \u00bfHay indicio de riesgo de baja? prior_tickets_30d: 14 es alto, podr\u00eda indicar una cuenta molesta o en riesgo, pero no necesariamente. El manual dice \"La relacion comercial con las cuentas clave, incluidas las que corren riesgo de darse de baja.\" Enterprise es cuenta clave.\n- ONCALL_ESCALATION: guardia, incidentes cr\u00edticos (severity 1) que no pueden esperar. Severity es 3, as\u00ed que no.\n- SELF_SERVICE_DEFLECT: autoservicio, respuestas autom\u00e1ticas. No aplica para enterprise con severidad 3 y muchos tickets.\n\nEl ticket es de un cliente enterprise, producto dashboard, severidad 3 (incidencia t\u00e9cnica probablemente, ya que no es billing ni security, y es un problema de dashboard). No dice que sea consulta general. Podr\u00eda ser T2_TECHNICAL.\n\nPero espere, \u00bfhay alguna regla espec\u00edfica en el manual que no se haya dado expl\u00edcitamente como reglas estrictas pero que sugiera algo? El manual es breve. No hay reglas de decisi\u00f3n tipo \"if severity=3 and tier=enterprise then X\". Solo descripciones de colas.\n\nVeamos:\n- Enterprise + dashboard + severity 3 + email + 14 tickets previos.\nSi es un problema t\u00e9cnico de dashboard (no dice billing, no dice security), lo m\u00e1s probable es que vaya a soporte t\u00e9cnico. \u00bfT2_TECHNICAL? S\u00ed, \"Diagnostica y resuelve las incidencias tecnicas del producto.\" Dashboard es producto. Severity 3 es incidencia t\u00e9cnica normal.\n\u00bfO deber\u00eda ir a ACCOUNT_MANAGER porque es enterprise y tiene 14 tickets (riesgo de churn)? El manual dice \"La relacion comercial con las cuentas clave, incluidas las que corren riesgo de darse de baja.\" No dice que todo enterprise vaya a AM, sino \"relacion comercial\" y \"cuentas clave\". Enterprise es cuenta clave, pero el ticket es una incidencia (severity 3, product dashboard). Normalmente los tickets de incidencias van a soporte, no a AM, a menos que sea espec\u00edficamente comercial. No hay indicador de que sea comercial.\n\nEntonces, T2_TECHNICAL parece lo m\u00e1s l\u00f3gico para una incidencia t\u00e9cnica de dashboard de severidad 3.\n\nPero espere, \u00bfpodr\u00eda ser T3_ENGINEERING? Solo si necesita investigaci\u00f3n de c\u00f3digo. No lo sabemos, pero T2 es el segundo nivel que diagnostica. Empezar por T2 es est\u00e1ndar.\n\n\u00bfY si el sistema espera algo m\u00e1s espec\u00edfico? No hay m\u00e1s datos. Asumamos T2_TECHNICAL.\n\nReviso si hay alguna combinaci\u00f3n que obligue a otra cosa:\n- has_security_keyword: false -> no SECURITY_INCIDENT\n- severity: 3 -> no ONCALL_ESCALATION (que es para cr\u00edticos)\n- product: dashboard -> no BILLING_SPECIALIST\n- channel: email, off_hours: false -> normal\n- customer_tier: enterprise -> podr\u00eda ir a AM pero es un ticket de producto, no de cuenta.\n- prior_tickets_30d: 14 -> alto volumen, pero no cambia la cola t\u00e9cnica.\n\nPor descarte y por descripci\u00f3n, T2_TECHNICAL es la mejor opci\u00f3n para \"incidencias t\u00e9cnicas del producto\" (dashboard) con severidad 3.\n\nVoy a responder con el JSON.\n\n{\n  \"action\": \"T2_TECHNICAL\"\n}\n\nSin markdown, sin preambulo.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924656-Yq1Dydmz6SOtOSiWIVP3",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 814,
+          "completion_tokens": 1154,
+          "reasoning_tokens": 1140,
+          "error": null
+        }
+      ],
+      "seconds": 14.11,
+      "asked_at": "2026-12-10T17:44:31Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 15,
+      "id": "hy3/q:L1:1876",
+      "model": "hy3",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1876",
+      "ticket": 1876,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "8cf791a5c6bfaceb",
+      "action": "T2_TECHNICAL",
+      "served_by": "Tencent",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We need to decide the queue for this ticket based on attributes and routing manual.\n\nTicket attributes:\n- has_security_keyword: false -> not security incident by keyword.\n- severity: 2 (1=critical, 4=low) -> severity 2 is high but not critical.\n- customer_tier: \"business\" -> business tier.\n- product: \"dashboard\" -> dashboard product.\n- channel: \"email\" -> email channel.\n- prior_tickets_30d: 2 -> not high volume.\n- off_hours: false -> not off hours.\n- language: \"de\" -> German.\n\nWe have actions: T1_GENERAL, T2_TECHNICAL, T3_ENGINEERING, BILLING_SPECIALIST, SECURITY_INCIDENT, ACCOUNT_MANAGER, ONCALL_ESCALATION, SELF_SERVICE_DEFLECT.\n\nWe need to infer routing rules from the manual descriptions and typical triage logic. The manual doesn't give explicit decision tree but describes each queue.\n\nWe must map: The ticket is about dashboard, severity 2 (high), business customer, email, no security keyword, not off hours, language German, prior tickets 2.\n\nWhat queue? Possibly T2_TECHNICAL because it's a technical issue with dashboard? But we don't know if it's a question or incident. The ticket content isn't given; only attributes. Usually, severity 2 indicates a significant issue but not critical. For business tier, maybe they get higher priority but still technical if product issue. Since product is dashboard, and no security keyword, not billing, not account management (no churn risk indicated), not oncall because off_hours false and severity not 1? ONCALL_ESCALATION is for critical incidents that cannot wait for next shift, any hour. Severity 2 is not critical (1 is critical). So not ONCALL.\n\nSELF_SERVICE_DEFLECT is for auto responses, documentation; likely for low severity (4) or general queries. Severity 2 is high, so not self-service.\n\nT1_GENERAL is first level, general queries, not technical diagnosis. But severity 2 might need technical diagnosis. However, we don't know if it's a question or incident. Usually, product dashboard with severity 2 might be an incident requiring technical support. So T2_TECHNICAL seems plausible.\n\nBut we need to consider customer_tier \"business\". Could it go to ACCOUNT_MANAGER? Account manager is for commercial relationship with key accounts, including churn risk. No indication of churn risk. So not.\n\nBILLING_SPECIALIST: product not billing, no billing keyword. So not.\n\nSECURITY_INCIDENT: has_security_keyword false, so not.\n\nT3_ENGINEERING: for product failures needing code investigation. Severity 2 could be engineering if it's a bug, but typically T2 handles diagnosis and may escalate. Without explicit failure indication, T2 is safer.\n\nGiven the limited info, the most appropriate is T2_TECHNICAL for a business customer with dashboard issue severity 2 via email.\n\nBut we should check if there is any hidden policy: maybe business tier with severity <=2 goes to T2_TECHNICAL, or maybe to ACCOUNT_MANAGER? No, account manager is commercial.\n\nThus action: T2_TECHNICAL.\n\nWe must output only JSON: {\"action\":\"T2_TECHNICAL\"}\n\nNo markdown, no preamble.\n\nLet's double-check: The manual says T2_TECHNICAL: soporte tecnico de segundo nivel. Diagnostica y resuelve las incidencias tecnicas del producto. That fits product dashboard, severity 2 incident.\n\nThus final.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924661-ABWMoRmpdM2W08elXxm5",
+          "provider": "Tencent",
+          "model": "tencent/hy3",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 813,
+          "completion_tokens": 828,
+          "reasoning_tokens": 813,
+          "error": null
+        }
+      ],
+      "seconds": 9.47,
+      "asked_at": "2026-12-10T17:44:31Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 16,
+      "id": "deepseek/q:L1:1793",
+      "model": "deepseek",
+      "lane": "rv",
+      "kind": "rv",
+      "prompt": "q:L1:1793",
+      "ticket": 1793,
+      "level": 1,
+      "k": 0,
+      "reask": 0,
+      "digest": "8934dc785113e4b5",
+      "action": "T2_TECHNICAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T2_TECHNICAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": "We are given a ticket with attributes: has_security_keyword=false, severity=3, customer_tier=\"enterprise\", product=\"dashboard\", channel=\"email\", prior_tickets_30d=14, off_hours=false, language=\"es\".\n\nWe need to decide the appropriate queue according to the manual.\n\nFirst, check for security incident: has_security_keyword is false, so not SECURITY_INCIDENT.\n\nSeverity is 3 (moderate? Severity 1 is critical, 4 is low. So 3 is not critical). Off_hours is false, so not after hours. \n\nCustomer tier is enterprise. Enterprise accounts might have account managers. But also, prior_tickets_30d is 14, which is relatively high. That might indicate a recurring issue or a potentially dissatisfied customer. The manual says ACCOUNT_MANAGER handles \"the commercial relationship with key accounts, including those at risk of churn.\" With many tickets in 30 days, this might be a candidate for account manager. However, we need to consider the product and channel.\n\nProduct is \"dashboard\". Dashboard issues could be technical. But severity 3 is not critical. Channel is email, which is common. Language is Spanish.\n\nWe also have T1_GENERAL, T2_TECHNICAL, T3_ENGINEERING, BILLING_SPECIALIST, ACCOUNT_MANAGER, ONCALL_ESCALATION, SELF_SERVICE_DEFLECT.\n\nGiven that the customer is enterprise, has many recent tickets, and severity is moderate, it might be appropriate to route to T2_TECHNICAL for technical support on dashboard. But also, enterprise accounts often have dedicated account managers. The manual says ACCOUNT_MANAGER handles \"the commercial relationship with key accounts, including those at risk of churn.\" Many tickets in 30 days could indicate frustration or a need for account management. However, the ticket itself is about dashboard, which is a product issue. But we don't know the content.\n\nWe need to follow the routing policy. Let's think step by step.\n\nFirst, check for security: no.\nCheck for billing? Product is dashboard, not billing, so not billing specialist.\nCheck for critical? Severity 3 is not critical (severity 1 or 2 might be critical). Off hours false.\nSelf-service deflect? Possibly if it's a common question, but with enterprise tier and many prior tickets, probably not.\nAccount manager? Possibly, but typically account manager is for commercial issues, not technical support. The ticket is about dashboard, so likely technical.\n\nGiven that it's enterprise and many tickets, maybe T2_TECHNICAL is appropriate. But we also have T3_ENGINEERING for code-level issues. Severity 3 might not be engineering-level.\n\nPerhaps we should consider that enterprise customers often get escalated faster. But the manual doesn't explicitly state that.\n\nAnother approach: Since it's enterprise and many tickets, maybe it's better to send to T2_TECHNICAL first for diagnosis. Or maybe it's a candidate for ACCOUNT_MANAGER if the issue is about account health.\n\nBut the ticket attributes don't indicate any account-specific issue. The product is dashboard, which is a feature. So likely technical.\n\nLet's check the prior_tickets_30d: 14 is quite high. That might indicate a recurring problem or a problematic customer. In many systems, a high number of tickets might trigger a different routing. However, the manual does not specify a rule for that.\n\nGiven the options, I think the most appropriate is T2_TECHNICAL. It's not a general inquiry (T1_GENERAL), it's a technical issue. It's not severe enough for engineering or on-call. It's not billing. It's not security. It could be account manager, but without explicit mention of churn risk, it's safer to route to technical support.\n\nAlso, language is Spanish, but that doesn't affect routing.\n\nThus, I'll choose T2_TECHNICAL.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924670-3Ea7NhauAakWRlzA6PIB",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 806,
+          "completion_tokens": 856,
+          "reasoning_tokens": 840,
+          "error": null
+        }
+      ],
+      "seconds": 5.41,
+      "asked_at": "2026-12-10T17:44:36Z",
+      "read": true
+    },
+    {
+      "session": "smoke",
+      "position": 17,
+      "id": "deepseek/q:L3:7",
+      "model": "deepseek",
+      "lane": "q",
+      "kind": "fm",
+      "prompt": "q:L3:7",
+      "ticket": 7,
+      "level": 3,
+      "k": 0,
+      "reask": 0,
+      "digest": "d954af7ee647ae36",
+      "action": "T1_GENERAL",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "payload": {
+        "action": "T1_GENERAL"
+      },
+      "keys": [
+        "action"
+      ],
+      "reasoning": null,
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1796924670-RFGQM9ohDjoP8T0hk0Ci",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1267,
+          "completion_tokens": 14,
+          "reasoning_tokens": 0,
+          "error": null
+        }
+      ],
+      "seconds": 0.51,
+      "asked_at": "2026-12-10T17:44:32Z",
+      "read": true
+    }
+  ]
+}
