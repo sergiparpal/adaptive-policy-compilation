@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 9, 2026. **Not a history** — that is the four
+What is known, as of December 10, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -4867,3 +4867,83 @@ Whatever measures it next must clear the memorization floor: `keep_k(k=8)`
 reaches **0.1176** reuse without inducing anything, purely from the corpus's
 12.8% duplicates ([`results/frontier.json`](results/frontier.json)). A figure near
 0.118 is noise.
+
+**[NOTE 2026-12-10] What the records themselves cannot show.** The FINDINGS
+state the limits of their own records, mostly under *What this does not settle*
+or *What Stage C does not settle*, and they own them. Until now no index had
+gathered them. This file had not, and [`IDEAS.md`](IDEAS.md), which lists what
+is not done, names a limit only as the plan that would lift it. They are
+gathered here by kind, each with documents that state it.
+
+A limit binds every row read on those records, held or refuted. It binds a
+thread whose FINDINGS does not state it, and every free thread that reads those
+records inherits it.
+
+- **One model.** Every committed record that keeps a model names
+  `deepseek/deepseek-v4-flash`, from rung 1 to `PLAN_REVIEWER.md`.
+  - **Who states it.** Rungs 1 and 2 list it among their *Caveats*
+    ([`results/FINDINGS.md`](results/FINDINGS.md),
+    [`results2/FINDINGS2.md`](results2/FINDINGS2.md)). So do
+    [`ARBITRATION_REPORT.md`](ARBITRATION_REPORT.md) §9 and
+    [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) §10, and most paid threads
+    since `PLAN_REUSE.md`.
+  - **As next work.** No thread asked another model. `IDEAS.md` carries it
+    once, as *Another model* under `PLAN_REVIEWER.md`.
+- **One hidden policy and one corpus.** Every record answers the same policy,
+  on the same seeded corpus or its case space, which hard rules 1 and 4 of
+  [`CLAUDE.md`](CLAUDE.md) keep fixed.
+  - **Who states it.** `PLAN_AUTHORSHIP.md`, `PLAN_OVERLAP.md`,
+    `PLAN_BLIND.md`, `PLAN_SCREEN.md` and `PLAN_STUDENTS.md` state one corpus.
+  - **The one exception.** `PLAN_SENSITIVITY.md` drew policies from a
+    synthetic family, to ask how much of rung 1's failure is this policy's
+    shape, with no model call. It declares that family's realism asserted, not
+    measured, and itself silent on the learned base
+    ([`results_sensitivity/FINDINGS_SENSITIVITY.md`](results_sensitivity/FINDINGS_SENSITIVITY.md),
+    §6).
+- **The providers.** The records keep each call's provider from
+  `PLAN_RANKING.md` on, and none before.
+  - **Not pinned** up to `PLAN_APPLY.md`, where one name was served by several
+    providers. `PLAN_MANUAL.md` states eight.
+  - **Pinned** from `PLAN_QUEUE_ALONE.md` on: Baidu up to `PLAN_CHANNEL.md`,
+    and DeepInfra's fp8 endpoint from `PLAN_PLACEMENT.md` on.
+  - **What a pin means.** A pinned thread's rows are one provider's. Few
+    readings set two providers side by side. Two that do are `PLAN_APPLY.md`'s
+    rows, read POST-RUN within Baidu's answers, and `PLAN_PLACEMENT.md`'s
+    bridge.
+- **One manual, one prompt, one effort.**
+  - **The manual.** Where the policy reached the model, from `PLAN_MANUAL.md`
+    on, it reached it through that plan's frozen texts. No record asks another
+    writing of it.
+  - **The prompt.** `PLAN_MANUAL.md`, `PLAN_RANKING.md`, `PLAN_PRIMACY.md` and
+    `PLAN_WHY.md` state one prompt.
+  - **The effort.** `PLAN_FIRST_MATCH.md`, `PLAN_REASONED_RULE.md` and
+    `PLAN_REASONED_LOOP.md` state one reasoning effort.
+- **One period a thread.** Each thread asked within a few days, and the answers
+  moved between periods.
+  - **Without a screen**, the model's answers moved between two dates, in which
+    answer it gave and not in how often it was right (`PLAN_SCREEN.md`).
+  - **The impasse notice's draws** moved by the day
+    ([`results_default/FINDINGS_DEFAULT.md`](results_default/FINDINGS_DEFAULT.md),
+    *Draw or day*).
+  - **So a row set against another thread's records** compares periods as well
+    as arms.
+- **Three runs an arm, one draw a prompt a pass.**
+  - **The runs.** A loop's median is of three runs, and runs spread widely
+    ([`results_reuse/FINDINGS_REUSE.md`](results_reuse/FINDINGS_REUSE.md),
+    *Other draws*). In `PLAN_MANUAL.md` the spread between runs was as wide as
+    most of the gaps between levels.
+  - **The draws.** A pass asks each prompt once, and one prompt's draw is wide
+    ([`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md),
+    *How wide one prompt's draw is*).
+- **One arrival order and one coverage.** The loops met the corpus in its one
+  order, and those under a channel met it at one coverage.
+  - **The order** is stated by `PLAN_CHANNEL.md`.
+  - **Both** are stated by `PLAN_PLACEMENT.md`, `PLAN_WHOLE.md`,
+    `PLAN_CORRECTIONS.md`, `PLAN_RANKED.md` and `PLAN_IMPASSE.md`.
+- **These tickets, these bases, one split.** A reading carries to what it read.
+  - **Tickets.** `PLAN_REVIEWER.md`'s names reading carries across draws of the
+    prompts it read. Whether it carries to other tickets, other bases' arrivals
+    or the space, its records cannot say (its item 4, *Other tickets*).
+  - **Bases.** [`results3/FINDINGS3.md`](results3/FINDINGS3.md) §18 and
+    `PLAN_BOUND.md` name bases their rows did not count.
+  - **Split.** `PLAN_SPOTCHECK.md` reads split 0 alone.
