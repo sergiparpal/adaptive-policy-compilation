@@ -1,14 +1,15 @@
 # PLAN_FAMILY — three signed asks, asked of a model of another family
 
 **Status: drafted by Claude on 2026-12-10, unsigned.** Sergi accepted §2's
-recommendations the same day, and keeps §2.10, where the sessions are launched,
-for his choice before Stage B. The package, `family/`, was then written, and its
+recommendations the same day. The package, `family/`, was then written, and its
 blocking checks run, before the signature (§0, *What writing the package
-showed*). Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not
-sign it. **Nothing runs and no record is written until Sergi has signed §0.**
-The signature has to land before any figure named here exists, in its own
-commit, staged by name. That includes Stage A, which spends nothing: §10 says
-why. Each later correction is dated in place.
+showed*). **After it, the same day, he chose §2.10, which carried none**: the
+agent launches the sessions, through a supervisor. Under hard rule 2 of
+`CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
+record is written until Sergi has signed §0.** The signature has to land before
+any figure named here exists, in its own commit, staged by name. That includes
+Stage A, which spends nothing: §10 says why. Each later correction is dated in
+place.
 
 **Asked for by Sergi on 2026-12-10**, after the drafter's reading of what the
 project leaves open and a free inventory of OpenRouter's public listing.
@@ -607,8 +608,9 @@ and the rows' letters are the drafter's: `FA` names no thread yet, in the tree
 or in `tests/test_prose_tables.py`.
 
 **[Added before signature, 2026-12-10] Sergi accepted every recommendation of
-this section on 2026-12-10.** §2.1 was already his choice. §2.10 carries none,
-and stays his to choose before Stage B.
+this section on 2026-12-10.** §2.1 was already his choice. §2.10 carried none.
+He chose it the same day, after the package was written: the agent launches the
+sessions, through a supervisor.
 
 ### 2.1 The model is `tencent/hy3` — Sergi's choice, made on 2026-12-10
 
@@ -715,13 +717,13 @@ chosen selector, the budgets, and the reviewer whose abstention names keep's
 queue, called and not changed. Every line `FA-e` reads is then a closed figure
 on the same machine.
 
-### 2.10 Where the sessions are launched — Sergi's choice
+### 2.10 Where the sessions are launched — Sergi chose the agent, through a supervisor, on 2026-12-10
 
 By the agent, through a supervisor detached from the agent's harness, as
-`PLAN_REVIEWER.md` §2.7 allowed, or in Sergi's terminal. A reviewer pass of both
-models outlives a background command of the agent's harness, and a detached
-supervisor dies with WSL. The drafter offers this choice with no
-recommendation. §8 says what a supervisor would do.
+`PLAN_REVIEWER.md` §2.7 allowed. A reviewer pass of both models outlives a
+background command of the agent's harness, and a detached supervisor dies with
+WSL. The drafter offered this choice with no recommendation, beside Sergi's own
+terminal, and Sergi chose the agent. §8 says what the supervisor does.
 
 ### 2.11 `PREDICTION.md`
 
@@ -1001,14 +1003,26 @@ that own them.]
 - **A session that dies keeps what it paid for**, in its partial file, and the
   same command resumes there. Five failed asks in a row, or a refusal for the
   rate through every wait, stop it unrecorded.
-- **Who launches them** is Sergi's choice (§2.10). Through a supervisor, it runs
-  the sessions one at a time and commits each record alone, through the
-  pre-commit hook. It pushes each record to one pull request, opened on
-  Sergi's word, retries a push that times out, and goes on if the push still
-  fails. It resumes a session an outage stopped, never passes the overwrite
-  flag, never skips the hook and never merges. It is checked with `kill -0` or
-  `ps -p`, apart from the command that launches it, and its messages tell a
-  launch a blocking check refused from one that resumed.
+- **Who launches them.** The agent, as Sergi chose on 2026-12-10 (§2.10).
+  - **The smoke run** is launched by the agent itself, detached from its
+    harness. Its record is committed alone, through the pre-commit hook, and
+    its bills are read by generation id before `fm1` starts.
+  - **The sessions** are run by a supervisor detached from the agent's
+    harness: `fm1`, `fm2`, `compile`, `rv1`, then `rv2`, one at a time and
+    never side by side. It commits each record alone, through the pre-commit
+    hook.
+  - **Pushing.** It pushes each record to one pull request, opened on Sergi's
+    word. It retries a push that times out, and goes on if the push still
+    fails: the next push carries the commit.
+  - **Resuming.** It resumes a session an outage stopped. WSL stops the
+    supervisor with the session. The agent then relaunches it, and the session
+    resumes from its partial file, every kept answer with its own seconds.
+  - **What it never does.** It never passes the overwrite flag, never skips the
+    hook, and never merges: the merge waits for Sergi's word.
+  - **Checking it is up**, with `kill -0` or `ps -p`, apart from the command
+    that launches it.
+  - **Its messages** tell a launch a blocking check refused, which kept
+    nothing, from one that resumed from the partial file.
 - **What the commits may show**: each session's asks, failures, re-asks and
   seconds, by model, and no queue, count of a queue, share or row. [Made exact
   before signature, 2026-12-10: while a session runs, the console prints the
