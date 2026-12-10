@@ -125,3 +125,5 @@ results_default/*.partial.jsonl
 results_missing/*.partial.jsonl
 # And the smoke run and the two passes of PLAN_REVIEWER.md (reviewer/ask.py).
 results_reviewer/*.partial.jsonl
+# And the smoke run and the five sessions of PLAN_FAMILY.md (family/ask.py).
+results_family/*.partial.jsonl
