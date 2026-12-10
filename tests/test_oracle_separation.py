@@ -345,13 +345,33 @@ ONLINE_LOOP = [
     # `space_truth`, never the oracle by name.
     "reviewer/prompts.py",
     "reviewer/ask.py",
+    # Added 2026-12-10 with PLAN_FAMILY.md, which asks three closed asks again
+    # of tencent/hy3, a model of another family, and of the loop's own model in
+    # the same sessions (§0 of the plan, *Which side had the labels*):
+    # PLAN_FIRST_MATCH.md's plain question at level 3 with reasoning off and on,
+    # PLAN_MANUAL.md's compile at the four levels, and PLAN_REVIEWER.md's plain
+    # question at level 1. These three modules build the asks through
+    # `queue_alone/prompts.py` and `manual/prompts.py`, behind
+    # `first_match/prompts.py` and `reviewer/prompts.py`, called, and send them
+    # through `first_match/ask.py`'s, `manual/ask.py`'s and
+    # `placement/protocol.py`'s askers with each model's pin, so the system
+    # prompts are level 3's manual, the four levels' texts and level 1's
+    # catalogue, and `TestTheAuthorityChannel` watches them too. The user
+    # message is the ticket alone, or the compile's one sentence: no label,
+    # base, rule or decision. The truth enters only where the closed rows are
+    # given back and the new ones scored (`family/gates.py` and
+    # `family/score.py`), through `apply/score.py`'s labels, `nested/gates.py`'s
+    # `truth_of` and `manual/instrument.py`'s space, never the oracle by name.
+    "family/prompts.py",
+    "family/askers.py",
+    "family/ask.py",
 ]
 
 # The names that carry the hidden policy in code without being the oracle's
 # own: its DSL transcription, the module that holds it, and the edges derived
 # from its layer order. The authority channel's proposer path may import none.
 POLICY_IN_CODE = {"HIDDEN_DSL", "ceiling_check", "hidden_priority"}
-AUTHORITY_CHANNEL = ONLINE_LOOP[-49:]
+AUTHORITY_CHANNEL = ONLINE_LOOP[-52:]
 
 
 def imports_of(path: Path) -> set[str]:
@@ -452,7 +472,7 @@ class TestTheOnlineLoopDoesNotSeeTheOracle(unittest.TestCase):
                      "reasoned_loop", "channel", "placement", "whole",
                      "halves", "corrections", "ranked", "cause", "impasse",
                      "decided", "reported", "default", "missing", "questions",
-                     "nested", "erring", "again", "reviewer"):
+                     "nested", "erring", "again", "reviewer", "family"):
             for f in (REPO / root).rglob("*.py"):
                 if "__pycache__" in f.parts:
                     continue
@@ -468,7 +488,7 @@ class TestTheAuthorityChannel(unittest.TestCase):
     """`PLAN_MANUAL.md` gives the proposer the policy, and says by which route.
     These tests hold it to that route: the frozen text, and nothing in code."""
 
-    def test_the_forty_nine_modules_are_the_ones_watched(self):
+    def test_the_fifty_two_modules_are_the_ones_watched(self):
         """`PLAN_MANUAL.md`'s five, since 2026-10-23 `PLAN_APPLY.md`'s two, since
         2026-10-24 `PLAN_QUEUE_ALONE.md`'s two, since 2026-10-25
         `PLAN_FIRST_MATCH.md`'s two and `PLAN_REASONED_RULE.md`'s two, since
@@ -489,8 +509,11 @@ class TestTheAuthorityChannel(unittest.TestCase):
         send `PLAN_CAUSE.md`'s texts again, and two sentences about a rule that
         holds others, since 2026-12-05 `PLAN_MISSING.md`'s two, which send
         `PLAN_PLACEMENT.md`'s texts again, and one of those sentences after the
-        notice at the impasses, and since 2026-12-09 `PLAN_REVIEWER.md`'s two,
-        which send `PLAN_QUEUE_ALONE.md`'s plain question at level 1 again."""
+        notice at the impasses, since 2026-12-09 `PLAN_REVIEWER.md`'s two,
+        which send `PLAN_QUEUE_ALONE.md`'s plain question at level 1 again,
+        and since 2026-12-10 `PLAN_FAMILY.md`'s three, which send
+        `PLAN_FIRST_MATCH.md`'s, `PLAN_MANUAL.md`'s compile's and
+        `PLAN_REVIEWER.md`'s texts again, to two models."""
         self.assertEqual(AUTHORITY_CHANNEL, ["manual/levels.py", "manual/prompts.py",
                                              "manual/compile.py", "manual/ask.py",
                                              "manual/run.py", "apply/prompts.py",
@@ -515,7 +538,8 @@ class TestTheAuthorityChannel(unittest.TestCase):
                                              "reported/run.py", "default/prompts.py",
                                              "default/ask.py", "missing/protocol.py",
                                              "missing/run.py", "reviewer/prompts.py",
-                                             "reviewer/ask.py"])
+                                             "reviewer/ask.py", "family/prompts.py",
+                                             "family/askers.py", "family/ask.py"])
 
     def test_no_proposer_path_module_imports_the_policy_in_code(self):
         for rel in AUTHORITY_CHANNEL:
