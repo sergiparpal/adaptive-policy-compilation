@@ -237,7 +237,7 @@ verdict.
 | **FA-f** | **At the policy's exception, hy3 reads the keyword by security's line** | over the exception's 51 tickets with a valid pass-1 answer: `sec(hy3)` | **≥ 1/2** | **< 1/2** |
 | **FA-g** | *Reported, not adjudicated.* **What reading the rows needs** | every arm of every ask, both models, both passes, as §9 lists: the accuracies by run and by ticket; the classes of each arm's answers and where its order errors go; `FM-d`'s difference; the agreement between passes, between models and with the records; the compile at every level, with what each ask installed and rejected and its recall of the eight queues; every lever arm at every budget, both kinds and both halves, with the units each configuration sets aside; each model's answers by `reviewer/names.py`'s strata; the pins, the reasoning, the finish reasons, the tokens, the bill and the pace | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal Torné (date: 2026-12-10)**
 
 **The lines.** `FA-b`, `FA-c` and parts (i) and (ii) read `FM-e`'s line, 9/10.
 `FA-d` and part (iii) read `G-a`'s, 19/20. `FA-e` and part (iv) read `NE-a`'s
