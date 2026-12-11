@@ -10,9 +10,9 @@ Stage A, which spends nothing: §11 says why.
 - **On 2026-12-11, before the package was written, Sergi accepted §2's
   recommendations as drafted**: §2.1 to §2.4, §2.6 and §2.7. §2.5, which
   carries none, is still his to choose.
-- **§§5 to 11 describe a package, `handed/`, which is not written yet.** They
-  are to be written against it before the signature, as every loop plan's
-  were, and §0 is to say what writing it showed, in a dated addition.
+- **§§5 to 11 are written against the package, `handed/`**, and §0 says what
+  writing it showed, in a dated addition. Each later correction is dated in
+  place.
 
 **Asked for by Sergi on 2026-12-11.** He asked whether the findings allow
 building the founding idea's engine: rules compiled by an LLM at each impasse.
@@ -275,6 +275,120 @@ Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so band and refutation partition the axis and nothing can fall between
 them.
 
+**[Added before signature, 2026-12-11] What writing the package showed.** The
+package was written on 2026-12-11, against this draft, after Sergi accepted §2's
+recommendations. Its checks and its scorer were run before the signature.
+
+- **`HD-g1` to `HD-g3` pass**, with the suite green, in `python3 -m handed.run
+  --dry-run`. They print whether each check passes, and no figure of the runs
+  this plan buys.
+- **Each arm is its closed protocol, on that protocol's own runs.** Served each
+  closed run's answers by `channel.gates.Replay`, this plan's loop gives back,
+  from an empty base and with the closed system prompt set back,
+  `PLAN_PLACEMENT.md`'s three v1c runs under `c`, `PLAN_REPORTED.md`'s three v1r
+  runs under `d` and `PLAN_CORRECTIONS.md`'s three L runs under `l`.
+  - **The same records.** Each comes back rule for rule and case for case, and
+    each arm's proposer sends the closed proposer's messages, call for call.
+  - **Level 2.** Under level 2's system prompt every message is the same but
+    for that prompt.
+  - **The arms apart.** On the v1r and L runs' answers, `c`'s messages are
+    `d`'s and `l`'s at every call but those of a reported error. There `d`'s
+    carry the notice the run recorded, and `l`'s the report it handed.
+- **At every gap ticket of figure 2, from the seed,** the three arms' first
+  calls are v1c's under level 2's system prompt. `d`'s carry the notice after
+  v2b's paragraph, filled with the seed's own decision: it names figure 2's
+  rule, and never the account manager. `l`'s carry the report naming the
+  ticket's label after v2b's paragraph. Nothing else differs.
+- **From the seed, the transcriber closes the gap at each stream's first
+  escalation**, and its base decides all 134,400 points. A copier that writes,
+  at each escalation, the rule that decided the ticket, placed below every
+  listed rule, changes no point.
+- **Figure 2's transcriber routed one arrival more under each draws than its
+  text said**: 1,996, 1,998 and 2,000, where the text said 1,995, 1,997 and
+  1,999.
+  - **Why.** The loop counts an escalated ticket right when the queue its first
+    call names is the ticket's. The draft had counted the ticket the transcriber
+    escalated at as the seed decided it.
+  - **What changed.** Figure 2's text and §3's table now say so. The package
+    computed the figures after §0's lines were drawn, and no row reads them.
+- **§0's other figures came back as declared.** `HD-g2` recomputes figures 1 to
+  5 from the records, the text, the truth and the seed, and prints only whether
+  each is `DECLARED`'s. A test now reads figure 2's table and text against
+  `DECLARED`.
+- **Stage C's scorer was run in memory, on stand-ins**, and nothing was written.
+  - **The stand-ins.** The transcriber stood in for `l` and `d`, and the copier
+    for `c`, each through this plan's loop under its run's draws. An at-once
+    session was built by hand.
+  - **What their rows printed** is what the stand-ins make certain, and no
+    run's figure: `HD-a` and `HD-b` at the whole gap, `HD-c` at none of it,
+    `HD-d` at nine runs, `HD-e` at the 960 points between the transcriber's
+    base and an answer of the seed's class, and `HD-f` at no draft naming the
+    account manager.
+  - **The faults.** Records cut short, an empty object, a draft the DSL
+    refuses, a ninth queue, a failed call, and an at-once answer holding a rule
+    the DSL refuses were read too. Each row came out with a value or with the
+    reason it has none.
+- **No rule of §0 changed, and no line. Five passages were made explicit**, and
+  §0's paragraphs on *thin* and on rows without value now say the first two,
+  dated.
+  - **`HD-e`'s same runs** are the complete `l` runs whose `A_l` has a valid
+    answer, and under two such runs the row has no value. Its *thin* puts each
+    median aside in turn.
+  - **Every row reads complete runs.** A record that reaches neither case 2,000
+    nor the cap is read in `HD-g` and in no row. `HD-f` pools `c`'s complete
+    runs.
+  - **The breadth classes** read a draft's extension alone against `G`, in this
+    order.
+    - ***Whole at 8*** holds all of `G`. ***Whole at 9*** holds `G`'s 480 points
+      at 9 prior tickets, and not all of `G`.
+    - ***Nested in the rule that decided*** lies inside the extension of the
+      rule that decided the ticket. ***Other*** is the rest.
+    - ***No rule*** is a draft the DSL refuses, an empty object or a failed
+      call.
+    - **The queue stands beside the class.** A draft of another queue that
+      holds the gap reads whole: a copy of `R0024` under `T1_GENERAL`, for one.
+  - **A refused edge's cost** is the number of points its two rules share that
+    `B` decides wrong. **A birth's lost points of `K`** are those the base
+    decided right before it and not after. Each is counted under every edge the
+    birth installed whose two rules share it. The rest are counted apart, as
+    lost otherwise: by containment, or by a conflict the birth opened.
+  - **An at-once answer's reading of *muchisimos*** is *8* when it decides all
+    of `G` right, *9* when it decides the gap's 480 points at 9 and none at 8,
+    *10 or more* when it decides none of `G`, and *partial* otherwise.
+- **Five sentences of §§4 to 11 were wrong, and are corrected.**
+  - **§4** said that every writer goes through `harness/record_guard.py`. The
+    paid writers do, and Stages A and C recompute their records.
+  - **§5.4 and §11** said that `tests/test_call_record.py` classifies the new
+    call sites. `handed/` builds no client and adds none.
+  - **§5.6** named `placement/references.py`'s transcriber. It is
+    `reasoned_loop/references.py`'s, placed by the policy's sides.
+  - **§8** said that figure 4's costs are priced in the loop's order of
+    installation. They are priced in the list's, as figure 4 says.
+  - **§9** said that the smoke run checks the parse. It checks what *The smoke
+    check* below says.
+- **The at-once asks come in two sessions, in §9's order.** The smoke session
+  asks one `A_0` after the three smoke runs. The at-once session asks the six
+  after the ninth run: `A_l(k)` and then `A_0(k)`, for `k` from 1 to 3. An ask
+  whose answer is not valid is asked again after the session's first asks, at
+  most twice, with the same messages.
+- **The smoke check asks for no birth and no round.** Every attempt that reached
+  the model must be served by the pin, reason and end `stop`. The run must start
+  from the seed, escalate the smoke's reported gap ticket alone, send the arm's
+  text there and nowhere else, and keep the trigger's record. A draft nested in
+  the rule that decided sends no round, so a birth and a round are counted and
+  not required.
+- **Which side had the label was checked against the code**, as §0 asks, and the
+  table stands.
+  - **`d`'s notice** is filled from the engine's decision by
+    `reported.protocol`'s route, and from nothing of the truth.
+  - **`l`'s report** is filled by `corrections.loop.propose_for`'s route alone,
+    at an escalation whose cause is an ERROR, from the reported case's corpus
+    label. A test pins that no other cause hands it.
+  - **`A_l(k)`'s labels** are read off `l`'s run `k`'s record, and refused unless
+    each is the label of a ticket that run escalated at a reported error.
+  - **`HD-g2` reads the proposer's path**, its names and its string literals,
+    for anything of the truth.
+
 **The runs.** `R = 3` runs per arm, nine in all.
 - **The loop.** Each run is `PLAN_REUSE.md`'s loop over the 2,000 cases of
   `generate_corpus(2000, seed=17)`. Its engine holds the seed before the first
@@ -347,6 +461,10 @@ not in the scorer, which is where `PLAN_AUTHORSHIP.md`'s `E-c` lost its verdict.
 - **`HD-f`'s verdict is labelled *thin*** when leaving out any one of `c`'s runs
   would put the pooled share on the other side, as `PLAN_IMPASSE.md`'s `IM-b`
   was read.
+- **[Added before signature, 2026-12-11] `HD-e`'s verdict is labelled *thin***
+  when any one of its runs' `space(B)`, put in place of that median, or any
+  one's `space(A_l)`, put in place of the other, would put the difference on
+  the other side of its line. Each median is put aside in turn.
 - **The label does not change the verdict.**
 - **What one run's first calls do to the rows.** The first escalation of every
   run is its draws' first reported gap ticket. Before it nothing escalates:
@@ -369,7 +487,12 @@ not in the scorer, which is where `PLAN_AUTHORSHIP.md`'s `E-c` lost its verdict.
   - **`HD-d`** has no value if fewer than seven runs are complete.
   - **`HD-e`** has no value if fewer than two of the `A_l` answers are valid.
     One that is not valid is asked again, as `PLAN_CORRECTIONS.md`'s at-once
-    asks were (§5.5).
+    asks were (§5.5). **[Added before signature, 2026-12-11]** The runs it reads
+    are the complete `l` runs whose `A_l` has a valid answer, and it has no
+    value under two.
+  - **[Added before signature, 2026-12-11] Every row reads complete runs.** A
+    record that reaches neither case 2,000 nor the cap is read in `HD-g`, and
+    in no row.
   - **`HD-f`** has no value if `c`'s runs pooled hold fewer than three
     first-call drafts that name a queue at gap tickets. Each complete `c` run
     holds at least one, its first escalation.
@@ -610,6 +733,14 @@ It drafted the plan in the same session.
     and `manual/prompts.py`; the constants of `placement/plan.py`,
     `channel/plan.py` and `corrections/plan.py`; every plan's `LEVEL`; and the
     lines of `PLAN_MISSING.md` and `FINDINGS_PLACEMENT.md` on an empty object.
+  - **[Added before signature, 2026-12-11] While writing the package**: in
+    whole or in part, the closed modules `handed/` calls, in `placement/`,
+    `reported/`, `corrections/`, `channel/`, `reasoned_loop/`, `manual/`,
+    `family/`, `edges/`, `fidelity/`, `first_match/`, `queue_alone/`,
+    `escalations/`, `authorship/`, `blind/`, `reuse/`, `rung2/` and `harness/`;
+    `reported/`'s and `missing/`'s packages, as models for this one; and
+    `tests/test_reported.py`, `tests/doubles.py`, `tests/test_prose_tables.py`,
+    `tests/test_oracle_separation.py` and `tests/test_writer_lists.py`.
 - **The texts.** `manual/texts/prose.txt`, whole. **The hidden policy's 29
   rules**, printed from `harness/ceiling_check.py`'s `HIDDEN_DSL`.
 - **The records the drafting scripts read**, which print counts.
@@ -620,6 +751,11 @@ It drafted the plan in the same session.
     arrival were printed.
   - **The passes.** `PLAN_QUEUE_ALONE.md`'s two passes, at level 2.
   - **The other loops.** No loop record was read.
+  - **[Added before signature, 2026-12-11] While writing the package.** The
+    checks read the nine closed runs they replay, `PLAN_PLACEMENT.md`'s v1c,
+    `PLAN_REPORTED.md`'s v1r and `PLAN_CORRECTIONS.md`'s L runs, and
+    `PLAN_MANUAL.md`'s three level-2 loop records, for their system prompt.
+    They print whether each run comes back, and how many calls the nine hold.
 - **The agent's notes**, and the drafting kits earlier plans' drafters left
   outside the tree.
 
@@ -631,6 +767,11 @@ them, and its record will own them. **None reads an answer this plan buys.**
   Figure 4 reads the seed and the truth. Figure 5 quotes `FINDINGS_PLACEMENT.md`,
   which owns it.
 - **All five were seen before §0's lines were drawn.**
+- **[Added before signature, 2026-12-11] Stage A's record adds figures the
+  package computed after the lines were drawn**: the transcriber's arrivals
+  routed right, which corrected figure 2's text (*What writing the package
+  showed*); the gap by channel, 240 points at each of the four; and the
+  transcriber's and the copier's runs under every stream.
 
 1. **Every valid compile at levels 2 and 3 in the two closed records**, by what
    it loses. The space is the 134,400 points. The arrivals are the 2,000 of
@@ -698,8 +839,10 @@ them, and its record will own them. **None reads an answer this plan buys.**
      every arm.
    - **A transcriber.** It writes `H14`'s region whole there, with the policy's
      sides, and closes the gap at its first escalation. It then routes right
-     1,995, 1,997 and 1,999 of the arrivals as they come, where `S` alone routes
-     1,984.
+     1,996, 1,998 and 2,000 of the arrivals as they come, where `S` alone routes
+     1,984. **[Corrected before signature, 2026-12-11]**: the draft said 1,995,
+     1,997 and 1,999, counting the ticket it escalated at as the seed decided it
+     (*What writing the package showed*).
    - **The smoke stream** reports case 32 and no other of the first 33 cases,
      which is why §9's smoke run reads 33 (§6).
 
@@ -859,6 +1002,9 @@ Repetition 1's three runs go first in that order, then repetition 2's, then
 repetition 3's. The six at-once answers follow the nine runs. `ORDER_SEED` is
 above every order seed in the tree, of which `PLAN_FAMILY.md`'s 173 is the
 largest.
+- **[Added before signature, 2026-12-11] The draw gives `d`, `c`, `l`.** The
+  runs go `d r1`, `c r1`, `l r1`, then repetitions 2 and 3 in the same order,
+  and the three smoke runs go in that order too.
 
 **2.4 The at-once answers. Recommended: six**, three with each `l` run's labels
 and three without, under the loop's request with reasoning on and
@@ -897,7 +1043,7 @@ the rule agreed on 2026-11-06.
 | the hidden policy on rung 2's engine | 1.0000 of the space and of the arrivals | `results2/FINDINGS2.md`, indexed in `STATUS.md` |
 | the prose compiled once | 0.9929 of the space | `results_manual/FINDINGS_MANUAL.md`, indexed in `STATUS.md` |
 | the seed: `space(S)`, the gap, the arrivals | 133,440, 960, 1,984 / 16 / 0 / 0 (figure 2) | this plan's Stage A, `results_handed/sample.json` |
-| the transcriber under each draws | 134,400; 1,995, 1,997 and 1,999 arrivals | this plan's Stage A |
+| the transcriber under each draws | 134,400; 1,996, 1,998 and 2,000 arrivals | this plan's Stage A |
 | v1c from an empty base at level 3, on DeepInfra | 0.9674, 0.9683 and 0.9510 of the space; figure 5's costs | `results_placement/FINDINGS_PLACEMENT.md` |
 
 No row reads a figure owned elsewhere. `HD-g` sets the runs beside them, across
@@ -919,9 +1065,10 @@ dates.
 4. **The loop is sequential**, by hard rule 3. The at-once asks may run several
    at a time through `harness/ask_pool.py`, as asks.
 5. **Seed 17 and the corpus are not changed**, by hard rule 4.
-6. **No record is overwritten.** Every writer goes through
-   `harness/record_guard.py`, and the overwrite flag is not typed unless Sergi
-   asks for it.
+6. **No paid record is overwritten.** `handed/run.py` and `handed/ask.py` go
+   through `harness/record_guard.py`, and the overwrite flag is not typed unless
+   Sergi asks for it. Stages A and C recompute their records from committed
+   ones.
 7. **No text is changed after a figure exists**, by hard rule 5. A text found
    wrong before the signature is corrected and dated in §0.
 8. **Numbers that come out badly are reported**, by hard rule 6.
@@ -932,16 +1079,22 @@ dates.
 
 ## 5. The protocol
 
-**5.1 The seed.** `handed/seed.py` reads the record, checks the payload's
-digest, and installs its rules with `manual/compile.py`'s `install` into an
-engine over the space.
+**5.1 The seed.** `handed/seed.py` reads the row by its identifier, checks the
+payload's digest, and installs its rules with `manual/compile.py`'s `install`
+into an engine over the space, called and not edited.
 - **Its rules** keep the identifiers the install gives them, `R0001` to `R0026`.
-  They carry a mark that says they are the seed's, so that no reading counts
+  Their `born_at` is set to -1, which no case is, so that no reading counts
   them as births. Births are numbered after them.
-- **Its edges** are the install's 151, logged as the seed's and not as any
-  answer's declarations.
-- **What the record keeps.** Each run's record carries the seed's digest, rules
-  and edges, so the scorer rebuilds `B` from the record alone.
+- **Its edges** are the install's 151, at the head of the engine's edge log. A
+  birth's edges join the log after them.
+- **What the record keeps.** Each run's record carries the seed's section under
+  `base`, since its `seed` is the corpus's 17. The section names the source,
+  the row and the payload's digest, the rules' identifiers and their positions
+  in the answer, what the validator refused, and how many entries of the edge
+  log are the seed's. It is taken before the first case.
+- **What the scorer does with it.** It installs the seed again, holds it to the
+  section and to the head of the record's rules and edge log, and replays the
+  births, so it rebuilds `B` from the record alone.
 
 **5.2 The three texts.** Every first call carries level 2's system prompt,
 `manual.prompts.loop_system_prompt(2)`. The user message is the ticket and the
@@ -965,19 +1118,23 @@ the arms change.
 channel at 1/2 and the run's draws.
 - **Each arm's escalation.** `c`'s is `placement.protocol.propose_v1c`. `d`'s
   is `reported.protocol.propose_v1r`. `l`'s is what
-  `corrections.loop.propose_for` returns for arm `l`.
-  Each runs under level 2's system prompt through a subclass of its proposer
-  that changes the system prompt alone.
-- **What `HD-g3` checks.** With an empty seed, the loop is `PLAN_PLACEMENT.md`'s
-  machine, and nothing else of it differs.
+  `corrections.loop.propose_for` returns for arm `l`: it hands the proposer the
+  reported case's label at an ERROR, and calls `propose_v1c`.
+- **Each arm's proposer** is a subclass of a closed one that sends level 2's
+  system prompt in place of the closed one's, and changes nothing else. `d`'s
+  is `PLAN_REPORTED.md`'s. `c`'s and `l`'s are `PLAN_CORRECTIONS.md`'s, which
+  sends v1c's messages where it hands no report.
+- **What `HD-g3` checks.** From an empty base, each arm gives back the closed
+  runs its protocol stands on (§7).
 
 **5.4 The asker, the request and the pin.** `PLAN_PLACEMENT.md`'s asker, with
 its pin to DeepInfra's fp8 endpoint and the loop's request: reasoning on at high
 effort, the loop's budget, temperature 0.
 - **Its retry by cause** and its outage are §0's.
 - **Every call keeps its attempts** as `call_attempts`, through
-  `harness/call_record.py`, and `tests/test_call_record.py` classifies the new
-  call sites.
+  `harness/call_record.py`, by the closed askers. `handed/` builds no client of
+  its own and adds no call site, so `tests/test_call_record.py` has none to
+  classify.
 - **A run that dies keeps what it paid for.** Its answers go to a git-ignored
   partial file. The same command resumes there, each kept answer with its own
   seconds.
@@ -987,19 +1144,30 @@ structure at level 2. The system prompt is `manual.prompts.compile_system_prompt
 - **The user message.** `PLAN_CORRECTIONS.md`'s header, one line per labelled
   ticket of `l`'s run `k` in arrival order, and `PLAN_MANUAL.md`'s request.
 - **The labelled tickets** are the run's ERROR escalations, each with the queue
-  its report named. They are read from the run's record, and from nothing else.
-- **`A_0(k)`'s messages** are `manual.prompts.compile_messages(2)` exactly.
-- **The request** is the loop's with `PLAN_CORRECTIONS.md`'s at-once budget.
-  An answer is valid as `manual/compile.py`'s `rules_of` reads one, and one that
-  is not valid is asked again, up to `PLAN_CORRECTIONS.md`'s limit.
+  its report named. They are read from the run's record, and from nothing else,
+  and refused unless each report is its ticket's label as the record's own rows
+  give it.
+- **`A_0(k)`'s messages** are `manual.prompts.compile_messages(2)` exactly, the
+  bytes the seed was asked with.
+- **The request** is the loop's with `PLAN_CORRECTIONS.md`'s at-once budget,
+  through that plan's at-once asker, one ask at a time through
+  `harness/ask_pool.py`.
+- **Valid** is `PLAN_CORRECTIONS.md`'s: served by the pin, ended `stop`, and
+  holding a non-empty list of rules, as `manual/compile.py`'s `rules_of` reads
+  it. One that is not valid is asked again, at most twice.
 
 **5.6 The references**, free, Stage A's.
 - **`S` alone.** The seed, with no loop, over the arrivals and the space:
   figure 2.
 - **The transcriber under each draws.** At each escalation it writes the hidden
-  rule that governs the ticket, with the policy's sides. It is
-  `placement/references.py`'s transcriber, run from the seed rather than an
-  empty base.
+  rule that governs the ticket, by first match. It is
+  `reasoned_loop/references.py`'s transcriber, with its placement replaced by
+  the policy's sides: above a listed rule when, on the points the two share, the
+  policy names the draft's queue at more of them. It runs through this plan's
+  loop under v1c's escalation, from the seed.
+- **The copier.** At each escalation it writes the rule of the base that decided
+  the ticket, as the base holds it, and places it below every listed rule. It
+  changes no point, and `HD-g3` checks so.
 - **The half line's reference.** The seed with business accounts at 9 or more,
   placed by the policy: 133,920 points, half the gap.
 
@@ -1041,75 +1209,137 @@ structure at level 2. The system prompt is `manual.prompts.compile_system_prompt
 - **A console that prints answers is read.** The runs print counts and hours,
   never a queue.
 
+**[Added before signature, 2026-12-11] Found writing the package.**
+
+- **A section taken after the loop counts the births' edges.** The first
+  `a_run` took the seed's section once the loop had ended. Its count of edges
+  then held every birth's, so a run whose births installed an edge would have
+  failed its own check against the seed, and the scorer's. It is taken before
+  the first case. A test runs a smoke run through `a_run` in every arm, with a
+  scripted model, and pins that the record holds the seed's section as
+  installed.
+- **A record's `seed` is the corpus's 17**, so the seed's section is kept under
+  `base`.
+- **The scorer's dry run ran no check.** The first `handed/score.py` printed
+  what it would read, and its scored path did not ask for Stage A's record.
+  Both now run `HD-g1` to `HD-g3`, as `reported/score.py` does, and the scored
+  path refuses without Stage A.
+- **Figure 4 is priced in the list's order**, and §8 had promised the loop's.
+  §8 now says the list's, as figure 4 does.
+- **The transcriber's arrivals, counted by hand, missed the escalated ticket.**
+  §0 corrects figure 2's text (*What writing the package showed*).
+
 ---
 
 ## 7. Blocking checks, before any record is written
 
-`python3 -m handed.run --dry-run` runs them, writes nothing and spends nothing.
+`python3 -m handed.run --dry-run` runs them, writes nothing and spends nothing,
+and so do the dry runs of `handed.ask`, `handed.sample` and `handed.score`. They
+print whether each check passes, and no figure of the runs.
 
-- **`HD-g1`, the seed.** It is rebuilt from `results_family/ask_compile.json` by
-  its digest.
-  - **What it must hold.** 26 rules, 151 edges all accepted, 133,440 points, and
-    the gap of figure 2: 960 points, all in `H14`'s region.
-  - **The arrivals.** 1,984 right, 16 wrong, no conflict and no impasse.
-  - **The reports.** Under each stream, the reported gap tickets of figure 2.
-- **`HD-g2`, the texts.** Every message a call would send is the recorded text,
-  byte for byte, at every gap ticket of figure 2.
-  - **The system prompt.** Level 2's is `PLAN_MANUAL.md`'s.
-  - **`c`'s first call.** It is v1c's, under level 2's system prompt.
-  - **`d`'s paragraph.** It is `PLAN_REPORTED.md`'s v1r's for the same decision.
-  - **`l`'s report.** It is `PLAN_CORRECTIONS.md`'s for the same queue.
-  - **The at-once messages.** They are `corrections.prompts`' at level 2, and
-    `A_0`'s are `manual.prompts.compile_messages(2)`.
-- **`HD-g3`, the replay.** Three runs, with no call.
-  - **The transcriber from the seed** closes the gap at each run's first
-    escalation, and ends at 134,400.
-  - **A proposer that names the base's own queue** changes no decision of the
-    gap.
-  - **The loop from an empty seed**, under a stand-in proposer, gives back the
-    record `placement.loop.run_loop` gives.
-- **`HD-g4`, the gate and the guard.**
-  - **The gate.** Every writer refuses while the plan carries a blank signature
-    line. On fake plans it gives the verdicts the tests pin.
-  - **The guard.** It refuses an occupied record.
-  - **What a run has passed.** Each run's record names the checks it passed.
+- **`HD-g1`, the seed and the suite.** The suite is green.
+  - **The seed.** It is read off `results_family/ask_compile.json` by its
+    identifier and its digest, and installs as figure 2 says: 26 rules in order,
+    each marked as the seed's, 151 edges all accepted, and 133,440 points.
+  - **Its gap and its arrivals.** The gap is figure 2's 960 points, all in
+    `H14`'s region. The arrivals are 1,984 right and 16 wrong, with no conflict
+    and no impasse, reported under every stream as figure 2 marks them.
+- **`HD-g2`, the texts and the requests.**
+  - **The texts.** Every arm sends level 2's system prompt, the one
+    `PLAN_MANUAL.md`'s level-2 loops recorded, and v1c's other texts. `d` adds
+    `PLAN_REPORTED.md`'s notice and `l` `PLAN_CORRECTIONS.md`'s report, by
+    digest.
+  - **At every gap ticket of figure 2**, from the seed, the arms' first calls
+    are v1c's under level 2's system prompt, and differ by the arm's paragraph
+    alone. `d`'s notice names the seed's decision, figure 2's rule, and never
+    the account manager. `l`'s report names the ticket's label.
+  - **The at-once messages.** `A_l`'s are `PLAN_CORRECTIONS.md`'s at level 2.
+    `A_0`'s are `manual.prompts.compile_messages(2)`, carrying the digest the
+    seed's own row recorded.
+  - **The requests.** Every arm sends `PLAN_PLACEMENT.md`'s request with its
+    pin, on a first attempt and on a retry, and the at-once asks the same with
+    `PLAN_CORRECTIONS.md`'s budget. They are read without building a client.
+  - **No label on the proposer's path.** `handed/plan.py`, `seed.py`,
+    `protocol.py` and `run.py` name nothing of the truth, in their names or in
+    their string literals.
+  - **§0's figures.** Figures 1 to 5 are recomputed from the records, the
+    text, the truth and the seed, and each is held to `DECLARED`.
+- **`HD-g3`, the replays and the schedule.** No call is made.
+  - **The closed runs.** Served by `channel.gates.Replay`, each of the nine
+    closed runs the arms stand on comes back through this plan's loop from an
+    empty base, with its closed system prompt set back: `PLAN_PLACEMENT.md`'s
+    three v1c runs under `c`; `PLAN_REPORTED.md`'s three v1r runs under `d`,
+    with the notice at the run's `notice_at`; and `PLAN_CORRECTIONS.md`'s three
+    L runs under `l`, with their reports. Each record comes back, and each
+    closed proposer's messages, call for call.
+  - **Level 2, and the arms apart.** Under level 2's system prompt the messages
+    are the same but for that prompt. On the v1r and L runs' answers, `c`'s
+    messages are `d`'s and `l`'s at every call but those of a reported error.
+  - **From the seed.** The transcriber closes the gap at each stream's first
+    escalation and ends at all 134,400 points. The copier changes no point.
+  - **The schedule.** It is §2.3's, and the smoke runs are §6's. The draws and
+    the coverage are `PLAN_CHANNEL.md`'s, the cap and the failures in a row
+    §0's, and the partial files are ignored by git.
+- **`HD-g4`, the signature.** The gate reads `PLAN_HANDED.md` and counts every
+  signature line. It does not block a dry run, which writes nothing, and it
+  blocks every write. The tests pin its verdicts on fake plans.
+- **What the writers check besides.** A paid record is never overwritten
+  (`harness/record_guard.py`). Every record carries the checks it was written
+  behind.
 
 ---
 
 ## 8. Stage A — the references (free, gated)
 
-`PYTHONHASHSEED=0 python3 -m handed.sample` writes `results_handed/sample.json`.
+`PYTHONHASHSEED=0 python3 -m handed.sample` writes `results_handed/sample.json`,
+after `HD-g1` to `HD-g3` have passed.
 
 - **Figure 1.** Every valid compile at levels 2 and 3, by class, on both
-  surfaces.
+  surfaces, and what the same reading gives at levels 0 and 1.
 - **The seed.** Figure 2, which it owns: the seed, its gap by region, prior
   count, product and channel, its wrong arrivals and their reports under every
   stream.
-- **The transcriber's runs** under each draws: births, `space`, and the arrivals
-  routed right as they came.
+- **Figures 3 and 5**, read off `PLAN_QUEUE_ALONE.md`'s passes and
+  `PLAN_PLACEMENT.md`'s v1c records.
+- **Figure 4's lists**, with every side's cost, the sides installed in the
+  list's order, as figure 4 installed them. **[Corrected before signature,
+  2026-12-11]**: the draft said the loop's order of installation, and the
+  package prices figure 4's.
+- **The transcriber's and the copier's runs** from the seed, under every stream
+  and the smoke's: births, `space`, repair, harm, and the arrivals routed right
+  as they came.
 - **The half line's reference.**
-- **Figure 4's lists**, with every side's cost under the loop's own order of
-  installation.
-- **The design.** The order of §2.3, the streams' digests, and every text's
-  SHA-256.
+- **The design.** The order of §2.3, the channels, the streams' digests, and
+  every text's digest and fingerprint.
+- **Each figure §0 declared, against what came back.** One that does not come
+  back is recorded so, and the findings carry a dated erratum to §0. No band
+  moves.
 
 ---
 
 ## 9. Stage B — the runs (gated on §0)
 
-- **The smoke run.** The three arms, each over the first 33 cases of the smoke
-  stream, and one `A_0` answer.
-  - **What it checks.** The request, the pin, the parse, the record and the
-    bills.
-  - **Price and time.** It prices the runs from its bills, read by generation id
-    and by the hour, and says how few calls the estimate rests on.
-- **The nine runs** in §2.3's order, one at a time, never side by side.
-- **The six at-once answers** after the ninth run.
+- **The smoke run.** The three arms, one at a time in §2.3's order, each over
+  the first 33 cases of the smoke stream. Then the smoke session, one `A_0`
+  answer.
+  - **What it checks.** Every attempt that reached the model was served by the
+    pin, reasoned and ended `stop`. Each run started from the seed, escalated
+    the smoke's reported gap ticket alone, sent its arm's text there and nowhere
+    else, and kept the trigger's record. The `A_0` answer is valid. A birth and
+    a placement round are counted, and not required (§0, *What writing the
+    package showed*).
+  - **Price and time.** Its bills, read by generation id and by the hour, price
+    the runs, and the findings say how few calls the estimate rests on.
+- **The nine runs** in §2.3's order, one at a time, never side by side. Each
+  refuses to start before Stage A's record, the three smoke runs, the smoke
+  session and every run before it in that order.
+- **The at-once session**, the six answers, after the ninth run.
 
 ```
-PYTHONHASHSEED=0 .venv/bin/python -m handed.run --smoke
-PYTHONHASHSEED=0 .venv/bin/python -m handed.run --arm <first> --rep 1   # then §2.3's order
-PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once
+PYTHONHASHSEED=0 .venv/bin/python -m handed.run --smoke             # the three smoke runs, d, c, l
+PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session smoke     # then one A_0
+PYTHONHASHSEED=0 .venv/bin/python -m handed.run --arm d --rep 1     # then §2.3's order
+PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once   # after the ninth run
 ```
 
 - **The supervisor**, if §2.5 chooses the agent:
@@ -1124,15 +1354,19 @@ PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once
 
 ## 10. Stage C — scoring and adjudications (free)
 
-`PYTHONHASHSEED=0 python3 -m handed.score` writes `results_handed/score.json`.
+`PYTHONHASHSEED=0 python3 -m handed.score` writes `results_handed/score.json`,
+after `HD-g1` to `HD-g3` have passed, and only once Stage A's record exists.
 
-- **The bases.** It rebuilds every `B` from its record, and holds it to the
-  record's final engine.
+- **The bases.** It rebuilds every `B` from its record: the seed installed
+  again and held to the record's section, then the births and their edges
+  replayed in the record's order. The base rebuilt birth by birth must be the
+  base the record ends with.
 - **The rows.** It computes `HD-a` to `HD-f` exactly, as fractions, with their
   thin labels and their decimals beside each fraction, and writes `HD-g`'s
   tables.
-- **What it reads.** The runs' records and the at-once answers. It reads the
-  truth only to score.
+- **What it reads.** The runs' records, the at-once session's, and the smoke
+  runs', which `HD-g` reports and no row reads. It reads the truth only to
+  score.
 - **The findings** are written after it, in
   `results_handed/FINDINGS_HANDED.md`. Its verdict table bolds only what
   `tests/test_prose_tables.py` can read against the record.
@@ -1150,13 +1384,22 @@ blank.
 
 **Where the code lives.**
 - **The package.** `handed/plan.py`, `seed.py`, `protocol.py`, `run.py`,
-  `ask.py`, `sample.py`, `score.py` and `gates.py`.
-- **The tests.** `tests/test_handed.py`.
+  `ask.py`, `references.py`, `gates.py`, `sample.py` and `score.py`.
+- **The tests.** `tests/test_handed.py`, which pins no figure of the plan.
 - **The authority channel.** `tests/test_oracle_separation.py` watches
-  `handed/protocol.py` and `handed/ask.py` as the authority channel. They send
-  level 2's manual, and arm `l` hands the proposer a label by
-  `PLAN_CORRECTIONS.md`'s one route.
-- **The call sites.** `tests/test_call_record.py` classifies every new one.
+  `handed/seed.py`, `protocol.py`, `run.py` and `ask.py` on the online loop's
+  side, and as the authority channel. They send level 2's manual, and arm `l`
+  hands the proposer a label by `PLAN_CORRECTIONS.md`'s one route. The truth
+  enters only `handed/references.py`, `gates.py` and `score.py`, through
+  `manual/instrument.py`, and never the oracle by name.
+- **The call sites.** `handed/` builds no client of its own. Its calls go
+  through `placement/protocol.py`'s asker and `corrections/ask.py`'s, so
+  `tests/test_call_record.py` has no new site to classify.
+- **The plumbing.** `handed` joins `harness/provenance.py`'s code roots and the
+  oracle scan's roots, and `handed/run.py` and `handed/ask.py` join
+  `tests/test_writer_lists.py`'s guarded writers. The partial files join
+  `.gitignore`. The README's table of writers, its list of dry runs, its tree
+  and its table of tests gain their lines.
 - **At the close.** `tests/test_prose_tables.py` gets the thread's record in
   `THREADS` and its findings in `TABLES`.
 
