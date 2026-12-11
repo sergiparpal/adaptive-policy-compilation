@@ -204,7 +204,8 @@ is struck in place. **Three closed asks, asked again of a model of another
 family, closed on December 11, 2026**: `PLAN_FAMILY.md`, seven signed rows,
 five held, one with no value and one reported, written up in
 `results_family/`. The item it answers is struck in place, and the three that
-name another model carry a note.
+name another model carry a note. **One thing its Stage C left free was read
+POST-RUN the same day**, and the item it answers is struck in place.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -861,8 +862,21 @@ none of its records' lines. What that leaves:
   not asked of it. Those that read the compiles or the reviewer's answers
   beside comparators the tree holds are free POST-RUN. Those that read the
   naming arm or a loop take calls.
-- **Why hy3 names what it names.** Its reasoning is kept whole and not coded.
-  `reviewer/names.py`'s codebook could read it beside deepseek's. Free.
+- ~~**Why hy3 names what it names.**~~ **Read POST-RUN on 2026-12-11, and
+  free** (`FINDINGS_FAMILY.md`, *One thing Stage C left free*). As deepseek
+  does, by the line an attribute evokes, once the codebook reads Spanish: hy3
+  reasons in Spanish in most answers, and `reviewer/names.py`'s codebook as it
+  stood missed its words. At the policy's exception it cited security's line
+  and set the exception's attributes aside; at `T3_ENGINEERING`'s tickets it
+  said the ticket shows no fault, and which tickets draw that is the draw's; at
+  the churn tickets it saw no churn. The ladder, T2 before T3, which pass 1 had
+  read seldom, came back on pass 2 as often as deepseek's.
+- **Why hy3 reasons in Spanish where deepseek reasons in English**, under the
+  same prompt. No answer here depends on it, and nothing reads it. Free on the
+  records, as far as the reasoning's language goes.
+- **Why hy3 named wrongly elsewhere**, in the tickets no clause of that reading
+  reads. Free on the records, with a codebook built for them, as
+  `PLAN_REVIEWER.md`'s reading left it for deepseek.
 - **More draws.** Two a prompt at temperature 0, and five compiles a level.
   *Prior to the four rungs* asks for several sampling seeds, and they are met
   only that far. Calls.
@@ -891,6 +905,13 @@ Lessons it leaves:
   answered about five times slower, and each of the reviewer's passes took
   about three hours, four asks at a time. A plan that adds a model should price
   its time from that model's smoke calls, and say how few they are.
+- **A codebook carried to another model carries its language.** deepseek's
+  patterns, frozen on English reasonings, matched almost nothing of hy3's
+  Spanish. A reading that sets two models' reasons side by side should run each
+  model's development set before it trusts a shared code.
+- **A difference in a reason read on one pass is one draw of each model.** The
+  ladder set hy3 apart from deepseek on pass 1, and the clause drafted on it
+  failed on pass 2.
 
 ---
 

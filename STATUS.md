@@ -4877,6 +4877,24 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
        calls.
 
      [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md).
+     **[NOTE 2026-12-11, later] Why hy3 names what it names, read POST-RUN.**
+     `reviewer/names.py`'s codebook, with a Spanish alternative frozen on hy3's
+     pass 1, read its pass 2. hy3 reasons in Spanish in most answers, and the
+     codebook as it stood had missed its words.
+     - **At the policy's exception it read the keyword by security's line, and
+       set aside the attributes the exception reads**, as deepseek did.
+     - **At `T3_ENGINEERING`'s tickets it said the ticket shows no fault, and
+       named `T2_TECHNICAL`**; which tickets draw the sentence is the draw's.
+       It said so at `T2_TECHNICAL`'s tickets of the same severity less often
+       than its pass 1 had, past the clause's band.
+     - **At the churn tickets it said no risk was shown.**
+     - **The ladder, T2 before T3, is not what sets it apart.** Pass 1 had
+       read it seldom, and pass 2 as often as deepseek.
+     - **What is open now**: why hy3 reasons in Spanish, and where it named
+       wrongly in the tickets no clause reads, are free. The rest is as above.
+
+     [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+     *One thing Stage C left free*.
 
    All three are read above.
 

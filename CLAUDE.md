@@ -2827,6 +2827,7 @@ The first command is blocking and writes nothing:
     python3 -m family.ask --dry-run                                  # FA-g1..FA-g3; must pass first
     PYTHONHASHSEED=0 python3 -m family.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m family.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m family.names                         # POST-RUN: why hy3 names what it names
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, never side by side
 
@@ -2868,6 +2869,17 @@ agent ran the smoke run, and a supervisor ran the five sessions one at a time.
 It committed each record alone and pushed it to one pull request. No session
 met a refusal for the rate or an outage. The merge waited for Sergi's word.
 Stage C ran detached from the agent's harness.
+
+**Read POST-RUN, hy3 names by the line an attribute evokes, as deepseek does.**
+`family/names.py` read its reviewer's reasoning with `reviewer/names.py`'s
+codebook, and the codebook did not carry as it stood: hy3 reasons in Spanish in
+most answers, under the same prompt, and says *fallo* where deepseek says
+*bug*. With a Spanish alternative frozen on its pass 1, the reading came out as
+deepseek's. **A codebook carried to another model carries its language**: run
+each model's development set before trusting a shared code. **And a difference
+in a reason read on one pass is one draw of each model**: the ladder, T2 before
+T3, set hy3 apart from deepseek on pass 1, and the clause drafted on it failed
+on pass 2.
 
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,

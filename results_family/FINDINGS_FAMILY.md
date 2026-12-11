@@ -42,6 +42,14 @@ repository's.** Empty placeholder files sat untracked in the repository's root
 throughout, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as `CLAUDE.md`
 says of Sergi's sandbox. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-11, later] And a POST-RUN record.** [`names.json`](names.json)
+is the POST-RUN reading of one thing Stage C left free.
+- **It was written from `f4aae9a`**, on the branch `family-names`: the commit
+  that adds the reading and its expectation.
+- **Its code digest is `4755c81038077bbe`**, because `family/names.py` was added
+  after Stage C. Its `_env` says `git_dirty`, for the same files, and
+  `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **The three stages ran on 2026-12-10 and 2026-12-11. `FA-a`, `FA-c`, `FA-d`,
@@ -903,6 +911,15 @@ span: 2026-12-10T17:53:54Z to 2026-12-11T01:02:05Z, 0.297 days
 - **Sampling.** Two draws a prompt at temperature 0, and five compiles a level.
 - **Why hy3 names what it names.** Its reasoning is recorded whole and not
   coded. `reviewer/names.py`'s codebook could read it. Free.
+
+  **[NOTE 2026-12-11, later] Read POST-RUN: as deepseek does, once the codebook
+  reads Spanish.** hy3 reasons in Spanish in most answers, and deepseek's
+  codebook missed its words. With a Spanish alternative frozen on its pass 1,
+  hy3 cited security's line at the exception and set its attributes aside, said
+  T3's tickets show no fault, and saw no churn at the churn tickets. Which of
+  T3's tickets draw that sentence is the draw's. The ladder, T2 before T3,
+  which pass 1 had set apart from deepseek's, came back on pass 2. *One thing
+  Stage C left free*, below.
 - **One period, one manual and one policy**, for both models.
 
 And this record adds one:
@@ -911,6 +928,172 @@ And this record adds one:
   Every answer it read was right, and the invalid ones named the right queue
   inside a key. A verdict needs the arm asked again under a protocol that asks
   again an answer its validity refuses. Calls.
+
+---
+
+## One thing Stage C left free — POST-RUN
+
+**Opened at Sergi's word on 2026-12-11, after Stage C.** *What this does not
+settle*, above, names one thing the records can answer without a call: why hy3
+names what it names, read with `reviewer/names.py`'s codebook. This reading
+answers it on the records alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m family.names`, on 2026-12-11,
+from `f4aae9a` with its code clean, on the branch `family-names`.
+- **The commit.** `f4aae9a` carries the reading and its expectation, written
+  and committed before it ran on pass 2. Nothing was added after the run.
+- **The record was committed alone**, as `b80273a` on the same branch.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `4755c81038077bbe`.
+- **The record is [`names.json`](names.json).** Its five gates passed:
+  - hy3's two passes asked the same 1,743 tickets with the same prompts, and
+    every answer the reviewer reads is valid for hy3's pin, one read a ticket;
+    one ticket abstains on pass 1 and none on pass 2;
+  - each pass's read answers, by `reviewer/names.py`'s strata, are Stage C's
+    `FA-g` strata for hy3;
+  - every answer it reads keeps its reasoning;
+  - deepseek's patterns are `reviewer/names.py`'s, and the widened codebook's
+    counts on hy3's pass 1 come back;
+  - the strata hold the tickets `reviewer/names.py` pins, and each stratum's
+    rules name one queue.
+
+**Pass 1 is the development set**, and every clause reads pass 2. Pass 2 asked
+the same prompts, so a clause that holds says the reading carries to another
+draw of the same prompts, not to other tickets.
+
+### The codebook did not carry as it stood
+
+**deepseek's codebook missed hy3's words.** Run unchanged on hy3's pass 1,
+`UNSEEN_T3` matched 7 of the 80 answers at `t3_products`, where it had matched
+53 of deepseek's closed pass 1. Read by hand, hy3 said the same thing there in
+other words.
+- **hy3 reasons in Spanish** in most answers, whatever the ticket's language,
+  since the prompt is Spanish: 1,365 of its 1,742 read answers on pass 1, by a
+  count of common words. deepseek reasoned in English at all 1,743.
+- **Where deepseek says *bug*, hy3 says *fallo* or *failure***, the catalogue's
+  own word: *no sabemos si es un fallo de codigo*, *we don't know if it's a
+  failure needing code investigation*.
+
+**So every code is deepseek's pattern or a Spanish alternative**, written and
+frozen on hy3's pass 1. deepseek's patterns are imported and not changed, and
+gate 4 holds them to `reviewer/names.py`'s. The module and the record give every
+alternative. No code was added or dropped.
+- **The alternatives barely move deepseek.** On deepseek's answers of this
+  plan's pass 1, the widened codebook moves no code at any stratum by more than
+  three answers, but `PRIOR_CHURN` at `rest`, by 13.
+- **`UNSEEN_T3` reads beyond T3's tickets.** hy3 walks every line of the
+  catalogue and rules each out, and at most technical tickets it says the ticket
+  shows no code fault: 300 of the 400 answers at `t2_low` on pass 1, where
+  deepseek said it at 84.
+- **`ASIDE`'s *aunque* is loose away from the exception**, and no clause reads
+  `ASIDE` there.
+
+### Why hy3 names what it names
+
+The queues hy3 named by these strata are in *The reviewer*, above. At every
+ticket of `exception` it named `SECURITY_INCIDENT`, and at every ticket of
+`t3_products` `T2_TECHNICAL`, on both passes. At `churn` it named another queue
+than `ACCOUNT_MANAGER` at all 82 tickets on pass 1, and at 81 on pass 2.
+
+The answers that carry each code, by stratum: hy3's pass 1, then its pass 2,
+with deepseek's pass 2 of the same sessions in brackets:
+
+| code | `exception`, 51 | `security`, 20 | `t3_products`, 80 | `t2_products`, 152 | `churn`, 82 |
+|---|---|---|---|---|---|
+| `LINE` | 51, 51 (47) | 20, 20 (20) | 4, 12 (2) | 25, 25 (5) | 13, 12 (5) |
+| `ASIDE` | 50, 49 (40) | 16, 19 (11) | 7, 4 (1) | 18, 21 (3) | 6, 13 (0) |
+| `UNSEEN_T3` | 0, 0 (0) | 0, 0 (0) | 65, 74 (47) | 116, 114 (78) | 68, 71 (31) |
+| `LADDER` | 0, 0 (0) | 0, 0 (0) | 2, 20 (20) | 10, 13 (47) | 7, 8 (26) |
+| `PRODUCT_T3` | 1, 1 (0) | 0, 0 (0) | 21, 25 (12) | 2, 2 (0) | 10, 15 (5) |
+| `UNSEEN_AM` | 0, 0 (0) | 1, 2 (0) | 30, 33 (9) | 83, 72 (27) | 75, 76 (44) |
+| `NOT_COMMERCIAL` | 0, 0 (0) | 0, 0 (0) | 2, 2 (9) | 5, 8 (12) | 22, 25 (32) |
+| `PRIOR_CHURN` | 0, 0 (1) | 1, 2 (0) | 8, 13 (7) | 23, 35 (19) | 55, 54 (47) |
+
+- **At the policy's exception, hy3 reads the keyword by security's line** (F1
+  holds). `LINE` is in all 51 answers at `H03`'s tickets, on both passes.
+- **It sets aside the attributes the exception reads** (F2 holds). `ASIDE` is
+  in 49 of the 51.
+- **At `T3_ENGINEERING`'s tickets it says the ticket shows no fault** (F3
+  holds). `UNSEEN_T3` is in 74 of the 80 answers at `H15` and `H17`'s tickets,
+  and hy3 named `T2_TECHNICAL` at all 80.
+- **It says so at T2's tickets of the same severity less often** (F4 fails).
+  At `H19` and `H20`'s tickets `UNSEEN_T3` is in 114 of the 152, 0.175 below
+  its share at T3's, past the band of 3/20; on pass 1 the gap was 0.0493.
+  hy3 named `T2_TECHNICAL` there at 151, rightly. Read by hand after the
+  verdicts, 37 of the 38 answers there without `UNSEEN_T3` name T3 or its line,
+  and most quote the line without saying what the ticket shows. `PRODUCT_T3`
+  is in 25 of the 80 answers at T3's tickets and in 2 of the 152 at T2's.
+- **Which of T3's tickets draw it is the draw's** (F6, the bet, holds). Ticket
+  by ticket, the two passes' `UNSEEN_T3` agree with a kappa of −0.0133. It is in
+  both passes at 60 tickets, in pass 1 alone at 5, in pass 2 alone at 14 and in
+  neither at 1. At `H19` and `H20`'s tickets, where no clause reads the
+  agreement, the kappa is −0.2143.
+- **At the churn tickets hy3 sees no churn** (F5 holds). `UNSEEN_AM` is in 76 of
+  the 81 answers at `H13` and `H14`'s tickets that name another queue than
+  `ACCOUNT_MANAGER`, and one of `UNSEEN_AM` and `NOT_COMMERCIAL` in 79. Its one
+  answer for `ACCOUNT_MANAGER`, at ticket 1715 on pass 2, carries `PRIOR_CHURN`.
+- **hy3 puts T2 before T3 as often as deepseek, on pass 2** (F7 fails, on its
+  hy3 half). `LADDER` is in 20 of hy3's 80 answers at T3's tickets, against 2
+  on pass 1, and in 20 of deepseek's. Read by hand after the verdicts, all 20
+  are the ladder: *T2 diagnostica primero*, *if they can't, escalate to T3*.
+  It rose in both languages, in 12 of the 23 answers in English, against 1 of
+  15 on pass 1, and in 8 of the 57 in Spanish, against 1 of 65. Pass 1's 2 of 80
+  was its draw, not hy3's way: the two passes' `LADDER` there agree at no ticket.
+
+### The expectation
+
+Written in the module's docstring before the reading ran on pass 2, and
+committed before it, in `f4aae9a` on the branch `family-names`. F1 to F6 are
+`reviewer/names.py`'s N1 to N6 at the same lines. It is not signed, and it is on
+no scoreboard.
+
+| clause | reading on hy3's pass 2 | |
+|---|---|---|
+| F1, at `H03`'s tickets, `LINE` in at least 17/20 of the answers | 51 of 51 | **holds** |
+| F2, at `H03`'s tickets, `ASIDE` in at least 4/5 of the answers | 49 of 51 | **holds** |
+| F3, at `H15` and `H17`'s tickets, `UNSEEN_T3` in at least 1/2 of the answers | 74 of 80 | **holds** |
+| F4, `UNSEEN_T3`'s share at `H15` and `H17`'s tickets within 3/20 of its share at `H19` and `H20`'s | 74 of 80 and 114 of 152, 0.175 apart | fails |
+| F5, at `H13` and `H14`'s tickets, `UNSEEN_AM` in at least 1/2 of the answers that name another queue than `ACCOUNT_MANAGER` | 76 of 81 | **holds** |
+| F6, the bet, at `H15` and `H17`'s tickets, pass 1's and pass 2's `UNSEEN_T3` agreeing ticket by ticket with a Cohen's kappa of at most 1/5 | −0.0133 | **holds** |
+| F7, at `H15` and `H17`'s tickets, `LADDER` in at most 1/10 of hy3's answers and at least 1/4 of deepseek's, on pass 2 | 20 of 80 for hy3, 20 of 80 for deepseek | fails |
+
+**F1, F2, F3, F5 and F6 hold; F4 and F7 fail.**
+- **The bet held**: F6, the sentence at T3's tickets the draw's, as it was
+  deepseek's.
+- **Of the three trusted most, F7 failed.** It rested on a reading of pass 1
+  that pass 2 did not repeat. F4, trusted least, banded a gap of a twentieth on
+  pass 1, and on pass 2 it was more than three times that.
+
+### What it says
+
+- **hy3 reads the catalogue as deepseek does.** At the policy's exception it
+  follows security's line and sets aside the attributes the exception reads. At
+  T3's tickets it says the ticket shows no fault an engineer must investigate,
+  and names `T2_TECHNICAL`. At the churn tickets it says no risk is shown. So
+  `reviewer/names.py`'s reading is not deepseek's alone, as `FA-f` found of the
+  answers, and it now holds of the reasons too.
+- **Its reasons are draws, as deepseek's were.** Which of T3's tickets draw the
+  sentence moved between passes, and so did the ladder. A pass-1 difference in a
+  reason between two models is one draw of each, and F7 was drafted on one.
+- **The product moved hy3's reasons more on pass 2 than on pass 1**, and not its
+  answers. It named `T2_TECHNICAL` at all 80 of T3's tickets on both passes, and
+  tied the product to T3 in a third of them.
+- **A codebook carried to another model carries its language.** deepseek's
+  patterns, frozen on English reasonings, matched almost nothing of hy3's
+  Spanish. A reading that sets two models' reasons side by side should run each
+  model's development set before it trusts a shared code.
+
+### What it does not settle
+
+1. **Why hy3 reasons in Spanish where deepseek reasons in English**, under the
+   same prompt. Neither answer depends on it here, and nothing reads it.
+2. **Whether a text that states the exception, or names the products, moves
+   hy3's answers.** It is `PLAN_REVIEWER.md`'s *Another level*. Calls.
+3. **Other tickets.** Pass 2 asked pass 1's prompts.
+4. **Where hy3 named wrongly elsewhere**, in `rest`, which no clause reads.
+   Free on the records, with a codebook built for those tickets, as
+   `PLAN_REVIEWER.md`'s reading left it for deepseek.
 
 ---
 
@@ -924,13 +1107,16 @@ And this record adds one:
 | [`ask_compile.json`](ask_compile.json) | Stage B: the compile's 40 asks, five a level and model, with each answer's rules |
 | [`ask_rv1.json`](ask_rv1.json), [`ask_rv2.json`](ask_rv2.json) | Stage B: the reviewer's two passes, every ticket of both models with its re-asks |
 | [`score.json`](score.json) | Stage C: the checks, the six verdicts and `FA-g`. First match's accuracies, classes, errors and agreement; every compile installed and scored; the calls and their pace. For each run: the material, keep, the guard, each model's passes with their arms, first questions, units, accuracy and abstentions, the leave-one-out, and every configuration once, with its points by half, on the arrivals and by queue |
+| [`names.json`](names.json) | POST-RUN: why hy3 names what it names. The codebook, deepseek's patterns and the Spanish alternatives, the strata, the five gates, each of hy3's passes tallied by stratum and by the reasoning's language, deepseek's passes tallied beside them, the agreement between hy3's passes by code and stratum, the seven clauses, and every answer of hy3's passes with its governing rule, its codes and the sentence each code matched |
 | `FINDINGS_FAMILY.md` | this record |
 
 The code is `family/`: `plan.py`, `prompts.py`, `population.py`, `askers.py`,
 `ask.py`, `gates.py`, `sample.py` and `score.py`, with `tests/test_family.py`.
+The POST-RUN reading is `family/names.py`, with `tests/test_family_names.py`.
 
     python3 -m family.ask --dry-run                                  # FA-g1..FA-g3; must pass first
     PYTHONHASHSEED=0 python3 -m family.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m family.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m family.names                         # POST-RUN: why hy3 names what it names
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, never side by side
