@@ -207,7 +207,9 @@ five held, one with no value and one reported, written up in
 name another model carry a note. **One thing its Stage C left free was read
 POST-RUN the same day**, and the item it answers is struck in place. **Three
 more were read POST-RUN the same day too**, and the two items they answer are
-struck in place, and half of a third.
+struck in place, and half of a third. **The last free ones were read POST-RUN
+the same day as well**, and the three items they answer are struck in place,
+one in part; the reading corrects an instrument of the one before.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -896,23 +898,33 @@ none of its records' lines. What that leaves:
   severity 3, where hy3 reads the product as technical and names
   `T2_TECHNICAL`, and deepseek names `T1_GENERAL`. hy3's English register names
   `T2_TECHNICAL` less, mostly off hours.
-- **Why the prompt moves the register.** Under first match's level-3 prompt
+- ~~**Why the prompt moves the register.** Under first match's level-3 prompt
   hy3 reasoned in English at every ticket the list's first eight rules govern,
-  and no clause read it. Free on the records: first match's reasonings, with a
-  codebook built for them.
-- **Why the security keyword and off hours call the English register.** Under
-  the reviewer's question both move hy3's register, and the ticket's language
-  does not. Nothing read says what in those tickets does. Free on the records,
-  as far as the tickets and the reasoning go; a test that changes them takes
+  and no clause read it.~~ **Read POST-RUN on 2026-12-11, and free**
+  (`FINDINGS_FAMILY.md`, *The register and `t2_low`*). What followed the list
+  was `family/names.py`'s language count, which reads `no` as Spanish: first
+  match's walk writes one a rule. Corrected, hy3 reasons in English under that
+  prompt nearly always, and in Spanish mostly under the reviewer's. Which part
+  of the prompt does it, the catalogue's prose or the list's rules, takes
   calls.
+- ~~**Why the security keyword and off hours call the English register.**~~
+  **What they call, read POST-RUN on 2026-12-11, and free** (*The register and
+  `t2_low`*). Two English openings: at the keyword *The user wants*, with a walk
+  of every queue, and off hours *We need to*, deepseek's, at every severity. No
+  other attribute moves the register as much. Why those two call them, no
+  reasoning can say, since the opening comes first. They are the ticket's only
+  booleans: a test that asks the same tickets with them false, or renamed,
+  takes calls.
 - **Whether the register moves the queue.** The register is drawn within its
   cell, and off hours hy3's English answers named `T2_TECHNICAL` less than its
   Spanish ones at the same groups. Whether a register asked for names other
   queues takes calls.
-- **`t2_low` and `security`**, which no clause of either reading reads. At
-  `security` both models were right. At `t2_low` each named `T2_TECHNICAL` at
-  about half its answers, and why it named another queue at the rest is not
-  read. Free.
+- ~~**`t2_low` and `security`**, which no clause of either reading reads.~~
+  **Read POST-RUN on 2026-12-11, and free** (*The register and `t2_low`*). At
+  `security` both models were right, and there is nothing to read. `t2_low`'s
+  errors are severity 4's, in both families: read low, a ticket of api or
+  integrations goes to the general queue, or off hours to self-service, at any
+  tier.
 - **More draws.** Two a prompt at temperature 0, and five compiles a level.
   *Prior to the four rungs* asks for several sampling seeds, and they are met
   only that far. Calls.
@@ -953,6 +965,11 @@ Lessons it leaves:
   were English. Two clauses carried both to first match's prompt, whose
   reasonings the drafter had not read, and both failed: there it reasoned
   mostly in English, and its refused answers came in either register.
+- **A count of common words counts what a procedure writes.**
+  `family/names.py` read `no` as Spanish, and first match's walk of its list
+  writes `-> no` at every rule, in English. A reading of a model's language
+  under a new prompt should read the answers' first words beside the count,
+  and check the count on the prompt's development set.
 - **A ticket's register can be its cell's and not its own.** Asked twice, a
   ticket kept its register about as often as its cell's share would give. A
   reading that sets a model's reasons by register should take chance agreement

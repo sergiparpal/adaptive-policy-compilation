@@ -2829,6 +2829,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m family.score                         # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m family.names                         # POST-RUN: why hy3 names what it names
     PYTHONHASHSEED=0 python3 -m family.readings                      # POST-RUN: the closed rows for hy3, its language, and where it erred elsewhere
+    PYTHONHASHSEED=0 python3 -m family.register                      # POST-RUN: the language count's "no", what the keyword and off hours call, and t2_low
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, never side by side
 
@@ -2893,6 +2894,17 @@ attributes. **A reading carried to another prompt carries its prompt**: two
 clauses carried what the reviewer's question showed of the register to first
 match's prompt, and both failed. **And take chance agreement within the cells
 that move a draw**, before reading a ticket's agreement with itself as its own.
+
+**Read POST-RUN, first match's register was the language count's.**
+`family/register.py` found that `family/names.py`'s count of common words reads
+`no` as Spanish, and first match's walk of the list writes `-> no` at every
+rule, in English. Corrected, hy3 reasons in English under that prompt nearly
+always, and the reading that its register follows the list is withdrawn by an
+erratum in place. Under the reviewer's question the two counts agree. The
+keyword and off hours call two English openings, and `t2_low`'s errors are
+severity 4's, in both families. **A count of common words counts what a
+procedure writes**: read a new prompt's answers by their first words beside the
+count before trusting it.
 
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
