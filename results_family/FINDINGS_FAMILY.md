@@ -18,6 +18,10 @@ its own: `b015aa6` on the branch of #360, which is `433ab40` on `main`.
   and the indexes** reached `main` in #365, merged by rebase on 2026-12-11 at
   Sergi's word, once CI was green. Its branch had been cut from `d28d5a6`,
   #363's follow-up on `main`.
+- **The POST-RUN readings of the register and `t2_low`, their record, the
+  erratum to first match's register and the indexes** reached `main` in #368,
+  merged by rebase on 2026-12-11 at Sergi's word, once CI was green. Its branch
+  had been cut from `93f3d15`, #367's commit on `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -71,6 +75,18 @@ is the POST-RUN reading of one thing Stage C left free.
   files, and `code_dirty` is false. The modules Stage C ran did not change.
   Rebuilt from git's trees, the digest is the same at `d3710da` and still at the
   merge of #365, `3f97c79`: no file it reads changed between them.
+
+**[NOTE 2026-12-11, last] And a third POST-RUN record.**
+[`register.json`](register.json) holds the register and `t2_low`, the free
+readings left.
+- **It was written from `e9d9321`**, on the branch of #368: the commit that
+  adds the reading and its expectation. On `main` that commit is `3e9f217`,
+  with the same subject, tree and `git patch-id --stable`.
+- **Its code digest is `36bc4a0e72bbe720`**, because `family/register.py` was
+  added after `family/readings.py`. Its `_env` says `git_dirty`, for the same
+  files, and `code_dirty` is false. The modules Stage C ran did not change.
+  The digest is the same at `3e9f217`, whose tree is `e9d9321`'s, and still at
+  the merge of #368, `720ef53`: no file it reads changed between them.
 
 **This record owns every figure in it.**
 
@@ -1527,11 +1543,13 @@ call the English register (item 2), and `t2_low` and `security` (item 4). This
 reading answers them on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m family.register`, on
-2026-12-11, from `e9d9321` with its code clean, on the branch `family-register`.
+2026-12-11, from `e9d9321` with its code clean, on the branch of #368. On
+`main` that commit is `3e9f217`.
 - **The commit.** `e9d9321` carries the reading and its expectation, written on
   pass 1 and `fm1` and committed before the reading ran on pass 2 or `fm2`.
   Nothing was added after the run.
-- **The record was committed alone**, as `6a3029b` on the same branch.
+- **The record was committed alone**, as `6a3029b` on the branch of #368. On
+  `main` that commit is `1de59a4`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `36bc4a0e72bbe720`.
@@ -1680,8 +1698,8 @@ account for.
 ### The expectation
 
 Written in the module's docstring on pass 1 and `fm1`, and committed before the
-reading ran on pass 2 or `fm2`, in `e9d9321`. It is not signed, and it is on no
-scoreboard.
+reading ran on pass 2 or `fm2`, in `e9d9321` on the branch of #368, `3e9f217`
+on `main`. It is not signed, and it is on no scoreboard.
 
 | clause | reading | |
 |---|---|---|
