@@ -4913,9 +4913,10 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
        same tickets**: on-call at severity 1, the billing specialist at
        billing. They parted at a free account's ticket of severity 3, where hy3
        named `T2_TECHNICAL` at 100 of 127 and deepseek `T1_GENERAL` at 78.
-     - **What is open now**: why the prompt moves the register, and the
-       tickets of `t2_low`, are free. Whether a register asked for moves the
-       queue takes calls. The rest is as above.
+     - **What is open now**: why the prompt moves the register, why the
+       keyword and off hours call English, and the tickets of `t2_low`, can be
+       read free. Whether a register asked for moves the queue takes calls.
+       The rest is as above.
 
      [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
      *Three more things Stage C left free*.
