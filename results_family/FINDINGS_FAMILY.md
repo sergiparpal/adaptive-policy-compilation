@@ -10,6 +10,10 @@ its own: `b015aa6` on the branch of #360, which is `433ab40` on `main`.
   reached `main` in #361, merged by rebase on 2026-12-11 at Sergi's word, by
   auto-merge once CI was green. Its branch had been cut from `58b26b5`, #360's
   last commit on `main`.
+- **The POST-RUN reading of one thing Stage C left free, its record and the
+  indexes** reached `main` in #363, merged by rebase on 2026-12-11 at Sergi's
+  word, once CI was green. Its branch had been cut from `47e19d8`, #361's
+  follow-up on `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -44,11 +48,14 @@ says of Sergi's sandbox. No module reads them, and no commit staged one.
 
 **[NOTE 2026-12-11, later] And a POST-RUN record.** [`names.json`](names.json)
 is the POST-RUN reading of one thing Stage C left free.
-- **It was written from `f4aae9a`**, on the branch `family-names`: the commit
-  that adds the reading and its expectation.
+- **It was written from `f4aae9a`**, on the branch of #363: the commit that
+  adds the reading and its expectation. On `main` that commit is `3538771`,
+  with the same subject, tree and `git patch-id --stable`.
 - **Its code digest is `4755c81038077bbe`**, because `family/names.py` was added
   after Stage C. Its `_env` says `git_dirty`, for the same files, and
-  `code_dirty` is false. The modules Stage C ran did not change.
+  `code_dirty` is false. The modules Stage C ran did not change. Rebuilt from
+  git's trees, the digest is the same at `3538771` and still at the merge of
+  #363, `ad42d24`: no file it reads changed between them.
 
 **This record owns every figure in it.**
 
@@ -939,10 +946,12 @@ names what it names, read with `reviewer/names.py`'s codebook. This reading
 answers it on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m family.names`, on 2026-12-11,
-from `f4aae9a` with its code clean, on the branch `family-names`.
+from `f4aae9a` with its code clean, on the branch of #363. On `main` that commit
+is `3538771`.
 - **The commit.** `f4aae9a` carries the reading and its expectation, written
   and committed before it ran on pass 2. Nothing was added after the run.
-- **The record was committed alone**, as `b80273a` on the same branch.
+- **The record was committed alone**, as `b80273a` on the branch of #363. On
+  `main` that commit is `dcafefd`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `4755c81038077bbe`.
@@ -1044,7 +1053,8 @@ with deepseek's pass 2 of the same sessions in brackets:
 ### The expectation
 
 Written in the module's docstring before the reading ran on pass 2, and
-committed before it, in `f4aae9a` on the branch `family-names`. F1 to F6 are
+committed before it, in `f4aae9a` on the branch of #363, `3538771` on `main`.
+F1 to F6 are
 `reviewer/names.py`'s N1 to N6 at the same lines. It is not signed, and it is on
 no scoreboard.
 
