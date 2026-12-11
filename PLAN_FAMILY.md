@@ -1,5 +1,38 @@
 # PLAN_FAMILY — three signed asks, asked of a model of another family
 
+> **[CLOSED 2026-12-11] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-10, before any figure of the plan existed. The six rows were read on
+> 2026-12-11.
+> - **`FA-a`, `FA-c`, `FA-d`, `FA-e` and `FA-f` hold**, none of them thinly.
+>   `FA-c` was the drafter's bet.
+> - **`FA-b` has no value**, by §0's rule for first match.
+> - `FA-g` is reported.
+>
+> **The figures are owned by
+> [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **One thing went otherwise than this file argues, and one it did not
+> foresee.** The findings give both.
+> - **`FA-b` has no value, where §0 expected it to hold.** §0 named what could
+>   refute it: a reasoning that ran past the closed request's budget, or a
+>   first match read loosely even when reasoned. Neither happened. Every
+>   attempt ended `stop`, and every answer the row read was right. At a few
+>   answers hy3 wrote the queue inside a JSON key. §0's validity refuses such
+>   an answer, and first match's protocol does not ask an answer that parses
+>   again. Those answers left more than one decision in twenty without both
+>   passes, and the row without value.
+> - **Tencent's price moved at midnight UTC.** §1 priced hy3 at its listing, as
+>   a band. Tencent billed it at a larger share of its listing from 00:00 UTC
+>   on 2026-12-11, and nothing in the records says why. The sessions still
+>   cost what §1 expected.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-10. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-10, unsigned.** Sergi accepted §2's
 recommendations the same day. The package, `family/`, was then written, and its
 blocking checks run, before the signature (§0, *What writing the package
