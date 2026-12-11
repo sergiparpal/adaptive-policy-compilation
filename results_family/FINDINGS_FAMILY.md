@@ -14,6 +14,10 @@ its own: `b015aa6` on the branch of #360, which is `433ab40` on `main`.
   indexes** reached `main` in #363, merged by rebase on 2026-12-11 at Sergi's
   word, once CI was green. Its branch had been cut from `47e19d8`, #361's
   follow-up on `main`.
+- **The POST-RUN readings of three more things Stage C left free, their record
+  and the indexes** reached `main` in #365, merged by rebase on 2026-12-11 at
+  Sergi's word, once CI was green. Its branch had been cut from `d28d5a6`,
+  #363's follow-up on `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -59,11 +63,14 @@ is the POST-RUN reading of one thing Stage C left free.
 
 **[NOTE 2026-12-11, later still] And a second POST-RUN record.**
 [`readings.json`](readings.json) holds three more readings Stage C left free.
-- **It was written from `cc7895b`**, on the branch `family-readings`: the commit
-  that adds the reading and its expectation.
+- **It was written from `cc7895b`**, on the branch of #365: the commit that
+  adds the reading and its expectation. On `main` that commit is `d3710da`,
+  with the same subject, tree and `git patch-id --stable`.
 - **Its code digest is `68ad58294363b836`**, because `family/readings.py` was
   added after `family/names.py`. Its `_env` says `git_dirty`, for the same
   files, and `code_dirty` is false. The modules Stage C ran did not change.
+  Rebuilt from git's trees, the digest is the same at `d3710da` and still at the
+  merge of #365, `3f97c79`: no file it reads changed between them.
 
 **This record owns every figure in it.**
 
@@ -1149,11 +1156,13 @@ This reading answers them on the records alone. It spends nothing. One module
 and one record hold the three, as `manual/readings.py` holds three readings.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m family.readings`, on 2026-12-11,
-from `cc7895b` with its code clean, on the branch `family-readings`.
+from `cc7895b` with its code clean, on the branch of #365. On `main` that commit
+is `d3710da`.
 - **The commit.** `cc7895b` carries the reading and its expectation. Both were
   written on pass 1 and committed before the reading ran on pass 2, on first
   match's reasoning arm or on the rows. Nothing was added after the run.
-- **The record was committed alone**, as `7008156` on the same branch.
+- **The record was committed alone**, as `7008156` on the branch of #365. On
+  `main` that commit is `9297251`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `68ad58294363b836`.
@@ -1392,7 +1401,8 @@ No arriving ticket falls to `H21` or `H27`, the last group's.
 
 Written in the module's docstring before the reading ran on pass 2, on first
 match's reasoning arm or on the rows, and committed before it, in `cc7895b` on
-the branch `family-readings`. It is not signed, and it is on no scoreboard.
+the branch of #365, `d3710da` on `main`. It is not signed, and it is on no
+scoreboard.
 
 **The rows.** Two were fixed by figures the drafter had seen, and the drafter
 said so: `RV-b` and `RV-e` refuted for both models. `G-b` was nearly fixed:
