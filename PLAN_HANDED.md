@@ -7,6 +7,9 @@ any figure named here exists, in its own commit, staged by name. That includes
 Stage A, which spends nothing: §11 says why.
 - **§2's choices are Sergi's.** Each carries the drafter's recommendation,
   except §2.5, and each is his to overrule at signature.
+- **On 2026-12-11, before the package was written, Sergi accepted §2's
+  recommendations as drafted**: §2.1 to §2.4, §2.6 and §2.7. §2.5, which
+  carries none, is still his to choose.
 - **§§5 to 11 describe a package, `handed/`, which is not written yet.** They
   are to be written against it before the signature, as every loop plan's
   were, and §0 is to say what writing it showed, in a dated addition.
