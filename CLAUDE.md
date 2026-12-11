@@ -185,8 +185,8 @@ the FINDINGS.
 `ranked/run.py` and `ranked/ask.py`, and since 2026-11-25 `cause/ask.py`, and
 since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, and
 since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
-since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, all
-twenty-nine below. It
+since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
+since 2026-12-10 `family/ask.py`, all thirty below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -2791,6 +2791,84 @@ agent ran the smoke run, and a supervisor ran the two passes one at a time. It
 committed each record alone and pushed it to one pull request. No session met
 a refusal for the rate or an outage. The merge waited for Sergi's word.
 
+**`PLAN_FAMILY.md` closed on 2026-12-11: three closed asks, asked again of a
+model of another family.** Seven signed rows: five adjudicated and held, one
+signed and not adjudicated, and one reported. Sergi signed §0 on 2026-12-10,
+before any figure it governs existed.
+- **What it asked.** It asked `tencent/hy3`, pinned to Tencent's fp8 endpoint,
+  three closed asks, each in its closed plan's bytes and under its closed
+  request, with only the model and the pin replaced. The loop's own model was
+  asked again beside it, pinned to DeepInfra's fp8 endpoint, in the same
+  sessions, several asks at a time through `harness/ask_pool.py`.
+  - **First match's plain question** at level 3, with reasoning off and on.
+  - **The compile** at every level.
+  - **The reviewer's plain question** at level 1, its answers read through
+    `PLAN_NESTED.md`'s lever on `PLAN_CORRECTIONS.md`'s three L final bases.
+- **Where it is written up.** The record is
+  `results_family/FINDINGS_FAMILY.md`, and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same answers back, so a paid session does not
+  start without Sergi asking for it.
+- **The gate.** Every writer in `family/` refuses while the plan carries a
+  blank signature line. The gate reads `PLAN_FAMILY.md` and no other plan, and
+  counts every such line.
+- **What it calls.** `first_match/`, `queue_alone/`, `manual/`, `reviewer/`,
+  `nested/`, `erring/`, `placement/`, `reasoned_loop/`, `apply/`,
+  `authorship/`, `reuse/` and `rung2/` are called by it, with their callees,
+  and not edited. Its askers are the closed plans', each with the model and the
+  pin replaced.
+- **It sends the manual's texts again**, level 3's rules and level 1's
+  catalogue, so its proposer-path modules are watched as the authority channel
+  in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m family.ask --dry-run                                  # FA-g1..FA-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m family.sample                        # Stage A, free
+    PYTHONHASHSEED=0 python3 -m family.score                         # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, never side by side
+
+**Asked of a model of another family, the three asks came out as they had for
+the loop's own model** (`FA-c`, `FA-d`, `FA-e` and `FA-f` hold). Without
+reasoning, hy3 misapplied the list by the same mechanism, at partly other
+rules. Compiled once, it wrote the policy. Under the catalogue it reviewed the
+policy's exception by security's line, and its answers beat both blind choices
+in no run. So `PLAN_REVIEWER.md`'s reading is not deepseek's alone. Two
+families that agree are evidence for the catalogue, not every family.
+
+**Ask the reference again beside the new model** (`FA-a` holds). deepseek,
+asked in the same sessions, moved a little from its records and crossed no
+line, so the family rows read against a reference of the same days. A plan that
+sets a new model beside closed records should ask the old one again beside it,
+as this one did.
+
+**A protocol carried to a new model carries its validity** (`FA-b`
+unadjudicable). With reasoning on, hy3 wrote the queue inside a JSON key at a
+few answers. §0's validity does not read it there, and first match's protocol
+does not ask such an answer again. Every answer the row read was right, and the
+row lost its value. The smoke run had not shown it. A plan that asks a new
+model under a closed protocol should ask again every answer its validity
+refuses, as the reviewer's protocol does, or say in §0 what an answer of
+another form does to its rows.
+
+**A pinned provider's price can move by the hour.** Tencent billed hy3 at a
+larger share of its listing from midnight UTC, and nothing in the records says
+why. A plan that prices a pin from its smoke run should read the bills by hour
+as well as by generation id.
+
+**A new model's pace is its own.** §1 said hy3's was unknown. It reasoned far
+longer than deepseek and answered far more slowly, and the reviewer's passes
+were most of the sessions' hours. A plan that adds a model should price its
+time from that model's smoke calls, and say how few they are.
+
+**Its sessions were launched by the agent, as §2.10 let Sergi choose.** The
+agent ran the smoke run, and a supervisor ran the five sessions one at a time.
+It committed each record alone and pushed it to one pull request. No session
+met a refusal for the rate or an outage. The merge waited for Sergi's word.
+Stage C ran detached from the agent's harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -2803,7 +2881,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -2901,7 +2979,7 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `cause/ask.py`, and since 2026-11-28, `impasse/run.py`, and since 2026-11-30,
 `decided/ask.py`, and since 2026-12-02, `reported/run.py`, and since 2026-12-03,
 `default/ask.py`, and since 2026-12-05, `missing/run.py`, and since 2026-12-09,
-`reviewer/ask.py`.
+`reviewer/ask.py`, and since 2026-12-10, `family/ask.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

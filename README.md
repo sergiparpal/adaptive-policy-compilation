@@ -75,6 +75,7 @@ up in four places at once.
 | **ER** · the nested rules' lever, answered by a reviewer who errs | `PLAN_NESTED.md`'s lever, unchanged, on the same three L final bases, its answers given by 25 seeded reviewers who err at fixed rates from 1/20 to 3/4, at random, toward the guard's decision or toward keep's, a label or a yes or no, read after 50 chosen answers at the arriving tickets against `PLAN_NESTED.md`'s lines, at zero calls, to see how much of the lever survives a reviewer who errs, and which errors cost it — closed 2026-12-08 | [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md) |
 | **AG** · the nested rules' lever, asked again where one answer decides a unit | `PLAN_ERRING.md`'s lever on the same three L final bases, under 200 new seeds of its reviewer erring at random a quarter of the time, with two selectors beside `PLAN_NESTED.md`'s: where one answer, changed, would turn a unit, one asks that cell again at another arriving ticket, and the other asks the unit's heaviest cell not yet asked, a label or a yes or no, each arm read by its mean gain over another after 50 answers at the arriving tickets, at zero calls, to see whether a second look where one answer decides a unit repairs what the errors cost — closed 2026-12-08 | [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md) |
 | **RV** · the nested rules' lever, answered by the loop's own model | the loop's own model, with reasoning on and pinned to DeepInfra, asked `PLAN_QUEUE_ALONE.md`'s plain question at level 1, the catalogue, for the queue of each of the 1,743 arriving tickets in two passes, its answers standing where the hidden policy's stood on `PLAN_NESTED.md`'s lever over the same three L final bases, beside 25 shuffled reviewers wrong at as many tickets at random and `PLAN_CORRECTIONS.md`'s five at-once asks read as reviewers, at 3,494 calls, to see whether the model can tell the loop's exceptions from its errors as the hidden policy's answers did — closed 2026-12-09 | [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md) |
+| **FA** · three closed asks, asked of a model of another family | `tencent/hy3`, of another family and pinned to Tencent's fp8 endpoint, asked three closed asks in their closed plans' bytes and requests, with only the model and the pin replaced: `PLAN_FIRST_MATCH.md`'s plain question at level 3 with reasoning off and on, `PLAN_MANUAL.md`'s compile at every level, and `PLAN_REVIEWER.md`'s plain question at level 1 for the 1,743 arriving tickets in two passes, read through `PLAN_NESTED.md`'s lever, beside the loop's own model asked again on DeepInfra in the same sessions, at 8,558 calls, to see whether what those asks found was the model's or carries to another family — closed 2026-12-11 | [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1455,6 +1456,53 @@ PYTHONHASHSEED=0 python3 -m reviewer.score                         # Stage C · 
 PYTHONHASHSEED=0 python3 -m reviewer.names                         # POST-RUN · why the model names what it names
 PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session smoke  # Stage B · spends · only on Sergi's say
 PYTHONHASHSEED=0 .venv/bin/python -m reviewer.ask --session pass1  # then pass2, one at a time
+```
+
+**[`PLAN_FAMILY.md`](PLAN_FAMILY.md) closed on 2026-12-11**: three closed asks,
+asked again of a model of another family. Sergi signed §0 on 2026-12-10,
+before any of its figures existed.
+- **What it asked.** `tencent/hy3`, pinned to Tencent's fp8 endpoint, and the
+  loop's own model, pinned to DeepInfra's, in the same sessions, four asks at a
+  time. Each ask went in its closed plan's bytes and under its closed request,
+  with only the model and the pin replaced:
+  - `PLAN_FIRST_MATCH.md`'s plain question at level 3, with reasoning off and
+    on, at that plan's 320 decisions, in two passes;
+  - `PLAN_MANUAL.md`'s compile at every level, five asks a level;
+  - `PLAN_REVIEWER.md`'s plain question at level 1 for the 1,743 arriving
+    tickets, in two passes.
+- **What it scored.** Each family row read hy3's answers on a closed
+  statistic: first match's accuracy at `FM-e`'s line, the compile's at
+  `G-a`'s, the reviewer's configuration at `RV-a`'s lines with its band
+  exchanged, and the share of the exception's tickets answered
+  `SECURITY_INCIDENT` at one half. `FA-a` read the loop's own model, asked
+  again, on the same lines.
+- **Why.** `PLAN_REVIEWER.md` found the model reviewing the policy's exception
+  by the catalogue's one line on security, and its `IDEAS.md` entry asked
+  whether a reviewer of another family would read it so. Every record before
+  it named one model.
+
+Its record is [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its three writers. `first_match/`, `queue_alone/`, `manual/`, `reviewer/`,
+`nested/`, `erring/`, `placement/`, `reasoned_loop/`, `apply/`,
+`authorship/`, `reuse/` and `rung2/` are called by it, with their callees, and
+not edited; its askers are the closed plans', with the model and the pin
+replaced.
+
+Stages A and C are free, and each reproduces from the committed records in
+under ten minutes, the suite inside its first check included. **Stage B
+spent**: its records are guarded, and a re-run neither overwrites them nor
+gives the same answers back. A paid session does not start without Sergi
+asking for it. The five sessions took seven hours, most of it hy3's at the
+reviewer, and neither pin refused a call for the rate. A session stopped by an
+outage resumes from its partial file with the same command.
+
+```bash
+python3 -m family.ask --dry-run                                  # FA-g1..FA-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m family.sample                        # Stage A · the design and the references
+PYTHONHASHSEED=0 python3 -m family.score                         # Stage C · FA-a to FA-f, and FA-g
+PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B · spends · only on Sergi's say
+PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, one at a time
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3071,7 +3119,7 @@ adaptive-policy-compilation/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
     results_questions/  results_nested/  results_erring/  results_again/
-    results_reviewer/
+    results_reviewer/  results_family/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:
