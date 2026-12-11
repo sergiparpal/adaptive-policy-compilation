@@ -4920,6 +4920,26 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
 
      [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
      *Three more things Stage C left free*.
+     **[NOTE 2026-12-11, last] The register and `t2_low`, read POST-RUN.**
+     - **First match's register was the language count's.** It reads `no` as
+       Spanish, and first match's walk writes one a rule. Corrected, hy3
+       reasons in English under that prompt nearly always, and the reading that
+       its register follows the list is withdrawn, by an erratum in place.
+       Under the reviewer's question the two counts agree at every answer.
+     - **The keyword and off hours call two English openings.** At the keyword
+       hy3 opens *The user wants* and walks every queue; off hours it opens
+       *We need to*, deepseek's opening, at every severity. No other attribute
+       moves the register as much.
+     - **`t2_low`'s errors are severity 4's, in both families**: read low, a
+       ticket of api or integrations goes to the general queue, or off hours
+       to self-service, at any tier.
+     - **What is open now**: why those two attributes call their openings, why
+       the reviewer's prompt calls Spanish and first match's English, and
+       whether the register moves the queue, all take calls. The rest is as
+       above.
+
+     [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+     *The register and `t2_low`, the free readings left*.
 
    All three are read above.
 
