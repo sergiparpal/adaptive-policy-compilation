@@ -8,8 +8,9 @@ Stage A, which spends nothing: §11 says why.
 - **§2's choices are Sergi's.** Each carries the drafter's recommendation,
   except §2.5, and each is his to overrule at signature.
 - **On 2026-12-11, before the package was written, Sergi accepted §2's
-  recommendations as drafted**: §2.1 to §2.4, §2.6 and §2.7. §2.5, which
-  carries none, is still his to choose.
+  recommendations as drafted**: §2.1 to §2.4, §2.6 and §2.7.
+- **On 2026-12-12, after the package was written, he chose §2.5, which carried
+  none**: the agent launches the runs, through a supervisor.
 - **§§5 to 11 are written against the package, `handed/`**, and §0 says what
   writing it showed, in a dated addition. Each later correction is dated in
   place.
@@ -954,8 +955,8 @@ at high effort.
 - **What it costs, bounded.** At figure 5's rates, nine runs of at most 10
   escalations each would cost about fifteen cents and take about four hours. A
   run's births can open conflicts and new reported errors, and each is one
-  more escalation. The six at-once answers are priced by the smoke run's one. §9's
-  supervisor reads the bills by generation id. `PLAN_FAMILY.md`'s lesson holds:
+  more escalation. The six at-once answers are priced by the smoke run's one. The
+  agent reads the bills by generation id (§9). `PLAN_FAMILY.md`'s lesson holds:
   price the runs and the asks from the smoke run's bills, read by the hour too,
   and say how few calls the estimate rests on.
 - **The cap.** `MAX_ESCALATIONS = 400` a run, as every channel loop's. No run is
@@ -1013,12 +1014,17 @@ and three without, under the loop's request with reasoning on and
   little, and would be the only reading on record of the prose compiled with
   reasoning on. Beside `A_l`, they show what the labels change.
 
-**2.5 Who launches the runs.** The drafter carries no recommendation.
-- **The agent.** Every loop plan since `PLAN_CHANNEL.md` let the agent launch
-  its runs through a supervisor, detached from the agent's harness. The
+**2.5 Who launches the runs. Sergi chose the agent, through a supervisor, on
+2026-12-12.** The drafter offered this choice with no recommendation.
+- **The agent — chosen.** Every loop plan since `PLAN_CHANNEL.md` let the agent
+  launch its runs through a supervisor, detached from the agent's harness. The
   supervisor committed each record alone and pushed it to one pull request.
-- **Sergi's terminal**, as `CLAUDE.md`'s rule 7 describes.
-- **The merge** waits for his word either way.
+  §9 says what this plan's does.
+- **Sergi's terminal — not chosen**, as `CLAUDE.md`'s rule 7 describes.
+- **The merge** waits for his word.
+- **Why a supervisor.** A run with reasoning on can outlive a background command
+  of the agent's harness, and the nine are hours. A detached supervisor dies
+  with WSL, and §9 says how a run resumes.
 
 **2.6 The provider. Recommended: DeepInfra's fp8 endpoint, with no bridge**, by
 the rule agreed on 2026-11-06.
@@ -1342,13 +1348,30 @@ PYTHONHASHSEED=0 .venv/bin/python -m handed.run --arm d --rep 1     # then §2.3
 PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once   # after the ninth run
 ```
 
-- **The supervisor**, if §2.5 chooses the agent:
-  - **What it does.** It runs them one at a time, commits each record alone,
-    and pushes it to one pull request.
-  - **A push.** It retries a push that times out, and goes on.
-  - **An outage.** It resumes a run an outage stopped.
-  - **What it never does.** It never passes the overwrite flag, and never
-    merges.
+- **Who launches them.** The agent, as Sergi chose on 2026-12-12 (§2.5).
+  - **The smoke** is launched by the agent itself, detached from its harness:
+    the three smoke runs, then the smoke session. Each record is committed
+    alone, through the pre-commit hook. Its bills are read by generation id,
+    and by the hour, before the first run starts.
+  - **The runs** are run by a supervisor detached from the agent's harness:
+    the nine in §2.3's order, then the at-once session, one at a time and never
+    side by side. It commits each record alone, through the pre-commit hook,
+    before the next starts, with a message that shows no more than §0 allows.
+  - **Pushing.** It pushes each record to one pull request, opened on Sergi's
+    word. It retries a push that times out, and goes on if the push still
+    fails: the next push carries the commit. It reads an empty list of open
+    pull requests as none, and does not push while the pull request is not
+    open or its state cannot be read.
+  - **Resuming.** It resumes a run an outage stopped, from the run's partial
+    file, every kept call with its own seconds. WSL stops the supervisor with
+    the run. The agent then relaunches it, and it skips the records already
+    written.
+  - **What it never does.** It never passes the overwrite flag, never skips
+    the hook, and never merges: the merge waits for Sergi's word.
+  - **Checking it is up**, with `kill -0` or `ps -p`, apart from the command
+    that launches it, and never by a search over `/proc`.
+  - **Its messages** tell a launch a blocking check refused, which kept
+    nothing, from one that resumed from the partial file.
 
 ---
 
