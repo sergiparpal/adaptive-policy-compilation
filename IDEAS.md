@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 9, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 11, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -200,7 +200,11 @@ a note. **The model as its own reviewer on that lever closed on December 9,
 reported, written up in `results_reviewer/`. The item it answers is struck in
 place, and the four that name it beside other work carry a note. **One thing
 its Stage C left free was read POST-RUN the same day**, and the item it answers
-is struck in place.
+is struck in place. **Three closed asks, asked again of a model of another
+family, closed on December 11, 2026**: `PLAN_FAMILY.md`, seven signed rows,
+five held, one with no value and one reported, written up in
+`results_family/`. The item it answers is struck in place, and the three that
+name another model carry a note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -212,6 +216,22 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **Another model, on three closed asks.** December 11, 2026,
+  `PLAN_FAMILY.md`, $2.2503. `tencent/hy3`, a model of another family, was
+  asked first match's plain question at level 3 with reasoning off and on, the
+  compile at every level, and the reviewer's plain question under level 1's
+  catalogue. Each went in its closed plan's bytes, beside deepseek asked again
+  in the same sessions.
+  - **Without reasoning it misapplied the 29 rules about as often as deepseek,
+    and by the same mechanism.** Compiled once, it wrote the policy.
+  - **Under the catalogue it read the policy's exception by security's line, as
+    deepseek did**, and its fifty answers beat both blind choices in no run. So
+    that reading is not deepseek's alone.
+  - **With reasoning on, its row has no value.** At ten answers it wrote the
+    queue inside a JSON key, which the closed protocol does not ask again.
+    Every answer the row read was right.
+
+  What it leaves is in its own section below. `results_family/`.
 - **The model as its own reviewer, on that lever.** December 9, 2026,
   `PLAN_REVIEWER.md`, $0.4234. The loop's own model, under level 1's catalogue
   and with reasoning on, was asked the queue of each of the 1,743 arriving
@@ -797,6 +817,83 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_FAMILY.md` opens and does not resolve
+
+Closed December 11, 2026. It asked `tencent/hy3`, a model of another family
+pinned to Tencent's fp8 endpoint, three closed asks. Each went in its closed
+plan's bytes and under its closed request, with only the model and the pin
+replaced:
+- **first match's plain question** at level 3, with reasoning off and on, at
+  `PLAN_FIRST_MATCH.md`'s 320 decisions;
+- **the compile** at every level, five asks a level;
+- **the reviewer's plain question** under level 1's catalogue, at the 1,743
+  arriving tickets in two passes, read through `PLAN_NESTED.md`'s lever on
+  `PLAN_CORRECTIONS.md`'s three L final bases.
+
+deepseek was asked again beside it, on DeepInfra's fp8 endpoint, in the same
+sessions. **The bill** was $2.2503 for 8,558 attempts, $1.7564 of it hy3's,
+and the five sessions took seven hours.
+
+hy3 came out where deepseek's records had. Without reasoning it misapplied the
+29 rules about as often, mostly naming the next matching rule's queue, at
+partly other rules. Compiled once, it wrote the policy. Under the catalogue it
+named `SECURITY_INCIDENT` at every ticket of the policy's exception, as deepseek
+had, and set aside the loop's rule for the exception; its fifty answers beat
+both blind choices in no run. So the reading of security's line is not
+deepseek's alone. With reasoning on, every answer the row read was right, and
+the row has no value: at ten answers hy3 wrote the queue inside a JSON key,
+which first match's protocol does not ask again. deepseek, asked again, crossed
+none of its records' lines. What that leaves:
+
+- **hy3 with reasoning on, asked again.** `FA-b`'s arm, under a protocol that
+  asks again an answer its validity refuses, as the reviewer's does. Calls.
+- **A more capable model.** hy3 is of deepseek's class. *Prior to the four
+  rungs* asks for a more capable model with the model as the only variable.
+  Calls.
+- **A third family.** Two families that agree are not every family. Calls.
+- **The provider.** hy3's one endpoint is its maker's, so here the family and
+  the provider are one variable. Calls, once another provider serves it.
+- **A loop with another model as its proposer.** No base here is hy3's.
+  Whether another model partitions as deepseek does is `ARBITRATION_REPORT.md`
+  §9's question. Calls, and a plan.
+- **The other rows, for hy3.** `FM-a` to `FM-c`, `FM-f`, `G-b` to `G-f` and
+  `RV-b` to `RV-e` were not adjudicated for it, and `RV-d`'s comparators were
+  not asked of it. Those that read the compiles or the reviewer's answers
+  beside comparators the tree holds are free POST-RUN. Those that read the
+  naming arm or a loop take calls.
+- **Why hy3 names what it names.** Its reasoning is kept whole and not coded.
+  `reviewer/names.py`'s codebook could read it beside deepseek's. Free.
+- **More draws.** Two a prompt at temperature 0, and five compiles a level.
+  *Prior to the four rungs* asks for several sampling seeds, and they are met
+  only that far. Calls.
+
+Lessons it leaves:
+
+- **A protocol carried to a new model carries its validity.** First match's
+  protocol asks again only an answer that does not parse, and §0's validity
+  reads one field. hy3 wrote the queue inside a JSON key at ten answers, and
+  the row lost its value though every answer it read was right. The smoke
+  run's nine asks a model had not shown it. A plan that asks a new model under
+  a closed protocol should ask again every answer its validity refuses, as the
+  reviewer's protocol does, or say in §0 what an answer of another form does to
+  its rows.
+- **Ask the reference again beside the new model.** deepseek, asked in the same
+  sessions, moved a little from its records and crossed no line, so the family
+  rows read against a reference of the same days. A plan that sets a new model
+  beside closed records should ask the old one again on the same days, as this
+  one did.
+- **A pinned provider's price can move by the hour.** Tencent billed hy3 at a
+  larger share of its listing from midnight UTC, and nothing in the records
+  says why. A plan that prices a pin from its smoke run should read the bills
+  by hour as well as by generation id.
+- **A new model's pace is its own.** §1 said hy3's was unknown, and expected
+  three to eight hours. hy3 reasoned about twice as long as deepseek and
+  answered about five times slower, and each of the reviewer's passes took
+  about three hours, four asks at a time. A plan that adds a model should price
+  its time from that model's smoke calls, and say how few they are.
+
+---
+
 ## What `PLAN_REVIEWER.md` opens and does not resolve
 
 Closed December 9, 2026. It asked the loop's own model, pinned to DeepInfra's
@@ -836,9 +933,12 @@ than half, and almost never at those of `T3_ENGINEERING`, `ACCOUNT_MANAGER` and
   tree's prompts have moved it (`FINDINGS_PRIMACY.md`, `FINDINGS_CAUSE.md`,
   `FINDINGS_DECIDED.md`). Whether the model defers to it is a plan of its own.
   Calls.
-- **Another model.** The plan read self-review. A reviewer of another family,
+- ~~**Another model.**~~ **Run on 2026-12-11 as `PLAN_FAMILY.md`**, and moved
+  to *No longer here*. The plan read self-review. A reviewer of another family,
   under the same catalogue, would say whether the reading of the line on
-  security is the catalogue's or the model's. Calls.
+  security is the catalogue's or the model's. `tencent/hy3` read it as deepseek
+  did, at every ticket of the exception, in both passes (`FA-f` holds). Two
+  families that agree are evidence for the catalogue, and not every family.
 - ~~**Why the model names what it names.**~~ **Read POST-RUN on 2026-12-09,
   and free** (`FINDINGS_REVIEWER.md`, *One thing Stage C left free*). By the
   line an attribute evokes, and nothing the catalogue does not say. At the
@@ -3671,6 +3771,9 @@ partitions. What that leaves:
 - **Another manual, another model.** One prose manual, written by the hand that
   wrote the policy, and one model, with eight providers behind its name. This
   is `ARBITRATION_REPORT.md` §9.1's limit, for prose.
+  **[NOTE 2026-12-11]** `PLAN_FAMILY.md` asked another model, of another
+  family, three closed asks under this manual's level 3 and level 1's
+  catalogue. The manual is still one.
 - **A text that numbers its rules invites the proposer to cite them.** Level
   3's rules carried their identifiers, and the proposer declared priority
   against them as if they were the base's. A plan that hands a model a numbered
@@ -5394,6 +5497,8 @@ it is pre-registrable, because none of its figures exists:
 - **A second domain.** The first objection a reader raises is one synthetic
   policy and one model. Another model is listed under *Prior to the four
   rungs*; another domain is not. It splits in two:
+  **[NOTE 2026-12-11]** Another model has since been asked, of three closed
+  asks, in `PLAN_FAMILY.md`. Another domain still has not.
   - **The engine's half needs no LLM.** Step 0 under specificity, how often
     broad overrides sit above narrow rules, and ordering from labels all run on
     any first-match rule set. That would answer the clause §9.1 of
@@ -6620,6 +6725,8 @@ full run's file (`harness/record_guard.py`).
 
 Of this list, the only thing that has been touched is the empirical impasse, and
 only in part. The rest is exactly where it was.
+**[NOTE 2026-12-11]** The comparison with another model has since been touched
+too, in part, by `PLAN_FAMILY.md`: see its item below.
 
 - Novelty rung: new attributes or values halfway through the corpus
 - Concept drift: the hidden policy changes at t=N/2 -> does it retire rules?
@@ -6632,6 +6739,10 @@ only in part. The rest is exactly where it was.
 - Comparison run with a more capable model, with the MODEL as the only variable
   (same seed, same prompt, same schema, same corpus). Requires averaging several
   sampling seeds: the proposer is not deterministic at temperature 0.
+  **[NOTE 2026-12-11] Run in part by `PLAN_FAMILY.md`**, with a model of
+  another family and of the same class, `tencent/hy3`, on three closed asks
+  and no loop. The model and its pin were the only variables, and each prompt
+  was asked twice. A more capable model is still not asked (its §12, item 1).
 - Compiler to ASP (clingo) keeping the same input schema
 - Promotion by directed test-case generation (independent generator)
 - Full cost accounting -> is there an optimal base size?

@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 10, 2026. **Not a history** — that is the four
+What is known, as of December 11, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -42,8 +42,9 @@ What is known, as of December 10, 2026. **Not a history** — that is the four
 [`results_questions/FINDINGS_QUESTIONS.md`](results_questions/FINDINGS_QUESTIONS.md),
 [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
 [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
-[`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md) and
-[`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
+[`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
+[`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md) and
+[`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -120,7 +121,10 @@ rules it keeps, in `PLAN_NESTED.md`**: seven more, closed on 2026-12-07 — plus
 more, closed on 2026-12-08 — plus **that lever, asked again where one answer
 decides a unit, in `PLAN_AGAIN.md`**: seven more, closed on 2026-12-08 — plus
 **that lever, answered by the loop's own model as its reviewer, in
-`PLAN_REVIEWER.md`**: six more, closed on 2026-12-09.
+`PLAN_REVIEWER.md`**: six more, closed on 2026-12-09 — plus **three closed
+asks, first match, the compile and the reviewer, asked again of a model of
+another family beside the loop's own, in `PLAN_FAMILY.md`**: seven more, closed
+on 2026-12-11.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -916,6 +920,34 @@ third recovers 61% of what full supervision buys, on corpus test.
 > It named the policy's queue at 801 and 807 of the 1,743 tickets in its two
 > passes, and in pass 1 at 11, 13 and 14 of the fifty the lever asked first.
 > [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md).
+>
+> **[NOTE 2026-12-11] Asked of a model of another family, three closed asks
+> came out as they had for the loop's own model.**
+> [`PLAN_FAMILY.md`](PLAN_FAMILY.md) asked `tencent/hy3`, pinned to Tencent's
+> fp8 endpoint, the bytes of first match's plain question, the compile and the
+> reviewer, under their closed requests. deepseek was asked again beside it, on
+> DeepInfra's fp8 endpoint, in the same sessions. The 8,558 attempts cost
+> $2.2503, $1.7564 of it hy3's.
+> - **The reference has not moved** (`FA-a` holds). deepseek was right at all
+>   640 answers with reasoning on and at 0.7328 without, wrote the policy in
+>   every `C_3` compile, and its fifty answers lie under the line in every L
+>   run.
+> - **Without reasoning, hy3 misapplies the 29 rules too** (`FA-c` holds, the
+>   bet): 0.7234, mostly naming the next matching rule's queue, at partly other
+>   rules than deepseek's. **Compiled once, it writes the policy** (`FA-d`
+>   holds).
+> - **With reasoning on, its row has no value** (`FA-b` unadjudicable). At 10 of
+>   its 342 answers it wrote the queue inside a JSON key, which §0's validity
+>   does not read and first match's protocol does not ask again. Those carry 18
+>   of the 320 decisions. At the 302 read, it was right at all 604 answers.
+> - **Under the catalogue it reviews the exception by security's line**
+>   (`FA-f` holds), at all 51 tickets in both passes, as deepseek did. So its
+>   fifty answers beat both blind choices in no run (`FA-e` holds): 0.6635,
+>   0.6779 and 0.6757, against 0.7495, 0.6861 and 0.6783.
+>
+> `PLAN_REVIEWER.md`'s reading of the line on security is not deepseek's alone.
+> Two families read it the same way, which is not every family.
+> [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md).
 
 ---
 
@@ -964,7 +996,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and seventy-nine rows have been signed before the figures they name existed. This
+**Two hundred and eighty-six rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1038,7 +1070,8 @@ a count behind it.
 | **ER** · the nested rules' lever, answered by a reviewer who errs (§0 of `PLAN_ERRING.md`) | 7 | 6 | **2** | 0 | 4 | 1 |
 | **AG** · the nested rules' lever, asked again where one answer decides a unit (§0 of `PLAN_AGAIN.md`) | 7 | 6 | **5** | 0 | 1 | 1 |
 | **RV** · the nested rules' lever, answered by the loop's own model (§0 of `PLAN_REVIEWER.md`) | 6 | 5 | **4** | 0 | 1 | 1 |
-| **total** | **279** | **234** | **92** | **2** | **140** | **41** |
+| **FA** · three closed asks, asked of a model of another family (§0 of `PLAN_FAMILY.md`) — *one row replicates closed threads' figures* | 7 | 5 | **0** | 0 | 5 | 1 |
+| **total** | **286** | **239** | **92** | **2** | **145** | **42** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1064,12 +1097,12 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
 `RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
 `QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`, `ER-a`, `ER-b`, `ER-e`,
-`ER-f`, `AG-c`, `RV-c`.
+`ER-f`, `AG-c`, `RV-c`, `FA-a`, `FA-c`, `FA-d`, `FA-e`, `FA-f`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
-`RV-f`.
+`RV-f`, `FA-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1093,6 +1126,12 @@ none: the catch-all, written over the space at its first ticket or its second,
 left no impasse after it, and none before it fell at those defaults. It is in
 the *signed* column and out of the *adjudicated* one, beside `I-b`, `E-c` and
 `CA-e`.
+**`FA-b` is the fifth, by a rule §0 settled before the signature.** §0 gives
+the row no value if more than one in twenty of its decisions lack both passes'
+valid answers. Eighteen of the 320 did: at ten of its answers hy3 wrote the
+queue inside a JSON key, which §0's validity does not read and first match's
+protocol does not ask again. It is in the *signed* column and out of the
+*adjudicated* one, beside `I-b`, `E-c`, `CA-e` and `MS-a`.
 **Dead zone: `R-b` and `C-a`** — a row landing between its band and its
 refutation line, which is a drafting defect and not a result. **`D` has none**,
 because after those two the D entry declared every band's edges to be its own
@@ -1104,16 +1143,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 92 of 234 = **39.3%**
-refuted; without them, 90 of 228 = **39.5%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 92 of 239 = **38.5%**
+refuted; without them, 90 of 233 = **38.6%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
-0.2 points the flattering way, which is exactly why saying so is not optional.
+0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 92 of 227 = **40.5%** and 90
-of 221 = **40.7%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 92 of 232 = **39.7%** and 90
+of 226 = **39.8%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1462,6 +1501,24 @@ of 221 = **40.7%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is still 0.2 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-11] Recomputed with the `FA` thread, in the same commit as its
+> row.** Seven rows were signed and five adjudicated: five held, none thinly,
+> and none refuted. One was reported, and one is signed and not adjudicated,
+> like `CA-e` and `MS-a`. None of its bands was set on a development set.
+> - **One of its rows is a replication.** `FA-a` asks deepseek again, on new
+>   days and for two of its asks a new provider, on the lines its records had
+>   met: `FM-e`'s, `G-a`'s, `RV-a`'s and the reading of the exception's tickets.
+>   §0 of `PLAN_FAMILY.md` says its expectation was a reading of those records,
+>   and the row's mark says so.
+> - **It stays in every ratio.** It was signed before its own figures existed.
+> - **The other five read closed lines on a model nothing had asked.** Each
+>   carries a closed row's statistic and line to hy3, and `FA-e` exchanges
+>   `RV-a`'s band and refutation, as §0 says.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is now 0.1 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1549,7 +1606,9 @@ which owns all seven; and `AG` from
 [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
 which owns all seven; and `RV` from
 [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
-which owns all six.
+which owns all six; and `FA` from
+[`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+which owns all seven.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
 > closed after it, from `H` on 2026-10-17 to `Z` on 2026-10-20, each moved the
@@ -4799,6 +4858,25 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
 
      [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
      *One thing Stage C left free*.
+     **[NOTE 2026-12-11] And another model, measured by `PLAN_FAMILY.md`.**
+     `tencent/hy3`, a model of another family, was asked the bytes of three
+     closed asks beside deepseek, in the same sessions.
+     - **As a reviewer under the catalogue it read the exception by security's
+       line, as deepseek did** (`FA-f` holds), and its fifty answers beat both
+       blind choices in no run (`FA-e` holds). So the reading is not
+       deepseek's alone, and §0 reads it as the catalogue's.
+     - **Without reasoning it misapplied the 29 rules too** (`FA-c` holds, the
+       bet), **compiled once it wrote the policy** (`FA-d` holds), **and with
+       reasoning on its row has no value** (`FA-b` unadjudicable): it wrote the
+       queue inside a JSON key at 10 of 342 answers, and every answer the row
+       read was right.
+     - **What is open now**: why hy3 names what it names is free, read with
+       `reviewer/names.py`'s codebook. A model of a third family or of greater
+       capability, hy3 with reasoning on under a protocol that asks again an
+       answer its validity refuses, and a loop with hy3 as proposer take
+       calls.
+
+     [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md).
 
    All three are read above.
 
@@ -4889,6 +4967,14 @@ records inherits it.
     since `PLAN_REUSE.md`.
   - **As next work.** No thread asked another model. `IDEAS.md` carries it
     once, as *Another model* under `PLAN_REVIEWER.md`.
+  - **[NOTE 2026-12-11] One thread has since asked another.**
+    `PLAN_FAMILY.md` asked `tencent/hy3`, of another family, three closed
+    asks, beside deepseek on the same days: first match, the compile and the
+    reviewer
+    ([`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md)).
+    Every other record names deepseek alone. No loop has run with another
+    model as its proposer, and no model of greater capability has been asked.
+    Its FINDINGS states both limits.
 - **One hidden policy and one corpus.** Every record answers the same policy,
   on the same seeded corpus or its case space, which hard rules 1 and 4 of
   [`CLAUDE.md`](CLAUDE.md) keep fixed.
@@ -4906,6 +4992,8 @@ records inherits it.
     providers. `PLAN_MANUAL.md` states eight.
   - **Pinned** from `PLAN_QUEUE_ALONE.md` on: Baidu up to `PLAN_CHANNEL.md`,
     and DeepInfra's fp8 endpoint from `PLAN_PLACEMENT.md` on.
+    `PLAN_FAMILY.md` pinned hy3 to Tencent's fp8 endpoint, its maker's and its
+    only one, so there the family and the provider are one variable.
   - **What a pin means.** A pinned thread's rows are one provider's. Few
     readings set two providers side by side. Two that do are `PLAN_APPLY.md`'s
     rows, read POST-RUN within Baidu's answers, and `PLAN_PLACEMENT.md`'s
