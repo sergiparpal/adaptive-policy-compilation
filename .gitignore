@@ -127,3 +127,6 @@ results_missing/*.partial.jsonl
 results_reviewer/*.partial.jsonl
 # And the smoke run and the five sessions of PLAN_FAMILY.md (family/ask.py).
 results_family/*.partial.jsonl
+# And the smoke runs, the runs and the at-once sessions of PLAN_HANDED.md
+# (handed/run.py, handed/ask.py).
+results_handed/*.partial.jsonl
