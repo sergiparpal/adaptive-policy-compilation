@@ -900,6 +900,11 @@ none of its records' lines. What that leaves:
   hy3 reasoned in English at every ticket the list's first eight rules govern,
   and no clause read it. Free on the records: first match's reasonings, with a
   codebook built for them.
+- **Why the security keyword and off hours call the English register.** Under
+  the reviewer's question both move hy3's register, and the ticket's language
+  does not. Nothing read says what in those tickets does. Free on the records,
+  as far as the tickets and the reasoning go; a test that changes them takes
+  calls.
 - **Whether the register moves the queue.** The register is drawn within its
   cell, and off hours hy3's English answers named `T2_TECHNICAL` less than its
   Spanish ones at the same groups. Whether a register asked for names other
