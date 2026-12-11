@@ -2828,6 +2828,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m family.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m family.score                         # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m family.names                         # POST-RUN: why hy3 names what it names
+    PYTHONHASHSEED=0 python3 -m family.readings                      # POST-RUN: the closed rows for hy3, its language, and where it erred elsewhere
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, never side by side
 
@@ -2880,6 +2881,18 @@ each model's development set before trusting a shared code. **And a difference
 in a reason read on one pass is one draw of each model**: the ladder, T2 before
 T3, set hy3 apart from deepseek on pass 1, and the clause drafted on it failed
 on pass 2.
+
+**Read POST-RUN, the closed rows read for hy3 come out as deepseek's, but one,
+and its register is drawn.** `family/readings.py` read four closed rows for hy3
+with their closed rules. The reviewer's came out as on deepseek's records, and
+under the catalogue its compile recalled the account manager where deepseek's
+does not. The security keyword and off hours call its English register, and
+within its cell a ticket's register is a draw. Elsewhere both families named by
+the line an attribute evokes, and parted where no line names the ticket's
+attributes. **A reading carried to another prompt carries its prompt**: two
+clauses carried what the reviewer's question showed of the register to first
+match's prompt, and both failed. **And take chance agreement within the cells
+that move a draw**, before reading a ticket's agreement with itself as its own.
 
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,

@@ -4895,6 +4895,30 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
 
      [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
      *One thing Stage C left free*.
+     **[NOTE 2026-12-11, later still] Three more things, read POST-RUN.**
+     - **The closed rows, read for hy3 with their closed rules, come out as on
+       deepseek's records, but one.** `RV-b` and `RV-e` are refuted for both
+       models in every run, and `RV-c` holds for both, thinly: their errors cost
+       the lever more than as many placed at random. Read for hy3, `G-b` holds,
+       thinly, where it is refuted for deepseek: under the catalogue hy3's
+       compile recalls `ACCOUNT_MANAGER` where its compile under the bare names
+       does not. None is a signed row.
+     - **hy3's register is drawn from the prompt and the ticket.** Under the
+       reviewer's question the security keyword and off hours call English,
+       and the ticket's language does not. Within its cell, a ticket asked
+       twice keeps its register barely more than chance would. Under first
+       match's level-3 prompt hy3 reasoned mostly in English, and at every
+       ticket the list's first eight rules govern.
+     - **Elsewhere, both families named by the line an attribute evokes, at the
+       same tickets**: on-call at severity 1, the billing specialist at
+       billing. They parted at a free account's ticket of severity 3, where hy3
+       named `T2_TECHNICAL` at 100 of 127 and deepseek `T1_GENERAL` at 78.
+     - **What is open now**: why the prompt moves the register, and the
+       tickets of `t2_low`, are free. Whether a register asked for moves the
+       queue takes calls. The rest is as above.
+
+     [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+     *Three more things Stage C left free*.
 
    All three are read above.
 

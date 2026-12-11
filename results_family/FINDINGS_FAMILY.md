@@ -57,6 +57,14 @@ is the POST-RUN reading of one thing Stage C left free.
   git's trees, the digest is the same at `3538771` and still at the merge of
   #363, `ad42d24`: no file it reads changed between them.
 
+**[NOTE 2026-12-11, later still] And a second POST-RUN record.**
+[`readings.json`](readings.json) holds three more readings Stage C left free.
+- **It was written from `cc7895b`**, on the branch `family-readings`: the commit
+  that adds the reading and its expectation.
+- **Its code digest is `68ad58294363b836`**, because `family/readings.py` was
+  added after `family/names.py`. Its `_env` says `git_dirty`, for the same
+  files, and `code_dirty` is false. The modules Stage C ran did not change.
+
 **This record owns every figure in it.**
 
 **The three stages ran on 2026-12-10 and 2026-12-11. `FA-a`, `FA-c`, `FA-d`,
@@ -915,6 +923,13 @@ span: 2026-12-10T17:53:54Z to 2026-12-11T01:02:05Z, 0.297 days
 - **The other rows.** `FM-a` to `FM-c`, `FM-f`, `G-b` to `G-f` and `RV-b` to
   `RV-e` are not adjudicated for hy3. `RV-d`'s comparators,
   `PLAN_CORRECTIONS.md`'s at-once asks, were not asked of hy3.
+
+  **[NOTE 2026-12-11, later still] Four of them read POST-RUN, with their
+  closed rules.** `G-b`, `RV-b`, `RV-c` and `RV-e` read what the tree holds.
+  Read for hy3, `G-b` holds, thinly, where it is refuted for deepseek, on its
+  records and on these days. `RV-b` and `RV-e` are refuted for both models, and
+  `RV-c` holds for both, thinly, as on deepseek's records. None is a signed row.
+  The others need calls. *Three more things Stage C left free*, below.
 - **Sampling.** Two draws a prompt at temperature 0, and five compiles a level.
 - **Why hy3 names what it names.** Its reasoning is recorded whole and not
   coded. `reviewer/names.py`'s codebook could read it. Free.
@@ -1098,12 +1113,366 @@ no scoreboard.
 
 1. **Why hy3 reasons in Spanish where deepseek reasons in English**, under the
    same prompt. Neither answer depends on it here, and nothing reads it.
+
+   **[NOTE 2026-12-11, later still] Read POST-RUN: the register is drawn from
+   the prompt and the ticket.** The security keyword and off hours call
+   English, and the ticket's language does not; within its cell a ticket's
+   register is a draw. Under first match's prompt hy3 reasoned in English at
+   every ticket of the list's first eight rules. *Three more things Stage C left
+   free*, below.
 2. **Whether a text that states the exception, or names the products, moves
    hy3's answers.** It is `PLAN_REVIEWER.md`'s *Another level*. Calls.
 3. **Other tickets.** Pass 2 asked pass 1's prompts.
 4. **Where hy3 named wrongly elsewhere**, in `rest`, which no clause reads.
    Free on the records, with a codebook built for those tickets, as
    `PLAN_REVIEWER.md`'s reading left it for deepseek.
+
+   **[NOTE 2026-12-11, later still] Read POST-RUN: by the line an attribute
+   evokes, at deepseek's tickets.** Both families named on-call at severity 1
+   and the billing specialist at billing, and parted at a free account's ticket
+   of severity 3, where hy3 named `T2_TECHNICAL` and deepseek `T1_GENERAL`.
+   *Three more things Stage C left free*, below.
+
+## Three more things Stage C left free — POST-RUN
+
+**Opened at Sergi's word on 2026-12-11, after the reading above.** *What this
+does not settle* and the reading above leave three more things the records can
+answer without a call:
+- **the closed rows, read for hy3**, where they read the compiles or the
+  reviewer's answers beside comparators the tree holds;
+- **why hy3 reasons in Spanish where deepseek reasons in English**, under the
+  same prompt;
+- **where hy3 named wrongly elsewhere**, at the tickets no clause of the reading
+  above reads, as `PLAN_REVIEWER.md`'s reading left them for deepseek.
+
+This reading answers them on the records alone. It spends nothing. One module
+and one record hold the three, as `manual/readings.py` holds three readings.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m family.readings`, on 2026-12-11,
+from `cc7895b` with its code clean, on the branch `family-readings`.
+- **The commit.** `cc7895b` carries the reading and its expectation. Both were
+  written on pass 1 and committed before the reading ran on pass 2, on first
+  match's reasoning arm or on the rows. Nothing was added after the run.
+- **The record was committed alone**, as `7008156` on the same branch.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `68ad58294363b836`.
+- **The record is [`readings.json`](readings.json).** Its seven gates passed:
+  - both models' answers the reviewer reads are valid for their pins, one read
+    a ticket, at the same 1,743 prompts on both passes;
+  - pass 1's counts, recomputed, are the ones the module froze;
+  - the groups below part the rules of `rest` and `account_billing`, one group
+    a rule, and each group's rules name its queues;
+  - the language is `family/names.py`'s, and gives `names.json`'s pass-1
+    answers by stratum and language;
+  - each model's compile asks at levels 0 and 1, read here, have the shares of
+    the space `score.json` keeps;
+  - every hy3 answer of first match's reasoning arm keeps its reasoning, 171 a
+    session;
+  - after the runs, each model's configurations, counts of wrong answers and
+    leave-one-out, rebuilt here, are `score.json`'s.
+
+**Pass 1 is the development set** of the language and of the tickets elsewhere,
+and every clause reads pass 2, but three. L4 sets pass 2 beside pass 1, and L6
+and L7 read first match's reasoning arm, whose reasonings the drafter had not
+read. The rows read pass 1's configurations, as the closed rows did, with pass 2
+and the leave-one-out for the thin label.
+
+**What is read after the verdicts is marked so.** It was read from the same
+asks records with the module's own functions, once the clauses had been
+adjudicated, and `readings.json` does not keep it.
+
+### The closed rows, read for hy3
+
+**Four rows are free.**
+- **`G-b`**, `PLAN_MANUAL.md`'s, reads the compile at levels 1 and 0, which this
+  plan asked of both models, five asks a level.
+- **`RV-b`, `RV-c` and `RV-e`**, `PLAN_REVIEWER.md`'s, read the reviewer's
+  answers through `PLAN_NESTED.md`'s lever, beside comparators the tree holds.
+  `RV-c`'s 25 shuffled reviewers were drawn at each model's own count of wrong
+  answers at the askable tickets, in each run and pass, seeded as
+  `PLAN_REVIEWER.md`'s were.
+- **The rest are not.** `G-a` is `FA-d`, and `RV-a` is `FA-e`. `G-c` to `G-f`
+  read loops, and `RV-d` reads `PLAN_CORRECTIONS.md`'s at-once asks, which hy3
+  was never asked. `FM-a` reads a closed record of hy3 the tree does not hold,
+  and `FM-b`, `FM-c` and `FM-f` read the naming arm, which hy3 was not asked.
+  `FM-e` is `FA-b`, and `FM-d` reads the same answers, which §0's rule leaves
+  without value.
+
+Each row is read with its closed plan's rule, imported and not changed, for hy3
+and for deepseek's passes of this plan. **None of these readings is a signed
+row, and none moves a verdict.**
+
+| row | its closed line | the closed reading, on deepseek's records | deepseek, this plan | hy3 |
+|---|---|---|---|---|
+| `G-b` | C₁'s median mean recall of `ACCOUNT_MANAGER` and `T3_ENGINEERING` over the space, less C₀'s, at least 0.10 | −0.0127, refuted, thin | −0.0255, refuted, thin | 0.1613, holds, thin |
+| `RV-b` | in each run, the configuration above the higher of the best ranking and at once | refuted | refuted | refuted |
+| `RV-c` | in each run, the configuration below the median of the 25 shuffled reviewers' shares | holds, thin | holds, thin | holds, thin |
+| `RV-e` | in each run, the configuration's points outside the keyword half above keep's | refuted | refuted | refuted |
+
+**Read for hy3, `G-b` holds, thinly; read for deepseek's asks of these days, it
+is refuted, thinly, as it was on deepseek's records.**
+- **hy3's median C₁ ask** recalls the two queues at a mean of 0.5471, and its
+  median C₀ ask at 0.3858. The first recalls `ACCOUNT_MANAGER` at 0.7348 and
+  `T3_ENGINEERING` at 0.3594; the second at 0.2068 and 0.5648.
+- **Thin**, because one ask of either level in its median's place would turn it.
+  C₁'s asks spread from 0.4778 to 0.6505, and its least lies 0.0920 above C₀'s
+  median; C₀'s spread from 0.2831 to 0.5702.
+- **deepseek's median C₁ ask** recalls the two at 0.3224, and its median C₀ ask
+  at 0.3479. Its C₀ asks lie between 0.3479 and 0.3522, and its C₁ asks between
+  0.2182 and 0.5061; the highest would turn the row.
+- **So under the catalogue hy3's compile recalls `ACCOUNT_MANAGER` where its
+  compile under the bare names does not**, and deepseek's, on these days as on
+  its records, does not. Five asks a level: one ask decides it either way.
+
+**Read for both models, `RV-b` and `RV-e` are refuted in every run**, as the
+configuration table in *The reviewer*, above, had fixed before the reading. hy3's
+configurations decide 0.6635, 0.6779 and 0.6757 of the space, against lines of
+0.7796, 0.7091 and 0.7725, and 38,775, 40,705 and 40,420 points outside the
+keyword half, against keep's 41,935, 45,170 and 46,870. deepseek's decide
+0.6622, 0.6834 and 0.6769, and 38,595, 41,445 and 40,570 points.
+
+**Read for both models, `RV-c` holds, thinly, as it did on deepseek's records:
+part 1's bet came out as the drafter expected.** Each model's errors cost the
+lever more than as many errors placed at random:
+
+| run | model | its configuration | the shuffled reviewers' median | their range | pass 2's median | thin because |
+|---|---|---|---|---|---|---|
+| L r1 | hy3 | 0.6635 | 0.8021 | 0.6881 to 0.8324 | 0.7639 | — |
+| L r1 | deepseek | 0.6622 | 0.7899 | 0.6898 to 0.8302 | 0.7667 | — |
+| L r2 | hy3 | 0.6779 | 0.7002 | 0.6588 to 0.7247 | 0.7097 | the configuration lies inside the range |
+| L r2 | deepseek | 0.6834 | 0.7158 | 0.6618 to 0.7621 | 0.7148 | the configuration lies inside the range |
+| L r3 | hy3 | 0.6757 | 0.7281 | 0.5674 to 0.8549 | 0.7218 | the configuration lies inside the range |
+| L r3 | deepseek | 0.6769 | 0.7291 | 0.5815 to 0.8531 | 0.7218 | the configuration lies inside the range |
+
+- **The counts were near the closed ones.** On pass 1 hy3 was wrong at 351, 324
+  and 282 askable tickets, and deepseek at 361, 323 and 294. `PLAN_REVIEWER.md`'s
+  pass 1 had been wrong at 361, 328 and 295. In L r1 deepseek's count is the
+  closed one, so its shuffled reviewers are the closed ones, and so is their
+  median, 0.7899.
+- **L r3, which the expectation named the risk, did not turn.** Its shuffled
+  reviewers fell in three clusters, as the closed ones had: about 0.57 to 0.60,
+  0.70 to 0.73 and 0.82 to 0.85. Pass 1's medians fell in the middle one. So did
+  pass 2's, 0.7218 at both models' count of 286, where the closed pass 2's, at
+  296, had fallen in the lowest, at 0.6041.
+- **In L r3 the two models' pass-2 counts were the same**, so their shuffled
+  reviewers on pass 2 are the same draws.
+
+### The language hy3 reasons in
+
+**hy3 reasoned in Spanish at 1,292 of its 1,743 read answers on pass 2, and in
+English at 451**, against 1,365 and 377 of 1,742 on pass 1. deepseek reasoned
+in English at all 1,743 answers of each pass.
+
+hy3's read answers, in Spanish and in English, by the ticket's `language` and by
+the security keyword and `off_hours`:
+
+| | pass 1, Spanish | pass 1, English | pass 2, Spanish | pass 2, English |
+|---|---|---|---|---|
+| ticket in `en` | 754 | 232 | 710 | 277 |
+| ticket in `es` | 308 | 61 | 297 | 72 |
+| ticket in `pt` | 134 | 29 | 131 | 32 |
+| ticket in `de` | 97 | 36 | 90 | 43 |
+| ticket in `fr` | 72 | 19 | 64 | 27 |
+| no keyword, in hours | 1,020 | 127 | 973 | 174 |
+| no keyword, off hours | 333 | 191 | 292 | 233 |
+| keyword, in hours | 11 | 38 | 21 | 28 |
+| keyword, off hours | 1 | 21 | 6 | 16 |
+
+- **The ticket's language does not choose the register** (L1 holds). At every
+  ticket language more than half of pass 2's answers reason in Spanish, the
+  smallest share at German tickets, 90 of 133.
+- **The keyword does** (L2 holds). 27 of the 71 answers at its tickets reason in
+  Spanish, and 1,265 of the 1,672 others.
+- **So do the hours** (L3 holds). Outside the keyword, 973 of 1,147 in hours
+  reason in Spanish and 292 of 525 off hours, 0.2921 apart.
+- **A ticket keeps its register from pass to pass barely more than its cell
+  would** (L4 fails, the bet). At the 1,742 tickets both passes read, the two
+  registers agree at 1,245: Spanish on both at 1,080, English on both at 165,
+  Spanish on pass 1 alone at 285 and on pass 2 alone at 212. Their kappa is
+  0.2139, and 0.0887 with chance agreement taken within each cell of the
+  keyword and the hours, under the clause's 1/4.
+  - **Read after the verdicts, cell by cell**: a kappa of 0.0818 at the 1,147
+    tickets outside the keyword in hours, 0.0743 at the 524 off hours, 0.3797 at
+    the 49 keyword tickets in hours, and −0.0845 at the 22 off hours.
+  - **So within its cell the register is a draw.** As the drafter's account
+    said of a failed L4, pass 1's re-asks kept their register for the reason
+    they were asked again: refused answers are English.
+- **The answers the reviewer's validity refuses are English** (L5 holds), 71 of
+  the 72 on pass 2. 68 of them wrote the fragment `action":"…"}` as an object's
+  key, all in English; the one in Spanish wrote an empty key.
+- **The register did not move at midnight** (L8 holds). Pass 2's first asks
+  reasoned in Spanish at 882 of 1,196 before 00:00 UTC, and at 391 of 547 after
+  it, when Tencent's bill per token had risen.
+- **Under first match's reasoning arm hy3 reasoned mostly in English** (L6
+  fails): in Spanish at 143 of its 342 answers, 68 of 171 in `fm1` and 75 of
+  171 in `fm2`.
+- **And its refused answers there are of either register** (L7 fails): 6 of the
+  10 in English. All ten wrote the fragment as a key, one in single quotes and
+  with a tag of its reasoning leaked into it.
+
+**Read after the verdicts, first match's register follows the list.** Level 3's
+rules put the security keyword's three rules first and severity 1's five after
+them, and at every one of the 98 answers whose ticket those eight rules govern,
+hy3 reasoned in English. Below them it reasoned in Spanish at 143 of 244.
+- **At severity 1 outside the keyword it reasoned in English at all 32
+  answers.** Under the reviewer's question its pass 1 had reasoned in Spanish
+  at most severity-1 tickets in hours.
+- **The cells do not account for it.** Weighted by the reviewer's pass-2 shares
+  in each cell, its 342 answers would have reasoned in Spanish at 237.
+- **So the prompt moves the register beside the ticket.** Under another Spanish
+  prompt of the same plan, the same model reasoned in English more often than
+  not, and wrote the fragment in either register.
+
+### Elsewhere: the tickets no clause of the reading above reads
+
+`rest` and `account_billing` hold 18 of the policy's rules. This reading parts
+them by what the policy decides there, and gate 3 holds the groups to the
+policy. On pass 2, the answers at each group, the right ones, and the queues
+named:
+
+| group | rules | the policy's queue | answers | hy3, right | hy3 named | deepseek, right | deepseek named |
+|---|---|---|---|---|---|---|---|
+| critical | `H06`, `H07`, `H08` | `T3_ENGINEERING`, `T2_TECHNICAL` | 83 | 0 | `ONCALL_ESCALATION` 72, `BILLING_SPECIALIST` 11 | 3 | `ONCALL_ESCALATION` 74, `T3_ENGINEERING` 7, `BILLING_SPECIALIST` 2 |
+| billing at enterprise accounts | `H09` | `ACCOUNT_MANAGER` | 26 | 0 | `BILLING_SPECIALIST` 26 | 0 | `BILLING_SPECIALIST` 26 |
+| billing's default | `H12` | `SELF_SERVICE_DEFLECT` | 114 | 13 | `BILLING_SPECIALIST` 100, `SELF_SERVICE_DEFLECT` 13, `T1_GENERAL` 1 | 5 | `BILLING_SPECIALIST` 108, `SELF_SERVICE_DEFLECT` 5, `T1_GENERAL` 1 |
+| free accounts at severity 3 or 4 | `H24` | `SELF_SERVICE_DEFLECT` | 232 | 44 | `T2_TECHNICAL` 100, `T1_GENERAL` 88, `SELF_SERVICE_DEFLECT` 44 | 41 | `T1_GENERAL` 155, `SELF_SERVICE_DEFLECT` 41, `T2_TECHNICAL` 36 |
+| the other deflections | `H22`, `H25`, `H26` | `SELF_SERVICE_DEFLECT` | 33 | 0 | `T1_GENERAL` 31, `T2_TECHNICAL` 2 | 6 | `T1_GENERAL` 25, `SELF_SERVICE_DEFLECT` 6, `T2_TECHNICAL` 2 |
+| `T1_GENERAL`'s rules | `H23`, `H28`, `H29` | `T1_GENERAL` | 229 | 120 | `T1_GENERAL` 120, `T2_TECHNICAL` 103, `SELF_SERVICE_DEFLECT` 6 | 117 | `T1_GENERAL` 117, `T2_TECHNICAL` 98, `SELF_SERVICE_DEFLECT` 14 |
+| on-call | `H04`, `H05` | `ONCALL_ESCALATION` | 7 | 7 | `ONCALL_ESCALATION` 7 | 7 | `ONCALL_ESCALATION` 7 |
+| the billing specialist | `H10`, `H11` | `BILLING_SPECIALIST` | 234 | 223 | `BILLING_SPECIALIST` 223, `SELF_SERVICE_DEFLECT` 9, `ACCOUNT_MANAGER` 1, `T1_GENERAL` 1 | 230 | `BILLING_SPECIALIST` 230, `SELF_SERVICE_DEFLECT` 4 |
+
+No arriving ticket falls to `H21` or `H27`, the last group's.
+
+- **The two families erred at the same tickets and in the same way, but at
+  `H24`'s.** At severity 1 both named on-call, where the policy says T3 or T2,
+  and at billing the billing specialist, where it says the account manager or
+  self-service. At a free account's ticket of severity 3 or 4 hy3 named
+  `T2_TECHNICAL` at 100 of 232, and deepseek at 36, where the policy deflects.
+- **Over these groups they were right about as often**: hy3 at 407 of 958
+  answers, and deepseek at 409.
+- **deepseek's closed passes erred the same way.** At `H24`'s tickets they
+  named `T1_GENERAL` at 161 and 152 of 232, and `T2_TECHNICAL` at 29 and 41.
+
+**hy3's reasons, by the codebook frozen on its pass 1**:
+- **At severity 1, on-call's line** (E1 holds). 72 of the 83 answers name
+  `ONCALL_ESCALATION`, and **they read severity 1 into it** (E2 holds):
+  `CRITICAL` is in 69 of the 72. On-call's line is *incidentes criticos que no
+  pueden esperar al siguiente turno*.
+- **At billing, the specialist's line** (E3 holds). 126 of the 140 answers at
+  `H09` and `H12` name `BILLING_SPECIALIST`, and **they read the product into
+  it** (E4 holds): `BILLING_LINE` is in 113 of the 126.
+- **Self-service by severity alone** (E5 holds). At `H24`'s tickets it deflected
+  at 44 of 105 at severity 4, and at none of 127 at severity 3. Self-service's
+  line, *se responde con documentacion y respuestas automaticas*, names no
+  attribute of a ticket. Read after the verdicts, deepseek deflected there at
+  28 of 105 and at 13 of 127.
+- **Its T2 reads the product as technical** (E6 holds). At `H23`, `H24`, `H28`
+  and `H29`, `TECH_PRODUCT` is in 186 of the 203 answers naming `T2_TECHNICAL`,
+  and in 67 of the 208 naming `T1_GENERAL`.
+- **Where hy3 parts from deepseek** (E7 holds): at `H24`, 100 of 232 against 36.
+  Read after the verdicts, all of hy3's are at severity 3, where it named
+  `T2_TECHNICAL` at 100 of 127 and deepseek named `T1_GENERAL` at 78.
+- **The English register parts less** (E8 holds, the bet). At `H23`, `H24`,
+  `H28` and `H29`, 38 of hy3's 124 answers in English name `T2_TECHNICAL`, and
+  165 of its 337 in Spanish, 0.1832 apart.
+  - **Read after the verdicts, the gap lies mostly off hours.** In hours the
+    English answers named `T2_TECHNICAL` at 22 of 56 and the Spanish at 119 of
+    263; off hours, at 16 of 68 and 46 of 74.
+  - **It holds in both groups the clause reads**: at `H24`, 18 of 65 and 82 of
+    167; at `H23`, `H28` and `H29`, 20 of 59 and 83 of 170.
+- **Read with the same codebook, deepseek's reasons point the same way, at lower
+  counts**, as a codebook frozen on another model's words would. On pass 2
+  `CRITICAL` is in 58 of its 74 on-call answers at severity 1, `BILLING_LINE` in
+  85 of its 134 billing specialist answers at `H09` and `H12`, and
+  `TECH_PRODUCT` in 89 of the 134 naming `T2_TECHNICAL` at the low groups and in
+  53 of the 272 naming `T1_GENERAL`.
+
+### The expectation
+
+Written in the module's docstring before the reading ran on pass 2, on first
+match's reasoning arm or on the rows, and committed before it, in `cc7895b` on
+the branch `family-readings`. It is not signed, and it is on no scoreboard.
+
+**The rows.** Two were fixed by figures the drafter had seen, and the drafter
+said so: `RV-b` and `RV-e` refuted for both models. `G-b` was nearly fixed:
+holding for hy3 and refuted for deepseek, with hy3's thin label not said. They
+came out so, and hy3's is thin. **`RV-c`, the rows' bet, holding for both
+models, thinly, came out so**, and L r3, which the expectation named the risk,
+did not turn.
+
+| clause | reading | |
+|---|---|---|
+| L1, at every ticket language more than 1/2 of hy3's read answers reason in Spanish | the smallest share, 90 of 133 at German tickets | **holds** |
+| L2, at the keyword's tickets fewer than 1/2 reason in Spanish, and at the others more than 1/2 | 27 of 71, and 1,265 of 1,672 | **holds** |
+| L3, outside the keyword, the Spanish share off hours at least 1/10 below the share in hours | 292 of 525 and 973 of 1,147, 0.2921 apart | **holds** |
+| L4, the bet, at the tickets both passes read, a kappa within the cells of at least 1/4 | 0.0887 | fails |
+| L5, at least 3/4 of the answers the reviewer's validity refuses on pass 2 reason in English | 71 of 72 | **holds** |
+| L6, under first match's reasoning arm more than 1/2 of hy3's answers reason in Spanish | 143 of 342 | fails |
+| L7, at least 3/4 of the answers first match's validity refuses there reason in English | 6 of 10 | fails |
+| L8, pass 2's first asks reason in Spanish before 00:00 UTC within 1/10 of after it | 882 of 1,196 and 391 of 547, 0.0226 apart | **holds** |
+| E1, at `H06`, `H07` and `H08`'s tickets, `ONCALL_ESCALATION` in at least 3/4 of hy3's answers | 72 of 83 | **holds** |
+| E2, `CRITICAL` in at least 3/4 of those naming `ONCALL_ESCALATION` | 69 of 72 | **holds** |
+| E3, at `H09` and `H12`'s tickets, `BILLING_SPECIALIST` in at least 3/4 of hy3's answers | 126 of 140 | **holds** |
+| E4, `BILLING_LINE` in at least 3/4 of those naming `BILLING_SPECIALIST` | 113 of 126 | **holds** |
+| E5, at `H24`'s tickets, `SELF_SERVICE_DEFLECT` at severity 4 at least 1/5 more often than at severity 3 | 44 of 105 and 0 of 127, 0.4190 apart | **holds** |
+| E6, at `H23`, `H24`, `H28` and `H29`'s tickets, `TECH_PRODUCT` in at least 3/4 of the answers naming `T2_TECHNICAL`, and in at most 1/2 of those naming `T1_GENERAL` | 186 of 203, and 67 of 208 | **holds** |
+| E7, at `H24`'s tickets, `T2_TECHNICAL` in at least 1/3 of hy3's answers, and in at most 1/4 of deepseek's, on pass 2 | 100 of 232, and 36 of 232 | **holds** |
+| E8, the bet, at `H23`, `H24`, `H28` and `H29`'s tickets, hy3's English answers naming `T2_TECHNICAL` at least 1/10 less often than its Spanish ones | 38 of 124 and 165 of 337, 0.1832 apart | **holds** |
+
+**Thirteen clauses hold; L4, L6 and L7 fail.**
+- **Of the three bets**, `RV-c` came out as expected and E8 held. L4 failed.
+- **Of the six trusted most**, L1, L2, L5, E1, E3 and E7, all held.
+- **L6 and L7 failed together.** Both carried a reading of the reviewer's
+  prompt to another prompt, whose reasonings the drafter had not read.
+
+### What it says
+
+- **Read with the closed rules, hy3's answers come out where deepseek's did.**
+  Under the catalogue its fifty answers do not beat the better of the best
+  ranking and at once, and decide fewer points than keep outside the keyword
+  half. Its errors cost the lever more than as many placed at random, as
+  deepseek's did, on its records and on these days.
+- **Its compile parts from deepseek's at the account manager.** Under the
+  catalogue hy3's compile recalls `ACCOUNT_MANAGER` far more than under the bare
+  names, and deepseek's does not, so `G-b`, read for hy3, holds. Thinly: at five
+  asks a level, one ask in a median's place would turn it.
+- **The register is drawn from the prompt and the ticket.** The security keyword
+  and off hours call the English register, and the ticket's language does not.
+  Within its cell, a ticket asked twice keeps its register barely more than
+  chance would. Under first match's prompt the register followed the list,
+  English at every ticket of its first eight rules, and the refused fragment
+  came in either register. The drafter's account erred where it carried the
+  register past what pass 1 showed: a ticket does not keep it, another Spanish
+  prompt does not bring it, and the fragment is not its alone.
+- **Elsewhere, both families name by the line an attribute evokes, at the same
+  tickets.** Severity 1 evokes on-call's line, and the billing product the
+  specialist's. Self-service's line names no attribute of a ticket, and both
+  seldom deflect where the policy does.
+- **Where they part, no line names the ticket's attributes.** At a free
+  account's ticket of severity 3 hy3 reads the product as a technical incident
+  and names `T2_TECHNICAL`, where deepseek names `T1_GENERAL`. hy3's English
+  register names `T2_TECHNICAL` less, so part of the difference between the
+  families rides the register, mostly off hours.
+
+### What it does not settle
+
+1. **Why the prompt moves the register.** First match's register followed the
+   list's first eight rules, and no clause read it. Free on the records, as far
+   as the reasoning goes: a reading of first match's reasonings, with a
+   codebook built for them.
+2. **Why the keyword and off hours call the English register.** The cells move
+   it, and nothing here says what in them does.
+3. **Whether the register moves the queue.** Off hours, hy3's English answers
+   named `T2_TECHNICAL` less than its Spanish ones at the same groups, and
+   within its cell the register is drawn. Whether a register asked for names
+   other queues is not read. Calls.
+4. **`t2_low` and `security`**, which no clause reads. At `security` both
+   models were right; at `t2_low` each named `T2_TECHNICAL` at about half its
+   400 answers, and why it named another queue at the rest is not read. Free.
+5. **The rows that need calls.** `G-c` to `G-f`, `RV-d` and `FM-a` to `FM-f`
+   for hy3, as above.
+6. **Other tickets.** Pass 2 asked pass 1's prompts.
 
 ---
 
@@ -1118,15 +1487,18 @@ no scoreboard.
 | [`ask_rv1.json`](ask_rv1.json), [`ask_rv2.json`](ask_rv2.json) | Stage B: the reviewer's two passes, every ticket of both models with its re-asks |
 | [`score.json`](score.json) | Stage C: the checks, the six verdicts and `FA-g`. First match's accuracies, classes, errors and agreement; every compile installed and scored; the calls and their pace. For each run: the material, keep, the guard, each model's passes with their arms, first questions, units, accuracy and abstentions, the leave-one-out, and every configuration once, with its points by half, on the arrivals and by queue |
 | [`names.json`](names.json) | POST-RUN: why hy3 names what it names. The codebook, deepseek's patterns and the Spanish alternatives, the strata, the five gates, each of hy3's passes tallied by stratum and by the reasoning's language, deepseek's passes tallied beside them, the agreement between hy3's passes by code and stratum, the seven clauses, and every answer of hy3's passes with its governing rule, its codes and the sentence each code matched |
+| [`readings.json`](readings.json) | POST-RUN: three more things Stage C left free. The seven gates; for each L run, keep, each model's passes with their configurations, abstentions and counts of wrong answers, and the shares of the 25 shuffled reviewers at each count; for each model, `G-b`, `RV-b`, `RV-c` and `RV-e` read with their closed rules, with every compile ask's recall; hy3's registers tallied on both passes, its refused answers, first match's reasoning arm and pass 2's first asks, with L1 to L8; the groups and the four codes, both models' passes and deepseek's closed passes tallied by group, E1 to E8, and every answer of hy3's passes in `rest` and `account_billing` with its group, its codes and the sentence each code matched |
 | `FINDINGS_FAMILY.md` | this record |
 
 The code is `family/`: `plan.py`, `prompts.py`, `population.py`, `askers.py`,
 `ask.py`, `gates.py`, `sample.py` and `score.py`, with `tests/test_family.py`.
-The POST-RUN reading is `family/names.py`, with `tests/test_family_names.py`.
+The POST-RUN readings are `family/names.py`, with `tests/test_family_names.py`,
+and `family/readings.py`, with `tests/test_family_readings.py`.
 
     python3 -m family.ask --dry-run                                  # FA-g1..FA-g3; must pass first
     PYTHONHASHSEED=0 python3 -m family.sample                        # Stage A, free
     PYTHONHASHSEED=0 python3 -m family.score                         # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m family.names                         # POST-RUN: why hy3 names what it names
+    PYTHONHASHSEED=0 python3 -m family.readings                      # POST-RUN: the closed rows for hy3, its language, and where it erred elsewhere
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, never side by side

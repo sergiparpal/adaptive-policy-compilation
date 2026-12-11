@@ -205,7 +205,9 @@ family, closed on December 11, 2026**: `PLAN_FAMILY.md`, seven signed rows,
 five held, one with no value and one reported, written up in
 `results_family/`. The item it answers is struck in place, and the three that
 name another model carry a note. **One thing its Stage C left free was read
-POST-RUN the same day**, and the item it answers is struck in place.
+POST-RUN the same day**, and the item it answers is struck in place. **Three
+more were read POST-RUN the same day too**, and the two items they answer are
+struck in place, and half of a third.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -859,9 +861,15 @@ none of its records' lines. What that leaves:
   §9's question. Calls, and a plan.
 - **The other rows, for hy3.** `FM-a` to `FM-c`, `FM-f`, `G-b` to `G-f` and
   `RV-b` to `RV-e` were not adjudicated for it, and `RV-d`'s comparators were
-  not asked of it. Those that read the compiles or the reviewer's answers
-  beside comparators the tree holds are free POST-RUN. Those that read the
-  naming arm or a loop take calls.
+  not asked of it. ~~Those that read the compiles or the reviewer's answers
+  beside comparators the tree holds are free POST-RUN.~~ **Read POST-RUN on
+  2026-12-11, and free** (`FINDINGS_FAMILY.md`, *Three more things Stage C left
+  free*): `G-b`, `RV-b`, `RV-c` and `RV-e`, with their closed rules. Read for
+  hy3, `G-b` holds, thinly, where it is refuted for deepseek: under the
+  catalogue hy3's compile recalls `ACCOUNT_MANAGER` where its compile under the
+  bare names does not. The three reviewer rows come out for hy3 as on
+  deepseek's records. Those that read the naming arm or a loop take calls,
+  and so does `RV-d`.
 - ~~**Why hy3 names what it names.**~~ **Read POST-RUN on 2026-12-11, and
   free** (`FINDINGS_FAMILY.md`, *One thing Stage C left free*). As deepseek
   does, by the line an attribute evokes, once the codebook reads Spanish: hy3
@@ -871,12 +879,35 @@ none of its records' lines. What that leaves:
   said the ticket shows no fault, and which tickets draw that is the draw's; at
   the churn tickets it saw no churn. The ladder, T2 before T3, which pass 1 had
   read seldom, came back on pass 2 as often as deepseek's.
-- **Why hy3 reasons in Spanish where deepseek reasons in English**, under the
-  same prompt. No answer here depends on it, and nothing reads it. Free on the
-  records, as far as the reasoning's language goes.
-- **Why hy3 named wrongly elsewhere**, in the tickets no clause of that reading
-  reads. Free on the records, with a codebook built for them, as
-  `PLAN_REVIEWER.md`'s reading left it for deepseek.
+- ~~**Why hy3 reasons in Spanish where deepseek reasons in English**, under
+  the same prompt.~~ **Read POST-RUN on 2026-12-11, and free** (*Three more
+  things Stage C left free*). The register is drawn from the prompt and the
+  ticket. Under the reviewer's question the security keyword and off hours call
+  English, and the ticket's language does not; within its cell a ticket asked
+  twice keeps its register barely more than chance would. Under first match's
+  prompt hy3 reasoned mostly in English, and at every ticket of the list's
+  first eight rules.
+- ~~**Why hy3 named wrongly elsewhere**, in the tickets no clause of that
+  reading reads.~~ **Read POST-RUN on 2026-12-11, and free** (*Three more
+  things Stage C left free*). By the line an attribute evokes, at the tickets
+  where deepseek erred: on-call at severity 1, the billing specialist at
+  billing, and self-service only at a free account's lowest severity, whose
+  line names no attribute. The families part at a free account's ticket of
+  severity 3, where hy3 reads the product as technical and names
+  `T2_TECHNICAL`, and deepseek names `T1_GENERAL`. hy3's English register names
+  `T2_TECHNICAL` less, mostly off hours.
+- **Why the prompt moves the register.** Under first match's level-3 prompt
+  hy3 reasoned in English at every ticket the list's first eight rules govern,
+  and no clause read it. Free on the records: first match's reasonings, with a
+  codebook built for them.
+- **Whether the register moves the queue.** The register is drawn within its
+  cell, and off hours hy3's English answers named `T2_TECHNICAL` less than its
+  Spanish ones at the same groups. Whether a register asked for names other
+  queues takes calls.
+- **`t2_low` and `security`**, which no clause of either reading reads. At
+  `security` both models were right. At `t2_low` each named `T2_TECHNICAL` at
+  about half its answers, and why it named another queue at the rest is not
+  read. Free.
 - **More draws.** Two a prompt at temperature 0, and five compiles a level.
   *Prior to the four rungs* asks for several sampling seeds, and they are met
   only that far. Calls.
@@ -912,6 +943,15 @@ Lessons it leaves:
 - **A difference in a reason read on one pass is one draw of each model.** The
   ladder set hy3 apart from deepseek on pass 1, and the clause drafted on it
   failed on pass 2.
+- **A reading carried to another prompt carries its prompt.** Under the
+  reviewer's question hy3 reasoned mostly in Spanish, and its refused answers
+  were English. Two clauses carried both to first match's prompt, whose
+  reasonings the drafter had not read, and both failed: there it reasoned
+  mostly in English, and its refused answers came in either register.
+- **A ticket's register can be its cell's and not its own.** Asked twice, a
+  ticket kept its register about as often as its cell's share would give. A
+  reading that sets a model's reasons by register should take chance agreement
+  within the cells that move it.
 
 ---
 
