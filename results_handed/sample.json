@@ -1,0 +1,1804 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-11T23:41:14Z",
+    "python": "3.12.3",
+    "openai": null,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "ef367a4d98a6e1fe2c3efc6e590a8286b4105d8b",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "b3f6f464b42964c3"
+  },
+  "plan": "PLAN_HANDED.md",
+  "stage": "A",
+  "provenance": "Figures 1 to 5 were computed while drafting, on 2026-12-11, from the compile records of PLAN_MANUAL.md and PLAN_FAMILY.md, PLAN_QUEUE_ALONE.md's two passes, PLAN_PLACEMENT.md's findings, PLAN_CHANNEL.md's draws, the seed and the truth, and were seen before \u00a70's lines were drawn. The transcriber's arrivals routed right, the gap by channel, the copier's runs and the transcriber's runs under every stream were computed while the package was written, on 2026-12-11, after the lines were drawn; the first of them corrected figure 2's text, by an addition to \u00a70 dated before the signature. This record recomputes them all and owns them. None of them is a figure of the runs this plan buys.",
+  "signature": {
+    "what": "every line starting `**Signed by Sergi:` in PLAN_HANDED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+    "source": "PLAN_HANDED.md",
+    "found": 1,
+    "unsigned": 0,
+    "passes": true
+  },
+  "gates": {
+    "HD-g1": {
+      "what": "the seed is PLAN_FAMILY.md's compile, read by its digest; it installs as figure 2 says, its rules marked as the seed's, and leaves figure 2's gap and wrong arrivals, reported as figure 2 marks them; the suite green",
+      "seed": {
+        "read_by_its_digest": true,
+        "rules": true,
+        "edges_all_accepted": true,
+        "space": true,
+        "the_gap_is_H14s": true,
+        "marked_as_the_seed": true,
+        "ids_in_order": true,
+        "as_declared": true,
+        "passes": true
+      },
+      "suite": {
+        "ran": true,
+        "tests": 4972,
+        "result": "OK (skipped=5)",
+        "seconds": 300.6,
+        "passes": true
+      },
+      "passes": true
+    },
+    "HD-g2": {
+      "what": "every arm sends level 2's system prompt, PLAN_MANUAL.md's, and v1c's other texts; d adds v1r's notice and l the corrections' report; at every gap ticket the arms' first calls differ by that paragraph alone; the at-once messages are PLAN_CORRECTIONS.md's at level 2 and A_0's the seed's own ask; every arm sends PLAN_PLACEMENT.md's request with its pin; the proposer's path names no label; \u00a70's figures come back",
+      "texts": {
+        "system_prompt_digest": true,
+        "system_prompt_is_level_2s": true,
+        "sent_by_plan_manuals_level_2_loops": true,
+        "level_3_and_level_1_replaced": true,
+        "v1cs_other_three": true,
+        "blind_base": true,
+        "c_keys": true,
+        "d_adds_v1rs_notice": true,
+        "l_adds_corrections_report": true,
+        "fingerprints_differ": true,
+        "templates": true,
+        "passes": true
+      },
+      "at_the_gap": {
+        "tickets": 16,
+        "departing": {
+          "c": [],
+          "d": [],
+          "l": []
+        },
+        "the_notice_names_the_seeds_decision": true,
+        "passes": true
+      },
+      "at_once": {
+        "a_l_is_corrections_at_level_2": true,
+        "a_l_but_for_the_system_prompt": true,
+        "a_0_is_the_compile": true,
+        "compile_prompt_digest": true,
+        "compile_user_digest": true,
+        "header_digest": true,
+        "a_0_is_the_seeds_ask": true,
+        "texts": true,
+        "passes": true
+      },
+      "requests": {
+        "same_for_every_arm_0": true,
+        "placements_but_for_the_pin_0": true,
+        "at_once_budget_0": true,
+        "same_for_every_arm_1": true,
+        "placements_but_for_the_pin_1": true,
+        "at_once_budget_1": true,
+        "pin": true,
+        "settings": true,
+        "asker": true,
+        "passes": true
+      },
+      "no_label_on_the_proposers_path": {
+        "modules": [
+          "handed/plan.py",
+          "handed/seed.py",
+          "handed/protocol.py",
+          "handed/run.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "drafting": {
+        "as_declared": {
+          "compiles": true,
+          "refused_one_rule": true,
+          "level_1": true,
+          "levels_0_1_undecided_arrivals": true,
+          "seed": true,
+          "queue_alone": true,
+          "lists": true,
+          "placement_v1c": true,
+          "schedule": true
+        },
+        "passes": true
+      },
+      "passes": true
+    },
+    "HD-g3": {
+      "what": "PLAN_PLACEMENT.md's v1c runs come back under c, PLAN_REPORTED.md's v1r runs under d with their notices, PLAN_CORRECTIONS.md's L runs under l with their reports, through this plan's loop from an empty base with the system prompt set back; level 2 changes the system prompt alone; c differs from d and l at the reported errors alone; from the seed the transcriber closes the gap at once and the copier changes nothing; the schedule is \u00a72.3's",
+      "replays": {
+        "c_r1": {
+          "run": "PLAN_PLACEMENT.md v1c r1",
+          "calls": 186,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "c_r2": {
+          "run": "PLAN_PLACEMENT.md v1c r2",
+          "calls": 126,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "c_r3": {
+          "run": "PLAN_PLACEMENT.md v1c r3",
+          "calls": 167,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "d_r1": {
+          "run": "PLAN_REPORTED.md v1r r1",
+          "calls": 105,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "d_r2": {
+          "run": "PLAN_REPORTED.md v1r r2",
+          "calls": 107,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "d_r3": {
+          "run": "PLAN_REPORTED.md v1r r3",
+          "calls": 91,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r1": {
+          "run": "PLAN_CORRECTIONS.md l r1",
+          "calls": 722,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r2": {
+          "run": "PLAN_CORRECTIONS.md l r2",
+          "calls": 715,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r3": {
+          "run": "PLAN_CORRECTIONS.md l r3",
+          "calls": 686,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        }
+      },
+      "from_the_seed": {
+        "r1": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "r2": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "r3": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "smoke": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "passes": true
+      },
+      "schedule": {
+        "as_declared": true,
+        "nine_runs_three_an_arm": true,
+        "each_repetition_in_the_drawn_order": true,
+        "each_repetition_in_turn": true,
+        "smoke": true,
+        "coverage": true,
+        "cap": true,
+        "failures_in_a_row": true,
+        "draws_are_the_channels": true,
+        "order_seed_above_every_other": true,
+        "the_partial_files_are_ignored": true,
+        "passes": true
+      },
+      "schedule_list": [
+        [
+          "d",
+          1
+        ],
+        [
+          "c",
+          1
+        ],
+        [
+          "l",
+          1
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "c",
+          2
+        ],
+        [
+          "l",
+          2
+        ],
+        [
+          "d",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "l",
+          3
+        ]
+      ],
+      "passes": true
+    },
+    "HD-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_HANDED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_HANDED.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "design": {
+    "fingerprints": {
+      "c": "36c2094dc43b2c83",
+      "d": "466bead60820c77f",
+      "l": "76568424bcae0cc1"
+    },
+    "schedule": [
+      [
+        "d",
+        1
+      ],
+      [
+        "c",
+        1
+      ],
+      [
+        "l",
+        1
+      ],
+      [
+        "d",
+        2
+      ],
+      [
+        "c",
+        2
+      ],
+      [
+        "l",
+        2
+      ],
+      [
+        "d",
+        3
+      ],
+      [
+        "c",
+        3
+      ],
+      [
+        "l",
+        3
+      ]
+    ],
+    "streams": {
+      "r1": {
+        "seed": "PLAN_CHANNEL/channel/97/r1",
+        "sha16": "1347b9525a1e06a3"
+      },
+      "r2": {
+        "seed": "PLAN_CHANNEL/channel/97/r2",
+        "sha16": "e81548d721b99577"
+      },
+      "r3": {
+        "seed": "PLAN_CHANNEL/channel/97/r3",
+        "sha16": "1f60e3d5e68553d4"
+      },
+      "smoke": {
+        "seed": "PLAN_CHANNEL/channel/97/smoke",
+        "sha16": "029047351ae2d471"
+      }
+    }
+  },
+  "references": {
+    "drafting": {
+      "compiles": {
+        "h14": {
+          "level": 2,
+          "space": 133440,
+          "arrivals": [
+            1984,
+            16,
+            0,
+            0
+          ],
+          "reported": [
+            5,
+            7,
+            10
+          ],
+          "lost": {
+            "H14": 960
+          },
+          "compiles": [
+            [
+              "manual",
+              "deepseek",
+              2
+            ],
+            [
+              "manual",
+              "deepseek",
+              8
+            ],
+            [
+              "manual",
+              "deepseek",
+              18
+            ],
+            [
+              "family",
+              "deepseek",
+              1
+            ],
+            [
+              "family",
+              "deepseek",
+              2
+            ],
+            [
+              "family",
+              "deepseek",
+              4
+            ],
+            [
+              "family",
+              "hy3",
+              2
+            ],
+            [
+              "family",
+              "hy3",
+              4
+            ]
+          ]
+        },
+        "h14_defaults": {
+          "level": 2,
+          "space": 128800,
+          "arrivals": [
+            1732,
+            10,
+            0,
+            258
+          ],
+          "reported": [
+            3,
+            3,
+            7
+          ],
+          "lost": {
+            "H14": 960,
+            "H28": 1770,
+            "H29": 2870
+          },
+          "compiles": [
+            [
+              "manual",
+              "deepseek",
+              5
+            ],
+            [
+              "family",
+              "deepseek",
+              5
+            ],
+            [
+              "family",
+              "hy3",
+              1
+            ],
+            [
+              "family",
+              "hy3",
+              3
+            ],
+            [
+              "family",
+              "hy3",
+              5
+            ]
+          ]
+        },
+        "h14_h23": {
+          "level": 2,
+          "space": 133420,
+          "arrivals": [
+            1983,
+            17,
+            0,
+            0
+          ],
+          "reported": [
+            5,
+            8,
+            11
+          ],
+          "lost": {
+            "H14": 960,
+            "H23": 20
+          },
+          "compiles": [
+            [
+              "manual",
+              "deepseek",
+              15
+            ],
+            [
+              "family",
+              "deepseek",
+              3
+            ]
+          ]
+        },
+        "none": {
+          "level": 3,
+          "space": 134400,
+          "arrivals": [
+            2000,
+            0,
+            0,
+            0
+          ],
+          "reported": [
+            0,
+            0,
+            0
+          ],
+          "lost": {},
+          "compiles": [
+            [
+              "manual",
+              "deepseek",
+              3
+            ],
+            [
+              "manual",
+              "deepseek",
+              6
+            ],
+            [
+              "manual",
+              "deepseek",
+              9
+            ],
+            [
+              "manual",
+              "deepseek",
+              12
+            ],
+            [
+              "manual",
+              "deepseek",
+              19
+            ],
+            [
+              "family",
+              "deepseek",
+              1
+            ],
+            [
+              "family",
+              "deepseek",
+              2
+            ],
+            [
+              "family",
+              "deepseek",
+              3
+            ],
+            [
+              "family",
+              "deepseek",
+              4
+            ],
+            [
+              "family",
+              "deepseek",
+              5
+            ],
+            [
+              "family",
+              "hy3",
+              1
+            ],
+            [
+              "family",
+              "hy3",
+              2
+            ],
+            [
+              "family",
+              "hy3",
+              3
+            ],
+            [
+              "family",
+              "hy3",
+              4
+            ],
+            [
+              "family",
+              "hy3",
+              5
+            ]
+          ]
+        }
+      },
+      "refused_one_rule": [
+        [
+          "manual",
+          "deepseek",
+          15
+        ],
+        [
+          "family",
+          "deepseek",
+          3
+        ],
+        [
+          "family",
+          "hy3",
+          1
+        ],
+        [
+          "family",
+          "hy3",
+          3
+        ],
+        [
+          "family",
+          "hy3",
+          5
+        ]
+      ],
+      "level_1": {
+        "compiles": 15,
+        "space": [
+          74580,
+          87760
+        ],
+        "wrong": [
+          790,
+          1359
+        ],
+        "reported": [
+          391,
+          694
+        ]
+      },
+      "levels_0_1_undecided_arrivals": 0,
+      "seed": {
+        "id": "deepseek/C2:1",
+        "asked_at": "2026-12-10T18:31:35Z",
+        "served_by": "DeepInfra",
+        "reasoning_tokens": 0,
+        "payload_sha256_16": "3a7d84e351c92739",
+        "rules_in_answer": 26,
+        "rules": 26,
+        "edges": 151,
+        "edges_ok": 151,
+        "space": 133440,
+        "gap": 960,
+        "gap_in_H14": 960,
+        "gap_by_prior": {
+          "8": 480,
+          "9": 480
+        },
+        "gap_by_product": {
+          "api": 240,
+          "integrations": 240,
+          "mobile": 240,
+          "dashboard": 240
+        },
+        "gap_keyword": 0,
+        "account_manager_rules": [
+          [
+            [
+              "product",
+              "eq",
+              "billing"
+            ],
+            [
+              "customer_tier",
+              "eq",
+              "enterprise"
+            ]
+          ],
+          [
+            [
+              "customer_tier",
+              "eq",
+              "enterprise"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              5
+            ]
+          ],
+          [
+            [
+              "customer_tier",
+              "eq",
+              "business"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              10
+            ]
+          ]
+        ],
+        "arrivals": [
+          1984,
+          16,
+          0,
+          0
+        ],
+        "wrong": [
+          [
+            32,
+            8,
+            "mobile",
+            2,
+            "R0017"
+          ],
+          [
+            96,
+            9,
+            "api",
+            4,
+            "R0016"
+          ],
+          [
+            288,
+            9,
+            "dashboard",
+            4,
+            "R0024"
+          ],
+          [
+            290,
+            9,
+            "api",
+            4,
+            "R0016"
+          ],
+          [
+            307,
+            9,
+            "dashboard",
+            2,
+            "R0017"
+          ],
+          [
+            487,
+            8,
+            "api",
+            3,
+            "R0016"
+          ],
+          [
+            882,
+            9,
+            "api",
+            3,
+            "R0016"
+          ],
+          [
+            889,
+            8,
+            "dashboard",
+            4,
+            "R0024"
+          ],
+          [
+            903,
+            9,
+            "mobile",
+            3,
+            "R0024"
+          ],
+          [
+            1220,
+            9,
+            "dashboard",
+            4,
+            "R0024"
+          ],
+          [
+            1290,
+            9,
+            "api",
+            4,
+            "R0016"
+          ],
+          [
+            1710,
+            9,
+            "integrations",
+            3,
+            "R0016"
+          ],
+          [
+            1798,
+            9,
+            "mobile",
+            4,
+            "R0024"
+          ],
+          [
+            1812,
+            9,
+            "dashboard",
+            2,
+            "R0017"
+          ],
+          [
+            1827,
+            8,
+            "integrations",
+            4,
+            "R0016"
+          ],
+          [
+            1955,
+            8,
+            "dashboard",
+            3,
+            "R0024"
+          ]
+        ],
+        "wrong_tier": "business",
+        "wrong_truth": "ACCOUNT_MANAGER",
+        "deciding_rules": {
+          "R0016": [
+            [
+              "product",
+              "in",
+              [
+                "api",
+                "integrations"
+              ]
+            ]
+          ],
+          "R0017": [
+            [
+              "product",
+              "in",
+              [
+                "mobile",
+                "dashboard"
+              ]
+            ],
+            [
+              "severity",
+              "lte",
+              2
+            ]
+          ],
+          "R0024": [
+            [
+              "customer_tier",
+              "eq",
+              "business"
+            ]
+          ]
+        },
+        "reported": {
+          "r1": [
+            307,
+            487,
+            1220,
+            1812,
+            1955
+          ],
+          "r2": [
+            288,
+            290,
+            307,
+            882,
+            889,
+            1798,
+            1955
+          ],
+          "r3": [
+            32,
+            290,
+            307,
+            882,
+            903,
+            1220,
+            1290,
+            1710,
+            1827,
+            1955
+          ],
+          "smoke": [
+            32,
+            288,
+            290,
+            307,
+            487,
+            889,
+            1290,
+            1710,
+            1812,
+            1955
+          ]
+        },
+        "first_reported": {
+          "r1": 307,
+          "r2": 288,
+          "r3": 32
+        },
+        "smoke_reported_in_its_cases": [
+          32
+        ],
+        "transcriber_online": {
+          "r1": 1996,
+          "r2": 1998,
+          "r3": 2000
+        }
+      },
+      "queue_alone": {
+        "tickets": {
+          "8_9": 9,
+          "10_up": 6
+        },
+        "t": {
+          "8_9": [
+            3,
+            4
+          ],
+          "10_up": [
+            2,
+            2
+          ]
+        },
+        "i": {
+          "8_9": [
+            0,
+            0
+          ],
+          "10_up": [
+            2,
+            2
+          ]
+        },
+        "q": {
+          "8_9": [
+            3,
+            2
+          ],
+          "10_up": [
+            3,
+            3
+          ]
+        }
+      },
+      "lists": {
+        "business_8": {
+          "conditions": [
+            [
+              "customer_tier",
+              "eq",
+              "business"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              8
+            ]
+          ],
+          "points": 20800,
+          "overlapped": 15,
+          "listed": 13,
+          "left_out": {
+            "R0024": "containing",
+            "R0026": "containing"
+          },
+          "below": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0007",
+            "R0008",
+            "R0010",
+            "R0011",
+            "R0012"
+          ],
+          "above": [
+            "R0015",
+            "R0016",
+            "R0017",
+            "R0019"
+          ],
+          "policy_names_neither": [
+            "R0008",
+            "R0012"
+          ],
+          "space": 134400,
+          "repair": 960,
+          "flips": {
+            "R0001": [
+              1,
+              960,
+              640
+            ],
+            "R0002": [
+              1,
+              960,
+              0
+            ],
+            "R0005": [
+              1,
+              960,
+              0
+            ],
+            "R0006": [
+              1,
+              960,
+              0
+            ],
+            "R0007": [
+              1,
+              960,
+              0
+            ],
+            "R0008": [
+              1,
+              960,
+              0
+            ],
+            "R0010": [
+              1,
+              960,
+              0
+            ],
+            "R0011": [
+              1,
+              960,
+              0
+            ],
+            "R0012": [
+              1,
+              960,
+              0
+            ],
+            "R0015": [
+              0,
+              800,
+              0
+            ],
+            "R0016": [
+              1,
+              640,
+              0
+            ],
+            "R0017": [
+              0,
+              800,
+              0
+            ],
+            "R0019": [
+              1,
+              920,
+              0
+            ]
+          }
+        },
+        "business_9": {
+          "conditions": [
+            [
+              "customer_tier",
+              "eq",
+              "business"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              9
+            ]
+          ],
+          "points": 19200,
+          "overlapped": 15,
+          "listed": 13,
+          "left_out": {
+            "R0024": "containing",
+            "R0026": "containing"
+          },
+          "below": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0007",
+            "R0008",
+            "R0010",
+            "R0011",
+            "R0012"
+          ],
+          "above": [
+            "R0015",
+            "R0016",
+            "R0017",
+            "R0019"
+          ],
+          "policy_names_neither": [
+            "R0008",
+            "R0012"
+          ],
+          "space": 133920,
+          "repair": 480,
+          "flips": {
+            "R0001": [
+              1,
+              480,
+              320
+            ],
+            "R0002": [
+              1,
+              480,
+              0
+            ],
+            "R0005": [
+              1,
+              480,
+              0
+            ],
+            "R0006": [
+              1,
+              480,
+              0
+            ],
+            "R0007": [
+              1,
+              480,
+              0
+            ],
+            "R0008": [
+              1,
+              480,
+              0
+            ],
+            "R0010": [
+              1,
+              480,
+              0
+            ],
+            "R0011": [
+              1,
+              480,
+              0
+            ],
+            "R0012": [
+              1,
+              480,
+              0
+            ],
+            "R0015": [
+              0,
+              400,
+              0
+            ],
+            "R0016": [
+              1,
+              320,
+              0
+            ],
+            "R0017": [
+              0,
+              400,
+              0
+            ],
+            "R0019": [
+              1,
+              460,
+              0
+            ]
+          }
+        },
+        "api_integrations_8": {
+          "conditions": [
+            [
+              "product",
+              "in",
+              [
+                "api",
+                "integrations"
+              ]
+            ],
+            [
+              "customer_tier",
+              "eq",
+              "business"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              8
+            ]
+          ],
+          "points": 8320,
+          "overlapped": 11,
+          "listed": 8,
+          "left_out": {
+            "R0016": "containing",
+            "R0024": "containing",
+            "R0026": "containing"
+          },
+          "below": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0007",
+            "R0008"
+          ],
+          "above": [
+            "R0015",
+            "R0019"
+          ],
+          "policy_names_neither": [
+            "R0008"
+          ],
+          "space": 133920,
+          "repair": 480,
+          "flips": {
+            "R0001": [
+              4,
+              480,
+              3120
+            ],
+            "R0002": [
+              4,
+              480,
+              1040
+            ],
+            "R0005": [
+              2,
+              480,
+              520
+            ],
+            "R0006": [
+              1,
+              480,
+              260
+            ],
+            "R0007": [
+              1,
+              480,
+              0
+            ],
+            "R0008": [
+              0,
+              480,
+              0
+            ],
+            "R0015": [
+              0,
+              320,
+              0
+            ],
+            "R0019": [
+              1,
+              480,
+              0
+            ]
+          }
+        },
+        "mobile_dashboard_severe_8": {
+          "conditions": [
+            [
+              "product",
+              "in",
+              [
+                "mobile",
+                "dashboard"
+              ]
+            ],
+            [
+              "severity",
+              "lte",
+              2
+            ],
+            [
+              "customer_tier",
+              "eq",
+              "business"
+            ],
+            [
+              "prior_tickets_30d",
+              "gte",
+              8
+            ]
+          ],
+          "points": 4160,
+          "overlapped": 9,
+          "listed": 6,
+          "left_out": {
+            "R0017": "containing",
+            "R0024": "containing",
+            "R0026": "containing"
+          },
+          "below": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0008"
+          ],
+          "above": [
+            "R0019"
+          ],
+          "policy_names_neither": [
+            "R0008"
+          ],
+          "space": 133600,
+          "repair": 160,
+          "flips": {
+            "R0001": [
+              3,
+              160,
+              1040
+            ],
+            "R0002": [
+              3,
+              160,
+              1040
+            ],
+            "R0005": [
+              1,
+              160,
+              520
+            ],
+            "R0006": [
+              1,
+              160,
+              520
+            ],
+            "R0008": [
+              0,
+              160,
+              0
+            ],
+            "R0019": [
+              1,
+              160,
+              0
+            ]
+          }
+        }
+      },
+      "placement_v1c": {
+        "r1": [
+          98,
+          186
+        ],
+        "r2": [
+          68,
+          126
+        ],
+        "r3": [
+          87,
+          167
+        ]
+      },
+      "schedule": [
+        [
+          "d",
+          1
+        ],
+        [
+          "c",
+          1
+        ],
+        [
+          "l",
+          1
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "c",
+          2
+        ],
+        [
+          "l",
+          2
+        ],
+        [
+          "d",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "l",
+          3
+        ]
+      ],
+      "as_declared": {
+        "compiles": true,
+        "refused_one_rule": true,
+        "level_1": true,
+        "levels_0_1_undecided_arrivals": true,
+        "seed": true,
+        "queue_alone": true,
+        "lists": true,
+        "placement_v1c": true,
+        "schedule": true
+      }
+    },
+    "gap_by_channel": {
+      "portal": 240,
+      "email": 240,
+      "chat": 240,
+      "phone": 240
+    },
+    "transcriber": {
+      "r1": {
+        "escalations": [
+          [
+            307,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ]
+        ],
+        "births": 1,
+        "calls": 2,
+        "edges": {
+          "ok": 164
+        },
+        "space": 134400,
+        "repair": 960,
+        "harm": 0,
+        "online": 1996,
+        "cases": 2000
+      },
+      "r2": {
+        "escalations": [
+          [
+            288,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ]
+        ],
+        "births": 1,
+        "calls": 2,
+        "edges": {
+          "ok": 164
+        },
+        "space": 134400,
+        "repair": 960,
+        "harm": 0,
+        "online": 1998,
+        "cases": 2000
+      },
+      "r3": {
+        "escalations": [
+          [
+            32,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ]
+        ],
+        "births": 1,
+        "calls": 2,
+        "edges": {
+          "ok": 164
+        },
+        "space": 134400,
+        "repair": 960,
+        "harm": 0,
+        "online": 2000,
+        "cases": 2000
+      },
+      "smoke": {
+        "escalations": [
+          [
+            32,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ]
+        ],
+        "births": 1,
+        "calls": 2,
+        "edges": {
+          "ok": 164
+        },
+        "space": 134400,
+        "repair": 960,
+        "harm": 0,
+        "online": 33,
+        "cases": 33
+      }
+    },
+    "copier": {
+      "r1": {
+        "escalations": [
+          [
+            307,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ],
+          [
+            487,
+            "ERROR",
+            "nacida",
+            "R0028"
+          ],
+          [
+            1220,
+            "ERROR",
+            "nacida",
+            "R0029"
+          ],
+          [
+            1812,
+            "ERROR",
+            "nacida",
+            "R0030"
+          ],
+          [
+            1955,
+            "ERROR",
+            "nacida",
+            "R0031"
+          ]
+        ],
+        "births": 5,
+        "calls": 10,
+        "edges": {
+          "ok": 218
+        },
+        "space": 133440,
+        "repair": 0,
+        "harm": 0,
+        "online": 1984,
+        "cases": 2000
+      },
+      "r2": {
+        "escalations": [
+          [
+            288,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ],
+          [
+            290,
+            "ERROR",
+            "nacida",
+            "R0028"
+          ],
+          [
+            307,
+            "ERROR",
+            "nacida",
+            "R0029"
+          ],
+          [
+            882,
+            "ERROR",
+            "nacida",
+            "R0030"
+          ],
+          [
+            889,
+            "ERROR",
+            "nacida",
+            "R0031"
+          ],
+          [
+            1798,
+            "ERROR",
+            "nacida",
+            "R0032"
+          ],
+          [
+            1955,
+            "ERROR",
+            "nacida",
+            "R0033"
+          ]
+        ],
+        "births": 7,
+        "calls": 14,
+        "edges": {
+          "ok": 246
+        },
+        "space": 133440,
+        "repair": 0,
+        "harm": 0,
+        "online": 1984,
+        "cases": 2000
+      },
+      "r3": {
+        "escalations": [
+          [
+            32,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ],
+          [
+            290,
+            "ERROR",
+            "nacida",
+            "R0028"
+          ],
+          [
+            307,
+            "ERROR",
+            "nacida",
+            "R0029"
+          ],
+          [
+            882,
+            "ERROR",
+            "nacida",
+            "R0030"
+          ],
+          [
+            903,
+            "ERROR",
+            "nacida",
+            "R0031"
+          ],
+          [
+            1220,
+            "ERROR",
+            "nacida",
+            "R0032"
+          ],
+          [
+            1290,
+            "ERROR",
+            "nacida",
+            "R0033"
+          ],
+          [
+            1710,
+            "ERROR",
+            "nacida",
+            "R0034"
+          ],
+          [
+            1827,
+            "ERROR",
+            "nacida",
+            "R0035"
+          ],
+          [
+            1955,
+            "ERROR",
+            "nacida",
+            "R0036"
+          ]
+        ],
+        "births": 10,
+        "calls": 20,
+        "edges": {
+          "ok": 303
+        },
+        "space": 133440,
+        "repair": 0,
+        "harm": 0,
+        "online": 1984,
+        "cases": 2000
+      },
+      "smoke": {
+        "escalations": [
+          [
+            32,
+            "ERROR",
+            "nacida",
+            "R0027"
+          ]
+        ],
+        "births": 1,
+        "calls": 2,
+        "edges": {
+          "ok": 164
+        },
+        "space": 133440,
+        "repair": 0,
+        "harm": 0,
+        "online": 32,
+        "cases": 33
+      }
+    },
+    "half_reference": {
+      "conditions": [
+        [
+          "customer_tier",
+          "eq",
+          "business"
+        ],
+        [
+          "prior_tickets_30d",
+          "gte",
+          9
+        ]
+      ],
+      "space": 133920,
+      "repair": 480
+    },
+    "channels": {
+      "d_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "c_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "l_r1": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r1",
+        "draws_sha16": "1347b9525a1e06a3",
+        "draws_n": 2000
+      },
+      "d_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "c_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "l_r2": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r2",
+        "draws_sha16": "e81548d721b99577",
+        "draws_n": 2000
+      },
+      "d_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      },
+      "c_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      },
+      "l_r3": {
+        "channel_coverage": "1/2",
+        "draws_seed": "PLAN_CHANNEL/channel/97/r3",
+        "draws_sha16": "1f60e3d5e68553d4",
+        "draws_n": 2000
+      }
+    },
+    "texts_sha16": {
+      "c": {
+        "system_prompt": "76b6371c31309643",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd"
+      },
+      "d": {
+        "system_prompt": "76b6371c31309643",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd",
+        "review_paragraph": "58f4614d2a3d123e",
+        "queue_line": "57b2e67173e05d2c",
+        "rule_lines": "4a804548dc1acac4"
+      },
+      "l": {
+        "system_prompt": "76b6371c31309643",
+        "blind_base": "8de0ebf50ce9a54b",
+        "placement_template": "ccfd0eceba1468b2",
+        "retry_message": "ca7b3803f1bef2dd",
+        "report": "89809fb99b3aee4b"
+      }
+    },
+    "at_once_texts_sha16": {
+      "compile_prompt": "239493973ef5ae02",
+      "header": "034afad4aaaee649",
+      "compile_user": "4d6d61e0ddb7f96f"
+    }
+  }
+}
