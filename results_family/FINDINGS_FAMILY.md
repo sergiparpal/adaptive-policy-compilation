@@ -6,8 +6,10 @@ its own: `b015aa6` on the branch of #360, which is `433ab40` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke run and the five
   sessions** reached `main` in #360, merged by rebase on 2026-12-11 at Sergi's
   word, once CI was green.
-- **Stage C, this record, the banner that closes the plan and the indexes** were
-  written on a branch cut from `58b26b5`, #360's last commit on `main`.
+- **Stage C, this record, the banner that closes the plan and the indexes**
+  reached `main` in #361, merged by rebase on 2026-12-11 at Sergi's word, by
+  auto-merge once CI was green. Its branch had been cut from `58b26b5`, #360's
+  last commit on `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -30,8 +32,10 @@ hashes on `main`. Each pair has the same subject, the same tree and the same
 
 **`code_dirty` is false in every record, and all eight carry one code digest.**
 The digest reads the code's Python files, and none changed from the package's
-commit through `58b26b5`. Rebuilt on Stage C's commit, `5f1ee6a`, with no
-tracked file changed, it is still the same.
+commit through `58b26b5`. Rebuilt from git's trees, it is still the same at
+Stage C's commit, `5f1ee6a` on the branch of #361 and `c2d44b9` on `main`, and
+at the merge of #361, `904a209`: no file it reads changed from the package's
+commit through it.
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -237,7 +241,7 @@ took three hours and three hours and ten minutes.
 ## Stage C — the six adjudications
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m family.score`, on 2026-12-11,
-from `58b26b5`, after #360 had merged, on a branch cut from it. It ran detached
+from `58b26b5`, after #360 had merged, on the branch of #361. It ran detached
 from the agent's harness.
 - **It started at 07:20 and wrote its record at 07:27**, in 387.4 seconds.
   - **The checks** ran first, the suite among them, green.
@@ -247,7 +251,8 @@ from the agent's harness.
 - **Its dry run ran first**, from 07:15 to 07:20. In both, `FA-g1` to `FA-g4`
   passed.
 - **The record** is [`score.json`](score.json), 0.86 MB, committed alone as
-  `5f1ee6a`. Zero API calls.
+  `5f1ee6a` on the branch of #361. On `main` that commit is `c2d44b9`, with
+  the same subject, tree and `git patch-id --stable`. Zero API calls.
 
 **Each statistic is an exact fraction, compared with its line exactly.** The
 record keeps each as its fraction, its decimal and its counts or points.
