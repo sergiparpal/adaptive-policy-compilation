@@ -76,6 +76,7 @@ up in four places at once.
 | **AG** · the nested rules' lever, asked again where one answer decides a unit | `PLAN_ERRING.md`'s lever on the same three L final bases, under 200 new seeds of its reviewer erring at random a quarter of the time, with two selectors beside `PLAN_NESTED.md`'s: where one answer, changed, would turn a unit, one asks that cell again at another arriving ticket, and the other asks the unit's heaviest cell not yet asked, a label or a yes or no, each arm read by its mean gain over another after 50 answers at the arriving tickets, at zero calls, to see whether a second look where one answer decides a unit repairs what the errors cost — closed 2026-12-08 | [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md) |
 | **RV** · the nested rules' lever, answered by the loop's own model | the loop's own model, with reasoning on and pinned to DeepInfra, asked `PLAN_QUEUE_ALONE.md`'s plain question at level 1, the catalogue, for the queue of each of the 1,743 arriving tickets in two passes, its answers standing where the hidden policy's stood on `PLAN_NESTED.md`'s lever over the same three L final bases, beside 25 shuffled reviewers wrong at as many tickets at random and `PLAN_CORRECTIONS.md`'s five at-once asks read as reviewers, at 3,494 calls, to see whether the model can tell the loop's exceptions from its errors as the hidden policy's answers did — closed 2026-12-09 | [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md) |
 | **FA** · three closed asks, asked of a model of another family | `tencent/hy3`, of another family and pinned to Tencent's fp8 endpoint, asked three closed asks in their closed plans' bytes and requests, with only the model and the pin replaced: `PLAN_FIRST_MATCH.md`'s plain question at level 3 with reasoning off and on, `PLAN_MANUAL.md`'s compile at every level, and `PLAN_REVIEWER.md`'s plain question at level 1 for the 1,743 arriving tickets in two passes, read through `PLAN_NESTED.md`'s lever, beside the loop's own model asked again on DeepInfra in the same sessions, at 8,558 calls, to see whether what those asks found was the model's or carries to another family — closed 2026-12-11 | [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md) |
+| **HD** · the loop from a base compiled once from the prose manual | `PLAN_FAMILY.md`'s compile of level 2's prose manual by the loop's own model, with reasoning off, installed as the seed of `PLAN_PLACEMENT.md`'s v1c loop under level 2's system prompt, with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, three runs an arm, told at a reported error nothing, what the base decided and by which rule, or the ticket's true queue, beside the prose compiled again at once with each `l` run's labels and without, at 97 calls, to see whether the loop repairs the one region the compile left vague and keeps the rest — closed 2026-12-12 | [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1506,6 +1507,59 @@ PYTHONHASHSEED=0 python3 -m family.readings                      # POST-RUN · t
 PYTHONHASHSEED=0 python3 -m family.register                      # POST-RUN · the language count's "no", what the keyword and off hours call, and t2_low · seconds
 PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session smoke  # Stage B · spends · only on Sergi's say
 PYTHONHASHSEED=0 .venv/bin/python -m family.ask --session fm1    # then fm2, compile, rv1, rv2, one at a time
+```
+
+**[`PLAN_HANDED.md`](PLAN_HANDED.md) closed on 2026-12-12**: the loop from a
+base compiled once from the prose manual. Sergi signed §0 on 2026-12-12, before
+any of its figures existed.
+- **What it asked.** Every run started from one base, the seed:
+  `PLAN_FAMILY.md`'s compile of level 2's prose manual by the loop's own model,
+  with reasoning off. On it ran `PLAN_PLACEMENT.md`'s v1c loop, under level 2's
+  system prompt with reasoning on, pinned to DeepInfra's fp8 endpoint, under
+  `PLAN_CHANNEL.md`'s channel at coverage 1/2, three runs an arm, the arms
+  alternating. The arms differ only in the first call at a reported error:
+  - `c` sends v2b's blind paragraph, and tells it nothing;
+  - `d` sends `PLAN_REPORTED.md`'s notice: the queue the engine decided and
+    the rule that decided it;
+  - `l` sends `PLAN_CORRECTIONS.md`'s report: the ticket's true queue.
+
+  Beside each `l` run, the model compiled the prose again at once, with that
+  run's labels and without.
+- **What it scored.** By arm, how much of the seed's one gap a final base
+  decides right, and what it decides wrongly of what the seed had right. The
+  final bases of `l` against the prose compiled again at once with the same
+  labels. And how often the blind first call names the account manager at the
+  gap's tickets.
+- **Why.** Sergi asked whether the findings allow building the founding idea's
+  engine. Compiled once, the model writes the prose manual but for one region;
+  through the loop from an empty base it does not. No loop had started from a
+  base compiled once.
+
+Its record is [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md).
+Its gate reads that plan and no other, counts its signature line, and guards
+its four writers. `placement/`, `corrections/`, `reported/`, `channel/`,
+`reasoned_loop/`, `manual/`, `family/`, `queue_alone/`, `first_match/`,
+`blind/`, `authorship/`, `edges/`, `fidelity/`, `escalations/`, `reuse/` and
+`rung2/` are called by it and not edited. Its calls go through
+`placement/protocol.py`'s asker, with that plan's pin, and the at-once answers
+through `corrections/ask.py`'s.
+
+Stages A and C are free, and each reproduces from the committed records in
+under ten minutes, the suite inside its first check included. **Stage B
+spent**: its records are guarded, and a re-run neither overwrites them nor
+gives the same rules back. A paid run does not start without Sergi asking for
+it. The nine runs' calls took about twenty minutes, and no call was refused
+for the rate. A run stopped by an outage resumes from its partial file with the
+same command.
+
+```bash
+python3 -m handed.run --dry-run                                     # HD-g1..HD-g3, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m handed.sample                           # Stage A · the design and the references
+PYTHONHASHSEED=0 python3 -m handed.score                            # Stage C · HD-a to HD-f, and HD-g
+PYTHONHASHSEED=0 .venv/bin/python -m handed.run --smoke             # Stage B · spends · only on Sergi's say
+PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session smoke     # then one A_0
+PYTHONHASHSEED=0 .venv/bin/python -m handed.run --arm d --rep 1     # then §2.3's order, one at a time
+PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once   # after the ninth run
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3147,7 +3201,7 @@ adaptive-policy-compilation/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
     results_questions/  results_nested/  results_erring/  results_again/
-    results_reviewer/  results_family/
+    results_reviewer/  results_family/  results_handed/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

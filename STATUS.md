@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 11, 2026. **Not a history** — that is the four
+What is known, as of December 12, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -43,8 +43,9 @@ What is known, as of December 11, 2026. **Not a history** — that is the four
 [`results_nested/FINDINGS_NESTED.md`](results_nested/FINDINGS_NESTED.md),
 [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
 [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
-[`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md) and
-[`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+[`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
+[`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md) and
+[`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -124,7 +125,9 @@ decides a unit, in `PLAN_AGAIN.md`**: seven more, closed on 2026-12-08 — plus
 `PLAN_REVIEWER.md`**: six more, closed on 2026-12-09 — plus **three closed
 asks, first match, the compile and the reviewer, asked again of a model of
 another family beside the loop's own, in `PLAN_FAMILY.md`**: seven more, closed
-on 2026-12-11.
+on 2026-12-11 — plus **the loop started from a base compiled once from the
+prose manual, told at a reported error nothing, what the base decided or the
+true queue, in `PLAN_HANDED.md`**: seven more, closed on 2026-12-12.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -948,6 +951,36 @@ third recovers 61% of what full supervision buys, on corpus test.
 > `PLAN_REVIEWER.md`'s reading of the line on security is not deepseek's alone.
 > Two families read it the same way, which is not every family.
 > [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md).
+>
+> **[NOTE 2026-12-12] Started from a base compiled once from the prose manual,
+> the loop repaired the base's one gap when told what the base decided.**
+> [`PLAN_HANDED.md`](PLAN_HANDED.md) started every run from one base, the seed:
+> `PLAN_FAMILY.md`'s compile of level 2's prose manual by deepseek, with
+> reasoning off. It decides 133,440 of the 134,400 points. The 960 it decides
+> wrongly are business accounts at eight and nine prior tickets, where the prose
+> says *muchisimos* and the seed wrote ten or more. Three arms ran
+> `PLAN_PLACEMENT.md`'s v1c loop on it with reasoning on, under
+> `PLAN_CHANNEL.md`'s channel at coverage 1/2, three runs each. They differ only
+> in the first call at a reported error. The 97 attempts cost $0.0723.
+> - **Told the true queue, the loop closed the whole gap in every run** (`HD-a`
+>   holds). **Told what the base decided and by which rule, it did too**
+>   (`HD-b` holds, the bet): every first call at a gap ticket wrote the account
+>   manager's region whole.
+> - **Told nothing, it closed the whole gap in one run of three** (`HD-c`
+>   holds, thin): 1, 0.4583 and 0 of it. Its first call named the account
+>   manager at 5 of its 22 drafts at the gap's tickets (`HD-f` holds).
+> - **Seven runs of nine ended harming nothing the seed had right** (`HD-d`
+>   holds). Two `c` runs ended harming 440 and 840 points, through one narrow
+>   rule their first call drew at the same ticket, from the same prompt, and
+>   their round declared above the seed's rules of the account manager.
+> - **Patching beat compiling again** (`HD-e` holds). Compiled at once with each
+>   `l` run's labels, the prose decided 0.9333, 0.8865 and 0.8580 of the space,
+>   and every `l` run's final base all of it.
+>
+> So on this seed the loop has a role: a base compiled once decides, and the
+> loop repairs what the prose left vague, when a report says what the base
+> decided. One seed, one vague word and one model; §13 of the plan lists the
+> rest. [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md).
 
 ---
 
@@ -996,7 +1029,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and eighty-six rows have been signed before the figures they name existed. This
+**Two hundred and ninety-three rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1071,7 +1104,8 @@ a count behind it.
 | **AG** · the nested rules' lever, asked again where one answer decides a unit (§0 of `PLAN_AGAIN.md`) | 7 | 6 | **5** | 0 | 1 | 1 |
 | **RV** · the nested rules' lever, answered by the loop's own model (§0 of `PLAN_REVIEWER.md`) | 6 | 5 | **4** | 0 | 1 | 1 |
 | **FA** · three closed asks, asked of a model of another family (§0 of `PLAN_FAMILY.md`) — *one row replicates closed threads' figures* | 7 | 5 | **0** | 0 | 5 | 1 |
-| **total** | **286** | **239** | **92** | **2** | **145** | **42** |
+| **HD** · the loop from a base compiled once from the prose manual, told nothing, the decision, or the true queue (§0 of `PLAN_HANDED.md`) | 7 | 6 | **0** | 0 | 6 | 1 |
+| **total** | **293** | **245** | **92** | **2** | **151** | **43** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1097,12 +1131,13 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `IM-e`, `IM-f`, `DE-a`, `DE-b`, `DE-c`, `DE-d`, `DE-g`, `RP-b`, `RP-c`, `RP-d`,
 `RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
 `QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`, `ER-a`, `ER-b`, `ER-e`,
-`ER-f`, `AG-c`, `RV-c`, `FA-a`, `FA-c`, `FA-d`, `FA-e`, `FA-f`.
+`ER-f`, `AG-c`, `RV-c`, `FA-a`, `FA-c`, `FA-d`, `FA-e`, `FA-f`, `HD-a`,
+`HD-b`, `HD-c`, `HD-d`, `HD-e`, `HD-f`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
-`RV-f`, `FA-g`.
+`RV-f`, `FA-g`, `HD-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1143,16 +1178,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 92 of 239 = **38.5%**
-refuted; without them, 90 of 233 = **38.6%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 92 of 245 = **37.6%**
+refuted; without them, 90 of 239 = **37.7%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 92 of 232 = **39.7%** and 90
-of 226 = **39.8%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 92 of 238 = **38.7%** and 90
+of 232 = **38.8%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1519,6 +1554,22 @@ of 226 = **39.8%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is now 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-12] Recomputed with the `HD` thread, in the same commit as its
+> row.** Seven rows were signed and six adjudicated: six held, one of them
+> thinly, and none refuted. One was reported. None of its bands was set on a
+> development set, and none replicates a closed row.
+> - **Its drafter had read the hidden policy.** §0 of `PLAN_HANDED.md` says its
+>   expectations for `HD-a`, `HD-d` and `HD-e` were a reading of the truth in
+>   part, and that its bet, `HD-b`, lay where no reading reaches. Each row stays
+>   in every ratio: each was signed before its own figures existed.
+> - **One row held that its drafter expected refuted.** `HD-c` held, thinly,
+>   where §0 expected it refuted, with little confidence. It counts by its
+>   verdict, as every row does.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is still 0.1 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1608,6 +1659,8 @@ which owns all seven; and `RV` from
 [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
 which owns all six; and `FA` from
 [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+which owns all seven; and `HD` from
+[`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md),
 which owns all seven.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
@@ -4943,6 +4996,17 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
 
    All three are read above.
 
+   **[NOTE 2026-12-12] And a loop that starts from a base compiled once,
+   measured by `PLAN_HANDED.md`.** At level 2, from a seed that decides every
+   point but 960 of `H14`'s region, told the true queue at each reported error,
+   the loop closed that region in every run (`HD-a` holds). Each time one rule
+   of the account manager did it, born at a reported ticket. Compiled at once
+   with the same labels, the prose lost classes the seed decides (`HD-e`
+   holds). Told what the base decided instead of the true queue, the loop did
+   the same (`HD-b` holds, the bet). One seed and one region: whether a base
+   with more to repair keeps its corrections is not read.
+   [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md).
+
 ---
 
 ## What this does not show
@@ -5069,6 +5133,12 @@ records inherits it.
     `PLAN_WHY.md` state one prompt.
   - **The effort.** `PLAN_FIRST_MATCH.md`, `PLAN_REASONED_RULE.md` and
     `PLAN_REASONED_LOOP.md` state one reasoning effort.
+  - **[NOTE 2026-12-12] The seed.** Every loop until `PLAN_HANDED.md` started
+    from an empty base. That plan started from one base compiled once, from
+    the prose with reasoning off, whose gap is one vague word's. Its FINDINGS
+    states one seed, one manual, one vague word and one model
+    ([`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md),
+    *What this does not settle*).
 - **One period a thread.** Each thread asked within a few days, and the answers
   moved between periods.
   - **Without a screen**, the model's answers moved between two dates, in which
@@ -5086,11 +5156,18 @@ records inherits it.
   - **The draws.** A pass asks each prompt once, and one prompt's draw is wide
     ([`results_impasse/FINDINGS_IMPASSE.md`](results_impasse/FINDINGS_IMPASSE.md),
     *How wide one prompt's draw is*).
+  - **[NOTE 2026-12-12] One prompt's draws can carry an arm.** In
+    `PLAN_HANDED.md` the blind arm's verdict turned on two tickets, each one
+    prompt drawn three times
+    ([`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md)).
 - **One arrival order and one coverage.** The loops met the corpus in its one
   order, and those under a channel met it at one coverage.
   - **The order** is stated by `PLAN_CHANNEL.md`.
   - **Both** are stated by `PLAN_PLACEMENT.md`, `PLAN_WHOLE.md`,
     `PLAN_CORRECTIONS.md`, `PLAN_RANKED.md` and `PLAN_IMPASSE.md`.
+  - **[NOTE 2026-12-12] And the trigger.** `PLAN_HANDED.md` states that its
+    trigger, as every channel loop's, reads the truth, and that a deployment's
+    channel is the reviewers who notice, at a rate that is not one half.
 - **These tickets, these bases, one split.** A reading carries to what it read.
   - **Tickets.** `PLAN_REVIEWER.md`'s names reading carries across draws of the
     prompts it read. Whether it carries to other tickets, other bases' arrivals

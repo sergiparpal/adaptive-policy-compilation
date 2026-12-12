@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 11, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 12, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -209,7 +209,11 @@ POST-RUN the same day**, and the item it answers is struck in place. **Three
 more were read POST-RUN the same day too**, and the two items they answer are
 struck in place, and half of a third. **The last free ones were read POST-RUN
 the same day as well**, and the three items they answer are struck in place,
-one in part; the reading corrects an instrument of the one before.
+one in part; the reading corrects an instrument of the one before. **The loop
+from a base compiled once from the prose manual closed on December 12, 2026**:
+`PLAN_HANDED.md`, seven signed rows, six held and one reported, written up in
+`results_handed/`. The item it answers is struck in place, and the two of the
+technical review it touches carry a note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -221,6 +225,22 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A loop that starts from the compiled manual.** December 12, 2026,
+  `PLAN_HANDED.md`, $0.0723. Every run started from one base compiled once from
+  level 2's prose manual, with reasoning off, which decides the space but one
+  region of `H14`, where the prose says *muchisimos*. The loop ran on it with
+  reasoning on, under the channel at coverage 1/2, three runs an arm, each arm
+  told at a reported error nothing, what the base decided, or the true queue.
+  - **Told what the base decided, or the true queue, it closed the region in
+    every run**, with one or two rules of the account manager.
+  - **Told nothing, it closed it in one run of three**, and two runs ended
+    harming what the seed had right, through one narrow rule drawn at the same
+    ticket.
+  - **Compiled again at once, with the labels or without, the prose lost
+    classes the seed decides**, and every base the loop ended with under the
+    true queue kept them.
+
+  What it leaves is in its own section below. `results_handed/`.
 - **Another model, on three closed asks.** December 11, 2026,
   `PLAN_FAMILY.md`, $2.2503. `tencent/hy3`, a model of another family, was
   asked first match's plain question at level 3 with reasoning off and on, the
@@ -819,6 +839,91 @@ against, a threshold a next run would have to clear.
   feedback recovers far more of what full supervision does than rung 4 credited
   (see the erratum in `FINDINGS4.md` §1), so "it would only degrade things
   further" now rests on a smaller margin than when it was written.
+
+---
+
+## What `PLAN_HANDED.md` opens and does not resolve
+
+Closed December 12, 2026. It started every run from one base, the seed:
+`PLAN_FAMILY.md`'s compile of level 2's prose manual by the loop's own model,
+with reasoning off. The seed decides every point of the space but 960 of
+`H14`'s region, business accounts at eight and nine prior tickets, where the
+prose says *muchisimos*. On it the plan ran `PLAN_PLACEMENT.md`'s v1c loop under
+level 2's system prompt, with reasoning on, pinned to DeepInfra's fp8 endpoint,
+under `PLAN_CHANNEL.md`'s channel at coverage 1/2, three runs an arm:
+- **`c`**, told nothing at a reported error: v2b's blind paragraph;
+- **`d`**, told what the base decided and by which rule: `PLAN_REPORTED.md`'s
+  notice;
+- **`l`**, told the ticket's true queue: `PLAN_CORRECTIONS.md`'s report.
+
+Beside each `l` run the model compiled the prose again at once, with that run's
+labels and without. **The bill** was $0.0723 for 97 attempts, and the nine
+runs' calls took about 21 minutes.
+
+`d` and `l` closed the gap in every run, each with one or two rules of the
+account manager, and ended where a transcriber that knows the policy ends. `c`
+closed it in one run, less than half of it in another, and none in the third. In two
+runs a narrow rule its first call drew at one ticket, from one prompt, took
+points the seed had right. v1c's round refused three whole drafts of the
+account manager, whose answers placed only the rules their ticket matches.
+Compiled again at once, the prose lost classes the seed decides, with the
+labels and without. What that leaves:
+
+- **A seed with more to repair.** One region, one vague word. Level 1's
+  catalogue compiled once leaves the loop hundreds of wrong arrivals (figure 1
+  of the plan), and the third class of seeds, the defaults left out, leaves
+  impasses. Calls, and a plan.
+- **A seed compiled with reasoning on.** The three answers that compiled the
+  prose with reasoning on and no label each decided less of the space than the
+  seed. A loop from one of them meets more to repair. Calls.
+- **Drift under a manual that lags.** The gap here is fixed. A policy that
+  moves under the manual is the technical review's item, still not run. Calls,
+  and a plan.
+- **A trigger that does not read the truth.** The channel reads the label, as
+  every channel loop's, at a rate of one half. A reviewer who errs, or who
+  notices late, is not here. Calls.
+- **The blind arm's draws.** `c`'s verdict turned on two tickets, 307 and 1955,
+  each one prompt drawn three times. How often each prompt draws the harmful
+  rule, or the region whole, is a few cents of asks.
+- **A guard on the seed.** In two `c` runs one newborn's declared wins over the
+  seed's rules of the account manager stood, and cost them points. A protocol
+  that refuses, or asks again, a newborn's win over a rule of the seed would
+  leave that conflict open instead. What follows it is not free: a conflict
+  escalates. A plan.
+- **v1c's round and the ticket's rules.** Seven answers the round refused had
+  placed exactly the listed rules their ticket matches, as `PLAN_MISSING.md`'s
+  reading had found of v1c's round. Three of them carried the account
+  manager's region whole.
+  A round that took them would have closed `c r3`'s gap at its first reported
+  ticket; whether it would harm elsewhere is not read. A plan.
+- **The rarest queue.** The seed decides all of `ONCALL_ESCALATION`, and every
+  run kept it. No row read it, and a seed that lacks it is not run.
+
+Lessons it leaves:
+
+- **A bet can hold by another road.** `HD-b` held, and not by the nests §0
+  expected in the rule the notice names. Three of the notice's four drafts at
+  the gap's tickets were the region whole, across that rule. A plan that bets
+  on a mechanism should band it beside the outcome, as `PLAN_REPORTED.md`'s
+  lesson asks.
+- **A bound is not an estimate.** §1 bounded the nine runs at about fifteen
+  cents and four hours, taking every arm to escalate as an arm that never
+  closes its gap. The arms whose first call closed it escalated once to three
+  times a run, and the runs cost about a third of the bound. A plan should
+  price each arm by what its first calls are expected to do, and say which
+  arms the bound assumes.
+- **A blind loop on a trusted base can harm it.** The harm that lasted came
+  from one draw at one ticket, whose round declared a narrow rule above the
+  seed's rules, against the policy. A plan that starts a loop from a base it
+  trusts should say in §0 what a side declared against that base does.
+- **The seed's own rule guarded the whole drafts, and the guard cost
+  something.** Each whole draft of the account manager holds the seed's
+  `R0014`, so the engine refused the drafts' wins over the rules `R0014` loses
+  to. Where those wins were against the policy, the refusal left the pair
+  unordered: in two runs, points the seed had right stayed in conflict until a
+  later birth took them.
+  A plan that relies on a seed rule's guard should count what its refusals
+  leave in conflict.
 
 ---
 
@@ -3847,10 +3952,14 @@ partitions. What that leaves:
   exclude the keyword then never lies inside a lower rule's region, so three of
   its clauses failed by construction. *Read a reading on the plan's own surface
   first*, under `PLAN_BLIND.md` below, already said so.
-- **A loop that starts from the compiled manual.** A deployment would install
+- ~~**A loop that starts from the compiled manual.**~~ **Run on 2026-12-12 as
+  `PLAN_HANDED.md`**, and moved to *No longer here*. A deployment would install
   the base compiled once and send the loop only what that base does not cover,
   or where it conflicts. That is a new system, not a reading. It changes the
-  founding question into what the loop adds to a policy it was handed. A plan.
+  founding question into what the loop adds to a policy it was handed. From
+  level 2's prose compiled once, the loop closed the base's one gap when told
+  what the base decided (`HD-b` holds, the bet) or the true queue (`HD-a`
+  holds), and patching beat compiling again (`HD-e` holds).
 - **Another manual, another model.** One prose manual, written by the hand that
   wrote the policy, and one model, with eight providers behind its name. This
   is `ARBITRATION_REPORT.md` §9.1's limit, for prose.
@@ -5171,6 +5280,10 @@ its critique was already this file's:**
   the prompt and lets the policy move under it. It says the reassignment
   would have to reach the proposer's prompt, and then the loop learns from
   corrections: the first entry below asks that without drift.
+  **[NOTE 2026-12-12]** `PLAN_HANDED.md` ran its static case: a manual that
+  leaves one threshold vague, compiled once, and a loop that learns from
+  corrections. Told the true queue or what the base decided, it closed the gap
+  in every run. Drift itself has still not run.
 - **The rarest queue under the two first-call texts.** `WR-b` cannot tell the
   text from the period: the control arm went from a fifteenth of the queue to
   all of it between periods, under the same draws. The review proposed asking
@@ -5184,6 +5297,11 @@ its critique was already this file's:**
   *What `PLAN_FIRST_MATCH.md` opens* already says nothing asks the prose with
   reasoning. The review adds a rule: below 0.95 of the space, the loop regains
   interest under a fixed manual.
+  **[NOTE 2026-12-12] Asked three times by `PLAN_HANDED.md`, in its runs'
+  period, with no label.** With reasoning on, the prose compiled once fell
+  below 0.95 of the space in two asks of three, and none decided `H14`'s gap.
+  Three asks are a small draw. The seed, compiled with reasoning off, is above
+  the line, and a loop from it closed its gap.
 
 **What is new, and is left here.**
 1. **The learning regime: a report that carries the correct queue.** No LLM
