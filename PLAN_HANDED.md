@@ -1,5 +1,45 @@
 # PLAN_HANDED — the loop that starts from a base compiled once from the prose manual, told at a reported error nothing, what the base decided, or the true queue
 
+> **[CLOSED 2026-12-12] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-12, before any figure of the plan existed. The six rows were read on
+> 2026-12-12.
+> - **`HD-a`, `HD-b`, `HD-d`, `HD-e` and `HD-f` hold**, none of them thinly.
+>   `HD-b` was the drafter's bet.
+> - **`HD-c` holds, thinly.**
+> - `HD-g` is reported.
+>
+> **The figures are owned by
+> [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md)**,
+> and no result is to be read off this file. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Three things went otherwise than this file argues, and §0 left one
+> unsaid.** The findings give all four.
+> - **`HD-c` holds, thinly, where §0 expected it refuted**, with little
+>   confidence. Repetition was not enough. Told nothing, the first call named
+>   the account manager at a modest share of the gap's reported tickets, and
+>   the loop closed the whole gap in one run of three.
+> - **`HD-b` held mostly by another road.** §0 expected the notice's drafts to
+>   nest in the rule it names. One did. The other three were the region whole,
+>   across that rule.
+> - **`HD-d` held, and its account only in part.** The seed's own rule guarded
+>   the whole drafts, as §0 expected, and its refusals left points in conflict
+>   until a later birth took them back. §0 also expected the births' sides to
+>   follow the prose's numbered order, and several births kept sides against
+>   the policy. The harm that lasted came from one rule of another queue,
+>   nested in the rule that decided, which §0 had said no seed rule guards. A
+>   blind first call drew it at the same ticket in two runs, and its round
+>   declared it above the seed's rules of the account manager.
+> - **v1c's round refused whole drafts of the account manager** whose answers
+>   placed only the listed rules their ticket matches, as `PLAN_MISSING.md`'s
+>   reading had found of that round. §0 cited that reading's other half, an
+>   answer that names a rule only by the manual's number, and not this one.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-12. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-11, unsigned.** Under hard rule 2 of
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing runs and no
 record is written until Sergi has signed §0.** The signature has to land before
