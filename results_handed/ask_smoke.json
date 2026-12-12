@@ -1,0 +1,820 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-11T23:59:52Z",
+    "python": "3.12.3",
+    "openai": "2.53.0",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "8bb4a37412e239901811b4e9b6e4800d033fb9b5",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "b3f6f464b42964c3"
+  },
+  "plan": "PLAN_HANDED.md",
+  "shape": "at once",
+  "level": 2,
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0,
+  "settings": {
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_tokens": 32000
+  },
+  "provider": {
+    "order": [
+      "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false
+  },
+  "call_retry_wait": [
+    10,
+    30
+  ],
+  "rate_limit_wait": [
+    60,
+    120,
+    240,
+    480,
+    960
+  ],
+  "seed": 17,
+  "n": 2000,
+  "workers": 1,
+  "max_reasks": 2,
+  "session": "smoke",
+  "sources_sha256": {},
+  "texts_sha16": {
+    "compile_prompt": "239493973ef5ae02",
+    "header": "034afad4aaaee649",
+    "compile_user": "4d6d61e0ddb7f96f"
+  },
+  "stage": "B",
+  "compile_prompt_text": "Eres el autor de la base de reglas de un sistema de triaje de tickets.\n\nTu tarea: escribir, de una vez, la base de reglas COMPLETA con la que el motor\nsimbolico decidira a que cola va cada ticket.\n\nCOMO APLICA EL MOTOR TU BASE\n\nEl motor aplica dos niveles:\n\n  NIVEL 1, automatico: si el conjunto de casos que cubre una regla esta\n  CONTENIDO en el de otra, la mas contenida gana. Las excepciones anidadas\n  dentro de un caso general se ordenan solas.\n\n  NIVEL 2, por tu orden: cuando dos reglas se solapan sin que una contenga a la\n  otra, gana la que aparece antes en tu lista.\n\nUn ticket que no casa ninguna regla queda sin decidir. Toda regla necesita al\nmenos una condicion: si quieres una regla por defecto, dale una condicion que\ncasen todos los tickets.\n\nATRIBUTOS DISPONIBLES Y SUS DOMINIOS:\n{\n  \"customer_tier\": [\n    \"free\",\n    \"pro\",\n    \"business\",\n    \"enterprise\"\n  ],\n  \"severity\": [\n    1,\n    2,\n    3,\n    4\n  ],\n  \"product\": [\n    \"dashboard\",\n    \"billing\",\n    \"api\",\n    \"mobile\",\n    \"integrations\"\n  ],\n  \"channel\": [\n    \"portal\",\n    \"email\",\n    \"chat\",\n    \"phone\"\n  ],\n  \"off_hours\": [\n    false,\n    true\n  ],\n  \"prior_tickets_30d\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20\n  ],\n  \"has_security_keyword\": [\n    false,\n    true\n  ],\n  \"language\": [\n    \"en\",\n    \"es\",\n    \"pt\",\n    \"de\",\n    \"fr\"\n  ]\n}\n\nseverity: 1 = critica, 4 = baja.\n\nACCIONES POSIBLES:\n[\n  \"T1_GENERAL\",\n  \"T2_TECHNICAL\",\n  \"T3_ENGINEERING\",\n  \"BILLING_SPECIALIST\",\n  \"SECURITY_INCIDENT\",\n  \"ACCOUNT_MANAGER\",\n  \"ONCALL_ESCALATION\",\n  \"SELF_SERVICE_DEFLECT\"\n]\n\nMANUAL DE ENRUTAMIENTO DE LA EMPRESA (es la politica que hay que seguir):\n\nQUE HACE CADA COLA\n\nT1_GENERAL: primer nivel de soporte. Consultas generales, dudas de uso y peticiones que no necesitan un diagnostico tecnico.\nT2_TECHNICAL: soporte tecnico de segundo nivel. Diagnostica y resuelve las incidencias tecnicas del producto.\nT3_ENGINEERING: ingenieria. Fallos del producto que necesitan que un ingeniero investigue el codigo o la plataforma.\nBILLING_SPECIALIST: especialistas de facturacion. Cobros, facturas y pagos que necesitan la intervencion de una persona.\nSECURITY_INCIDENT: respuesta a incidentes de seguridad. Posibles brechas, accesos indebidos o vulnerabilidades.\nACCOUNT_MANAGER: gestor de cuenta. La relacion comercial con las cuentas clave, incluidas las que corren riesgo de darse de baja.\nONCALL_ESCALATION: guardia. Incidentes criticos que no pueden esperar al siguiente turno, a cualquier hora.\nSELF_SERVICE_DEFLECT: autoservicio. Se responde con documentacion y respuestas automaticas, sin que intervenga un agente.\n\nCOMO ENRUTAMOS LOS TICKETS\n\n1. Seguridad, antes que nada. Si el ticket menciona un problema de seguridad y viene de una cuenta business o enterprise, o tiene severidad alta, es un incidente de seguridad. El resto de menciones de seguridad, de cuentas free o pro con severidad baja, las revisa soporte tecnico.\n\n2. Despues, lo critico. Una incidencia critica (severidad 1) de un cliente enterprise activa la guardia. Si el cliente es business, la guardia solo se activa fuera de horario; en horario la coge ingenieria. Las criticas de la API tambien van a ingenieria, y el resto de criticas a soporte tecnico.\n\n3. Facturacion. Los tickets de facturacion de clientes enterprise los lleva su gestor de cuenta. Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturacion. Lo demas de facturacion se resuelve con autoservicio.\n\n4. Cuentas en riesgo. Un cliente enterprise que ha abierto bastantes tickets en el ultimo mes, o un cliente business que ha abierto muchisimos, pasa a su gestor de cuenta.\n\n5. Por producto. Los problemas de la API y de las integraciones van a ingenieria si son de severidad alta, y a soporte tecnico si no. Los de mobile y los de dashboard de severidad alta tambien son de soporte tecnico.\n\n6. Telefono. Las llamadas de clientes free se derivan a autoservicio. Fuera de horario, el telefono lo atiende el primer nivel, salvo a los clientes enterprise.\n\n7. Desvio a autoservicio. Los problemas no urgentes de clientes free se resuelven con autoservicio, y tambien los de severidad minima de clientes que no han abierto ningun ticket en el ultimo mes.\n\n8. Por defecto. Lo que no encaje en nada de lo anterior va al primer nivel.\n\nOPERADORES: eq, neq, lte, gte, in\n  - lte y gte SOLO sobre severity y prior_tickets_30d\n  - in requiere una lista de valores del dominio\n\nResponde UNICAMENTE con un objeto JSON, sin markdown, sin preambulo:\n\n{\n  \"rules\": [\n    {\"conditions\": [{\"attr\": \"...\", \"op\": \"...\", \"value\": ...}],\n     \"action\": \"<accion>\",\n     \"note\": \"<una frase>\"}\n  ],\n  \"note\": \"<una frase sobre la base en su conjunto>\"\n}\n\nLas reglas van en el orden en que el motor debe aplicar el nivel 2.",
+  "header_text": "CORRECCIONES DE REVISORES: el sistema decidio mal cada uno de estos\ntickets, y un revisor le dio su cola correcta.\n",
+  "compile_user_text": "Escribe ahora la base de reglas completa.",
+  "labelled": {},
+  "gates": {
+    "HD-g1": {
+      "what": "the seed is PLAN_FAMILY.md's compile, read by its digest; it installs as figure 2 says, its rules marked as the seed's, and leaves figure 2's gap and wrong arrivals, reported as figure 2 marks them; the suite green",
+      "seed": {
+        "read_by_its_digest": true,
+        "rules": true,
+        "edges_all_accepted": true,
+        "space": true,
+        "the_gap_is_H14s": true,
+        "marked_as_the_seed": true,
+        "ids_in_order": true,
+        "as_declared": true,
+        "passes": true
+      },
+      "suite": {
+        "ran": true,
+        "tests": 4972,
+        "result": "OK (skipped=3)",
+        "seconds": 302.4,
+        "passes": true
+      },
+      "passes": true
+    },
+    "HD-g2": {
+      "what": "every arm sends level 2's system prompt, PLAN_MANUAL.md's, and v1c's other texts; d adds v1r's notice and l the corrections' report; at every gap ticket the arms' first calls differ by that paragraph alone; the at-once messages are PLAN_CORRECTIONS.md's at level 2 and A_0's the seed's own ask; every arm sends PLAN_PLACEMENT.md's request with its pin; the proposer's path names no label; \u00a70's figures come back",
+      "texts": {
+        "system_prompt_digest": true,
+        "system_prompt_is_level_2s": true,
+        "sent_by_plan_manuals_level_2_loops": true,
+        "level_3_and_level_1_replaced": true,
+        "v1cs_other_three": true,
+        "blind_base": true,
+        "c_keys": true,
+        "d_adds_v1rs_notice": true,
+        "l_adds_corrections_report": true,
+        "fingerprints_differ": true,
+        "templates": true,
+        "passes": true
+      },
+      "at_the_gap": {
+        "tickets": 16,
+        "departing": {
+          "c": [],
+          "d": [],
+          "l": []
+        },
+        "the_notice_names_the_seeds_decision": true,
+        "passes": true
+      },
+      "at_once": {
+        "a_l_is_corrections_at_level_2": true,
+        "a_l_but_for_the_system_prompt": true,
+        "a_0_is_the_compile": true,
+        "compile_prompt_digest": true,
+        "compile_user_digest": true,
+        "header_digest": true,
+        "a_0_is_the_seeds_ask": true,
+        "texts": true,
+        "passes": true
+      },
+      "requests": {
+        "same_for_every_arm_0": true,
+        "placements_but_for_the_pin_0": true,
+        "at_once_budget_0": true,
+        "same_for_every_arm_1": true,
+        "placements_but_for_the_pin_1": true,
+        "at_once_budget_1": true,
+        "pin": true,
+        "settings": true,
+        "asker": true,
+        "passes": true
+      },
+      "no_label_on_the_proposers_path": {
+        "modules": [
+          "handed/plan.py",
+          "handed/seed.py",
+          "handed/protocol.py",
+          "handed/run.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "drafting": {
+        "as_declared": {
+          "compiles": true,
+          "refused_one_rule": true,
+          "level_1": true,
+          "levels_0_1_undecided_arrivals": true,
+          "seed": true,
+          "queue_alone": true,
+          "lists": true,
+          "placement_v1c": true,
+          "schedule": true
+        },
+        "passes": true
+      },
+      "passes": true
+    },
+    "HD-g3": {
+      "what": "PLAN_PLACEMENT.md's v1c runs come back under c, PLAN_REPORTED.md's v1r runs under d with their notices, PLAN_CORRECTIONS.md's L runs under l with their reports, through this plan's loop from an empty base with the system prompt set back; level 2 changes the system prompt alone; c differs from d and l at the reported errors alone; from the seed the transcriber closes the gap at once and the copier changes nothing; the schedule is \u00a72.3's",
+      "replays": {
+        "c_r1": {
+          "run": "PLAN_PLACEMENT.md v1c r1",
+          "calls": 186,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "c_r2": {
+          "run": "PLAN_PLACEMENT.md v1c r2",
+          "calls": 126,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "c_r3": {
+          "run": "PLAN_PLACEMENT.md v1c r3",
+          "calls": 167,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "d_r1": {
+          "run": "PLAN_REPORTED.md v1r r1",
+          "calls": 105,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "d_r2": {
+          "run": "PLAN_REPORTED.md v1r r2",
+          "calls": 107,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "d_r3": {
+          "run": "PLAN_REPORTED.md v1r r3",
+          "calls": 91,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r1": {
+          "run": "PLAN_CORRECTIONS.md l r1",
+          "calls": 722,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r2": {
+          "run": "PLAN_CORRECTIONS.md l r2",
+          "calls": 715,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r3": {
+          "run": "PLAN_CORRECTIONS.md l r3",
+          "calls": 686,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        }
+      },
+      "from_the_seed": {
+        "r1": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "r2": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "r3": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "smoke": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "passes": true
+      },
+      "schedule": {
+        "as_declared": true,
+        "nine_runs_three_an_arm": true,
+        "each_repetition_in_the_drawn_order": true,
+        "each_repetition_in_turn": true,
+        "smoke": true,
+        "coverage": true,
+        "cap": true,
+        "failures_in_a_row": true,
+        "draws_are_the_channels": true,
+        "order_seed_above_every_other": true,
+        "the_partial_files_are_ignored": true,
+        "passes": true
+      },
+      "schedule_list": [
+        [
+          "d",
+          1
+        ],
+        [
+          "c",
+          1
+        ],
+        [
+          "l",
+          1
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "c",
+          2
+        ],
+        [
+          "l",
+          2
+        ],
+        [
+          "d",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "l",
+          3
+        ]
+      ],
+      "passes": true
+    },
+    "HD-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_HANDED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_HANDED.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "started_at": "2026-12-11T23:59:12+00:00",
+  "first_kept": "2026-12-11T23:59:52+00:00",
+  "resumed_at": [],
+  "finished_at": "2026-12-11T23:59:52+00:00",
+  "rows": [
+    {
+      "session": "smoke",
+      "position": 0,
+      "id": "smoke:A_0:1",
+      "kind": "A_0",
+      "k": 1,
+      "reask": 0,
+      "labelled": [],
+      "digest": "dc54e3fe1815f20a",
+      "served_by": "DeepInfra",
+      "valid": true,
+      "why_invalid": null,
+      "payload": {
+        "rules": [
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "in",
+                "value": [
+                  "business",
+                  "enterprise"
+                ]
+              }
+            ],
+            "action": "SECURITY_INCIDENT",
+            "note": "Security keyword from business/enterprise customer"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "SECURITY_INCIDENT",
+            "note": "Security keyword with high severity (1 or 2)"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "has_security_keyword",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "in",
+                "value": [
+                  "free",
+                  "pro"
+                ]
+              },
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Security keyword from free/pro with low severity"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "ONCALL_ESCALATION",
+            "note": "Critical severity 1 from enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": true
+              }
+            ],
+            "action": "ONCALL_ESCALATION",
+            "note": "Critical severity 1 from business during off hours"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Critical severity 1 from business during hours"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "api"
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "Critical severity 1 for API product"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 1
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Other critical severity 1 tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Enterprise billing with urgent severity"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Enterprise billing with repeated tickets this month"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Enterprise billing non-urgent"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "neq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Non-enterprise billing with urgent severity"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "neq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "BILLING_SPECIALIST",
+            "note": "Non-enterprise billing with repeated tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "eq",
+                "value": "billing"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "neq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Non-enterprise billing non-urgent"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "enterprise"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 5
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Enterprise with many tickets this month"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 10
+              }
+            ],
+            "action": "ACCOUNT_MANAGER",
+            "note": "Business with very many tickets this month"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "in",
+                "value": [
+                  "api",
+                  "integrations"
+                ]
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T3_ENGINEERING",
+            "note": "API or integrations with high severity"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "in",
+                "value": [
+                  "api",
+                  "integrations"
+                ]
+              },
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "API or integrations with low severity"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "product",
+                "op": "in",
+                "value": [
+                  "mobile",
+                  "dashboard"
+                ]
+              },
+              {
+                "attr": "severity",
+                "op": "lte",
+                "value": 2
+              }
+            ],
+            "action": "T2_TECHNICAL",
+            "note": "Mobile or dashboard with high severity"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "channel",
+                "op": "eq",
+                "value": "phone"
+              },
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Phone call from free customer"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "channel",
+                "op": "eq",
+                "value": "phone"
+              },
+              {
+                "attr": "off_hours",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "attr": "customer_tier",
+                "op": "neq",
+                "value": "enterprise"
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Phone call off-hours for non-enterprise"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "free"
+              },
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 3
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Free customer non-urgent ticket"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "eq",
+                "value": 4
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "action": "SELF_SERVICE_DEFLECT",
+            "note": "Minimal severity with no prior tickets"
+          },
+          {
+            "conditions": [
+              {
+                "attr": "severity",
+                "op": "gte",
+                "value": 1
+              }
+            ],
+            "action": "T1_GENERAL",
+            "note": "Default rule: all remaining tickets"
+          }
+        ],
+        "note": "Complete rule base following the company routing policy. Rules are ordered by priority: security, critical, billing, accounts at risk, product, phone, self-service, default."
+      },
+      "keys": [
+        "rules",
+        "note"
+      ],
+      "reasoning": "We need to write a complete set of rules for the triage system based on the given policy. The policy has multiple steps, and we need to translate them into rules with conditions. The rules are applied in order (level 2) when overlapping but not containing each other. Also, note the containment logic (level 1) where more specific rules (subset of conditions) take precedence automatically. So we should order rules carefully, putting more specific ones before general ones, but also consider that the engine will automatically handle containment. However, we still need to define all rules.\n\nLet's parse the policy step by step and derive rules.\n\nFirst, define attributes: customer_tier, severity, product, channel, off_hours, prior_tickets_30d, has_security_keyword, language.\n\nActions: T1_GENERAL, T2_TECHNICAL, T3_ENGINEERING, BILLING_SPECIALIST, SECURITY_INCIDENT, ACCOUNT_MANAGER, ONCALL_ESCALATION, SELF_SERVICE_DEFLECT.\n\nPolicy:\n\n1. Seguridad: \n   - If has_security_keyword true AND (customer_tier in [business, enterprise] OR severity <= 2? \"severidad alta\" typically severity 1 or 2? Actually severity 1 is critical, 2 high, 3 medium, 4 low. \"severidad alta\" likely severity 1 or 2. But policy says: \"menciona un problema de seguridad y viene de una cuenta business o enterprise, o tiene severidad alta\". So condition: has_security_keyword true AND (customer_tier in [business, enterprise] OR severity <= 2? Actually \"severidad alta\" could be severity 1 or 2. Let's interpret: severity 1 or 2 are high? Typically 1 critical, 2 high. So severity lte 2. Then action SECURITY_INCIDENT.\n   - Else if has_security_keyword true AND customer_tier in [free, pro] AND severity >= 3? \"severidad baja\" -> severity 3 or 4? Actually \"severidad baja\" likely severity 3 or 4. So condition: has_security_keyword true, customer_tier in [free, pro], severity gte 3? Or severity > 2? But the policy says: \"El resto de menciones de seguridad, de cuentas free o pro con severidad baja, las revisa soporte tecnico.\" So action T2_TECHNICAL. So we need a rule: has_security_keyword true, customer_tier in [free, pro], severity in [3,4]? But severity is numeric, we can use gte 3? Actually severity 3 and 4 are low. So severity gte 3. But careful: severity 1 is critical, 2 high, 3 medium, 4 low. \"baja\" means low, so severity 4? Or includes 3? Usually \"baja\" is severity 4. But policy says \"severidad baja\" might include both 3 and 4? In many systems, severity 3 is medium, 4 low. The policy earlier says \"severidad alta\" likely severity 1 and 2. So let's assume \"baja\" means severity 3 and 4? Actually the policy says: \"cuentas free o pro con severidad baja\" - likely severity 3 or 4. To be safe, we can treat severity gte 3 as low. But the policy also has \"severidad minima\" later. So we'll use severity lte 2 for high, severity gte 3 for low? But then \"severidad minima\" might be severity 4 only. We'll see.\n\n   However, note: The first rule about security should cover all security keywords that match high severity or business/enterprise. Then the second rule covers the rest (free/pro with low severity). But we also need to consider that security keywords might appear with other conditions? The policy says \"antes que nada\" so these rules should be first. So we'll put them at the top.\n\n   But we need to ensure that the more specific rule (e.g., business/enterprise with high severity) is contained? Actually the first rule condition is: has_security_keyword AND (customer_tier in [business, enterprise] OR severity lte 2). That's a disjunction. But we need to represent conditions as conjunction of atomic conditions? The conditions array is a list of conditions that are ANDed together. To represent OR, we need separate rules. So we need to split the first security rule into multiple rules: one for has_security_keyword AND customer_tier in [business, enterprise]; another for has_security_keyword AND severity lte 2? But note that the OR means either condition triggers. So we need two rules:\n   - Rule1a: has_security_keyword true, customer_tier in [business, enterprise] -> SECURITY_INCIDENT\n   - Rule1b: has_security_keyword true, severity lte 2 -> SECURITY_INCIDENT\n   But also note that if both conditions hold, it's still covered. However, these two rules may overlap with each other, but since they both lead to same action, it's fine. The containment logic: Rule1a and Rule1b are not subsets of each other (different conditions). So order matters? Actually both are specific. They should be before the second security rule. And the second security rule is for has_security_keyword true, customer_tier in [free, pro], severity gte 3. That rule is more specific than Rule1a? Not exactly: Rule1a has customer_tier in [business, enterprise] while second has [free, pro], so they are disjoint. Rule1b has severity lte 2, second has severity gte 3, disjoint. So no overlap. So we can put them in any order.\n\n   But also we need to consider that if a free user has severity 1 and security keyword, then Rule1b would trigger because severity lte 2, so it goes to SECURITY_INCIDENT, which matches policy \"o tiene severidad alta\". So correct.\n\n   So first set of rules:\n   - Rule1: has_security_keyword true, customer_tier in [\"business\",\"enterprise\"] -> SECURITY_INCIDENT\n   - Rule2: has_security_keyword true, severity lte 2 -> SECURITY_INCIDENT\n   - Rule3: has_security_keyword true, customer_tier in [\"free\",\"pro\"], severity gte 3 -> T2_TECHNICAL\n\n   But what about security keyword with severity 2 and free? That's covered by Rule2 (severity lte 2) so goes to SECURITY_INCIDENT. Good.\n\n   Also, what about security keyword with business and severity 3? Rule1 covers because business, so SECURITY_INCIDENT. That's fine.\n\n   Now, note: The policy says \"El resto de menciones de seguridad, de cuentas free o pro con severidad baja, las revisa soporte tecnico.\" So the remaining security tickets (free/pro with low severity) go to T2_TECHNICAL. So Rule3 covers that.\n\n2. Despu\u00e9s, lo cr\u00edtico. \n   - \"Una incidencia cr\u00edtica (severidad 1) de un cliente enterprise activa la guardia.\" So rule: severity eq 1, customer_tier eq \"enterprise\" -> ONCALL_ESCALATION.\n   - \"Si el cliente es business, la guardia solo se activa fuera de horario; en horario la coge ingenier\u00eda.\" So for business with severity 1: if off_hours true -> ONCALL_ESCALATION; else -> T3_ENGINEERING.\n   - \"Las cr\u00edticas de la API tambi\u00e9n van a ingenier\u00eda\" -> severity eq 1, product eq \"api\" -> T3_ENGINEERING (but note: this might overlap with enterprise? Enterprise with severity 1 and api? The policy says first enterprise severity 1 goes to guardia, but then \"Las cr\u00edticas de la API tambi\u00e9n van a ingenier\u00eda\" - is that a general rule? Probably it applies to all customers? But need to see priority: The policy says \"Despu\u00e9s, lo cr\u00edtico.\" So these rules come after security. But we need to handle overlap. For enterprise with severity 1 and api, which rule applies? The policy says \"Una incidencia cr\u00edtica (severidad 1) de un cliente enterprise activa la guardia.\" That seems absolute. Then later \"Las cr\u00edticas de la API tambi\u00e9n van a ingenier\u00eda\" might be for non-enterprise? Or it might be a separate rule? The phrasing: \"Las cr\u00edticas de la API tambi\u00e9n van a ingenier\u00eda, y el resto de cr\u00edticas a soporte t\u00e9cnico.\" So likely: For severity 1, if product is api, go to engineering; else if not enterprise/business? Actually we need to read in context: After the enterprise and business rules, they say \"Las cr\u00edticas de la API tambi\u00e9n van a ingenier\u00eda, y el resto de cr\u00edticas a soporte t\u00e9cnico.\" So the remaining critical tickets (not enterprise, not business? Or including them?) But enterprise severity 1 already goes to guardia, so not to engineering. So the API rule likely applies to non-enterprise and non-business? But the policy says \"tambi\u00e9n van a ingenier\u00eda\" - it could be a general rule that overrides the guardia? But guardia is specifically for enterprise. I think the intended hierarchy is: first, enterprise severity 1 -> guardia. Second, business severity 1: if off_hours -> guardia, else engineering. Third, severity 1 api -> engineering. Fourth, other severity 1 -> T2_TECHNICAL (soporte t\u00e9cnico). But need to check: The policy says \"Las cr\u00edticas de la API tambi\u00e9n van a ingenier\u00eda\" - does that include enterprise? If enterprise has api critical, should it go to guardia or engineering? The guardia is for critical incidents that cannot wait. API critical might be handled by engineering, but guardia is more urgent. So likely enterprise severity 1 always goes to guardia regardless of product. So we need to order rules so that the enterprise severity 1 rule comes before the api critical rule. Similarly, business severity 1 with off_hours goes to guardia, else engineering; but if business has api critical, then? The business rule says: if off_hours guardia, else engineering. So that already sends it to engineering in-hours, which matches API engineering. So for business, the product doesn't change; it's already engineering. So we need to make sure the business rule covers that. So we can write:\n   - Rule4: severity eq 1, customer_tier eq \"enterprise\" -> ONCALL_ESCALATION\n   - Rule5: severity eq 1, customer_tier eq \"business\", off_hours eq true -> ONCALL_ESCALATION\n   - Rule6: severity eq 1, customer_tier eq \"business\", off_hours eq false -> T3_ENGINEERING\n   - Then for severity 1, product eq \"api\" -> T3_ENGINEERING (but this should apply to customers not already covered? Actually if enterprise or business, they are already covered. For free/pro, severity 1 api should go to engineering. And for other products, severity 1 for free/pro go to T2_TECHNICAL? The policy says \"el resto de cr\u00edticas a soporte t\u00e9cnico.\" So we need a rule for severity 1, not enterprise, not business, not api -> T2_TECHNICAL. But note: Also, severity 1 for dashboard? The policy later says \"Los problemas de la API y de las integraciones van a ingenier\u00eda si son de severidad alta, y a soporte t\u00e9cnico si no. Los de mobile y los de dashboard de severidad alta tambi\u00e9n son de soporte t\u00e9cnico.\" That's later step 5. So we need to incorporate that. So the critical rules here are only for severity 1. Later step 5 deals with severity high (which includes severity 1 and 2? Actually \"severidad alta\" likely includes severity 1 and 2. So there is overlap. The policy says \"Despu\u00e9s, lo cr\u00edtico.\" Then later \"Por producto.\" So the critical step takes precedence over product step? The order of the policy indicates: 1. Security, 2. Critical, 3. Billing, 4. Accounts at risk, 5. By product, 6. Phone, 7. Self-service, 8. Default. So critical rules come before product rules. So for severity 1, we handle it in step 2, not step 5. So step 5 applies only to non-critical severity? Or to severity 2? The product step says \"Los problemas de la API y de las integraciones van a ingenier\u00eda si son de severidad alta, y a soporte t\u00e9cnico si no.\" Severidad alta likely includes severity 1 and 2. But severity 1 is already handled by critical step. So for severity 1, we already have rules. So product step applies to severity 2 (high) and possibly severity 3? \"severidad alta\" means severity 2? Typically \"alta\" is severity 2. But we need to be consistent. Let's assume severity 1 is critical, severity 2 high, severity 3 medium, severity 4 low. So \"severidad alta\" likely severity 2. But also in security step, \"severidad alta\" might be severity 1 or 2? The security step says \"o tiene severidad alta\" - that could include severity 1 and 2. But we already have separate security rules for severity lte 2. So we'll treat severity lte 2 as high/critical. So for product step, \"severidad alta\" probably means severity 2? But it says \"si son de severidad alta\" - we need to interpret. To avoid confusion, we'll treat \"severidad alta\" as severity lte 2? But then severity 1 is already in critical step. So product step would apply to severity 2 only? Or also severity 1 if not caught? But we have critical step for severity 1, so product step for severity 1 would be redundant. So let's define severity lte 2 as high/critical. In product step, \"severidad alta\" means severity 2? Actually the product step says \"Los problemas de la API y de las integraciones van a ingenier\u00eda si son de severidad alta, y a soporte t\u00e9cnico si no.\" That implies that for API and integrations, if severity is high (2), go to engineering; if low (3 or 4), go to T2_TECHNICAL. But also \"Los de mobile y los de dashboard de severidad alta tambi\u00e9n son de soporte t\u00e9cnico.\" So for mobile and dashboard, high severity goes to T2_TECHNICAL. So we need rules for severity 2 and severity 3/4 for those products. But note that severity 1 is already handled. So we'll write rules for severity 2 (high) and severity 3/4 (low). To simplify, we'll use severity lte 2 for high? But then severity 1 would be included, but we already have critical rules that override. So it's safe to include severity 1 in product rules as long as the critical rules come first, because the engine will match the first rule that applies? Actually the engine uses level 2 order. So if we put critical rules before product rules, then for severity 1, the critical rule will match and not reach product rules. So we can have product rules that condition on severity lte 2, but they will be after critical rules. That's fine.\n\n   So for critical step (step 2), we need to cover all severity 1 cases. We'll write:\n   - For enterprise severity 1: ONCALL_ESCALATION\n   - For business severity 1: if off_hours ONCALL_ESCALATION else T3_ENGINEERING\n   - For api severity 1 (excluding enterprise and business? Actually if enterprise or business, already covered. So we need a rule for severity 1 and product api that applies to other customers. So we can write: severity eq 1, product eq \"api\", customer_tier not in [\"enterprise\",\"business\"]? But we can also rely on order: put the enterprise and business rules first, then the api rule, then the default for severity 1. So:\n   - Rule for severity 1, product api -> T3_ENGINEERING (this will catch free/pro/api severity 1)\n   - Then rule for severity 1, everything else -> T2_TECHNICAL\n\n   But note: The policy says \"el resto de cr\u00edticas a soporte t\u00e9cnico.\" So that includes free/pro with severity 1 and not api. So yes.\n\n   Also, we need to consider that severity 1 might come from billing? But billing is handled later. However, critical step overrides billing? The policy order: 1 security, 2 critical, 3 billing. So billing comes after critical. So a billing ticket with severity 1 would be handled by critical step first. So we don't need to worry about billing in critical step.\n\n   So we add:\n   - Rule7: severity eq 1, product eq \"api\" -> T3_ENGINEERING\n   - Rule8: severity eq 1 -> T2_TECHNICAL (catch-all for severity 1 not caught above)\n\n   But careful: Rule8 will also catch enterprise and business if they are not caught? But we put enterprise and business rules before, so they will match first. So order: enterprise, business (with off_hours split), then api, then default. Good.\n\n3. Facturaci\u00f3n. Step 3.\n   - \"Los tickets de facturaci\u00f3n de clientes enterprise los lleva su gestor de cuenta.\" So condition: product eq \"billing\", customer_tier eq \"enterprise\" -> ACCOUNT_MANAGER.\n   - \"Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturaci\u00f3n.\" So we need to define \"urgente\" \u2013 likely severity 1 or 2? The policy says \"problema urgente\" \u2013 probably severity 1 or 2. And \"varias veces este mes\" \u2013 likely prior_tickets_30d >= some threshold. The policy says \"ya nos ha escrito varias veces este mes\" \u2013 we need to pick a threshold. Possibly >= 3 or more? Let's assume \"varias\" means at least 3. We'll set prior_tickets_30d gte 3? But later in step 4, \"bastantes tickets\" for enterprise is >5? We'll see. For billing, we need a rule: product eq \"billing\", and (severity lte 2 OR prior_tickets_30d gte 3) -> BILLING_SPECIALIST. But note: This applies to all customers? The policy says \"Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturaci\u00f3n.\" This seems to apply to non-enterprise? Actually the previous sentence said enterprise tickets go to account manager. So this condition likely applies to non-enterprise customers. But could also apply to enterprise? The policy: \"Los tickets de facturaci\u00f3n de clientes enterprise los lleva su gestor de cuenta. Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturaci\u00f3n.\" The second sentence might be a general rule for all billing tickets, but for enterprise, the account manager handles them; however, if urgent or repeated, it goes to billing specialist instead? That would be a conflict. Typically, the account manager is for relationship, but urgent billing might need specialist. So we should interpret that for enterprise, if urgent or repeated, it goes to billing specialist instead of account manager. So we need to order: first, enterprise billing with urgent/repeated -> BILLING_SPECIALIST, else enterprise billing -> ACCOUNT_MANAGER. So we need two rules for enterprise billing: one with condition (severity lte 2 or prior_tickets_30d gte 3) -> BILLING_SPECIALIST; another without those conditions -> ACCOUNT_MANAGER. For non-enterprise billing, we need similar: urgent/repeated -> BILLING_SPECIALIST, else? The policy says \"Lo dem\u00e1s de facturaci\u00f3n se resuelve con autoservicio.\" So non-enterprise, non-urgent, non-repeated billing tickets go to SELF_SERVICE_DEFLECT.\n\n   So rules:\n   - Rule9: product eq \"billing\", customer_tier eq \"enterprise\", (severity lte 2 OR prior_tickets_30d gte 3) -> BILLING_SPECIALIST\n   - Rule10: product eq \"billing\", customer_tier eq \"enterprise\" -> ACCOUNT_MANAGER\n   - Rule11: product eq \"billing\", customer_tier neq \"enterprise\", (severity lte 2 OR prior_tickets_30d gte 3) -> BILLING_SPECIALIST\n   - Rule12: product eq \"billing\", customer_tier neq \"enterprise\" -> SELF_SERVICE_DEFLECT\n\n   But we need to be careful about the OR condition. We can represent OR by having separate rules? Since conditions are ANDed, we need to split each OR into two rules. So for enterprise billing, we need:\n   - Rule9a: product eq \"billing\", customer_tier eq \"enterprise\", severity lte 2 -> BILLING_SPECIALIST\n   - Rule9b: product eq \"billing\", customer_tier eq \"enterprise\", prior_tickets_30d gte 3 -> BILLING_SPECIALIST\n   Similarly for non-enterprise: two rules.\n   But note: These rules might overlap with each other (if both conditions true), but same action, so fine. Order: put them before the non-urgent rules.\n\n   So we'll have multiple rules for billing.\n\n4. Cuentas en riesgo. Step 4.\n   - \"Un cliente enterprise que ha abierto bastantes tickets en el ultimo mes, o un cliente business que ha abierto muchisimos, pasa a su gestor de cuenta.\"\n   Define \"bastantes\" and \"muchisimos\". We need thresholds. Let's assume \"bastantes\" for enterprise: prior_tickets_30d >= 5? \"muchisimos\" for business: prior_tickets_30d >= 10? Or something. But the policy doesn't give exact numbers. We need to choose reasonable values. Let's set enterprise: prior_tickets_30d gte 5; business: prior_tickets_30d gte 8? But to be safe, we can set thresholds as 5 for enterprise and 10 for business? However, we need to be consistent with the earlier \"varias veces\" which was 3 for billing. Let's decide: \"bastantes\" maybe >=5, \"muchisimos\" >=10. But we can also use relative terms. Since we are writing rules, we need concrete numbers. I'll choose:\n   - Enterprise: prior_tickets_30d gte 5 -> ACCOUNT_MANAGER\n   - Business: prior_tickets_30d gte 10 -> ACCOUNT_MANAGER\n   Note: This step is after billing, so billing tickets with those conditions might have already been routed? But the policy order: billing step first, then accounts at risk. So if a billing ticket from enterprise with many tickets, it would go to billing specialist if urgent, else account manager. But the accounts at risk rule would also send it to account manager. However, since billing step comes first, the ticket will be handled there. So we need to place these rules after billing rules. Also, note that the accounts at risk rule is for any product? It says \"pasa a su gestor de cuenta\" so it applies to any ticket from such customers? Possibly yes. So we need rules:\n   - Rule: customer_tier eq \"enterprise\", prior_tickets_30d gte 5 -> ACCOUNT_MANAGER\n   - Rule: customer_tier eq \"business\", prior_tickets_30d gte 10 -> ACCOUNT_MANAGER\n   But careful: These rules could also catch tickets that are already routed elsewhere by previous steps (e.g., security, critical). Since we are following policy order, we put them after critical and billing, so they will only apply to tickets not caught earlier. That's fine.\n\n   Also, note that the accounts at risk rule might overlap with the enterprise billing rule that sends to account manager. But since billing rule is more specific (product billing), it will take precedence if both match? Actually if a ticket is product billing, enterprise, with many tickets (e.g., 6), then both billing rule (non-urgent) and accounts at risk rule apply. The billing rule (non-urgent) sends to ACCOUNT_MANAGER, same action. So no conflict. But if urgent, billing rule sends to BILLING_SPECIALIST. Then accounts at risk rule would also match, but because billing rule is before (step 3 before step 4), the billing rule wins. So order is important: we put billing rules before accounts at risk.\n\n5. Por producto. Step 5.\n   - \"Los problemas de la API y de las integraciones van a ingenier\u00eda si son de severidad alta, y a soporte t\u00e9cnico si no.\" So for product in [\"api\",\"integrations\"], if severity lte 2 (high), go to T3_ENGINEERING; else go to T2_TECHNICAL.\n   - \"Los de mobile y los de dashboard de severidad alta tambi\u00e9n son de soporte t\u00e9cnico.\" So for product in [\"mobile\",\"dashboard\"], if severity lte 2, go to T2_TECHNICAL; else? The policy doesn't specify for low severity mobile/dashboard. Probably go to T1_GENERAL? Or maybe default? Since step 5 only mentions high severity, we can assume that low severity mobile/dashboard are not handled here and fall through to later steps (self-service or default). But we need to be consistent. Also note that step 7 (self-service) will catch some. So we'll write rules for high severity only, and let the rest fall through.\n\n   So rules:\n   - For product in [\"api\",\"integrations\"], severity lte 2 -> T3_ENGINEERING\n   - For product in [\"api\",\"integrations\"], severity gte 3 -> T2_TECHNICAL\n   - For product in [\"mobile\",\"dashboard\"], severity lte 2 -> T2_TECHNICAL\n   (Low severity for mobile/dashboard not specified, so they will go to later steps.)\n\n   But careful: These product rules might overlap with previous steps. For example, a critical API ticket (severity 1) would have been caught in critical step (Rule7) and sent to T3_ENGINEERING. So product rule for API high severity would also match, but since critical step is before, it's fine. For API with severity 2, it would not be caught by critical step (severity 2 is not critical), so product rule applies. So we need to place product rules after critical and billing and accounts at risk. But note: The policy order has product step before phone and self-service. So we'll put them after accounts at risk.\n\n6. Tel\u00e9fono. Step 6.\n   - \"Las llamadas de clientes free se derivan a autoservicio.\" So channel eq \"phone\", customer_tier eq \"free\" -> SELF_SERVICE_DEFLECT.\n   - \"Fuera de horario, el tel\u00e9fono lo atiende el primer nivel, salvo a los clientes enterprise.\" So off_hours eq true, channel eq \"phone\", customer_tier neq \"enterprise\" -> T1_GENERAL. (For enterprise, off_hours phone? The policy says \"salvo a los clientes enterprise\" meaning enterprise are not included? So enterprise phone during off_hours goes to? Possibly to account manager or something? But not specified. Might fall through to default? We'll leave it uncovered or later rule.)\n   - Also, in normal hours? The policy doesn't specify phone during normal hours for non-free? Probably falls through to other steps. So we only have these two rules.\n\n7. Desv\u00edo a autoservicio. Step 7.\n   - \"Los problemas no urgentes de clientes free se resuelven con autoservicio\" -> So customer_tier eq \"free\", severity gte 3? (non-urgent means not high severity, so severity >= 3? Or severity gte 3? But \"no urgentes\" likely severity 3 or 4. So condition: customer_tier eq \"free\", severity gte 3 -> SELF_SERVICE_DEFLECT.\n   - \"y tambi\u00e9n los de severidad m\u00ednima de clientes que no han abierto ning\u00fan ticket en el \u00faltimo mes.\" -> So severity eq 4 (m\u00ednima), prior_tickets_30d eq 0 -> SELF_SERVICE_DEFLECT. This applies to all customers? It says \"de clientes que no han abierto ning\u00fan ticket\" so any customer tier? Possibly all. So condition: severity eq 4, prior_tickets_30d eq 0 -> SELF_SERVICE_DEFLECT.\n\n8. Por defecto. Step 8.\n   - Lo que no encaje en nada de lo anterior va al primer nivel. So a default rule: always true -> T1_GENERAL.\n\nNow we need to order all rules according to the policy order. The policy order is: 1 Security, 2 Critical, 3 Billing, 4 Accounts at risk, 5 Product, 6 Phone, 7 Self-service, 8 Default. Within each step, we need to order rules appropriately, with more specific rules first (e.g., enterprise critical before api critical before default critical). Also note that the engine automatically handles containment, but we should still put more specific rules before more general ones within the same step to be safe.\n\nLet's list all rules in order:\n\nSecurity:\n1. has_security_keyword true, customer_tier in [\"business\",\"enterprise\"] -> SECURITY_INCIDENT\n2. has_security_keyword true, severity lte 2 -> SECURITY_INCIDENT\n3. has_security_keyword true, customer_tier in [\"free\",\"pro\"], severity gte 3 -> T2_TECHNICAL\n\nCritical:\n4. severity eq 1, customer_tier eq \"enterprise\" -> ONCALL_ESCALATION\n5. severity eq 1, customer_tier eq \"business\", off_hours eq true -> ONCALL_ESCALATION\n6. severity eq 1, customer_tier eq \"business\", off_hours eq false -> T3_ENGINEERING\n7. severity eq 1, product eq \"api\" -> T3_ENGINEERING\n8. severity eq 1 -> T2_TECHNICAL\n\nBilling:\n9a. product eq \"billing\", customer_tier eq \"enterprise\", severity lte 2 -> BILLING_SPECIALIST\n9b. product eq \"billing\", customer_tier eq \"enterprise\", prior_tickets_30d gte 3 -> BILLING_SPECIALIST\n10. product eq \"billing\", customer_tier eq \"enterprise\" -> ACCOUNT_MANAGER\n11a. product eq \"billing\", customer_tier neq \"enterprise\", severity lte 2 -> BILLING_SPECIALIST\n11b. product eq \"billing\", customer_tier neq \"enterprise\", prior_tickets_30d gte 3 -> BILLING_SPECIALIST\n12. product eq \"billing\", customer_tier neq \"enterprise\" -> SELF_SERVICE_DEFLECT\n\nNote: We need to use neq operator? The allowed operators are eq, neq, lte, gte, in. So we can use neq for customer_tier neq \"enterprise\". Or we can use in with a list of other tiers. But neq is allowed. We'll use neq.\n\nAccounts at risk:\n13. customer_tier eq \"enterprise\", prior_tickets_30d gte 5 -> ACCOUNT_MANAGER\n14. customer_tier eq \"business\", prior_tickets_30d gte 10 -> ACCOUNT_MANAGER\n\nProduct:\n15. product in [\"api\",\"integrations\"], severity lte 2 -> T3_ENGINEERING\n16. product in [\"api\",\"integrations\"], severity gte 3 -> T2_TECHNICAL\n17. product in [\"mobile\",\"dashboard\"], severity lte 2 -> T2_TECHNICAL\n\nPhone:\n18. channel eq \"phone\", customer_tier eq \"free\" -> SELF_SERVICE_DEFLECT\n19. channel eq \"phone\", off_hours eq true, customer_tier neq \"enterprise\" -> T1_GENERAL\n\nSelf-service:\n20. customer_tier eq \"free\", severity gte 3 -> SELF_SERVICE_DEFLECT\n21. severity eq 4, prior_tickets_30d eq 0 -> SELF_SERVICE_DEFLECT\n\nDefault:\n22. (no conditions? Actually need at least one condition. We can use a condition that always true, like severity gte 1? But all tickets have severity. So we can use severity gte 1. That covers all tickets.) -> T1_GENERAL\n\nNow we need to ensure that rules within each step are ordered correctly. For security, rule 1 and 2 are separate, rule 3 is more specific for free/pro low severity. But rule 2 (severity lte 2) would also match free/pro with severity 2, which is high severity, so that should go to security incident, not to T2_TECHNICAL. That's correct. Order: rule 1 and 2 before rule 3, so that if a free user has security keyword and severity 2, rule 2 matches first (SECURITY_INCIDENT) and rule 3 won't apply. Good.\n\nFor critical, we have enterprise first, then business (with off_hours split), then api, then default. Note that api rule (severity 1, product api) will also match enterprise or business if they have api? But enterprise and business rules are before, so they take precedence. So enterprise severity 1 api goes to ONCALL_ESCALATION, not engineering. That matches policy (guardia for enterprise critical). Business severity 1 api: if off_hours, guardia; else engineering. So rule 6 (business severity 1, off_hours false) sends to engineering, which matches. So order fine.\n\nFor billing, we have enterprise urgent/repeated first, then enterprise non-urgent, then non-enterprise urgent/repeated, then non-enterprise non-urgent. But note: Rule 9a and 9b are both for enterprise with urgency. They are separate rules. They should come before rule 10. Similarly for non-enterprise. Also, rule 9a and 9b could overlap (if both conditions true), but same action. Order between them doesn't matter. We'll put severity first then prior_tickets.\n\nFor accounts at risk, we have enterprise and business rules. They should come after billing.\n\nFor product, we have three rules. Order: high severity api/integrations, low severity api/integrations, then high severity mobile/dashboard. Since high severity mobile/dashboard goes to T2_TECHNICAL, same as low severity api/integrations? Actually low severity api/integrations also goes to T2_TECHNICAL, so they are not conflicting. But we need to ensure that for mobile/dashboard high severity, it goes to T2_TECHNICAL, not to something else. Also, low severity mobile/dashboard is not covered here, so they will fall through to self-service or default.\n\nFor phone, we have two rules. Order: free first? Actually free phone goes to self-service. Off-hours phone for non-enterprise goes to T1. They are disjoint? Free phone during off-hours: rule 18 would send to self-service, rule 19 would also match? Because rule 19 condition: channel phone, off_hours true, customer_tier neq enterprise. Free is neq enterprise, so both match. Which one wins? According to policy, free phone should go to self-service regardless of hours? The policy says \"Las llamadas de clientes free se derivan a autoservicio.\" That seems absolute, not depending on off_hours. So rule 18 should take precedence over rule 19. So we put rule 18 before rule 19. So order: phone free, then phone off-hours non-enterprise.\n\nFor self-service, we have two rules. First: free non-urgent (severity gte 3). Second: severity 4 and no prior tickets. They might overlap? A free user with severity 4 and no prior tickets would match both. But both lead to same action, so fine. Order: put free non-urgent first, then the severity 4 no prior.\n\nDefault rule last.\n\nNow we also need to consider that some rules might be redundant or overly broad. For example, the default rule will catch everything not caught, but we must ensure that earlier rules are specific enough.\n\nAlso, note that the security rules include severity lte 2, which overlaps with critical rules? For example, a ticket with security keyword and severity 1, enterprise, would match security rule 2 (since severity lte 2) and also critical rule 4. Which one wins? The security step is before critical, so security rule should win. So we put security rules before critical. So that ticket goes to SECURITY_INCIDENT, not ONCALL_ESCALATION. Is that correct? The policy says \"Seguridad, antes que nada.\" So yes, security takes precedence. So order: security rules first.\n\nNow we need to write the JSON. Each rule has conditions array, action, note. We'll provide a short note for each rule explaining the logic.\n\nWe must use the exact attribute names and values. For customer_tier, use strings as given. For severity, use integers. For prior_tickets_30d, use integers. For off_hours, boolean. For has_security_keyword, boolean. For language, we haven't used language at all in the policy. That's fine; we can ignore.\n\nWe need to be careful with operators: neq is allowed. For \"in\" we use with list.\n\nLet's write the rules in order.\n\nAlso, note that for rules with multiple conditions, they are ANDed.\n\nLet's produce the JSON.",
+      "finish_reason": "stop",
+      "failure": null,
+      "attempts": 1,
+      "retries": [],
+      "call_attempts": [
+        {
+          "generation_id": "gen-1797033551-0RZjJeLFCh9kkHc2hc92",
+          "provider": "DeepInfra",
+          "model": "deepseek/deepseek-v4-flash",
+          "system_fingerprint": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "prompt_tokens": 1500,
+          "completion_tokens": 10491,
+          "reasoning_tokens": 8416,
+          "error": null
+        }
+      ],
+      "seconds": 40.22,
+      "asked_at": "2026-12-11T23:59:52+00:00"
+    }
+  ]
+}
