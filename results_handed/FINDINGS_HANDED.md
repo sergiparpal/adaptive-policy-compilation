@@ -6,9 +6,10 @@ its own: `ef367a4` on the branch of #370, which is `76cb129` on `main`.
 - **The plan, its package, the signature, Stage A, the smoke runs and session,
   the nine runs and the at-once session** reached `main` in #370, merged by
   rebase on 2026-12-12 at Sergi's word, by auto-merge once CI was green.
-- **Stage C, this record, the banner that closes the plan and the indexes** are
-  on the branch `handed-stage-c`, cut from `a22efc1`, #370's last commit on
-  `main`.
+- **Stage C, this record, the banner that closes the plan and the indexes**
+  reached `main` in #371, merged by rebase on 2026-12-12 at Sergi's word, by
+  auto-merge once CI was green. Its branch had been cut from `a22efc1`, #370's
+  last commit on `main`.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead. The signature's commit is at 00:30 CET on 2026-12-12, which
@@ -41,12 +42,13 @@ hashes on `main`. Each pair has the same subject, the same tree and the same
 **`code_dirty` is false in every record, and all sixteen carry one code
 digest.** The digest reads the code's Python files, and none changed from the
 package's commit through `a22efc1`. Rebuilt from git's trees, it is the same at
-each of these commits, all on `main` but the last:
+each of these commits, all on `main`, through the merge of #371:
 
 - the package's commit, `f71aa84`: `b3f6f464b42964c3`
 - the signature, `76cb129`: `b3f6f464b42964c3`
 - #370's last commit, `a22efc1`: `b3f6f464b42964c3`
-- Stage C's commit, `65cc3bd`: `b3f6f464b42964c3`
+- Stage C's commit, `a0dde7a`, `65cc3bd` on the branch of #371: `b3f6f464b42964c3`
+- the merge of #371, `1b19b39`: `b3f6f464b42964c3`
 
 **`git_dirty` is true in every record, for files that are not the
 repository's.** Empty placeholder files sat untracked in the repository's root
@@ -310,7 +312,7 @@ with the key in the environment, and kept outside git:
 ## Stage C — the six adjudications
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m handed.score`, on 2026-12-12,
-from `a22efc1`, after #370 had merged, on the branch `handed-stage-c`. It ran
+from `a22efc1`, after #370 had merged, on the branch of #371. It ran
 detached from the agent's harness.
 - **It started at 08:15 and wrote its record at 08:21.** `HD-g1` to `HD-g3`
   passed, the suite green in 313.1 seconds, and `HD-g4` read the plan signed.
@@ -321,7 +323,8 @@ detached from the agent's harness.
 - **It rebuilt every final base from its record**, birth by birth, and held it
   to the record's rules and edge log before scoring it.
 - **The record** is [`score.json`](score.json), committed alone as `65cc3bd` on
-  the branch `handed-stage-c`. Zero API calls.
+  the branch of #371. On `main` that commit is `a0dde7a`, with the same
+  subject, tree and `git patch-id --stable`. Zero API calls.
 
 **Each statistic is an exact fraction of counts, compared with its line
 exactly.** The record keeps each as its fraction and its decimal.
