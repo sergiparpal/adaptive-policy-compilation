@@ -186,7 +186,8 @@ the FINDINGS.
 since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, and
 since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
 since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
-since 2026-12-10 `family/ask.py`, all thirty below. It
+since 2026-12-10 `family/ask.py`, and since 2026-12-11 `handed/run.py` and
+`handed/ask.py`, all thirty-two below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -2906,6 +2907,94 @@ severity 4's, in both families. **A count of common words counts what a
 procedure writes**: read a new prompt's answers by their first words beside the
 count before trusting it.
 
+**`PLAN_HANDED.md` closed on 2026-12-12: the loop from a base compiled once
+from the prose manual.** Seven signed rows: six adjudicated and held, and one
+reported. Sergi signed §0 on 2026-12-12, before any figure it governs existed.
+- **What it asked.** Every run started from one base, the seed:
+  `PLAN_FAMILY.md`'s compile of level 2's prose manual by the loop's own model,
+  with reasoning off. The seed lacks one region, where the prose says
+  *muchisimos*. On it the plan ran `PLAN_PLACEMENT.md`'s v1c loop under level
+  2's system prompt, with reasoning on, three runs an arm, the arms alternating,
+  under `PLAN_CHANNEL.md`'s channel at coverage 1/2, run `k` of each under the
+  draws of that plan's c r`k`.
+  - **`c`** sends v2b's blind paragraph at a reported error, and tells the
+    proposer nothing.
+  - **`d`** sends `PLAN_REPORTED.md`'s notice there: the queue the engine
+    decided and the rule that decided it.
+  - **`l`** sends `PLAN_CORRECTIONS.md`'s report there: the ticket's true
+    queue.
+  - **Beside each `l` run**, the model compiled the prose again at once, with
+    that run's labels and without.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_handed/FINDINGS_HANDED.md`, and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same rules back, so a paid run does not start
+  without Sergi asking for it.
+- **The gate.** Every writer in `handed/` refuses while the plan carries a
+  blank signature line. The gate reads `PLAN_HANDED.md` and no other plan, and
+  counts every such line.
+- **What it calls.** `placement/`, `corrections/`, `reported/`, `channel/`,
+  `reasoned_loop/`, `manual/`, `family/`, `queue_alone/`, `first_match/`,
+  `blind/`, `authorship/`, `edges/`, `fidelity/`, `escalations/`, `reuse/` and
+  `rung2/` are called by it and not edited. Its proposers are `corrections/`'s
+  for `c` and `l` and `reported/`'s for `d`, each under level 2's system
+  prompt. Its asker is `placement/`'s, with that plan's pin, and its at-once
+  asker is `corrections/`'s.
+- **It sends the manual's texts again, and arm `l` hands the proposer a label
+  by `PLAN_CORRECTIONS.md`'s one route.** Its proposer-path modules are watched
+  as the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m handed.run --dry-run                                     # HD-g1..HD-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m handed.sample                           # Stage A, free
+    PYTHONHASHSEED=0 python3 -m handed.score                            # Stage C, free, from the runs
+    PYTHONHASHSEED=0 .venv/bin/python -m handed.run --smoke             # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session smoke     # then one A_0
+    PYTHONHASHSEED=0 .venv/bin/python -m handed.run --arm d --rep 1     # then §2.3's order, never side by side
+    PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once   # after the ninth run
+
+**Told at a reported error what the base decided, the loop repaired the region
+the compile left vague, as it did told the true queue** (`HD-a` and `HD-b`
+hold). **Patching kept what the seed had right, and compiling again did not**
+(`HD-e` holds). A base compiled once decides, and the loop repairs what the
+prose left vague, given a report of what the base decided. That is one seed
+and one vague word: a plan that carries the claim further should start from a
+seed with more to repair.
+
+**Told nothing, the loop closed the gap in one run of three** (`HD-c` holds,
+thin), **and the harm that lasted was one blind draw's** (`HD-d` holds). Two
+runs drew the same narrow rule at the same ticket, from the same prompt, and
+their rounds declared it above the seed's rules, against the policy. A plan
+that starts a loop from a base it trusts should say in §0 what a side declared
+against that base does.
+
+**The bet held by another road.** §0 expected the notice's drafts to nest in
+the rule it names, and most were the region whole, across that rule. A plan
+that bets on a mechanism should band it beside the outcome, as
+`PLAN_REPORTED.md`'s lesson asks.
+
+**v1c's round refused whole drafts whose answers placed only their ticket's
+rules**, as `PLAN_MISSING.md`'s reading of the round had found. A loop that
+relies on a whole draft under that round should say in §0 what such an answer
+does.
+
+**A bound is not an estimate.** §1 bounded the runs as if every arm escalated
+like one that never closes its gap. The arms whose first call closed it
+escalated little, and the runs cost a fraction of the bound. Price each arm by
+what its first calls are expected to do.
+
+**Its runs were launched by the agent, as §2.5 let Sergi choose.** A supervisor
+ran them one at a time, then the at-once session, and committed each record
+alone. No pull request was open, so it pushed nothing; the agent pushed the
+branch and opened the pull request at Sergi's word, after Stage B. No run met a
+refusal for the rate or an outage. The merge waited for Sergi's word, and went
+in by auto-merge once CI was green. Stage C ran detached from the agent's
+harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -2918,7 +3007,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -3016,7 +3105,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `cause/ask.py`, and since 2026-11-28, `impasse/run.py`, and since 2026-11-30,
 `decided/ask.py`, and since 2026-12-02, `reported/run.py`, and since 2026-12-03,
 `default/ask.py`, and since 2026-12-05, `missing/run.py`, and since 2026-12-09,
-`reviewer/ask.py`, and since 2026-12-10, `family/ask.py`.
+`reviewer/ask.py`, and since 2026-12-10, `family/ask.py`, and since 2026-12-11,
+`handed/run.py` and `handed/ask.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 
