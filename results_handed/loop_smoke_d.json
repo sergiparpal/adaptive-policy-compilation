@@ -1,0 +1,3315 @@
+{
+  "_env": {
+    "recorded_at": "2026-12-11T23:52:56Z",
+    "python": "3.12.3",
+    "openai": "2.53.0",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pythonhashseed": "0",
+    "git_commit": "8bb4a37412e239901811b4e9b6e4800d033fb9b5",
+    "git_dirty": true,
+    "code_dirty": false,
+    "code_digest": "b3f6f464b42964c3"
+  },
+  "plan": "PLAN_HANDED.md",
+  "protocol": "v1c+d",
+  "level": 2,
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0,
+  "settings": {
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_tokens": 16000
+  },
+  "provider": {
+    "order": [
+      "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false
+  },
+  "call_retry_wait": [
+    10,
+    30
+  ],
+  "rate_limit_wait": [
+    60,
+    120,
+    240,
+    480,
+    960
+  ],
+  "seed": 17,
+  "n": 33,
+  "arm": "d",
+  "run": "smoke_d",
+  "cap": 400,
+  "listing_seed": 17,
+  "fingerprint": "466bead60820c77f",
+  "texts_sha16": {
+    "system_prompt": "76b6371c31309643",
+    "blind_base": "8de0ebf50ce9a54b",
+    "placement_template": "ccfd0eceba1468b2",
+    "retry_message": "ca7b3803f1bef2dd",
+    "review_paragraph": "58f4614d2a3d123e",
+    "queue_line": "57b2e67173e05d2c",
+    "rule_lines": "4a804548dc1acac4"
+  },
+  "base_seed": {
+    "source": "results_family/ask_compile.json",
+    "id": "deepseek/C2:1",
+    "payload_sha256": "3a7d84e351c92739320ae0a978f983a2efb1608cb25e27cf7901189acb976a7f"
+  },
+  "channel_coverage": "1/2",
+  "draws_seed": "PLAN_CHANNEL/channel/97/smoke",
+  "draws_sha16": "029047351ae2d471",
+  "draws_n": 2000,
+  "stage": "B",
+  "rep": "smoke",
+  "rung": 2,
+  "started_at": "2026-12-11T23:52:19+00:00",
+  "first_kept": "2026-12-11T23:52:32+00:00",
+  "resumed": false,
+  "labels_from": "results_reuse/run_n2000_r1.json",
+  "system_prompt": "Eres el componente de excepcion de un sistema de triaje de tickets.\n\nEl motor simbolico no ha podido decidir este ticket. Tu tarea:\n\n1. Decidir la cola de destino correcta para ESTE ticket.\n2. Escribir UNA regla generalizable que lo cubra a el y a casos analogos futuros.\n3. Situar esa regla respecto a las reglas que ya existen, cuando haga falta.\n\nCOMO ARBITRA EL MOTOR (importante para el punto 3)\n\nEl motor aplica dos niveles:\n\n  NIVEL 1, automatico: si el conjunto de casos que cubre una regla esta\n  CONTENIDO en el de otra, la mas contenida gana sin que nadie lo declare. Las\n  excepciones anidadas dentro de un caso general se ordenan solas.\n\n  NIVEL 2, declarado por ti: cuando dos reglas se solapan pero ninguna contiene\n  a la otra, el motor no tiene forma de saber cual debe mandar. Si no lo\n  declaras, seguira sin saberlo y escalara cada vez que ambas casen.\n\nPor eso solo necesitas declarar prioridad frente a reglas que se solapan con la\ntuya sin que una contenga a la otra. Si tu regla es un caso particular de otra,\nno declares nada: el nivel 1 ya lo resuelve.\n\nATRIBUTOS DISPONIBLES Y SUS DOMINIOS:\n{\n  \"customer_tier\": [\n    \"free\",\n    \"pro\",\n    \"business\",\n    \"enterprise\"\n  ],\n  \"severity\": [\n    1,\n    2,\n    3,\n    4\n  ],\n  \"product\": [\n    \"dashboard\",\n    \"billing\",\n    \"api\",\n    \"mobile\",\n    \"integrations\"\n  ],\n  \"channel\": [\n    \"portal\",\n    \"email\",\n    \"chat\",\n    \"phone\"\n  ],\n  \"off_hours\": [\n    false,\n    true\n  ],\n  \"prior_tickets_30d\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20\n  ],\n  \"has_security_keyword\": [\n    false,\n    true\n  ],\n  \"language\": [\n    \"en\",\n    \"es\",\n    \"pt\",\n    \"de\",\n    \"fr\"\n  ]\n}\n\nseverity: 1 = critica, 4 = baja.\n\nACCIONES POSIBLES:\n[\n  \"T1_GENERAL\",\n  \"T2_TECHNICAL\",\n  \"T3_ENGINEERING\",\n  \"BILLING_SPECIALIST\",\n  \"SECURITY_INCIDENT\",\n  \"ACCOUNT_MANAGER\",\n  \"ONCALL_ESCALATION\",\n  \"SELF_SERVICE_DEFLECT\"\n]\n\nMANUAL DE ENRUTAMIENTO DE LA EMPRESA (es la politica que hay que seguir):\n\nQUE HACE CADA COLA\n\nT1_GENERAL: primer nivel de soporte. Consultas generales, dudas de uso y peticiones que no necesitan un diagnostico tecnico.\nT2_TECHNICAL: soporte tecnico de segundo nivel. Diagnostica y resuelve las incidencias tecnicas del producto.\nT3_ENGINEERING: ingenieria. Fallos del producto que necesitan que un ingeniero investigue el codigo o la plataforma.\nBILLING_SPECIALIST: especialistas de facturacion. Cobros, facturas y pagos que necesitan la intervencion de una persona.\nSECURITY_INCIDENT: respuesta a incidentes de seguridad. Posibles brechas, accesos indebidos o vulnerabilidades.\nACCOUNT_MANAGER: gestor de cuenta. La relacion comercial con las cuentas clave, incluidas las que corren riesgo de darse de baja.\nONCALL_ESCALATION: guardia. Incidentes criticos que no pueden esperar al siguiente turno, a cualquier hora.\nSELF_SERVICE_DEFLECT: autoservicio. Se responde con documentacion y respuestas automaticas, sin que intervenga un agente.\n\nCOMO ENRUTAMOS LOS TICKETS\n\n1. Seguridad, antes que nada. Si el ticket menciona un problema de seguridad y viene de una cuenta business o enterprise, o tiene severidad alta, es un incidente de seguridad. El resto de menciones de seguridad, de cuentas free o pro con severidad baja, las revisa soporte tecnico.\n\n2. Despues, lo critico. Una incidencia critica (severidad 1) de un cliente enterprise activa la guardia. Si el cliente es business, la guardia solo se activa fuera de horario; en horario la coge ingenieria. Las criticas de la API tambien van a ingenieria, y el resto de criticas a soporte tecnico.\n\n3. Facturacion. Los tickets de facturacion de clientes enterprise los lleva su gestor de cuenta. Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturacion. Lo demas de facturacion se resuelve con autoservicio.\n\n4. Cuentas en riesgo. Un cliente enterprise que ha abierto bastantes tickets en el ultimo mes, o un cliente business que ha abierto muchisimos, pasa a su gestor de cuenta.\n\n5. Por producto. Los problemas de la API y de las integraciones van a ingenieria si son de severidad alta, y a soporte tecnico si no. Los de mobile y los de dashboard de severidad alta tambien son de soporte tecnico.\n\n6. Telefono. Las llamadas de clientes free se derivan a autoservicio. Fuera de horario, el telefono lo atiende el primer nivel, salvo a los clientes enterprise.\n\n7. Desvio a autoservicio. Los problemas no urgentes de clientes free se resuelven con autoservicio, y tambien los de severidad minima de clientes que no han abierto ningun ticket en el ultimo mes.\n\n8. Por defecto. Lo que no encaje en nada de lo anterior va al primer nivel.\n\nOPERADORES: eq, neq, lte, gte, in\n  - lte y gte SOLO sobre severity y prior_tickets_30d\n  - in requiere una lista de valores del dominio\n\nResponde UNICAMENTE con un objeto JSON, sin markdown, sin preambulo:\n\n{\n  \"action\": \"<accion para este ticket>\",\n  \"conditions\": [{\"attr\": \"...\", \"op\": \"...\", \"value\": ...}],\n  \"beats\": [\"<id de regla existente a la que la tuya debe ganar>\"],\n  \"loses_to\": [\"<id de regla existente que debe ganar a la tuya>\"],\n  \"note\": \"<una frase justificando el nivel de abstraccion y la prioridad elegidos>\"\n}\n\n`beats` y `loses_to` solo pueden citar identificadores de reglas que aparezcan\nen la lista de arriba. Si no hay ninguna relacion que declarar, dejalos vacios.\n\nLa regla DEBE casar el ticket presentado.",
+  "base_text": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n",
+  "notice_template": "BASE DE REGLAS: no se te muestra en este paso. Escribe tu regla para este\nticket; si se solapa con reglas existentes de OTRA cola, se te listaran despues.\n\nAVISO DE REVISION: este ticket no es un impasse. El motor lo decidio, y un\nrevisor ha marcado esa decision como erronea.\nEl motor lo envio a la cola {cola}.\nLo decidio esta regla de la base:\n  {regla}\n",
+  "notice_at": [
+    {
+      "idx": 32,
+      "queue": "T2_TECHNICAL",
+      "rule_id": "R0017",
+      "rule": "R0017: SI product in ['mobile', 'dashboard'] AND severity lte 2 ENTONCES T2_TECHNICAL"
+    }
+  ],
+  "report_template": null,
+  "reports_handed": {},
+  "placement_template": "Tu regla se solapa con estas reglas existentes de OTRA cola (calculado por el\nmotor sobre el espacio completo de casos):\n{lista}\nResponde de nuevo con el mismo formato y con LA MISMA regla: la misma accion y\nlas mismas condiciones. Situala frente a cada una de la lista: ponla en `beats`\nsi tu regla es una EXCEPCION a ella, de modo que la tuya manda donde casen las\ndos; en `loses_to` si es un caso GENERAL por debajo de ella, de modo que la otra\nmanda. No cambies la regla: una regla distinta se rechaza.",
+  "base": {
+    "source": "results_family/ask_compile.json",
+    "id": "deepseek/C2:1",
+    "payload_sha256": "3a7d84e351c92739320ae0a978f983a2efb1608cb25e27cf7901189acb976a7f",
+    "rule_ids": [
+      "R0001",
+      "R0002",
+      "R0003",
+      "R0004",
+      "R0005",
+      "R0006",
+      "R0007",
+      "R0008",
+      "R0009",
+      "R0010",
+      "R0011",
+      "R0012",
+      "R0013",
+      "R0014",
+      "R0015",
+      "R0016",
+      "R0017",
+      "R0018",
+      "R0019",
+      "R0020",
+      "R0021",
+      "R0022",
+      "R0023",
+      "R0024",
+      "R0025",
+      "R0026"
+    ],
+    "positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "rejected": [],
+    "edges": 151,
+    "born_at": -1
+  },
+  "gates": {
+    "HD-g1": {
+      "what": "the seed is PLAN_FAMILY.md's compile, read by its digest; it installs as figure 2 says, its rules marked as the seed's, and leaves figure 2's gap and wrong arrivals, reported as figure 2 marks them; the suite green",
+      "seed": {
+        "read_by_its_digest": true,
+        "rules": true,
+        "edges_all_accepted": true,
+        "space": true,
+        "the_gap_is_H14s": true,
+        "marked_as_the_seed": true,
+        "ids_in_order": true,
+        "as_declared": true,
+        "passes": true
+      },
+      "suite": {
+        "ran": true,
+        "tests": 4972,
+        "result": "OK (skipped=3)",
+        "seconds": 302.5,
+        "passes": true
+      },
+      "passes": true
+    },
+    "HD-g2": {
+      "what": "every arm sends level 2's system prompt, PLAN_MANUAL.md's, and v1c's other texts; d adds v1r's notice and l the corrections' report; at every gap ticket the arms' first calls differ by that paragraph alone; the at-once messages are PLAN_CORRECTIONS.md's at level 2 and A_0's the seed's own ask; every arm sends PLAN_PLACEMENT.md's request with its pin; the proposer's path names no label; \u00a70's figures come back",
+      "texts": {
+        "system_prompt_digest": true,
+        "system_prompt_is_level_2s": true,
+        "sent_by_plan_manuals_level_2_loops": true,
+        "level_3_and_level_1_replaced": true,
+        "v1cs_other_three": true,
+        "blind_base": true,
+        "c_keys": true,
+        "d_adds_v1rs_notice": true,
+        "l_adds_corrections_report": true,
+        "fingerprints_differ": true,
+        "templates": true,
+        "passes": true
+      },
+      "at_the_gap": {
+        "tickets": 16,
+        "departing": {
+          "c": [],
+          "d": [],
+          "l": []
+        },
+        "the_notice_names_the_seeds_decision": true,
+        "passes": true
+      },
+      "at_once": {
+        "a_l_is_corrections_at_level_2": true,
+        "a_l_but_for_the_system_prompt": true,
+        "a_0_is_the_compile": true,
+        "compile_prompt_digest": true,
+        "compile_user_digest": true,
+        "header_digest": true,
+        "a_0_is_the_seeds_ask": true,
+        "texts": true,
+        "passes": true
+      },
+      "requests": {
+        "same_for_every_arm_0": true,
+        "placements_but_for_the_pin_0": true,
+        "at_once_budget_0": true,
+        "same_for_every_arm_1": true,
+        "placements_but_for_the_pin_1": true,
+        "at_once_budget_1": true,
+        "pin": true,
+        "settings": true,
+        "asker": true,
+        "passes": true
+      },
+      "no_label_on_the_proposers_path": {
+        "modules": [
+          "handed/plan.py",
+          "handed/seed.py",
+          "handed/protocol.py",
+          "handed/run.py"
+        ],
+        "forbidden_names": {},
+        "passes": true
+      },
+      "drafting": {
+        "as_declared": {
+          "compiles": true,
+          "refused_one_rule": true,
+          "level_1": true,
+          "levels_0_1_undecided_arrivals": true,
+          "seed": true,
+          "queue_alone": true,
+          "lists": true,
+          "placement_v1c": true,
+          "schedule": true
+        },
+        "passes": true
+      },
+      "passes": true
+    },
+    "HD-g3": {
+      "what": "PLAN_PLACEMENT.md's v1c runs come back under c, PLAN_REPORTED.md's v1r runs under d with their notices, PLAN_CORRECTIONS.md's L runs under l with their reports, through this plan's loop from an empty base with the system prompt set back; level 2 changes the system prompt alone; c differs from d and l at the reported errors alone; from the seed the transcriber closes the gap at once and the copier changes nothing; the schedule is \u00a72.3's",
+      "replays": {
+        "c_r1": {
+          "run": "PLAN_PLACEMENT.md v1c r1",
+          "calls": 186,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "c_r2": {
+          "run": "PLAN_PLACEMENT.md v1c r2",
+          "calls": 126,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "c_r3": {
+          "run": "PLAN_PLACEMENT.md v1c r3",
+          "calls": 167,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "passes": true
+        },
+        "d_r1": {
+          "run": "PLAN_REPORTED.md v1r r1",
+          "calls": 105,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "d_r2": {
+          "run": "PLAN_REPORTED.md v1r r2",
+          "calls": 107,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "d_r3": {
+          "run": "PLAN_REPORTED.md v1r r3",
+          "calls": 91,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "notice_at_as_recorded": true,
+          "c_apart_from_d_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r1": {
+          "run": "PLAN_CORRECTIONS.md l r1",
+          "calls": 722,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r2": {
+          "run": "PLAN_CORRECTIONS.md l r2",
+          "calls": 715,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        },
+        "l_r3": {
+          "run": "PLAN_CORRECTIONS.md l r3",
+          "calls": 686,
+          "replay_is_the_run": true,
+          "records_alike": true,
+          "the_closed_proposers_messages": true,
+          "level_2_but_for_the_system_prompt": true,
+          "draws_are_the_runs": true,
+          "reports_as_recorded": true,
+          "c_apart_from_l_at_the_errors_alone": true,
+          "passes": true
+        }
+      },
+      "from_the_seed": {
+        "r1": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "r2": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "r3": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "smoke": {
+          "transcriber_closes_it_at_once": true,
+          "copier_changes_nothing": true
+        },
+        "passes": true
+      },
+      "schedule": {
+        "as_declared": true,
+        "nine_runs_three_an_arm": true,
+        "each_repetition_in_the_drawn_order": true,
+        "each_repetition_in_turn": true,
+        "smoke": true,
+        "coverage": true,
+        "cap": true,
+        "failures_in_a_row": true,
+        "draws_are_the_channels": true,
+        "order_seed_above_every_other": true,
+        "the_partial_files_are_ignored": true,
+        "passes": true
+      },
+      "schedule_list": [
+        [
+          "d",
+          1
+        ],
+        [
+          "c",
+          1
+        ],
+        [
+          "l",
+          1
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "c",
+          2
+        ],
+        [
+          "l",
+          2
+        ],
+        [
+          "d",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "l",
+          3
+        ]
+      ],
+      "passes": true
+    },
+    "HD-g4": {
+      "what": "every line starting `**Signed by Sergi:` in PLAN_HANDED.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+      "source": "PLAN_HANDED.md",
+      "found": 1,
+      "unsigned": 0,
+      "passes": true
+    }
+  },
+  "metrics": {
+    "n_cases": 33,
+    "n_rules": 27,
+    "hidden_policy_size": 29,
+    "rejected_rules": 0,
+    "failed_proposals": 0,
+    "escalations": 1,
+    "escalation_rate": 0.0303,
+    "escalation_curve_by_decile": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.333
+    ],
+    "final_decile_escalation_rate": 0.333,
+    "impasses": 0,
+    "conflicts": 0,
+    "coverage": 1.0,
+    "shadow_accuracy": 1.0,
+    "silent_error_rate": 0.0,
+    "silent_errors_abs": 0,
+    "e2e_accuracy": 1.0,
+    "reuse_rate": 0.3333,
+    "median_fires_per_rule": 0,
+    "dead_rules": 18,
+    "proposal_action_accuracy": 1.0,
+    "llm_calls": 1,
+    "edges_proposed": 13,
+    "edges_accepted": 315,
+    "edge_reasons": {
+      "ok": 13
+    },
+    "subsumption_pairs": 46,
+    "rules_with_edges": 26,
+    "escalations_with_base_shown": 0,
+    "escalations_on_conflict": 0
+  },
+  "v1b": {
+    "arm_escalations": {
+      "IMPASSE": 0,
+      "CONFLICT": 0,
+      "ERROR": 1
+    },
+    "cover": null,
+    "stopped_at": null,
+    "cases_read": 33,
+    "decisions_that_stood": 32,
+    "silent_errors_among_them": 0,
+    "channel": {
+      "coverage": "1/2",
+      "wrong_decisions": 1,
+      "reported": 1,
+      "unreported": 0
+    }
+  },
+  "calls": 2,
+  "rules": [
+    {
+      "rule_id": "R0001",
+      "conditions": [
+        {
+          "attr": "has_security_keyword",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "attr": "customer_tier",
+          "op": "in",
+          "value": [
+            "business",
+            "enterprise"
+          ]
+        }
+      ],
+      "action": "SECURITY_INCIDENT",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0007",
+        "R0008",
+        "R0009",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0013",
+        "R0014",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0019",
+        "R0021",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [],
+      "dropped_edges": [],
+      "note": "Seguridad en cuentas business/enterprise"
+    },
+    {
+      "rule_id": "R0002",
+      "conditions": [
+        {
+          "attr": "has_security_keyword",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "attr": "severity",
+          "op": "lte",
+          "value": 2
+        }
+      ],
+      "action": "SECURITY_INCIDENT",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0007",
+        "R0008",
+        "R0009",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0013",
+        "R0014",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0018",
+        "R0019",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [],
+      "dropped_edges": [],
+      "note": "Seguridad con severidad alta (1 o 2)"
+    },
+    {
+      "rule_id": "R0003",
+      "conditions": [
+        {
+          "attr": "has_security_keyword",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "attr": "customer_tier",
+          "op": "in",
+          "value": [
+            "free",
+            "pro"
+          ]
+        },
+        {
+          "attr": "severity",
+          "op": "gte",
+          "value": 3
+        }
+      ],
+      "action": "T2_TECHNICAL",
+      "born_at": -1,
+      "fire_count": 2,
+      "correct_count": 2,
+      "beats": [
+        "R0011",
+        "R0012",
+        "R0018",
+        "R0019",
+        "R0020",
+        "R0021",
+        "R0022",
+        "R0023"
+      ],
+      "loses_to": [],
+      "dropped_edges": [],
+      "note": "Seguridad en free/pro con severidad baja"
+    },
+    {
+      "rule_id": "R0004",
+      "conditions": [
+        {
+          "attr": "severity",
+          "op": "eq",
+          "value": 1
+        },
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "enterprise"
+        }
+      ],
+      "action": "ONCALL_ESCALATION",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0007",
+        "R0009",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0013",
+        "R0015",
+        "R0016",
+        "R0017"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002"
+      ],
+      "dropped_edges": [],
+      "note": "Critico enterprise -> guardia"
+    },
+    {
+      "rule_id": "R0005",
+      "conditions": [
+        {
+          "attr": "severity",
+          "op": "eq",
+          "value": 1
+        },
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "business"
+        },
+        {
+          "attr": "off_hours",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "action": "ONCALL_ESCALATION",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0007",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0014",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0019"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002"
+      ],
+      "dropped_edges": [],
+      "note": "Critico business fuera de horario -> guardia"
+    },
+    {
+      "rule_id": "R0006",
+      "conditions": [
+        {
+          "attr": "severity",
+          "op": "eq",
+          "value": 1
+        },
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "business"
+        },
+        {
+          "attr": "off_hours",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "action": "T3_ENGINEERING",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0014",
+        "R0016",
+        "R0017"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002"
+      ],
+      "dropped_edges": [],
+      "note": "Critico business en horario -> ingenieria"
+    },
+    {
+      "rule_id": "R0007",
+      "conditions": [
+        {
+          "attr": "severity",
+          "op": "eq",
+          "value": 1
+        },
+        {
+          "attr": "product",
+          "op": "eq",
+          "value": "api"
+        }
+      ],
+      "action": "T3_ENGINEERING",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0013",
+        "R0014",
+        "R0018",
+        "R0019",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0005"
+      ],
+      "dropped_edges": [],
+      "note": "Critico API -> ingenieria"
+    },
+    {
+      "rule_id": "R0008",
+      "conditions": [
+        {
+          "attr": "severity",
+          "op": "eq",
+          "value": 1
+        }
+      ],
+      "action": "T2_TECHNICAL",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0009",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0013",
+        "R0014",
+        "R0015",
+        "R0018",
+        "R0019",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002"
+      ],
+      "dropped_edges": [],
+      "note": "Resto de criticos -> soporte tecnico"
+    },
+    {
+      "rule_id": "R0009",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "eq",
+          "value": "billing"
+        },
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "enterprise"
+        }
+      ],
+      "action": "ACCOUNT_MANAGER",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0010",
+        "R0011",
+        "R0021"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0008"
+      ],
+      "dropped_edges": [],
+      "note": "Facturacion enterprise -> gestor de cuenta"
+    },
+    {
+      "rule_id": "R0010",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "eq",
+          "value": "billing"
+        },
+        {
+          "attr": "severity",
+          "op": "lte",
+          "value": 2
+        }
+      ],
+      "action": "BILLING_SPECIALIST",
+      "born_at": -1,
+      "fire_count": 3,
+      "correct_count": 3,
+      "beats": [
+        "R0013",
+        "R0014",
+        "R0018",
+        "R0019",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0008",
+        "R0009"
+      ],
+      "dropped_edges": [],
+      "note": "Facturacion urgente -> especialista"
+    },
+    {
+      "rule_id": "R0011",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "eq",
+          "value": "billing"
+        },
+        {
+          "attr": "prior_tickets_30d",
+          "op": "gte",
+          "value": 3
+        }
+      ],
+      "action": "BILLING_SPECIALIST",
+      "born_at": -1,
+      "fire_count": 5,
+      "correct_count": 5,
+      "beats": [
+        "R0013",
+        "R0014",
+        "R0018",
+        "R0019",
+        "R0020",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0003",
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0008",
+        "R0009"
+      ],
+      "dropped_edges": [],
+      "note": "Facturacion con muchos tickets -> especialista"
+    },
+    {
+      "rule_id": "R0012",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "eq",
+          "value": "billing"
+        }
+      ],
+      "action": "SELF_SERVICE_DEFLECT",
+      "born_at": -1,
+      "fire_count": 3,
+      "correct_count": 3,
+      "beats": [
+        "R0013",
+        "R0014",
+        "R0019",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0003",
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0008"
+      ],
+      "dropped_edges": [],
+      "note": "Resto de facturacion -> autoservicio"
+    },
+    {
+      "rule_id": "R0013",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "enterprise"
+        },
+        {
+          "attr": "prior_tickets_30d",
+          "op": "gte",
+          "value": 5
+        }
+      ],
+      "action": "ACCOUNT_MANAGER",
+      "born_at": -1,
+      "fire_count": 2,
+      "correct_count": 2,
+      "beats": [
+        "R0015",
+        "R0016",
+        "R0017"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0012"
+      ],
+      "dropped_edges": [],
+      "note": "Enterprise con muchos tickets -> gestor"
+    },
+    {
+      "rule_id": "R0014",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "business"
+        },
+        {
+          "attr": "prior_tickets_30d",
+          "op": "gte",
+          "value": 10
+        }
+      ],
+      "action": "ACCOUNT_MANAGER",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0019"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0005",
+        "R0006",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0012"
+      ],
+      "dropped_edges": [],
+      "note": "Business con muchisimos tickets -> gestor"
+    },
+    {
+      "rule_id": "R0015",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "in",
+          "value": [
+            "api",
+            "integrations"
+          ]
+        },
+        {
+          "attr": "severity",
+          "op": "lte",
+          "value": 2
+        }
+      ],
+      "action": "T3_ENGINEERING",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0018",
+        "R0019",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0005",
+        "R0008",
+        "R0013",
+        "R0014"
+      ],
+      "dropped_edges": [],
+      "note": "API/integraciones severidad alta -> ingenieria"
+    },
+    {
+      "rule_id": "R0016",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "in",
+          "value": [
+            "api",
+            "integrations"
+          ]
+        }
+      ],
+      "action": "T2_TECHNICAL",
+      "born_at": -1,
+      "fire_count": 7,
+      "correct_count": 7,
+      "beats": [
+        "R0018",
+        "R0019",
+        "R0020",
+        "R0021",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0013",
+        "R0014"
+      ],
+      "dropped_edges": [],
+      "note": "API/integraciones severidad baja -> soporte tecnico"
+    },
+    {
+      "rule_id": "R0017",
+      "conditions": [
+        {
+          "attr": "product",
+          "op": "in",
+          "value": [
+            "mobile",
+            "dashboard"
+          ]
+        },
+        {
+          "attr": "severity",
+          "op": "lte",
+          "value": 2
+        }
+      ],
+      "action": "T2_TECHNICAL",
+      "born_at": -1,
+      "fire_count": 4,
+      "correct_count": 4,
+      "beats": [
+        "R0018",
+        "R0019",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0004",
+        "R0005",
+        "R0006",
+        "R0013",
+        "R0014"
+      ],
+      "dropped_edges": [],
+      "note": "Mobile/dashboard severidad alta -> soporte tecnico"
+    },
+    {
+      "rule_id": "R0018",
+      "conditions": [
+        {
+          "attr": "channel",
+          "op": "eq",
+          "value": "phone"
+        },
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "free"
+        }
+      ],
+      "action": "SELF_SERVICE_DEFLECT",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0019"
+      ],
+      "loses_to": [
+        "R0002",
+        "R0003",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0015",
+        "R0016",
+        "R0017"
+      ],
+      "dropped_edges": [],
+      "note": "Llamada free -> autoservicio"
+    },
+    {
+      "rule_id": "R0019",
+      "conditions": [
+        {
+          "attr": "channel",
+          "op": "eq",
+          "value": "phone"
+        },
+        {
+          "attr": "off_hours",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "attr": "customer_tier",
+          "op": "neq",
+          "value": "enterprise"
+        }
+      ],
+      "action": "T1_GENERAL",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0020",
+        "R0021",
+        "R0022"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0003",
+        "R0005",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0014",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0018"
+      ],
+      "dropped_edges": [],
+      "note": "Llamada fuera de horario no enterprise -> primer nivel"
+    },
+    {
+      "rule_id": "R0020",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "free"
+        },
+        {
+          "attr": "severity",
+          "op": "gte",
+          "value": 3
+        }
+      ],
+      "action": "SELF_SERVICE_DEFLECT",
+      "born_at": -1,
+      "fire_count": 4,
+      "correct_count": 4,
+      "beats": [],
+      "loses_to": [
+        "R0003",
+        "R0011",
+        "R0016",
+        "R0019"
+      ],
+      "dropped_edges": [],
+      "note": "Free no urgente -> autoservicio"
+    },
+    {
+      "rule_id": "R0021",
+      "conditions": [
+        {
+          "attr": "severity",
+          "op": "eq",
+          "value": 4
+        },
+        {
+          "attr": "prior_tickets_30d",
+          "op": "eq",
+          "value": 0
+        }
+      ],
+      "action": "SELF_SERVICE_DEFLECT",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0023",
+        "R0024",
+        "R0025"
+      ],
+      "loses_to": [
+        "R0001",
+        "R0003",
+        "R0009",
+        "R0016",
+        "R0019"
+      ],
+      "dropped_edges": [],
+      "note": "Severidad minima sin tickets previos -> autoservicio"
+    },
+    {
+      "rule_id": "R0022",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "free"
+        }
+      ],
+      "action": "SELF_SERVICE_DEFLECT",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [],
+      "loses_to": [
+        "R0002",
+        "R0003",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0019"
+      ],
+      "dropped_edges": [],
+      "note": "Free por defecto -> autoservicio"
+    },
+    {
+      "rule_id": "R0023",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "pro"
+        }
+      ],
+      "action": "T1_GENERAL",
+      "born_at": -1,
+      "fire_count": 2,
+      "correct_count": 2,
+      "beats": [],
+      "loses_to": [
+        "R0002",
+        "R0003",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0021"
+      ],
+      "dropped_edges": [],
+      "note": "Pro por defecto -> primer nivel"
+    },
+    {
+      "rule_id": "R0024",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "business"
+        }
+      ],
+      "action": "T1_GENERAL",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0021"
+      ],
+      "dropped_edges": [],
+      "note": "Business por defecto -> primer nivel"
+    },
+    {
+      "rule_id": "R0025",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "enterprise"
+        }
+      ],
+      "action": "T1_GENERAL",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [],
+      "loses_to": [
+        "R0001",
+        "R0002",
+        "R0007",
+        "R0008",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0021"
+      ],
+      "dropped_edges": [],
+      "note": "Enterprise por defecto -> primer nivel"
+    },
+    {
+      "rule_id": "R0026",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "in",
+          "value": [
+            "free",
+            "pro",
+            "business",
+            "enterprise"
+          ]
+        }
+      ],
+      "action": "T1_GENERAL",
+      "born_at": -1,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [],
+      "loses_to": [],
+      "dropped_edges": [],
+      "note": "Regla por defecto para cualquier ticket"
+    },
+    {
+      "rule_id": "R0027",
+      "conditions": [
+        {
+          "attr": "customer_tier",
+          "op": "eq",
+          "value": "business"
+        },
+        {
+          "attr": "prior_tickets_30d",
+          "op": "gte",
+          "value": 8
+        }
+      ],
+      "action": "ACCOUNT_MANAGER",
+      "born_at": 32,
+      "fire_count": 0,
+      "correct_count": 0,
+      "beats": [
+        "R0017",
+        "R0015",
+        "R0016",
+        "R0019"
+      ],
+      "loses_to": [
+        "R0005",
+        "R0007",
+        "R0002",
+        "R0011",
+        "R0006",
+        "R0012",
+        "R0001",
+        "R0010",
+        "R0008"
+      ],
+      "dropped_edges": [],
+      "note": "La regla atiende a clientes business con muchos tickets (paso 4), que debe priorizarse sobre enrutamiento por producto (R0015, R0016, R0017) y por telefono (R0019), pero cede ante incidentes de seguridad (R0001, R0002), criticos (R0005, R0006, R0007, R0008) y de facturacion (R001"
+    }
+  ],
+  "edge_log": [
+    [
+      "R0001",
+      "R0004",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0005",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0006",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0007",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0008",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0009",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0021",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0004",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0005",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0006",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0007",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0008",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0009",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0020",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0021",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0003",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0007",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0009",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0004",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0007",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0009",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0012",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0009",
+      "R0010",
+      "ok"
+    ],
+    [
+      "R0009",
+      "R0011",
+      "ok"
+    ],
+    [
+      "R0009",
+      "R0021",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0020",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0013",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0014",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0013",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0013",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0013",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0014",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0014",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0014",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0014",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0015",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0015",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0015",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0015",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0015",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0015",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0020",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0021",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0016",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0017",
+      "R0018",
+      "ok"
+    ],
+    [
+      "R0017",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0017",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0017",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0017",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0017",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0018",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0019",
+      "R0020",
+      "ok"
+    ],
+    [
+      "R0019",
+      "R0021",
+      "ok"
+    ],
+    [
+      "R0019",
+      "R0022",
+      "ok"
+    ],
+    [
+      "R0021",
+      "R0023",
+      "ok"
+    ],
+    [
+      "R0021",
+      "R0024",
+      "ok"
+    ],
+    [
+      "R0021",
+      "R0025",
+      "ok"
+    ],
+    [
+      "R0027",
+      "R0017",
+      "ok"
+    ],
+    [
+      "R0027",
+      "R0015",
+      "ok"
+    ],
+    [
+      "R0027",
+      "R0016",
+      "ok"
+    ],
+    [
+      "R0027",
+      "R0019",
+      "ok"
+    ],
+    [
+      "R0005",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0007",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0002",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0011",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0006",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0012",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0001",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0010",
+      "R0027",
+      "ok"
+    ],
+    [
+      "R0008",
+      "R0027",
+      "ok"
+    ]
+  ],
+  "edge_channels": [
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write",
+    "write"
+  ],
+  "records": [
+    {
+      "idx": 0,
+      "outcome": "ACTION",
+      "predicted": "ACCOUNT_MANAGER",
+      "truth": "ACCOUNT_MANAGER",
+      "truth_rule": "H13",
+      "correct": true,
+      "winner_id": "R0013",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.7169457403444619,
+      "reported": null
+    },
+    {
+      "idx": 1,
+      "outcome": "ACTION",
+      "predicted": "T1_GENERAL",
+      "truth": "T1_GENERAL",
+      "truth_rule": "H29",
+      "correct": true,
+      "winner_id": "R0023",
+      "n_matched": 2,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.09914073609825802,
+      "reported": null
+    },
+    {
+      "idx": 2,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H24",
+      "correct": true,
+      "winner_id": "R0020",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.9613897157393586,
+      "reported": null
+    },
+    {
+      "idx": 3,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H19",
+      "correct": true,
+      "winner_id": "R0017",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.3012132606580714,
+      "reported": null
+    },
+    {
+      "idx": 4,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H24",
+      "correct": true,
+      "winner_id": "R0020",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.7950217369962218,
+      "reported": null
+    },
+    {
+      "idx": 5,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H18",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.5838476524175755,
+      "reported": null
+    },
+    {
+      "idx": 6,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H11",
+      "correct": true,
+      "winner_id": "R0011",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.6907706357477099,
+      "reported": null
+    },
+    {
+      "idx": 7,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H16",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.6944105272629888,
+      "reported": null
+    },
+    {
+      "idx": 8,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H24",
+      "correct": true,
+      "winner_id": "R0020",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.6675309804283207,
+      "reported": null
+    },
+    {
+      "idx": 9,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H18",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.22215483869964214,
+      "reported": null
+    },
+    {
+      "idx": 10,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H16",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.7737019620530716,
+      "reported": null
+    },
+    {
+      "idx": 11,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H10",
+      "correct": true,
+      "winner_id": "R0010",
+      "n_matched": 6,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.46832003018600277,
+      "reported": null
+    },
+    {
+      "idx": 12,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H19",
+      "correct": true,
+      "winner_id": "R0017",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.26503244874195353,
+      "reported": null
+    },
+    {
+      "idx": 13,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H20",
+      "correct": true,
+      "winner_id": "R0017",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.1580582458142774,
+      "reported": null
+    },
+    {
+      "idx": 14,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H11",
+      "correct": true,
+      "winner_id": "R0011",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.5555939017917501,
+      "reported": null
+    },
+    {
+      "idx": 15,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H20",
+      "correct": true,
+      "winner_id": "R0017",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.40194145186871566,
+      "reported": null
+    },
+    {
+      "idx": 16,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H16",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.8710883503455622,
+      "reported": null
+    },
+    {
+      "idx": 17,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H12",
+      "correct": true,
+      "winner_id": "R0012",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.2035034946159895,
+      "reported": null
+    },
+    {
+      "idx": 18,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H11",
+      "correct": true,
+      "winner_id": "R0011",
+      "n_matched": 5,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.7780549911327248,
+      "reported": null
+    },
+    {
+      "idx": 19,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H03",
+      "correct": true,
+      "winner_id": "R0003",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.46451476778912804,
+      "reported": null
+    },
+    {
+      "idx": 20,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H16",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.9306285994106593,
+      "reported": null
+    },
+    {
+      "idx": 21,
+      "outcome": "ACTION",
+      "predicted": "T1_GENERAL",
+      "truth": "T1_GENERAL",
+      "truth_rule": "H29",
+      "correct": true,
+      "winner_id": "R0023",
+      "n_matched": 2,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.5791831121914629,
+      "reported": null
+    },
+    {
+      "idx": 22,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H12",
+      "correct": true,
+      "winner_id": "R0012",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.5465484274909421,
+      "reported": null
+    },
+    {
+      "idx": 23,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H03",
+      "correct": true,
+      "winner_id": "R0003",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.4737510253611831,
+      "reported": null
+    },
+    {
+      "idx": 24,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H12",
+      "correct": true,
+      "winner_id": "R0012",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.5664625281897997,
+      "reported": null
+    },
+    {
+      "idx": 25,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H10",
+      "correct": true,
+      "winner_id": "R0010",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.9707034360901763,
+      "reported": null
+    },
+    {
+      "idx": 26,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H10",
+      "correct": true,
+      "winner_id": "R0010",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.5617138342701069,
+      "reported": null
+    },
+    {
+      "idx": 27,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H11",
+      "correct": true,
+      "winner_id": "R0011",
+      "n_matched": 5,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.2802212471402037,
+      "reported": null
+    },
+    {
+      "idx": 28,
+      "outcome": "ACTION",
+      "predicted": "T2_TECHNICAL",
+      "truth": "T2_TECHNICAL",
+      "truth_rule": "H16",
+      "correct": true,
+      "winner_id": "R0016",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.7135578479245921,
+      "reported": null
+    },
+    {
+      "idx": 29,
+      "outcome": "ACTION",
+      "predicted": "SELF_SERVICE_DEFLECT",
+      "truth": "SELF_SERVICE_DEFLECT",
+      "truth_rule": "H24",
+      "correct": true,
+      "winner_id": "R0020",
+      "n_matched": 3,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.6927482595485273,
+      "reported": null
+    },
+    {
+      "idx": 30,
+      "outcome": "ACTION",
+      "predicted": "BILLING_SPECIALIST",
+      "truth": "BILLING_SPECIALIST",
+      "truth_rule": "H11",
+      "correct": true,
+      "winner_id": "R0011",
+      "n_matched": 5,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.1540624166963952,
+      "reported": null
+    },
+    {
+      "idx": 31,
+      "outcome": "ACTION",
+      "predicted": "ACCOUNT_MANAGER",
+      "truth": "ACCOUNT_MANAGER",
+      "truth_rule": "H13",
+      "correct": true,
+      "winner_id": "R0013",
+      "n_matched": 4,
+      "escalated": false,
+      "shown_ids": [],
+      "shown_kind": null,
+      "proposal_action_correct": null,
+      "edges_proposed": 0,
+      "edges_accepted": 0,
+      "edge_reasons": [],
+      "rejected_reason": null,
+      "cause": null,
+      "engine_action": null,
+      "engine_rule": null,
+      "draw": 0.6910184810455464,
+      "reported": null
+    },
+    {
+      "idx": 32,
+      "outcome": "ACTION",
+      "predicted": "ACCOUNT_MANAGER",
+      "truth": "ACCOUNT_MANAGER",
+      "truth_rule": "H14",
+      "correct": true,
+      "winner_id": "R0017",
+      "n_matched": 3,
+      "escalated": true,
+      "shown_ids": [],
+      "shown_kind": "ciego",
+      "proposal_action_correct": true,
+      "edges_proposed": 13,
+      "edges_accepted": 13,
+      "edge_reasons": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "rejected_reason": null,
+      "cause": "ERROR",
+      "engine_action": "T2_TECHNICAL",
+      "engine_rule": "R0017",
+      "draw": 0.2866722407300082,
+      "reported": true
+    }
+  ],
+  "escalations": [
+    {
+      "idx": 32,
+      "kind": "ERROR",
+      "verdict": "nacida",
+      "calls": [
+        {
+          "round": 0,
+          "form": "rule",
+          "finish_reason": "stop",
+          "attempts": 1,
+          "raw": null,
+          "payload": {
+            "action": "ACCOUNT_MANAGER",
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 8
+              }
+            ],
+            "beats": [
+              "R0017"
+            ],
+            "loses_to": [],
+            "note": "La regla R0017 envia a T2_TECHNICAL los productos mobile/dashboard con severidad alta, pero el manual prioriza cuentas en riesgo (paso 4) antes que por producto (paso 5). Este ticket es de un cliente business con 8 tickets en 30 dias, que se considera 'muchisimos', por lo que debe ir a ACCOUNT_MANAGER. Se declara prioridad sobre R0017 porque se solapan sin contencion."
+          },
+          "failure": null,
+          "seconds": 12.73,
+          "call_attempts": [
+            {
+              "generation_id": "gen-1797033138-bs4ZbA7Eg2ltalglN42c",
+              "provider": "DeepInfra",
+              "model": "deepseek/deepseek-v4-flash",
+              "system_fingerprint": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "prompt_tokens": 1873,
+              "completion_tokens": 2654,
+              "reasoning_tokens": 2458,
+              "error": null
+            }
+          ],
+          "keys": [
+            "action",
+            "conditions",
+            "beats",
+            "loses_to",
+            "note"
+          ],
+          "reasoning": "We need to analyze the ticket and decide the correct queue. The motor assigned it to T2_TECHNICAL based on R0017 (mobile or dashboard with severity <=2). But a reviewer marked that as wrong. So we need to find the correct queue based on the routing policy.\n\nTicket attributes: security false, severity 2 (high? severity 1 critical, 2 high, 3 medium, 4 low? Actually severity 1 critical, 2 high, 3 medium, 4 low. So severity 2 is high), customer_tier business, product mobile, channel email, prior_tickets_30d=8, off_hours true, language en.\n\nLet's go through the routing policy steps:\n\n1. Security: no security keyword, skip.\n\n2. Critical (severity 1): severity is 2, not critical. So not applicable.\n\n3. Billing: product is mobile, not billing. Skip.\n\n4. Accounts at risk: customer_tier business, prior_tickets_30d=8. The policy says: \"Un cliente enterprise que ha abierto bastantes tickets en el ultimo mes, o un cliente business que ha abierto muchisimos, pasa a su gestor de cuenta.\" For business, \"muchisimos\" likely means a high number. 8 tickets in 30 days for business? Possibly \"muchisimos\" but we need to interpret. The policy is ambiguous. However, there is a rule for accounts at risk: enterprise with \"bastantes\" (several) or business with \"muchisimos\" (very many). 8 might be considered many for a business? But we need to compare with other rules. Also note that off_hours true might affect? The account manager queue is ACCOUNT_MANAGER. But we have other conditions.\n\n5. By product: \"Los problemas de la API y de las integraciones van a ingenieria si son de severidad alta, y a soporte tecnico si no. Los de mobile y los de dashboard de severidad alta tambien son de soporte tecnico.\" So product mobile, severity 2 (high) -> \"de severidad alta tambien son de soporte tecnico.\" That would be T2_TECHNICAL. That's what the motor used. But the reviewer says it's wrong. So maybe there is an overriding rule: accounts at risk? Or off_hours? Or customer_tier business with many tickets?\n\nLet's check step 6: Phone calls: channel is email, not phone.\n\nStep 7: Desvio a autoservicio: \"Los problemas no urgentes de clientes free se resuelven con autoservicio, y tambien los de severidad minima de clientes que no han abierto ningun ticket en el ultimo mes.\" Not applicable (customer_tier business, severity 2, prior_tickets=8).\n\nStep 8: Default: T1_GENERAL.\n\nBut we have a potential match with step 4 (accounts at risk). Let's analyze: business with 8 tickets in 30 days. Is that \"muchisimos\"? The policy doesn't define numbers. In many contexts, 8 might be considered high. But we need to see if there is an existing rule that would send this to ACCOUNT_MANAGER. However, the motor didn't have such a rule (or it didn't fire because the product rule might be more specific?). The product rule (R0017) says product mobile and severity lte 2 => T2_TECHNICAL. That is a specific rule. The accounts at risk rule (if it exists) might be something like: customer_tier business and prior_tickets_30d gte some threshold => ACCOUNT_MANAGER. That would conflict. Which one should take priority? According to the manual, step 4 is about accounts at risk. But step 5 is about product. Which comes first? The manual lists steps in order: 1 Security, 2 Critical, 3 Billing, 4 Accounts at risk, 5 By product, 6 Phone, 7 Autoservice, 8 Default. So step 4 comes before step 5. Therefore, if the ticket matches the accounts at risk condition, it should go to ACCOUNT_MANAGER before considering product. So we need to decide if this ticket qualifies for accounts at risk.\n\nThe condition for accounts at risk: \"Un cliente enterprise que ha abierto bastantes tickets en el ultimo mes, o un cliente business que ha abierto muchisimos, pasa a su gestor de cuenta.\" So for business, we need \"muchisimos\". What is the threshold? Possibly 8 is not \"muchisimos\"? But the ticket has prior_tickets_30d=8. Let's see typical thresholds: In many systems, \"bastantes\" might be 5+, \"muchisimos\" might be 10+ or more. But we need to interpret based on the context. Also note that the customer is business, not enterprise. For enterprise, \"bastantes\" might be lower. For business, \"muchisimos\" likely higher. Since the reviewer marked the motor's decision as wrong, it's plausible that the correct queue is ACCOUNT_MANAGER because the ticket should have been caught by accounts at risk rule.\n\nBut we also have off_hours true. Does that affect accounts at risk? No, accounts at risk likely goes to ACCOUNT_MANAGER regardless of time.\n\nAlternatively, maybe it should go to T1_GENERAL? No, because product rule says T2_TECHNICAL, but step 4 overrides.\n\nLet's consider step 2: Critical: severity 2 not critical.\n\nStep 3: Billing: no.\n\nSo step 4 is the only one that could change it.\n\nGiven that the motor assigned T2_TECHNICAL, and the reviewer says it's wrong, the likely correct action is ACCOUNT_MANAGER.\n\nBut we must also consider that the ticket is off_hours. Could that affect? Off_hours is mentioned only for phone and critical enterprise. Not here.\n\nThus, we should write a rule that catches business customers with many tickets and sends to ACCOUNT_MANAGER. But we need to define \"muchisimos\". A reasonable threshold: prior_tickets_30d >= 8? Or maybe >= 10? Since the ticket has exactly 8, we can set condition prior_tickets_30d gte 8. But we must ensure it covers this ticket.\n\nAlso, note that the rule must be generalizable. So we need to set a threshold. Since the manual says \"muchisimos\", it should be a high number. Let's see the domain: prior_tickets_30d max 20. 8 is relatively high but not extremely high. Perhaps \"muchisimos\" means 10 or more? But then this ticket wouldn't qualify. However, the reviewer says the motor's decision was wrong, implying that this ticket should have been sent to ACCOUNT_MANAGER. So the threshold must be <=8. Let's check if there are other rules: The base of rules is not fully shown, but we know R0017 exists. There might be an existing rule for accounts at risk? Possibly not, or it wasn't applied because it was too specific? The motor used R0017, so maybe the accounts at risk rule either didn't exist or was not matching due to threshold. So we need to create a new rule that beats R0017 in this case.\n\nNow, we need to specify beats and loses_to. Since our rule will conflict with R0017 (product mobile/dashboard severity<=2 goes to T2_TECHNICAL), we need to declare that our rule beats R0017. However, note that our rule is about accounts at risk, which is a different condition. The two rules are not necessarily in a containment relationship: R0017 covers product mobile/dashboard severity<=2, our rule covers business with many tickets. They overlap when a business customer with many tickets has a mobile product with severity<=2. That is this ticket. So they are overlapping but neither contains the other. Therefore, we need to declare that our rule beats R0017 (or loses to? Since we want our rule to take priority, we put R0017 in beats? Actually beats means \"this rule beats the listed rules\", so if our rule should win over R0017, we put R0017 in beats array. loses_to is for rules that beat ours. So we put R0017 in beats.\n\nBut we must also consider other potential rules. The policy step 4 says accounts at risk for enterprise and business. For enterprise, \"bastantes\" might be lower. But we are only dealing with business here. We should also consider if there is an existing rule for enterprise accounts at risk. Possibly not in the base? We don't know. We'll just focus on this ticket.\n\nNow, we need to decide the exact condition. The condition for accounts at risk for business: customer_tier eq business and prior_tickets_30d gte some threshold. Let's set threshold at 8? But we need to be generalizable. Since the manual says \"muchisimos\", a high number. 8 is fairly high but not extremely. However, to cover this ticket, we need >=8. But then it would also cover 9,10,... up to 20. That's fine. We could set it to gte 8. But we should also consider that for enterprise, the threshold might be lower, but that's separate. So we'll create a rule for business with prior_tickets_30d >= 8.\n\nAlternatively, we could use >7, same.\n\nAlso note that the ticket has off_hours true, but that doesn't affect. So condition: customer_tier eq business, prior_tickets_30d gte 8.\n\nAction: ACCOUNT_MANAGER.\n\nNow, note: The policy also says for enterprise with \"bastantes tickets\". That would be a different condition. But we are only writing a rule for this ticket, so we focus on business.\n\nWe must also consider step 2 (critical) etc. This ticket is not critical.\n\nSo final rule:\n\n{\n  \"action\": \"ACCOUNT_MANAGER\",\n  \"conditions\": [\n    {\"attr\": \"customer_tier\", \"op\": \"eq\", \"value\": \"business\"},\n    {\"attr\": \"prior_tickets_30d\", \"op\": \"gte\", \"value\": 8}\n  ],\n  \"beats\": [\"R0017\"],\n  \"loses_to\": [],\n  \"note\": \"La regla R0017 envia a T2_TECHNICAL los productos mobile/dashboard con severidad alta, pero el manual prioriza cuentas en riesgo (paso 4) antes que por producto (paso 5). Este ticket es de un cliente business con 8 tickets en 30 dias, que se considera 'muchisimos', por lo que debe ir a ACCOUNT_MANAGER. Se declara prioridad sobre R0017 porque se solapan sin contencion.\"\n}\n\nBut we need to ensure the threshold is appropriate. The manual says \"muchisimos\" which could be interpreted as very many. 8 might be borderline. However, since the reviewer said the motor's decision was wrong, it implies that the correct action is ACCOUNT_MANAGER. So we set the threshold to include this case. We can also add a condition for severity? No, accounts at risk does not depend on severity.\n\nAlso, note that there might be a rule for enterprise with \"bastantes\". That would be separate. We are not writing that here.\n\nThus, the JSON.",
+          "retries": [],
+          "served_by": "DeepInfra",
+          "overlapped": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0007",
+            "R0008",
+            "R0010",
+            "R0011",
+            "R0012",
+            "R0015",
+            "R0016",
+            "R0017",
+            "R0019",
+            "R0024",
+            "R0026"
+          ],
+          "same_queue": [
+            "R0014"
+          ],
+          "unplaced": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0007",
+            "R0008",
+            "R0010",
+            "R0011",
+            "R0012",
+            "R0015",
+            "R0016",
+            "R0017",
+            "R0019"
+          ],
+          "copies": [],
+          "left_out": {
+            "R0024": "containing",
+            "R0026": "containing"
+          },
+          "listed": [
+            "R0017",
+            "R0015",
+            "R0016",
+            "R0005",
+            "R0007",
+            "R0019",
+            "R0002",
+            "R0011",
+            "R0006",
+            "R0012",
+            "R0001",
+            "R0008",
+            "R0010"
+          ]
+        },
+        {
+          "round": 1,
+          "form": "rule",
+          "finish_reason": "stop",
+          "attempts": 1,
+          "raw": null,
+          "payload": {
+            "action": "ACCOUNT_MANAGER",
+            "conditions": [
+              {
+                "attr": "customer_tier",
+                "op": "eq",
+                "value": "business"
+              },
+              {
+                "attr": "prior_tickets_30d",
+                "op": "gte",
+                "value": 8
+              }
+            ],
+            "beats": [
+              "R0017",
+              "R0015",
+              "R0016",
+              "R0019"
+            ],
+            "loses_to": [
+              "R0005",
+              "R0007",
+              "R0002",
+              "R0011",
+              "R0006",
+              "R0012",
+              "R0001",
+              "R0010",
+              "R0008"
+            ],
+            "note": "La regla atiende a clientes business con muchos tickets (paso 4), que debe priorizarse sobre enrutamiento por producto (R0015, R0016, R0017) y por telefono (R0019), pero cede ante incidentes de seguridad (R0001, R0002), criticos (R0005, R0006, R0007, R0008) y de facturacion (R0010, R0011, R0012) segun el orden del manual (pasos 1,2,3 antes que paso 4)."
+          },
+          "failure": null,
+          "seconds": 23.84,
+          "call_attempts": [
+            {
+              "generation_id": "gen-1797033150-9tPJqF4ajDMFCX0gLbzE",
+              "provider": "DeepInfra",
+              "model": "deepseek/deepseek-v4-flash",
+              "system_fingerprint": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "prompt_tokens": 3438,
+              "completion_tokens": 5575,
+              "reasoning_tokens": 5300,
+              "error": null
+            }
+          ],
+          "keys": [
+            "action",
+            "conditions",
+            "beats",
+            "loses_to",
+            "note"
+          ],
+          "reasoning": "We need to place the rule we wrote for this ticket. The ticket is: business, severity 2, product mobile, prior_tickets_30d 8, off_hours true. Our rule: conditions: customer_tier eq business and prior_tickets_30d gte 8 -> ACCOUNT_MANAGER. We declared beats: R0017 because it would send to T2_TECHNICAL. Now we have a list of overlapping rules from other queues. We need to determine for each overlapping rule whether our rule should beat it (i.e., our rule is more specific and should take priority) or lose to it (i.e., the other rule is more general and should take priority). We must not change our rule.\n\nLet's analyze each overlapping rule:\n\n- R0017: product in ['mobile','dashboard'] AND severity lte 2 -> T2_TECHNICAL. Our rule is for business with prior_tickets_30d >=8. This ticket matches both: product mobile, severity 2, business, prior 8. Our rule is more specific because it adds condition on customer_tier and prior_tickets. So our rule should beat R0017. Already declared.\n\n- R0015: product in ['api','integrations'] AND severity lte 2 -> T3_ENGINEERING. This rule does not apply to mobile product. It overlaps only if a ticket has product api/integrations and also business with prior >=8? But our rule conditions do not restrict product, so our rule could apply to api/integrations as well. So there is potential overlap: a ticket with product api, severity <=2, business, prior >=8 would match both R0015 and our rule. R0015 is specific to api/integrations, our rule is specific to business with high prior. They are not subsets of each other. Which should take priority? According to the manual, step 4 (accounts at risk) comes before step 5 (by product). So our rule (account manager for at-risk business) should take priority over product-based routing. Therefore our rule should beat R0015. We need to add it to beats.\n\n- R0016: product in ['api','integrations'] -> T2_TECHNICAL. Similar to R0015 but for any severity. Overlaps with our rule when product api/integrations and business with prior >=8. Step 4 before step 5, so our rule beats R0016.\n\n- R0005: severity eq 1 AND customer_tier eq business AND off_hours eq True -> ONCALL_ESCALATION. This ticket has severity 2, so does not match R0005. However, overlap in general: a ticket with severity 1, business, off_hours true, and also prior >=8 would match both. Our rule is for severity 2 as well, but for severity 1 there is conflict. But our rule's condition is severity not specified, so it would apply to severity 1 as well? Actually our conditions: customer_tier eq business and prior_tickets_30d gte 8. It does not restrict severity, so it applies to any severity. So a severity 1 business off_hours ticket with prior>=8 would match both R0005 and our rule. Which should take priority? The manual step 2 (critical incidents) says: severity 1 enterprise -> ONCALL; business severity 1 off_hours -> ONCALL. That is a critical incident. Step 4 (accounts at risk) is later. So the critical incident rule should take priority. Therefore our rule should lose to R0005. So we add R0005 to loses_to.\n\n- R0007: severity eq 1 AND product eq api -> T3_ENGINEERING. Overlaps when severity 1, product api, business, prior >=8. Critical incident (step 2) before step 4. So our rule should lose to R0007? But R0007 is specific to api, and it's a critical incident rule. The manual says severity 1 api -> engineering (step 2). That should beat account manager. So loses_to R0007.\n\n- R0019: channel eq phone AND off_hours eq True AND customer_tier neq enterprise -> T1_GENERAL. This ticket is email, not phone, so doesn't match. Overlap: a ticket that is phone, off_hours, non-enterprise, and also business with prior>=8. Our rule is more specific (business and prior condition) and step 4 (account at risk) should take priority over step 6 (phone). So our rule should beat R0019. But careful: R0019 is for non-enterprise, which includes business. Our rule is for business. So our rule is more specific. So beats R0019.\n\n- R0002: has_security_keyword eq True AND severity lte 2 -> SECURITY_INCIDENT. Our ticket has no security keyword, so no overlap. But in general, a ticket with security keyword and severity <=2, and also business with prior>=8 would match both. Security incidents (step 1) take priority over everything. So our rule should lose to R0002. Add loses_to R0002.\n\n- R0011: product eq billing AND prior_tickets_30d gte 3 -> BILLING_SPECIALIST. Overlap if product billing, business, prior>=8. Step 3 (billing) says urgent or many tickets -> billing specialist. Our rule is for account manager for at-risk accounts. The manual step 3 says: billing tickets of enterprise go to account manager; if urgent or many tickets, go to billing specialist. For business, it doesn't specify. But step 4 is about at-risk accounts. Which takes precedence? Step 3 is about billing, step 4 about at-risk. Since this ticket is mobile product, not billing, but overlap only if product billing. We need to decide. For a billing ticket with business and high prior, both rules apply. According to manual, step 3 says for non-enterprise billing, if urgent (severity<=2?) or many tickets (prior_tickets_30d gte 3) -> billing specialist. Step 4 says business with many tickets -> account manager. There is a conflict. Which one is more specific? Our rule is specifically for business with high prior (>=8). R0011 is for billing product with prior>=3. They are not subsets. The manual order: step 1 security, step 2 critical, step 3 billing, step 4 at-risk. So step 3 comes before step 4. Therefore billing specialist should take priority over account manager for billing tickets. So our rule should lose to R0011. Add loses_to R0011.\n\n- R0006: severity eq 1 AND customer_tier eq business AND off_hours eq False -> T3_ENGINEERING. Overlaps with severity 1 business off_hours false, prior>=8. Critical incident rule (step 2) before step 4. So loses_to R0006.\n\n- R0012: product eq billing -> SELF_SERVICE_DEFLECT. Overlap if product billing, business, prior>=8. Step 3: billing tickets non-urgent and few tickets go to self-service. But if many tickets, R0011 takes priority. Our rule is account manager for at-risk. Step 3 before step 4, and R0012 is a default for billing. But our rule is more specific? Actually R0012 is very general (any billing). Our rule adds conditions. But the manual says billing goes to self-service unless urgent or many tickets. Step 4 is for at-risk accounts. For a business billing ticket with many tickets, step 3 says go to billing specialist (R0011), not self-service. So R0012 is overridden by R0011. For our rule to beat R0012, we need to decide if at-risk takes priority over billing self-service. The manual order: step 3 billing, step 4 at-risk. So step 4 comes after step 3, meaning at-risk only applies if not caught by billing rules. So billing specialist (R0011) wins, and then if not that, self-service? Actually step 3 says \"Lo demas de facturacion se resuelve con autoservicio.\" So billing tickets that are not urgent and not many tickets go to self-service. But our rule is for business with many tickets (>=8), which is already caught by R0011 (prior>=3). So the overlap is only if prior between 3 and 7? But our condition is gte 8, so it includes all prior>=8. For prior>=8, R0011 also applies (since gte 3). So the overlap is full: any billing ticket with prior>=8 matches both our rule and R0011. Since R0011 wins over our rule (as above), we don't need to consider R0012 separately because R0012 would only apply if prior<3. But overlap still exists in general: a billing ticket with prior>=8 matches our rule and R0012? No, R0012 applies to all billing, but R0011 is more specific (prior>=3) and beats R0012 (as per R0011's beats list). So in practice, R0012 will not fire for prior>=3 because R0011 beats it. So our rule's overlap with R0012 is only when prior>=8 and product billing, but R0012 is already suppressed by R0011. However, we still need to declare priority. Since our rule is more specific (business, prior>=8) than R0012 (any billing), and the manual step 4 (at-risk) might be considered more specific than the default billing self-service? But step 3 says billing goes to self-service unless urgent/many. For a business at-risk, the manual says it goes to account manager. So if a billing ticket is also at-risk, which wins? The manual order: step 3 billing, step 4 at-risk. So billing rules are applied first. Therefore, for billing tickets, the billing rules take precedence. So our rule should lose to R0012? But R0012 is a very general rule that sends to self-service, which is not appropriate for a business at-risk. Actually, the manual step 3 says: \"Facturacion. Los tickets de facturacion de clientes enterprise los lleva su gestor de cuenta. Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturacion. Lo demas de facturacion se resuelve con autoservicio.\" So for non-enterprise billing, if urgent or many tickets -> billing specialist, else self-service. Step 4 says: \"Cuentas en riesgo. Un cliente enterprise que ha abierto bastantes tickets... o un cliente business que ha abierto muchisimos, pasa a su gestor de cuenta.\" So for business billing tickets that are at-risk, step 3 would send to billing specialist if many tickets (since prior>=3 is considered \"varias veces\"), and step 4 would send to account manager. Which one should win? The manual does not explicitly order them, but the structure suggests step 3 is about billing specifically, step 4 about account management. Since the ticket is about billing, the billing process likely should take precedence. But our ticket is not billing, so we don't need to worry. However, for the general rule, we must consider all overlapping cases. To be safe, we should follow the manual order: step 1,2,3,4,5,6,7,8. So step 3 comes before step 4. Therefore, for billing tickets, the billing rules (step 3) take priority over at-risk (step 4). So our rule should lose to both R0011 and R0012? Actually R0011 is the specific billing rule for many tickets, R0012 is the default. Since R0011 beats R0012, our rule should lose to R0011 (as we already have). For R0012, if a billing ticket has prior<3, then R0012 applies and our rule (prior>=8) would not apply because prior>=8 is not <3. So no overlap. So we don't need to declare anything for R0012 because the overlap only occurs when prior>=8, but then R0011 beats both R0012 and our rule? Actually our rule and R0011 both apply, and we decided R0011 beats our rule. So our rule loses to R0011, and R0012 is irrelevant. Therefore, we do not need to add R0012 to loses_to or beats. Similarly, R0008: severity eq 1 -> T2_TECHNICAL. Overlaps with severity 1 business prior>=8. Step 2 critical: severity 1 business off_hours? R0008 is a generic severity 1 rule. But there are more specific critical rules (R0005, R0006, R0007) that beat R0008. For a severity 1 business off_hours true, R0005 wins; off_hours false, R0006 wins. So our rule would only apply to severity 1 if none of those critical rules apply? But they do apply. So our rule's overlap with R0008 is only when severity 1 and business and prior>=8, but R0005/R0006 will win over R0008 and also over our rule (since we lose to them). So we don't need to declare against R0008 directly. But to be thorough, if a severity 1 business off_hours true, R0005 beats our rule; if off_hours false, R0006 beats our rule. So our rule loses to those. So no need to add R0008.\n\n- R0010: product eq billing AND severity lte 2 -> BILLING_SPECIALIST. Overlap with billing product, severity <=2, business, prior>=8. Again step 3 before step 4, so our rule should lose to R0010? Actually R0010 is for billing with severity <=2, which includes urgent. But R0011 is for billing with prior>=3. Which one is more specific? R0010 has severity condition, R0011 has prior condition. They overlap. Our rule loses to R0011 already. For R0010, we need to decide. Since step 3 says if urgent (severity<=2?) or many tickets, go to billing specialist. So R0010 (severity lte 2) and R0011 (prior gte 3) are both specific billing rules. Our rule loses to R0011, but we also need to consider R0010. For a billing ticket with severity <=2 and prior>=8, both R0010 and R0011 apply. Which wins? They are from same step, but we need to see which is more specific. R0010 has severity lte 2, R0011 has prior gte 3. They are not subsets. But the manual says \"Si el problema es urgente, o el cliente ya nos ha escrito varias veces este mes, va a un especialista de facturacion.\" So either condition triggers billing specialist. So both lead to same queue. So the order among them doesn't matter. But our rule would send to account manager. Since step 3 billing rules take precedence, our rule should lose to R0010 as well. So we should add R0010 to loses_to.\n\n- R0001: has_security_keyword eq True AND customer_tier in ['business','enterprise'] -> SECURITY_INCIDENT. Overlaps when security keyword, business, prior>=8. Step 1 before everything, so our rule loses to R0001. Add loses_to R0001.\n\nNow we also have R0008 and R0012 and others we didn't add. But the instruction says \"Situala frente a cada una de la lista\". We must declare for each overlapping rule whether our rule beats or loses. The list includes: R0017, R0015, R0016, R0005, R0007, R0019, R0002, R0011, R0006, R0012, R0001, R0010, R0008. We need to decide for each.\n\nLet's list them all and decide:\n\n- R0017: beats (already)\n- R0015: beats (step 4 before step 5)\n- R0016: beats (step 4 before step 5)\n- R0005: loses (critical incident)\n- R0007: loses (critical incident)\n- R0019: beats (step 4 before step 6)\n- R0002: loses (security)\n- R0011: loses (billing specialist)\n- R0006: loses (critical incident)\n- R0012: ? Overlap only when product billing and prior>=8? But then R0011 beats our rule, so our rule loses to R0011, but what about direct conflict with R0012? R0012 is general billing, our rule is specific business+prior. But since step 3 billing rules take precedence, and R0012 is a default that only applies when no billing specialist, it might be that our rule should beat R0012 for non-billing tickets? But for billing tickets, R0012 is overridden by R0010/R0011. For our rule, if a billing ticket has prior>=8, R0011 applies, so R0012 does not. If a billing ticket has prior<8 but >=3, R0011 still applies. So R0012 only applies for prior<3. Our rule requires prior>=8, so no overlap with R0012. Therefore no conflict. We can leave it out? But the list includes it as overlapping. The motor calculated overlap on the whole space, so there must be some cases where both apply. For example, a ticket with product billing, severity 4, business, prior_tickets_30d = 8. R0012 applies (any billing), our rule applies (business, prior>=8). That is an overlap. In that case, step 3 says: for billing, if not urgent (severity 4 is not urgent) and not many tickets? But prior=8 is many tickets (>=3), so step 3 says go to billing specialist (R0011). So R0011 applies, not R0012. But R0012 is a general rule that would send to self-service, but it is beaten by R0011. So the effective queue for that ticket would be billing specialist (R0011), not our rule. So our rule loses to R0011, and R0012 is irrelevant. However, the motor's overlap calculation considers the conditions alone, not the priority chain. So we must declare a relationship between our rule and R0012. Since step 3 billing rules come before step 4, our rule should lose to billing rules. But R0012 is a billing rule that is less specific than R0010/R0011. Which one should our rule lose to? The manual order: step 3 billing, then step 4 at-risk. So our rule should lose to any billing rule that applies. R0012 applies to all billing, so our rule should lose to R0012 for billing tickets. But we also have R0011 which is more specific. To be consistent, we should declare our rule loses to R0012 as well, because the billing step takes precedence. However, if we declare loses_to R0012, then for a billing ticket with prior>=8, our rule loses to R0012, but R0012 also loses to R0011 (as per R0012's beats list? Actually R0012's loses_to includes R0011? Let's check: R0012's listed beats and loses_to: in the given list, R0012 has \"gana a R0013, R0014, R0019, R0023, R0024, R0025\" and \"pierde con R0001, R0002, R0003, R0004, R0005, R0006, R0008\". It does not list R0011 as beating R0012. But we know R0011 beats R0012 because in R0011's list it says \"gana a R0013, R0014, R0018, R0019, R0020, R0022, R0023, R0024, R0025\" and \"pierde con R0001, R0002, R0003, R0004, R0005, R0006, R0008, R0009\". R0012 is not in R0011's gana list, but it is in the list of rules that R0011 beats? Actually R0011's gana list does not include R0012. So maybe R0011 does not beat R0012? That would be a problem. But the manual indicates that for billing, urgent or many tickets go to specialist, else self-service. So R0011 (prior>=3) should beat R0012 (any billing) because it is more specific. But the motor's existing priorities might not have that declared. We need to be careful. Our job is to place our rule relative to each, not to fix existing priorities. We should follow the manual's order: step 3 billing rules take priority over step 4. So our rule should lose to R0012 (and R0010, R0011) for billing tickets. Since R0012 is a billing rule, our rule loses to it. But if R0012 is not beaten by R0011, then for a billing ticket with prior>=8, both R0011 and R0012 apply, and the motor would have a conflict. That is not our problem. We will declare loses_to R0012.\n\n- R0001: loses (security)\n- R0010: loses (billing)\n- R0008: severity eq 1 -> T2_TECHNICAL. Overlap: severity 1, business, prior>=8. But critical incident rules (R0005, R0006, R0007) take priority over R0008 and over our rule. So our rule loses to those. But direct conflict with R0008: if severity 1, business, off_hours false, and prior>=8, then R0006 (severity 1 business off_hours false -> T3_ENGINEERING) applies and beats R0008. So our rule would lose to R0006, not R0008. But if off_hours true, R0005 applies. So in the overlap region, either R0005 or R0006 beats both R0008 and our rule. So the effective queue is determined by those. Therefore, our rule does not need to directly conflict with R0008 because it is overridden by more specific critical rules. However, the motor still sees overlap. Should we declare loses_to R0008? If we do, then for a severity 1 business off_hours false, our rule loses to R0008, but R0008 loses to R0006, so the final queue is R0006. That's fine. But if we don't declare, the motor might have a conflict because both our rule and R0008 apply, and neither beats the other. To avoid impasse, we should declare. Since critical incidents are step 2 and our rule is step 4, our rule should lose to any critical incident rule. R0008 is a general critical incident rule (severity 1) but it is not as specific as the ones with business and off_hours. Still, step 2 comes before step 4. So our rule should lose to R0008 as well, because for severity 1 tickets, the critical incident handling takes precedence. So add loses_to R0008.\n\nSimilarly, R0009? Not in list. R0013? Not in list.\n\nNow we also have R0019 we already beat. R0014? Not in list.\n\nSo final declarations:\n\nbeats: R0017, R0015, R0016, R0019\nloses_to: R0005, R0007, R0002, R0011, R0006, R0012, R0001, R0010, R0008\n\nCheck if we missed any: R0005, R0007, R0002, R0011, R0006, R0012, R0001, R0010, R0008. That's 9 loses_to. Also R0015, R0016, R0017, R0019 in beats. Also R0018? Not in list. R0020? Not.\n\nWe should also consider R0004? Not in list.\n\nThus final JSON.",
+          "retries": [],
+          "served_by": "DeepInfra",
+          "overlapped": [
+            "R0001",
+            "R0002",
+            "R0005",
+            "R0006",
+            "R0007",
+            "R0008",
+            "R0010",
+            "R0011",
+            "R0012",
+            "R0015",
+            "R0016",
+            "R0017",
+            "R0019",
+            "R0024",
+            "R0026"
+          ],
+          "same_queue": [
+            "R0014"
+          ],
+          "unplaced": []
+        }
+      ],
+      "rule_id": "R0027",
+      "copy_of": null,
+      "listed": [
+        "R0017",
+        "R0015",
+        "R0016",
+        "R0005",
+        "R0007",
+        "R0019",
+        "R0002",
+        "R0011",
+        "R0006",
+        "R0012",
+        "R0001",
+        "R0008",
+        "R0010"
+      ],
+      "order": []
+    }
+  ]
+}
