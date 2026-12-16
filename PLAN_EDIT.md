@@ -1,13 +1,13 @@
 # PLAN_EDIT — at a reported error, an edit with no model, on policies it has never run on
 
-**Status: drafted by Claude on 2026-12-16, unsigned.** §2's ten choices wait for
-Sergi's word. Once he accepts them, the package is written and its blocking
-checks are run before the signature, and §0 gains a dated *What writing the
-package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft a band and
-may not sign it. **Nothing is scored and no record is written until Sergi has
-signed §0.** The signature has to land before any figure named here exists, in
-its own commit, staged by name. Nothing here costs a call, and §9 says why the
-gate binds anyway.
+**Status: drafted by Claude on 2026-12-16, unsigned.** Sergi accepted §2's ten
+choices as drafted on 2026-12-17, before the package was written. It is written
+next, and its blocking checks are run before the signature. §0 then gains a
+dated *What writing the package showed*. Under hard rule 2 of `CLAUDE.md` a
+model may draft a band and may not sign it. **Nothing is scored and no record is
+written until Sergi has signed §0.** The signature has to land before any figure
+named here exists, in its own commit, staged by name. Nothing here costs a call,
+and §9 says why the gate binds anyway.
 
 **This plan exists because `PLAN_HANDED.md` repaired a base with a model and had
 no control without one.**
