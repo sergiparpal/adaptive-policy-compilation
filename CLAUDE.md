@@ -2995,6 +2995,78 @@ refusal for the rate or an outage. The merge waited for Sergi's word, and went
 in by auto-merge once CI was green. Stage C ran detached from the agent's
 harness.
 
+**`PLAN_EDIT.md` closed on 2026-12-17: at a reported error, an edit with no
+model, on policies it had never met.** Eight signed rows: seven adjudicated,
+three held and four refuted, and one reported. Sergi signed §0 on 2026-12-17,
+before any figure it governs existed.
+- **What it asked.** `PLAN_HANDED.md` had repaired a base with a model, with no
+  control that used none. This plan ran an edit with no model on twenty policies
+  of `PLAN_SENSITIVITY.md`'s family, damaged in known ways, under
+  `PLAN_CHANNEL.md`'s channel at coverage 1/2, three draws a base.
+  - **The edit** widens one rule of the queue the notice names, just enough to
+    hold the ticket, and places it. It never undoes an earlier notice.
+  - **The other arms** drop one part of it, or know less: told only that the
+    decision was wrong, or told by a reviewer who errs.
+  - **Every row reads the traffic**, the exact share of arrivals under
+    `harness/domain.py`'s distribution. It is a third surface, and chains with
+    neither the corpus nor the space.
+- **Where it is written up.** The record is `results_edit/FINDINGS_EDIT.md`, and
+  `STATUS.md` indexes its figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_EDIT.md` and no other plan, and counts every such
+  line.
+- **What it calls.** `sensitivity/`, `channel/`, `manual/`, `students/`,
+  `nested/`, `erring/`, `escalations/`, `reuse/` and `rung2/` are called by it
+  and not edited. `edit/editor.py` names no truth, and a test pins it. Every
+  final list the stage reads is installed into a fresh rung 2 engine first.
+
+The first command is blocking and writes nothing:
+
+    python3 -m edit.score --dry-run          # ED-g1..ED-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m edit.score   # ED-a to ED-g, the readings of ED-h
+
+**`PLAN_HANDED.md`'s gap was an easy one** (`ED-a` refuted, the bet). An edit
+with no model closes it too, and on policies it had never met the same edit
+closes less than half of what is wrong. A plan that pays a model to repair a base
+should set a free repair beside it on the same notices, this edit or the ticket's
+own row, and say in §0 what the model has to add.
+
+**An edit that satisfies every notice can break what no notice touches** (`ED-b`
+refuted). It put right nearly all that was wrong, and still ended many runs below
+where they began. All it broke lay at tickets nobody had reported. A plan that
+patches a base it trusts should band what the patch breaks beside what it
+repairs, and band it where little is wrong.
+
+**What a notice has to carry is the queue's name** (`ED-c` holds), **and a patch
+has to remember its earlier notices** (`ED-e` holds). Told only that a decision
+was wrong, the edit did harm. Without its memory it undid its own repairs.
+
+**A reviewer who errs at one ticket in a hundred is enough to spoil it** (`ED-f`
+refuted). False notices come at the same rate however little is left to repair. A
+plan that feeds a patch from a reviewer should check the notices first.
+
+**A part can be worth nothing at the level its row reads, and something at
+another.** Counting the decisions an edit changes was worth nothing where much
+was wrong (`ED-d` refuted), and helped a base that was nearly right. Widening a
+rule was the reverse (`ED-g` holds). A plan that bands a part should say in §0
+why its row reads that level, and report the others.
+
+**The policy an instrument was built on flatters it.** On damaged copies of the
+hidden policy the edit would have met `ED-a`'s line. On policies it had never met
+its repair carried over, and its harm grew. Adjudicate an instrument on policies
+it was not built on, as this plan did, and do not draw its expected figures from
+the one it was.
+
+**A replay run to look is not a reading.** While writing the FINDINGS the drafter
+replayed the edit's runs outside the record, to see where the harm is done. The
+FINDINGS says so and gives no figure of it. A POST-RUN reading of those paths has
+to say that its author had seen them.
+
+**A free stage's hours are the machine's.** Other sessions shared the processors,
+and the suite inside the first check took several times what the drafter had
+measured. Say whether an estimate assumes an idle machine.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17

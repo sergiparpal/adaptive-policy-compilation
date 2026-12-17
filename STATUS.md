@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 12, 2026. **Not a history** — that is the four
+What is known, as of December 17, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -44,8 +44,9 @@ What is known, as of December 12, 2026. **Not a history** — that is the four
 [`results_erring/FINDINGS_ERRING.md`](results_erring/FINDINGS_ERRING.md),
 [`results_again/FINDINGS_AGAIN.md`](results_again/FINDINGS_AGAIN.md),
 [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
-[`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md) and
-[`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md),
+[`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
+[`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md) and
+[`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -127,7 +128,9 @@ asks, first match, the compile and the reviewer, asked again of a model of
 another family beside the loop's own, in `PLAN_FAMILY.md`**: seven more, closed
 on 2026-12-11 — plus **the loop started from a base compiled once from the
 prose manual, told at a reported error nothing, what the base decided or the
-true queue, in `PLAN_HANDED.md`**: seven more, closed on 2026-12-12.
+true queue, in `PLAN_HANDED.md`**: seven more, closed on 2026-12-12 — plus **an
+edit with no model at each reported error, on policies it had never met, in
+`PLAN_EDIT.md`**: eight more, closed on 2026-12-17.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -981,6 +984,34 @@ third recovers 61% of what full supervision buys, on corpus test.
 > loop repairs what the prose left vague, when a report says what the base
 > decided. One seed, one vague word and one model; §13 of the plan lists the
 > rest. [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md).
+>
+> **[NOTE 2026-12-17] At a reported error, an edit with no model puts right
+> nearly all that is wrong, and breaks what was right.**
+> [`PLAN_EDIT.md`](PLAN_EDIT.md) asked whether `PLAN_HANDED.md`'s repair needed a
+> model. At a notice its edit widens one rule of the queue the reviewer names,
+> just enough to hold the ticket, places it, and never undoes an earlier notice.
+> It ran under `PLAN_CHANNEL.md`'s channel, at zero calls, on twenty policies of
+> `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules damaged in known ways.
+> Every figure here is by **traffic**, the exact share of arrivals.
+> - **With six damages it closed 0.4497 of the gap**, the median of the twenty
+>   (`ED-a` refuted, the bet, whose number fell below its range). It closes
+>   `PLAN_HANDED.md`'s gap whole. By the plan's own terms that gap was an easy
+>   one, and having a model write the rule regains its interest.
+> - **With one damage, 181 of 300 runs ended above the base they were handed**
+>   (`ED-b` refuted), and the rest below. It repairs a rule narrowed or moved.
+>   Where a rule was left out, widened or given another queue, the median base
+>   ended below.
+> - **Told only that a decision was wrong, 57 of 60 runs ended below** (`ED-c`
+>   holds): what a notice has to carry is the queue's name. Under a reviewer who
+>   errs at one ticket in a hundred, 34 of 60 ended above (`ED-f` refuted).
+> - **Remembering earlier notices is worth 0.2055 of the traffic** with six
+>   damages (`ED-e` holds), and widening a rule 0.0397 (`ED-g` holds). Counting
+>   the decisions an edit changes is worth nothing there (`ED-d` refuted).
+>
+> Putting the noticed ticket's own row on top never harms, and closes about an
+> eighth of the gap. One hand wrote the damages and the edit, and the family is
+> the hidden policy's neighbourhood.
+> [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md).
 
 ---
 
@@ -996,6 +1027,11 @@ unconstrained, so an order can be perfect on it and be 0.9455 as a function. The
 space answers *is this order the policy*, and weights regions the system will
 almost never see. Neither is *the* bound. Rungs 1 to 4 published corpus figures
 without saying so; everything below is labelled.
+**[NOTE 2026-12-17] And a third surface, the traffic.** `PLAN_EDIT.md`'s rows
+read the share of arrivals itself, exactly: each of the 134,400 combinations
+weighs its probability under `harness/domain.py`'s sampling distribution, and the
+corpus is a sample of 2,000 drawn from it. No record before that one read it. It
+chains with neither of the other two.
 
 **The sharpest instance measured, 2026-08-15**: two end orders of the same search
 disagree on 20.35% of the space and 5.75% of the corpus, and the class carrying
@@ -1029,7 +1065,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Two hundred and ninety-three rows have been signed before the figures they name existed. This
+**Three hundred and one rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1105,7 +1141,8 @@ a count behind it.
 | **RV** · the nested rules' lever, answered by the loop's own model (§0 of `PLAN_REVIEWER.md`) | 6 | 5 | **4** | 0 | 1 | 1 |
 | **FA** · three closed asks, asked of a model of another family (§0 of `PLAN_FAMILY.md`) — *one row replicates closed threads' figures* | 7 | 5 | **0** | 0 | 5 | 1 |
 | **HD** · the loop from a base compiled once from the prose manual, told nothing, the decision, or the true queue (§0 of `PLAN_HANDED.md`) | 7 | 6 | **0** | 0 | 6 | 1 |
-| **total** | **293** | **245** | **92** | **2** | **151** | **43** |
+| **ED** · at a reported error, an edit with no model, on policies it had never met (§0 of `PLAN_EDIT.md`) | 8 | 7 | **4** | 0 | 3 | 1 |
+| **total** | **301** | **252** | **96** | **2** | **154** | **44** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1116,7 +1153,8 @@ a count behind it.
 `PL-f`, `WR-a`, `WR-b`, `WR-f`, `HV-c`, `HV-f`, `CR-b`, `CR-e`, `CR-f`, `RK-f`,
 `CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`,
 `MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`, `ER-c`, `ER-d`, `AG-a`,
-`AG-b`, `AG-d`, `AG-e`, `AG-f`, `RV-a`, `RV-b`, `RV-d`, `RV-e`.
+`AG-b`, `AG-d`, `AG-e`, `AG-f`, `RV-a`, `RV-b`, `RV-d`, `RV-e`, `ED-a`,
+`ED-b`, `ED-d`, `ED-f`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1132,12 +1170,12 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `RP-e`, `DF-b`, `DF-c`, `DF-f`, `MS-c`, `MS-d`, `MS-e`, `MS-f`, `QU-c`,
 `QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`, `ER-a`, `ER-b`, `ER-e`,
 `ER-f`, `AG-c`, `RV-c`, `FA-a`, `FA-c`, `FA-d`, `FA-e`, `FA-f`, `HD-a`,
-`HD-b`, `HD-c`, `HD-d`, `HD-e`, `HD-f`.
+`HD-b`, `HD-c`, `HD-d`, `HD-e`, `HD-f`, `ED-c`, `ED-e`, `ED-g`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
-`RV-f`, `FA-g`, `HD-g`.
+`RV-f`, `FA-g`, `HD-g`, `ED-h`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1178,16 +1216,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 92 of 245 = **37.6%**
-refuted; without them, 90 of 239 = **37.7%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 96 of 252 = **38.1%**
+refuted; without them, 94 of 246 = **38.2%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 92 of 238 = **38.7%** and 90
-of 232 = **38.8%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 96 of 245 = **39.2%** and 94
+of 239 = **39.3%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1570,6 +1608,22 @@ of 232 = **38.8%**, which is the reading the calibration note should take.
 >   count in the heading and the ratios moved together, and the test above read
 >   them. The gap between the first two is still 0.1 points as printed, and the
 >   paragraph that gives it says so.
+>
+> **[NOTE 2026-12-17] Recomputed with the `ED` thread, in the same commit as its
+> row.** Eight rows were signed and seven adjudicated: three held and four were
+> refuted, none of them thinly. One was reported. None of its bands was set on a
+> development set, and none replicates a closed row.
+> - **All seven verdicts were the ones its drafter expected**, four refutations
+>   among them. The lines stood where the plan's purpose needed them, and §0 of
+>   `PLAN_EDIT.md` said which ones it expected the edit to miss. Every arm had
+>   been rehearsed on damaged copies of the hidden policy, which no row reads.
+> - **The bet's number missed.** §0 bet `ED-a`'s refutation with a median between
+>   1/2 and 0.80, and it came out at 0.4497. The row counts by its verdict, as
+>   every row does.
+> - **The four ratios moved with the rest.** The table, the named lists, the
+>   count in the heading and the ratios moved together, and the test above read
+>   them. The gap between the first two is still 0.1 points as printed, and the
+>   paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1661,7 +1715,9 @@ which owns all six; and `FA` from
 [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
 which owns all seven; and `HD` from
 [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md),
-which owns all seven.
+which owns all seven; and `ED` from
+[`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md), which owns all
+eight.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
 > closed after it, from `H` on 2026-10-17 to `Z` on 2026-10-20, each moved the
@@ -5006,6 +5062,16 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    the same (`HD-b` holds, the bet). One seed and one region: whether a base
    with more to repair keeps its corrections is not read.
    [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md).
+   **[NOTE 2026-12-17] And whether that repair takes a model, asked by
+   `PLAN_EDIT.md` at zero calls.** Told the true queue at each reported error, an
+   edit with no model closes `PLAN_HANDED.md`'s gap under all three of the
+   channel's draws. On twenty policies it had never met, it closed less than half
+   of the gap six damages leave (`ED-a` refuted, the bet). Where one thing was
+   wrong, two runs in five ended below the base they were handed (`ED-b`
+   refuted). So the loop's repair of that seed says little about a base with more
+   wrong. What a model that writes the rule adds over the edit, on policies other
+   than the hidden one, is not read: each would need a manual, and calls.
+   [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md).
 
 ---
 
@@ -5113,6 +5179,12 @@ records inherits it.
     measured, and itself silent on the learned base
     ([`results_sensitivity/FINDINGS_SENSITIVITY.md`](results_sensitivity/FINDINGS_SENSITIVITY.md),
     §6).
+  - **[NOTE 2026-12-17] A second exception.** `PLAN_EDIT.md` ran an edit with no
+    model on twenty policies of that family, under labels of their own on the
+    same 2,000 tickets. It says nothing of what a model would do on them. Its
+    FINDINGS states that the family is the hidden policy's neighbourhood
+    ([`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md), *What
+    this does not settle*).
 - **The providers.** The records keep each call's provider from
   `PLAN_RANKING.md` on, and none before.
   - **Not pinned** up to `PLAN_APPLY.md`, where one name was served by several
@@ -5168,10 +5240,16 @@ records inherits it.
   - **[NOTE 2026-12-12] And the trigger.** `PLAN_HANDED.md` states that its
     trigger, as every channel loop's, reads the truth, and that a deployment's
     channel is the reviewers who notice, at a rate that is not one half.
+  - **[NOTE 2026-12-17] And who answers.** `PLAN_EDIT.md`'s channel reads the
+    truth too. Its reviewers who err do it ticket by ticket. One who misreads a
+    rule wherever it applies is not there.
 - **These tickets, these bases, one split.** A reading carries to what it read.
   - **Tickets.** `PLAN_REVIEWER.md`'s names reading carries across draws of the
     prompts it read. Whether it carries to other tickets, other bases' arrivals
     or the space, its records cannot say (its item 4, *Other tickets*).
   - **Bases.** [`results3/FINDINGS3.md`](results3/FINDINGS3.md) §18 and
     `PLAN_BOUND.md` name bases their rows did not count.
+    - **[NOTE 2026-12-17]** `PLAN_EDIT.md`'s are lists damaged on purpose, by
+      the hand that wrote the edit. No model compiled them and no loop grew
+      them.
   - **Split.** `PLAN_SPOTCHECK.md` reads split 0 alone.
