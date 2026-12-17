@@ -184,7 +184,7 @@ traffic weights.
 | **ED-g** | **Widening rules is worth a point of traffic over moving them alone.** | the same as `ED-d`, against `priorities` | **≥ 0.01** | **< 0.01** |
 | **ED-h** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm, level and surface; the kinds of damage; the kinds of error; what each run breaks and how many notices it uses; the parts at one and three damages; the edit's own counts; the `table` under the reviewers who err; `undo`; the hidden policy's copies and the four recorded compiles | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-17)**
 
 **One label, and it does not change a verdict.** The rows rest on 20 policies,
 and one of them can carry a verdict. **A verdict is labelled *thin*** when
