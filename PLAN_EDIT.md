@@ -1,5 +1,42 @@
 # PLAN_EDIT — at a reported error, an edit with no model, on policies it has never run on
 
+> **[CLOSED 2026-12-17] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-17, before any figure of its rows existed. The stage ran once, the same
+> day, and the seven rows were read from it.
+> - **`ED-c`, `ED-e` and `ED-g` hold**, none of them thinly.
+> - **`ED-a`, `ED-b`, `ED-d` and `ED-f` are refuted**, none of them thinly.
+>   `ED-a`'s refutation was the drafter's bet.
+> - `ED-h` is reported.
+>
+> **The figures are owned by
+> [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md)**, those of
+> the rehearsal and of the four recorded compiles included, and no result is to
+> be read off this file. The scoreboard is in [`STATUS.md`](STATUS.md).
+>
+> **Every verdict is the one §0 expected, and four things went otherwise than
+> this file argues.** The findings give all four.
+> - **The bet's number fell below its range.** §0 bet on a median between 1/2 and
+>   0.80, *"neither the control nor the easy gap"*. It came out below 1/2. So the
+>   second outcome of *What it would change* is the one that applies:
+>   `PLAN_HANDED.md`'s gap was an easy one, and the edit is not made the control
+>   every later plan has to run.
+> - **`ED-c`'s consequence no longer stands whole.** This file has the next plan
+>   pay a model for the queue's name alone, *"and let the edit write the rule"*.
+>   With `ED-a` and `ED-b` refuted, the edit is not the one to write it
+>   unwatched.
+> - **The kinds of damage came out in another order than in the rehearsal.** The
+>   edit repaired a rule narrowed and a rule moved, the two §6.2 gives it a move
+>   for. On the hidden policy's copies, a rule moved had been among the worst
+>   repaired.
+> - **The stage took longer than §1 measured.** Other sessions shared the
+>   machine, and the suite inside the first check took five times as long as it
+>   had.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-17. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-16, unsigned.** Sergi accepted §2's ten
 choices as drafted on 2026-12-17. The package was written the same day, and its
 blocking checks pass before the signature (§0, *What writing the package
