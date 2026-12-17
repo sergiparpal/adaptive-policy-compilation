@@ -1,13 +1,13 @@
 # PLAN_EDIT — at a reported error, an edit with no model, on policies it has never run on
 
 **Status: drafted by Claude on 2026-12-16, unsigned.** Sergi accepted §2's ten
-choices as drafted on 2026-12-17, before the package was written. It is written
-next, and its blocking checks are run before the signature. §0 then gains a
-dated *What writing the package showed*. Under hard rule 2 of `CLAUDE.md` a
-model may draft a band and may not sign it. **Nothing is scored and no record is
-written until Sergi has signed §0.** The signature has to land before any figure
-named here exists, in its own commit, staged by name. Nothing here costs a call,
-and §9 says why the gate binds anyway.
+choices as drafted on 2026-12-17. The package was written the same day, and its
+blocking checks pass before the signature (§0, *What writing the package
+showed*). Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not
+sign it. **Nothing is scored and no record is written until Sergi has signed
+§0.** The signature has to land before any figure named here exists, in its own
+commit, staged by name. Nothing here costs a call, and §9 says why the gate
+binds anyway.
 
 **This plan exists because `PLAN_HANDED.md` repaired a base with a model and had
 no control without one.**
@@ -86,6 +86,40 @@ them.
 
 **Every row names its statistic, its denominator and its surface here, before
 any figure.**
+
+**[Added before signature, 2026-12-17] What writing the package showed.** The
+package was written on 2026-12-17 from this draft, after Sergi accepted §2's
+choices. **No arm has run on any of the twenty policies.**
+
+- **`ED-g1` to `ED-g3` pass**, with the suite green, in `python3 -m edit.score
+  --dry-run`. They print whether each passes, how many runs and notices it read,
+  and §1's counts. No figure of an arm is printed.
+- **The package's edit is the drafter's.**
+  - §7's digests came back: the policies, both sets of bases, the draws, and
+    what every arm but `undo` makes of the four recorded compiles.
+  - So did §8's, of the whole rehearsal: ten arms, 180 runs each. The package's
+    own readings of those runs are this section's tables, figure for figure.
+  - §1's counts came back as printed.
+- **A plain version chooses the same.** It shares no code with the edit, and
+  installs every candidate in a fresh rung 2 engine. Over the first 25 notices
+  of each of the eight arms that edit, on seven copies of the hidden policy, it
+  heard the same 1,188 notices and ended with the same list in all 56 runs.
+  - Outside the checks, the two also agreed on 300 random lists that belong to
+    no policy, with random notices, in all 2,400 runs. Of those 15,572 notices
+    2,178 came at tickets the list left undecided, and 59 runs ended on a list
+    with a conflict in it. Twelve lists of that kind are in the suite.
+- **What must hold did** (§7, `ED-g3`), in every run of the rehearsal and of the
+  recorded compiles, and not only in those the check reads.
+- **What it changed in this text**, and nothing of it is read by a row:
+  - §3 says where a rule goes when the place it comes back to is taken. That can
+    happen in one base, and only to `undo`;
+  - §7 names the copies its checks run on;
+  - §8's steps name the recorded compiles, and `table` under the reviewers who
+    err, which `ED-h` already asked for;
+  - §9's layout has two modules more, `lists.py` and `runs.py`;
+  - §1 gives the cost as measured.
+- **No band, line, arm, seed or constant moved**, and the drafter's expectations
+  stand as they were written.
 
 **The words the rows use.** §3 defines each exactly.
 - **A policy** is a list of 29 rules over the tree's eight attributes, and the
@@ -413,6 +447,17 @@ processes. The stage has 420 runs, the rehearsal's 180 again, and the twelve of
 the recorded compiles: about half an hour. It is to be measured with the package
 written, before signature.
 
+**[Added before signature, 2026-12-17] Measured, with the package written**, on
+13 processes and beside other work on the same machine.
+- **The dry run** took eleven minutes, nearly all of it the suite.
+- **The rehearsal** took 23, with `table` also under the reviewers who err, and
+  every final list installed again in a fresh engine: 2,160 runs. The 132 runs
+  on the recorded compiles took under one.
+- **The stage** has 5,040 runs. At the rehearsal's pace they take about 53
+  minutes, and the whole command about an hour and a half, where the draft
+  guessed half an hour.
+- **The record** would hold about 3 MB, a run a line.
+
 ---
 
 ## 2. The choices that have to be made at signature time
@@ -636,7 +681,9 @@ b = the policy's queue if c >= err, else the int(7 * p)-th of the other seven
 no rule changes. **`undo`**, at a notice, undoes the first damage, in the order
 they were done, that alone puts the ticket right; if none does, every damage not
 yet undone whose rule holds the ticket, before it or after; and if that is not
-enough, all of them.
+enough, all of them. A rule put back goes where the policy had it. Where another
+rule was moved to that very place, the moved one stays above. It can happen in
+one base, policy 6's with three damages.
 
 **What is scored.**
 - **The traffic weight** of a combination is the product of its attributes'
@@ -815,10 +862,13 @@ figure exists**.
     by draw, in the same JSON. `told`'s are 134,400 in the three draws; 134,380
     in the three; 124,916, 126,088 and 126,776; and 128,526, 130,119 and
     132,063, in the order of §0's table.
-  - On seeded bases of the hidden policy, the edit chooses what a plain version
-    chooses that rebuilds every candidate in a fresh rung 2 engine.
+  - On the hidden policy's first damaged copy at each level, `hidden/0`, under
+    draw r1, each of the eight arms that edit chooses what a plain version
+    chooses, which shares no code with it and installs every candidate in a
+    fresh rung 2 engine: the same list after the first 25 notices, heard at the
+    same arrivals.
 - **ED-g3 — What must hold does, and the edit reads no truth.** On the same
-  bases:
+  copies, every arm run whole:
   - every final list, installed in a fresh rung 2 engine, decides every point as
     the stage read it;
   - with the memory on and a queue named, every noticed ticket ends decided as
@@ -836,15 +886,16 @@ figure exists**.
 `results_edit/FINDINGS_EDIT.md`, which owns every figure.
 
 **What it does.** `ED-g1` to `ED-g4` run first, in that order, and all block.
-Then:
+Then, with `table` also run under the two reviewers who err:
 1. **the rehearsal again**, every arm on the hidden policy's 60 bases. Its final
    lists' right points must give the digest
    `2e69684a7d0c9877061c9db8abda24e86f37371d3ec23c4195b141620de07f93`, or the
    stage stops before it runs an arm on a generated policy. It is of the rows
    `[who, level, k, [untouched, then each arm in §9's order]]`, by the level's
    name as text, then by number and by draw;
-2. **the stage**, every arm on the 140 bases under the three draws;
-3. `ED-a` to `ED-g`, each with its label.
+2. **the four recorded compiles**, every arm but `undo`;
+3. **the stage**, every arm on the 140 bases under the three draws;
+4. `ED-a` to `ED-g`, each with its label.
 
 **What stops it.** A final list that a fresh rung 2 engine decides otherwise, or
 a run in which `ED-g3`'s invariants fail, is an instrument failure and not a
@@ -919,8 +970,10 @@ naming is Sergi's to overrule:
 ```
 edit/__init__.py
 edit/plan.py        the gate and the constants of this section
+edit/lists.py       a list of rules, and what it decides as rung 2's engine would
+edit/editor.py      the edit and its arms; handed what a run hears, names no truth
 edit/material.py    the policies, the damages, the traffic weights, the digests
-edit/editor.py      the edit and the runs; handed what it hears, names no truth
+edit/runs.py        an arm played on a base, what must hold of it, what is read
 edit/gates.py       ED-g1 to ED-g4
 edit/score.py       the stage: ED-a to ED-g, the readings of ED-h
 tests/test_edit.py
