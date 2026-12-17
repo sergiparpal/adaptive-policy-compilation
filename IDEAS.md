@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 12, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 17, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -213,7 +213,11 @@ one in part; the reading corrects an instrument of the one before. **The loop
 from a base compiled once from the prose manual closed on December 12, 2026**:
 `PLAN_HANDED.md`, seven signed rows, six held and one reported, written up in
 `results_handed/`. The item it answers is struck in place, and the two of the
-technical review it touches carry a note.
+technical review it touches carry a note. **At a reported error, an edit with
+no model, on policies it had never met, closed on December 17, 2026**:
+`PLAN_EDIT.md`, eight signed rows, three held, four refuted and one reported,
+written up in `results_edit/`. Two items of `PLAN_HANDED.md`'s section carry a
+note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -225,6 +229,23 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **At a reported error, an edit with no model.** December 17, 2026,
+  `PLAN_EDIT.md`, zero calls. `PLAN_HANDED.md` had repaired a base with a model
+  told the true queue, and nothing without a model stood beside it. An edit that
+  widens one rule of the queue the notice names, places it and remembers its
+  earlier notices ran under the channel at coverage 1/2 on twenty policies of
+  `PLAN_SENSITIVITY.md`'s family, damaged in known ways.
+  - **It closes `PLAN_HANDED.md`'s gap, and less than half of what six damages
+    leave on the twenty.** That gap was an easy one, by the plan's own terms.
+  - **It puts right nearly all that is wrong, and breaks what was right**, at
+    tickets no notice touches. With one damage, two runs in five end below the
+    base they were handed.
+  - **Told only that a decision was wrong, it does harm**, and one ticket in a
+    hundred named wrongly is enough to spoil it.
+  - **What holds it up is remembering its earlier notices.** Widening a rule
+    pays where much is wrong.
+
+  What it leaves is in its own section below. `results_edit/`.
 - **A loop that starts from the compiled manual.** December 12, 2026,
   `PLAN_HANDED.md`, $0.0723. Every run started from one base compiled once from
   level 2's prose manual, with reasoning off, which decides the space but one
@@ -842,6 +863,91 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_EDIT.md` opens and does not resolve
+
+Closed December 17, 2026, at zero calls. It set an edit with no model on the
+channel where `PLAN_HANDED.md` had a model write the rule. At a notice the edit
+widens one rule of the queue the reviewer names, just enough to hold the ticket,
+where it stands or directly above the rule that decided. It never undoes an
+earlier notice. Among the edits that widen the fewest conditions it takes the
+one that changes the fewest decisions. If none serves, the ticket's own row goes
+on top.
+
+It ran on twenty policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29
+rules with one, three or six known damages: a rule left out, narrowed, widened,
+given another queue or moved. Its rows read the traffic, the exact share of
+arrivals, which no record had read.
+
+It closed `PLAN_HANDED.md`'s gap whole, and less than half of what six damages
+leave. There it put right nine tenths of what was wrong, and broke right
+decisions worth a third of the gap, all of them at tickets no notice touched.
+Where one thing was wrong, two runs in five ended below the base. It repaired
+the two kinds of damage it has a move to undo, a rule narrowed and a rule moved.
+What that leaves:
+
+- **What a model adds over the edit.** The bar is set. On the same notices a
+  model that writes the rule has to beat the edit, and beat the ticket's own row
+  on top, which never harms and closes about an eighth of the gap. Off the hidden
+  policy it needs a manual for each policy, and calls. A plan.
+- **A model that names the queue.** Told only that a decision was wrong, the edit
+  does harm, so somebody has to give the queue's name. How often the model gives
+  the right one at a reported error, told what the base decided, is asks alone on
+  the hidden policy. Whether its errors fall by region, and not ticket by ticket,
+  is the part to read. Calls, and a plan.
+- **An edit with the missing moves.** This one cannot narrow a rule, give it
+  another queue or bring one back, and the three kinds of damage that need those
+  are the three where its median base ended below. Free, with its own plan and on
+  other policies: the twenty are spent, since this edit's figures on them are
+  known.
+- **An edit that checks itself.** Before an edit it would count the arrivals
+  nobody complained about that the edit decides otherwise. On the hidden policy
+  it stood up better to a reviewer who errs, and left two recorded compiles worse
+  than it found them in some draws (§0 and §11 of the plan). All that this edit
+  broke lies at tickets no notice touched, which is where such a check looks.
+  Free, with its own plan and on other policies.
+- **The count of notices as an alarm.** With one damage, every run that used ten
+  notices or fewer ended above its base, and about two in three of those past
+  fifty ended below. It reads nothing beyond the notices. The reading was chosen
+  after the verdicts, so whether it tells a repair from a harm is free to ask on
+  other policies. A plan.
+- **Where in a run the harm is done.** The record keeps how each run ended and
+  not its path. While writing its FINDINGS the drafter replayed `told`'s runs
+  outside the record, and saw the harm come with the first edits, mostly at rules
+  nobody had damaged. No record owns that. A POST-RUN reading would, and it would
+  not be a blind bet. Free.
+- **A reviewer who errs by region.** Here each ticket is misread or not on its
+  own. One who misreads a rule errs the same way wherever it applies, and the
+  edit's memory would defend the mistake. Free. A plan.
+- **A policy that changes.** The memory would hold old answers. The review that
+  led to the plan read it once, on the hidden policy, and the edit ended worse
+  than leaving the base alone (§0 of the plan). It needs a way to forget. Free
+  for the edit, and a plan.
+- **The traffic, for the older records.** Every rung 2 base on record can be read
+  on it at zero calls. It answers what the corpus estimates, without the corpus's
+  sampling. Free, POST-RUN.
+
+Lessons it leaves:
+
+- **Set the cheapest control beside a repair that costs calls.** `PLAN_HANDED.md`
+  read its repair as the loop's, and an edit with no model closes the same gap. A
+  plan that pays a model to repair should set a free repair on the same notices,
+  this edit or the ticket's own row, and say in §0 what the model has to add.
+- **The policy an instrument was built on flatters it.** On the hidden policy's
+  copies `ED-a` would have held. On policies the edit had never met, its repair
+  carried over and its harm grew. Adjudicate on the others.
+- **A part earns its place at one level and not at another.** Counting the
+  decisions an edit changes was worth nothing with six damages, where its row
+  read it, and helped a base nearly right. Widening was the reverse. A plan that
+  bands a part should say why its row reads that level.
+- **A share of a small gap is a loud statistic.** The gap closed divides by the
+  gap, so where a base loses two hundredths, breaking five reads as minus two and
+  a half. Band the runs above the base beside it, as `ED-b` did.
+- **An estimate made on an idle machine is not one for a shared machine.** The
+  suite inside the first check took five times what the drafter had measured,
+  because other sessions shared the processors.
+
+---
+
 ## What `PLAN_HANDED.md` opens and does not resolve
 
 Closed December 12, 2026. It started every run from one base, the seed:
@@ -873,6 +979,10 @@ labels and without. What that leaves:
   catalogue compiled once leaves the loop hundreds of wrong arrivals (figure 1
   of the plan), and the third class of seeds, the defaults left out, leaves
   impasses. Calls, and a plan.
+  **[NOTE 2026-12-17] Answered only for an edit without a model.**
+  `PLAN_EDIT.md` damaged twenty policies in one, three or six places and ran an
+  edit on them at each notice. The bases with the larger gaps closed more of
+  them. A loop from a base with more to repair has still not run.
 - **A seed compiled with reasoning on.** The three answers that compiled the
   prose with reasoning on and no label each decided less of the space than the
   seed. A loop from one of them meets more to repair. Calls.
@@ -882,6 +992,11 @@ labels and without. What that leaves:
 - **A trigger that does not read the truth.** The channel reads the label, as
   every channel loop's, at a rate of one half. A reviewer who errs, or who
   notices late, is not here. Calls.
+  **[NOTE 2026-12-17] Answered in part, and only for an edit without a model.**
+  Under reviewers who err ticket by ticket, at one in a hundred and one in
+  twenty, `PLAN_EDIT.md`'s edit ended below its base more often (`ED-f`
+  refuted). Its channel still reads the label at one half. A loop under such a
+  reviewer, and one who notices late, have still not run.
 - **The blind arm's draws.** `c`'s verdict turned on two tickets, 307 and 1955,
   each one prompt drawn three times. How often each prompt draws the harmful
   rule, or the region whole, is a few cents of asks.

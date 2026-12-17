@@ -407,6 +407,16 @@ That is a fact about this plan, and the scoreboard counts it.
   - **It took one or two births a run.** The `d` and `l` runs ended at the
     transcriber's arrivals, 1,996, 1,998 and 2,000 routed right as they came,
     against the seed's 1,984.
+
+  **[NOTE 2026-12-17] Told the right queue, that repair takes no model.**
+  [`PLAN_EDIT.md`](../PLAN_EDIT.md) ran an edit with no model from this seed,
+  under these three draws. Told the right queue, as arm `l` was, it closed the
+  gap whole in all three. Told only that a decision was wrong, it ended far
+  below the seed in two. So what arm `d`'s model had to supply is the right
+  queue, which its notice leaves out. On policies the edit had never met, it
+  closed less than half of what six damages leave, and by that plan's terms this
+  gap was an easy one. No verdict here moves, and
+  [`FINDINGS_EDIT.md`](../results_edit/FINDINGS_EDIT.md) owns the figures.
 - **Told nothing, the loop's first call reads the vague word as the compile
   did, most of the time** (`HD-f` holds). At the gap's tickets 15 of its 22
   drafts were a rule of `T2_TECHNICAL` or `T1_GENERAL` nested in the rule that

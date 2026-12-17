@@ -77,6 +77,7 @@ up in four places at once.
 | **RV** · the nested rules' lever, answered by the loop's own model | the loop's own model, with reasoning on and pinned to DeepInfra, asked `PLAN_QUEUE_ALONE.md`'s plain question at level 1, the catalogue, for the queue of each of the 1,743 arriving tickets in two passes, its answers standing where the hidden policy's stood on `PLAN_NESTED.md`'s lever over the same three L final bases, beside 25 shuffled reviewers wrong at as many tickets at random and `PLAN_CORRECTIONS.md`'s five at-once asks read as reviewers, at 3,494 calls, to see whether the model can tell the loop's exceptions from its errors as the hidden policy's answers did — closed 2026-12-09 | [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md) |
 | **FA** · three closed asks, asked of a model of another family | `tencent/hy3`, of another family and pinned to Tencent's fp8 endpoint, asked three closed asks in their closed plans' bytes and requests, with only the model and the pin replaced: `PLAN_FIRST_MATCH.md`'s plain question at level 3 with reasoning off and on, `PLAN_MANUAL.md`'s compile at every level, and `PLAN_REVIEWER.md`'s plain question at level 1 for the 1,743 arriving tickets in two passes, read through `PLAN_NESTED.md`'s lever, beside the loop's own model asked again on DeepInfra in the same sessions, at 8,558 calls, to see whether what those asks found was the model's or carries to another family — closed 2026-12-11 | [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md) |
 | **HD** · the loop from a base compiled once from the prose manual | `PLAN_FAMILY.md`'s compile of level 2's prose manual by the loop's own model, with reasoning off, installed as the seed of `PLAN_PLACEMENT.md`'s v1c loop under level 2's system prompt, with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, three runs an arm, told at a reported error nothing, what the base decided and by which rule, or the ticket's true queue, beside the prose compiled again at once with each `l` run's labels and without, at 97 calls, to see whether the loop repairs the one region the compile left vague and keeps the rest — closed 2026-12-12 | [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md) |
+| **ED** · at a reported error, an edit with no model, on policies it had never met | an edit that at each notice widens one rule of the queue the reviewer names, just enough to hold the ticket, places it, and never undoes an earlier notice, run under the channel at coverage 1/2 and its three draws on twenty policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules with one, three or six known damages, beside arms that drop one part of it, that are told only "wrong" or that hear a reviewer who errs, the ticket's own row on top, and a reference that knows the damages, read by the exact share of arrivals at zero calls, to see whether the repair `PLAN_HANDED.md` paid a model for takes one — closed 2026-12-17 | [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1560,6 +1561,43 @@ PYTHONHASHSEED=0 .venv/bin/python -m handed.run --smoke             # Stage B ·
 PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session smoke     # then one A_0
 PYTHONHASHSEED=0 .venv/bin/python -m handed.run --arm d --rep 1     # then §2.3's order, one at a time
 PYTHONHASHSEED=0 .venv/bin/python -m handed.ask --session at_once   # after the ninth run
+```
+
+**[`PLAN_EDIT.md`](PLAN_EDIT.md) closed on 2026-12-17**: at a reported error, an
+edit with no model, on policies it had never met. Sergi signed §0 on 2026-12-17,
+before any of its figures existed.
+- **What it asked.** It ran an edit with no model on twenty policies of
+  `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules with one, three or six
+  known damages, under `PLAN_CHANNEL.md`'s channel and its three draws. At a
+  notice the edit widens one rule of the queue the reviewer names, just enough to
+  hold the ticket, places it, and never undoes an earlier notice. Other arms drop
+  one part of it, or know less:
+  - `priorities` widens nothing, `no_keep` does not count the decisions an edit
+    changes, `no_memory` forgets the earlier notices, and `neither` drops those
+    last two;
+  - `errs_100` and `errs_20` hear a reviewer who errs at one ticket in 100 or in
+    20, and `only_wrong` hears that the decision was wrong and nothing else;
+  - `table` puts the ticket's own row on top and edits nothing, and `undo` is a
+    reference that knows the damages.
+- **What it scored.** How much of its gap each base closes, how many runs end
+  above the base they were handed, and what each part of the edit is worth. Every
+  row reads the traffic, the exact share of arrivals under `harness/domain.py`'s
+  distribution, which no record had read.
+- **Why.** `PLAN_HANDED.md` repaired a base with a model and had no control
+  without one. An outside report on its runs, reviewed at Sergi's request, led to
+  an edit that closes the same gap once the queue is named.
+
+Its record is [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md).
+Its gate reads that plan and no other, counts its signature line, and guards its
+one writer. `sensitivity/`, `channel/`, `manual/`, `students/`, `nested/`,
+`erring/`, `escalations/`, `reuse/` and `rung2/` are called by it and not edited.
+**Everything in it is free**, and reproduces from the committed records. The
+stage runs the suite first, and then took about a hundred minutes of its own over
+thirteen processes of a loaded machine.
+
+```bash
+python3 -m edit.score --dry-run          # ED-g1..ED-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m edit.score   # the stage · ED-a to ED-g, and ED-h
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3213,7 +3251,7 @@ adaptive-policy-compilation/
     results_corrections/  results_ranked/  results_cause/  results_impasse/
     results_decided/  results_reported/  results_default/  results_missing/
     results_questions/  results_nested/  results_erring/  results_again/
-    results_reviewer/  results_family/  results_handed/
+    results_reviewer/  results_family/  results_handed/  results_edit/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:
