@@ -2,7 +2,14 @@
 
 Record opened on December 17, 2026, under [`PLAN_EDIT.md`](../PLAN_EDIT.md).
 Sergi signed §0 on 2026-12-17, before any figure below existed, in a commit of
-its own: `8ca740c`, on the branch `plan-edit`.
+its own: `8ca740c` on the branch of #373, which is `160ee6d` on `main`.
+- **The plan, its package, the signature, the stage, this record, the indexes
+  and the banner that closes the plan** reached `main` in #373, merged by rebase
+  on 2026-12-17 at Sergi's word, once CI was green.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `7db5ce0` is `38c36f5`, the signature's `8ca740c` is `160ee6d`, and the
+  stage's `11e095c` is `6138c1f`.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry
 CET, an hour ahead.
@@ -10,8 +17,9 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `8ca740c`, the signature's.
 - **Its code digest is `d40f854a9334fd93`, and `code_dirty` is false.** The
-  digest reads the code's Python files. None changed from the package's commit,
-  `7db5ce0`, through the record's own.
+  digest reads the code's Python files. Rebuilt from git's trees, it is the same
+  at the package's commit, the signature's, the stage's and #373's last,
+  `3bb16d4`.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as §10 of the plan foresaw. No module
@@ -143,7 +151,7 @@ detached from the agent's harness.
 - **Every final list was installed into a fresh rung 2 engine**, which decided
   every point as the stage had read it: 7,332 runs.
 - **The record** is [`score.json`](score.json), 2.5 MB, a run a line, committed
-  alone as `11e095c`. Zero API calls.
+  alone as `11e095c`, `6138c1f` on `main`. Zero API calls.
 
 **The blocking checks passed before anything was written.**
 - **`ED-g1`, the material.** The suite is green: 5,049 tests, 5 skipped. The
