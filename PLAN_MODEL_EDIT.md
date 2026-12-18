@@ -1,11 +1,12 @@
 # PLAN_MODEL_EDIT — at a reported error, a model writes the repair, beside two repairs that cost nothing
 
-**Status: drafted by Claude on 2026-12-17, unsigned.** §2's choices wait for
-Sergi's word. Once he accepts them, the package is written and its blocking
-checks are run before the signature, and §0 gains a dated *What writing the
-package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft a band and
-may not sign it. **No call is made, nothing is scored and no record is written
-until Sergi has signed §0**, in a commit of its own, staged by name.
+**Status: drafted by Claude on 2026-12-17, unsigned.** Sergi accepted §2's
+choices as drafted on 2026-12-18, before the package was written. Who launches
+the runs (§2.6) is still his to say. The package is written next, and its
+blocking checks are run before the signature. §0 then gains a dated *What
+writing the package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft
+a band and may not sign it. **No call is made, nothing is scored and no record
+is written until Sergi has signed §0**, in a commit of its own, staged by name.
 
 **This plan exists because `PLAN_EDIT.md` repaired bases without a model and
 fell short.** It closed on 2026-12-17. Its record is
