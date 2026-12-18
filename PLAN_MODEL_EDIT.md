@@ -2,10 +2,10 @@
 
 **Status: drafted by Claude on 2026-12-17, unsigned.** Sergi accepted §2's
 choices as drafted on 2026-12-18, before the package was written. Who launches
-the runs (§2.6) is still his to say. The package is written next, and its
-blocking checks are run before the signature. §0 then gains a dated *What
-writing the package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft
-a band and may not sign it. **No call is made, nothing is scored and no record
+the runs (§2.6) is still his to say. The package was written on 2026-12-18, and
+its blocking checks pass; §0's *What writing the package showed* says what
+writing it changed in this text. Under hard rule 2 of `CLAUDE.md` a model may
+draft a band and may not sign it. **No call is made, nothing is scored and no record
 is written until Sergi has signed §0**, in a commit of its own, staged by name.
 
 **This plan exists because `PLAN_EDIT.md` repaired bases without a model and
@@ -53,6 +53,51 @@ had already seen.
 
 Drafted, unsigned. One row is one event. **A band's edge is its own refutation
 line**, so nothing can fall between a hold and a refutation.
+
+**[Added before signature, 2026-12-18] What writing the package showed.** The
+package was written on 2026-12-18 from this draft, after Sergi accepted §2's
+choices. **No repair, free or paid, has run on this plan's sixty bases, and no
+model has read any of §13's texts.**
+
+- **`ME-g1` to `ME-g3` pass**, with the suite green, 5,119 tests, in
+  `python3 -m model_edit.run --dry-run`. They print whether each passes, how
+  many bases, rules, runs and notices they read, and §1's counts. No figure of
+  a repair is printed.
+- **§7's digests came back**, and §1's table with them. Under `PLAN_EDIT.md`'s
+  seeds the same code draws that plan's policies and its 200 bases.
+- **§13 wrote a rule the validator could refuse.** It wrote a run of severities
+  or of prior tickets that reaches neither end as `gte` and `lte` both. An
+  attribute could then take two conditions, and a rule that limits seven
+  attributes or more could pass the validator's eight. A rule the model wrote
+  with such a run could be shown back to it with more conditions than the
+  validator takes, and a change that copied it would be refused. The package
+  writes such a run as `in`. No rule of this plan's policies and bases has
+  one, so no base is shown otherwise than this draft would have shown it. Of
+  `PLAN_EDIT.md`'s 6,302 rules, two have one.
+- **Every rule reads back as itself**: the 2,351 rules of this plan's policies
+  and bases, the hidden policy and the smoke run's two bases.
+- **`ME-g3`'s stand-ins**, on `PLAN_EDIT.md`'s bases, played 72 runs and heard
+  3,434 notices. Each reason a change is refused for came up, and 55 asks
+  failed.
+- **Stage C ran end to end, outside the checks**, on records a stand-in wrote
+  over `PLAN_EDIT.md`'s bases alone. The stand-in wrote each notice's own row.
+  The scorer played every run again from its record, held each list to its
+  digest, and read every row. With a session left out, the rows that read it
+  had no value, and without `--closed-early` it refused to read any. No base of
+  this plan was read.
+- **What it changed in this text**, and nothing of it is read by a row:
+  - §2.6 says how the ceiling is priced and when it stops the runs;
+  - §3 says what else a change is refused for;
+  - §7 says which modules `ME-g2` reads, what `ME-g3` asks of the damaged
+    rules, and the two checks it adds;
+  - §8 says what a record keeps of the lists, what the smoke check makes of a
+    failed ask and of a refusal for the rate, and when v1's retry message is
+    sent;
+  - §9 says what a free repair does after forty notices;
+  - §13 writes a run that reaches neither end as a set, and names every rule
+    of a clash.
+- **No band, line, arm, seed or constant moved**, and the drafter's
+  expectations stand as they were written.
 
 **The words the rows use.** §3 defines each exactly.
 - **A policy** is a list of 29 rules over the tree's eight attributes. The first
@@ -319,7 +364,13 @@ unless the signature line says otherwise.**
   arms of the model across hours. One at a time would take four times as long.
 - **A ceiling of five dollars — recommended.** The tokens of every answer are
   added up at the smoke run's price. At five dollars no new run starts, and
-  Sergi decides.
+  Sergi decides. **[Added before signature, 2026-12-18]** The package prices
+  them at `PLAN_HANDED.md`'s bills on the same endpoint, $0.05 a million tokens
+  read and $0.18 written, before each run starts, from every record and partial
+  file. The smoke run's bills, read by generation id, say whether those rates
+  still hold; if they do not, Sergi decides before any session. The runs in
+  flight when the ceiling is reached finish, and the session stops there,
+  resumable.
 - **Who launches them — Sergi's to say**, with no recommendation. The agent did
   so for every loop plan since `PLAN_CHANNEL.md`, through a supervisor detached
   from its harness.
@@ -385,6 +436,11 @@ ask:
   that was decided wrongly is then decided right; or when one that was decided
   right no longer is.
 - **A valid rule** is one the tree's validator takes, as it takes a compile's.
+  **[Added before signature, 2026-12-18]** A rule whose conditions leave no
+  ticket is refused as not valid too, with the reason *la regla no casa ningun
+  ticket*. A change or a rule that is not a JSON object is read as an empty
+  one, so the validator's reason is *accion invalida: None*. A queue name the
+  group is not shown is refused in the same words.
 - **A first ask is a new conversation**, and the second goes on with it (§13).
   The model keeps nothing else from one ask to the next.
 - **An answer with no list of changes** changes nothing. If three tries bring no
@@ -519,14 +575,26 @@ stops the plan.**
     `project` hold all eight.
   - The request is the loops', with their pin and §2.6's budget.
   - No module on the model's path names a truth, in a name or a string.
+    **[Added before signature, 2026-12-18]** That path is `texts.py` and
+    `loop.py`. `run.py` builds each run from the material, whose channel carries
+    the reviewer's queue, by `PLAN_CORRECTIONS.md`'s one route.
 - **ME-g3 — The loop does what §3 says**, with stand-ins in the model's place on
   `PLAN_EDIT.md`'s bases.
   - **Served the edit's own choice at every notice**, with no limit, the loop
     ends with `told`'s list, rule for rule.
   - **Served nothing**, it ends with `table`'s rows.
-  - **Served the damaged rules**, it closes the gap but for what no notice
-    reached or the check cannot take (§6).
+  - **Served the damaged rules**, a base with one damage ends with the
+    policy's own list under the rows the run left, at either size, and a base
+    with six writes at least one damage back. **[Changed before signature,
+    2026-12-18]** It read *it closes the gap but for what no notice reached or
+    the check cannot take (§6)*, which no check could tell from the stand-in's
+    own limits. The check refuses a damage written back where no waiting
+    ticket shows it, and a change cannot move a rule to the very end of the
+    list. No damage these checks read needs that.
   - **Served changes at random**, it never leaves a noticed ticket wrong.
+  - **[Added before signature, 2026-12-18] Served nothing ten at a time**,
+    under the limit, it ends with `table`'s rows. Among the stand-ins' changes
+    each reason a change is refused for comes up, and some ask fails.
   - A fresh rung 2 engine decides every final list as the loop read it.
 - **ME-g4 — The signature** (§10).
 
@@ -538,7 +606,9 @@ stops the plan.**
   `hidden/0`, with six damages, under draw r1. Both arms, ten notices each.
   - **It passes** if every answer came from the pin, reasoned, ended `stop` and
     held a list of changes, and at least one change was made. If it does not,
-    nothing else starts (rule E).
+    nothing else starts (rule E). **[Added before signature, 2026-12-18]** An
+    ask that failed brought no list of changes, so it fails the run. An attempt
+    refused for the rate reached nothing, and is counted and not read.
   - **Its bills, read by generation id, price the sessions.** It is 22 first
     asks, and the findings say so.
 - **Six sessions, in this order**: `tens` on `unseen`, `near` and `project`, then
@@ -546,15 +616,20 @@ stops the plan.**
   whole rows.
 - **A session is twenty runs**, four at a time, and one record:
   `results_model_edit/<arm>_<group>.json`. It keeps every ask with its messages'
-  digest, its answer and reasoning, what became of each change, every list the
-  run went through, and `call_attempts` from `harness/call_record.py`.
+  digest, its answer and reasoning, what became of each change, the digest of
+  every list the run went through and the last list whole, and `call_attempts`
+  from `harness/call_record.py`. **[Changed before signature, 2026-12-18]** It
+  read *every list the run went through*: the scorer gets each back by playing
+  the run again, and holds it to its digest.
 - **A run that dies keeps what it paid for.** Each answer goes at once to a
   git-ignored partial file, and the same command resumes there.
 - **A call refused for the rate is waited out**, as in the loops. Once every wait
   is spent, or five asks of a run have failed in a row, the run stops and waits
   to be resumed. The retries are the loops' asker's: a failed call is asked
   again with the same messages, and v1's retry message follows only a first
-  answer that holds no JSON.
+  answer that holds no JSON. **[Added before signature, 2026-12-18]** That is
+  an answer to an ask's first message, once; an answer with no JSON to the
+  second message is asked again with the same messages.
 
 ```
 PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke
@@ -580,7 +655,10 @@ value. `results_model_edit/FINDINGS_MODEL_EDIT.md` then owns every figure.
    out must be the recorded ones, and a fresh rung 2 engine must decide each
    last list as it was read. Otherwise the stage stops, and no row is read.
 2. **It plays `told`, `table` and `undo`** on the sixty bases, over the whole
-   stream and stopped after forty notices.
+   stream and stopped after forty notices. **[Added before signature,
+   2026-12-18]** Stopped means under the model's limit: a free repair hears its
+   first forty notices as it always does, and each later notice puts its
+   ticket's own row on top, as in the model's runs.
 3. **It adjudicates `ME-a` to `ME-f`**, each with its label.
 
 **`ME-g`, reported:**
@@ -797,9 +875,15 @@ Escribe los cambios que hagan falta, y ninguno mas.
 - **A ticket** is its eight attributes as `harness/domain.py`'s `as_dict` writes
   them, in JSON.
 - **A rule is written one way**, whatever way it came: an attribute with one
-  value as `eq`, a run of severities or of prior tickets as `gte`, `lte` or
-  both, any other set of values as `in`, and a rule that limits nothing as
-  `severity gte 1`.
+  value as `eq`, a run of severities or of prior tickets from the least value
+  as `lte` and to the most as `gte`, any other set of values as `in`, and a
+  rule that limits nothing as `severity gte 1`. So a rule is written with one
+  condition an attribute, eight at most. **[Changed before signature,
+  2026-12-18]** It wrote a run that reaches neither end as `gte` and `lte` both,
+  which can take a rule past the validator's eight conditions (§0, *What
+  writing the package showed*).
+- **[Added before signature, 2026-12-18] A clash of three rules or more** names
+  them all: *chocan R03, R07 y R09*.
 
 **The second message**, after the first and the model's answer to it.
 
