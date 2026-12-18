@@ -130,3 +130,6 @@ results_family/*.partial.jsonl
 # And the smoke runs, the runs and the at-once sessions of PLAN_HANDED.md
 # (handed/run.py, handed/ask.py).
 results_handed/*.partial.jsonl
+# And the smoke run and the six sessions of PLAN_MODEL_EDIT.md (model_edit/run.py),
+# a partial file a run.
+results_model_edit/*.partial.jsonl

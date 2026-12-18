@@ -88,7 +88,7 @@ CODE_ROOTS = ("harness", "rung2", "rung3", "rung4", "sensitivity", "ilp",
               "channel", "placement", "whole", "halves", "corrections", "ranked",
               "cause", "impasse", "decided", "reported", "default", "missing",
               "questions", "nested", "erring", "again", "reviewer", "family",
-              "handed", "edit", "run_experiment.py")
+              "handed", "edit", "model_edit", "run_experiment.py")
 
 DIGEST_CHARS = 16
 

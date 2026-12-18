@@ -383,13 +383,28 @@ ONLINE_LOOP = [
     "handed/protocol.py",
     "handed/run.py",
     "handed/ask.py",
+    # Added 2026-12-18 with PLAN_MODEL_EDIT.md, in which a model writes the
+    # repair of a damaged base at a reported error (§3 of the plan). Its
+    # messages carry the list the run stands at, which starts as a damaged copy
+    # of one of twenty generated policies or, in the `project` group, of the
+    # hidden one, and at each notice the queue the reviewer names, the ticket's
+    # label, by PLAN_CORRECTIONS.md's one route. No manual is sent. These three
+    # modules build every message and send them through `corrections/ask.py`'s
+    # at-once asker, so `TestTheAuthorityChannel` watches them too. The truth
+    # enters where the bases are drawn and the runs scored
+    # (`model_edit/material.py`, `model_edit/gates.py` and `model_edit/score.py`),
+    # through `edit/material.py`'s family and its `hidden_member`, never the
+    # oracle by name.
+    "model_edit/texts.py",
+    "model_edit/loop.py",
+    "model_edit/run.py",
 ]
 
 # The names that carry the hidden policy in code without being the oracle's
 # own: its DSL transcription, the module that holds it, and the edges derived
 # from its layer order. The authority channel's proposer path may import none.
 POLICY_IN_CODE = {"HIDDEN_DSL", "ceiling_check", "hidden_priority"}
-AUTHORITY_CHANNEL = ONLINE_LOOP[-56:]
+AUTHORITY_CHANNEL = ONLINE_LOOP[-59:]
 
 
 def imports_of(path: Path) -> set[str]:
@@ -491,7 +506,7 @@ class TestTheOnlineLoopDoesNotSeeTheOracle(unittest.TestCase):
                      "halves", "corrections", "ranked", "cause", "impasse",
                      "decided", "reported", "default", "missing", "questions",
                      "nested", "erring", "again", "reviewer", "family", "handed",
-                     "edit"):
+                     "edit", "model_edit"):
             for f in (REPO / root).rglob("*.py"):
                 if "__pycache__" in f.parts:
                     continue
@@ -507,7 +522,7 @@ class TestTheAuthorityChannel(unittest.TestCase):
     """`PLAN_MANUAL.md` gives the proposer the policy, and says by which route.
     These tests hold it to that route: the frozen text, and nothing in code."""
 
-    def test_the_fifty_six_modules_are_the_ones_watched(self):
+    def test_the_fifty_nine_modules_are_the_ones_watched(self):
         """`PLAN_MANUAL.md`'s five, since 2026-10-23 `PLAN_APPLY.md`'s two, since
         2026-10-24 `PLAN_QUEUE_ALONE.md`'s two, since 2026-10-25
         `PLAN_FIRST_MATCH.md`'s two and `PLAN_REASONED_RULE.md`'s two, since
@@ -536,7 +551,10 @@ class TestTheAuthorityChannel(unittest.TestCase):
         `PLAN_HANDED.md`'s four, which send `PLAN_PLACEMENT.md`'s,
         `PLAN_REPORTED.md`'s and `PLAN_CORRECTIONS.md`'s texts again under level
         2's prose, from a base the model compiled from it, and `PLAN_MANUAL.md`'s
-        compile at level 2, with a label in one arm and one ask."""
+        compile at level 2, with a label in one arm and one ask, and since
+        2026-12-18 `PLAN_MODEL_EDIT.md`'s three, which send no manual: the list a
+        run stands at, from a damaged base, and the reviewer's queue at each
+        notice."""
         self.assertEqual(AUTHORITY_CHANNEL, ["manual/levels.py", "manual/prompts.py",
                                              "manual/compile.py", "manual/ask.py",
                                              "manual/run.py", "apply/prompts.py",
@@ -564,7 +582,9 @@ class TestTheAuthorityChannel(unittest.TestCase):
                                              "reviewer/ask.py", "family/prompts.py",
                                              "family/askers.py", "family/ask.py",
                                              "handed/seed.py", "handed/protocol.py",
-                                             "handed/run.py", "handed/ask.py"])
+                                             "handed/run.py", "handed/ask.py",
+                                             "model_edit/texts.py", "model_edit/loop.py",
+                                             "model_edit/run.py"])
 
     def test_no_proposer_path_module_imports_the_policy_in_code(self):
         for rel in AUTHORITY_CHANNEL:
