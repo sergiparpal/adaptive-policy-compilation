@@ -155,7 +155,7 @@ one draw of the channel.
 | **ME-f** | **Asked ten at a time, it does so too.** | the same, of `tens` | **≥ 18 of 20** | **≤ 17** |
 | **ME-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §9's readings: every base under every arm, what each run repairs and breaks, the kinds of damage, how often a damaged rule is written back, the changes refused, the two ways of asking side by side, the free repairs after forty notices, and what it cost | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-19)**
 
 **A verdict is labelled *thin*** when one base would turn it: 15 or 14 of 20 in
 the first four rows, 18 or 17 in the last two. The label changes no verdict.
