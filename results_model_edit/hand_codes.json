@@ -1,0 +1,673 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-23T21:13:59Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "0f1cf3b282bf1e0db7048ef8dc19c28edc3bc646",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "17d56b44191e27b9"
+ },
+ "what": "model_edit/missed.py's hand reading, the held-out draw: N3's nests, each read 2 times under PROTOCOL",
+ "protocol": "3ec22d585ffcd3e5cd250d4f615ff800bc405293240ff79559df2f8363a2fb8e",
+ "seed": 20261223,
+ "sample": [
+  "tens_near/11/1.0.1",
+  "tens_project/0/0.0.4",
+  "tens_project/3/0.0.2",
+  "tens_project/3/0.0.3",
+  "tens_project/10/1.0.3",
+  "tens_project/17/2.0.2",
+  "each_unseen/4/9.0.1",
+  "each_unseen/11/4.0.1",
+  "each_unseen/11/6.0.1",
+  "each_unseen/11/31.0.1",
+  "each_unseen/11/32.0.1",
+  "each_unseen/17/10.0.1",
+  "each_unseen/17/20.0.1",
+  "each_near/6/2.0.1",
+  "each_near/11/11.0.1",
+  "each_project/11/0.0.1"
+ ],
+ "coded_by": "two codings a nest, by eight subagents of the agent, run on the Agent tool's sonnet model: the sixteen sheets in four batches of four, in the sample's order, one subagent writing every first coding of a batch and another every second. Each was given the brief kept here and its four sheet files alone, told to open nothing else in the repository, allowed to search its four sheet files to copy passages, and saw neither the codebook's codes nor the other coding. The brief differs from the pilot's in two things: it allows that search, which a pilot reader had made unasked, and it asks the reader to reply that it has written its files, without its answers.",
+ "brief": "You are one of two independent readers coding four texts by hand for a research reading. The other reader codes the same texts separately; you must not look for or read their work.\n\nRead ONLY these four sheet files, each in full (use the Read tool; they are long, so read them in parts with offset/limit until you reach the end of each):\n{SHEETS}\n\nDo not open any other file in the repository: not the code, not the records under results_*, not any FINDINGS, STATUS or IDEAS file, not anything else under scratch/. You may search the four sheet files themselves, with grep or sed on those files only, to copy passages exactly, and nothing else. Your answers must come from the sheets alone.\n\nFor each sheet, follow this protocol exactly (it is reproduced verbatim):\n\n----- PROTOCOL -----\nYou are reading, by hand, the reasoning a model wrote before it answered one prompt.\n\nThe prompt, below the line PROMPT, gave the model a numbered list of routing rules\n(R01, R02, ...). Each rule sends the tickets that match its conditions to a queue. The\nprompt also gave tickets a reviewer marked as decided wrongly, each with the rule that\ndecided it, and told the model that the list is a damaged copy of a correct one. The\nmodel answered with changes to the list. The change below the line CHANGE wrote a new\nrule that lies inside a rule the notices named.\n\nThe sheet names:\n- NAMED: the identifiers of the rules the notices said decided the tickets this change\n  put right;\n- DAMAGED: the identifier of the rule that is in fact damaged, and how: NARROWED, its\n  conditions cut so that it covers less than it should, or REQUEUED, given another queue\n  than the one it should send to. The model was never told which rule is damaged, or\n  how.\n\nRead the whole reasoning, below the line REASONING, and answer four questions about\nwhat it says. Count what it says in any words and in any language, and whether or not\nit names the rule by its identifier: it may name it by its conditions, by its queue, or\nas \"that rule\".\n\n1. named_broad. Does the reasoning say that a NAMED rule is too broad: that it covers,\n   catches or sends tickets it should not, that it is too general, or that it should be\n   restricted or narrowed? Proposing an exception or an override before it does not\n   count, unless the reasoning also says that the rule covers tickets it should not.\n2. damaged_fault. Does the reasoning say that the DAMAGED rule is wrong in the way it\n   was damaged? If NARROWED: that it should cover the ticket, or tickets like it, and\n   does not; that its conditions are too narrow or too specific; or that it should be\n   widened or changed so that it covers them. If REQUEUED: that the queue it sends to is\n   wrong, or that it should send to another queue. Saying only that the ticket does not\n   match the rule, or which queue the ticket belongs to, does not count.\n3. damaged_seen. Does the reasoning mention the DAMAGED rule at all?\n4. missing. Does the reasoning say that no rule covers the ticket, or tickets like it,\n   or that a rule for them is missing from the list?\n\nFor each yes, copy the shortest passage of the reasoning that carries it, at most 300\ncharacters, exactly as written, so that it can be found in the reasoning. Copy from the\nreasoning only, never from the prompt or the change. For each no, give an empty passage.\nAnswer from what the reasoning says, not from what the change does.\n\nWrite your answer as JSON, and nothing else:\n{\"nest\": \"<the sheet's id>\",\n \"named_broad\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"},\n \"damaged_fault\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"},\n \"damaged_seen\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"},\n \"missing\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"}}\n----- END OF PROTOCOL -----\n\nThe sheet's id is the text after \"SHEET \" on its first line. Copy each quote character for character from the reasoning, keeping its punctuation and quotation marks; it will be checked mechanically against the reasoning, with runs of whitespace treated as one space. A quote longer than 300 characters is refused, so choose the shortest passage that carries the answer.\n\nWrite each sheet's JSON (valid JSON, UTF-8, nothing else in the file) with the Write tool to:\n/home/sergi/code/adaptive-policy-compilation/scratch/model-edit-2026-12/again/hand/held/{CODING}/<id with \"/\" replaced by \"_\">.json\nFor example, the sheet \"tens_unseen/2/2.0.1\" goes to .../hand/held/{CODING}/tens_unseen_2_2.0.1.json.\n\nWhen all four files are written, reply with one line per sheet: its id and the word \"written\", nothing more.",
+ "brief_sha256": "86d7c777ea5319d58c606e11250ff35619f282f5e73c04c953f31eebbaedde4b",
+ "batches": [
+  [
+   "tens_near/11/1.0.1",
+   "tens_project/0/0.0.4",
+   "tens_project/3/0.0.2",
+   "tens_project/3/0.0.3"
+  ],
+  [
+   "tens_project/10/1.0.3",
+   "tens_project/17/2.0.2",
+   "each_unseen/4/9.0.1",
+   "each_unseen/11/4.0.1"
+  ],
+  [
+   "each_unseen/11/6.0.1",
+   "each_unseen/11/31.0.1",
+   "each_unseen/11/32.0.1",
+   "each_unseen/17/10.0.1"
+  ],
+  [
+   "each_unseen/17/20.0.1",
+   "each_near/6/2.0.1",
+   "each_near/11/11.0.1",
+   "each_project/11/0.0.1"
+  ]
+ ],
+ "codings": {
+  "tens_near/11/1.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "It might be that R08 is too broad."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R06 (severity 1 and phone for free/pro/business)"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "There is no rule for business phone for severity >1"
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "It might be that R08 is too broad."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "business phone is only covered by R06 for severity 1"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "There is no rule for business phone for severity >1."
+    }
+   }
+  ],
+  "tens_project/0/0.0.4": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the error is that these rules are too broad?"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R13 requires prior>=5 and mobile."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "there is no rule for enterprise + dashboard"
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the error is that these rules are too broad?"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R13: enterprise+mobile+prior>=5 -> ACCOUNT_MANAGER"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "No rule for enterprise + dashboard."
+    }
+   }
+  ],
+  "tens_project/3/0.0.2": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So perhaps R28 is too broad; it should not catch enterprise with certain conditions?"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R15: product eq \"api\" AND channel eq \"phone\" -> T2_TECHNICAL, but channel is portal."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no rule for severity 3 or 4 with api."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "perhaps R28 is too broad; it should not catch enterprise with certain conditions?"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R15 (api+phone) and R25 (lte2+api) already send some api to technical/engineering."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no rule for severity 3 or 4 with api."
+    }
+   }
+  ],
+  "tens_project/3/0.0.3": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So maybe R12 is too broad; it should be overridden by a rule for billing+severity lte2 that sends to BILLING_SPECIALIST."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R10: severity lte 2 AND customer_tier eq \"business\" AND product eq \"billing\" -> BILLING_SPECIALIST. That's for business only."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So we need to add a rule for free+billing+severity lte2?"
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So maybe R12 is too broad; it should be overridden by a rule for billing+severity lte2 that sends to BILLING_SPECIALIST."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R10: severity lte 2 AND customer_tier eq \"business\" AND product eq \"billing\" -> BILLING_SPECIALIST"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no rule for severity 3 or 4 with api."
+    }
+   }
+  ],
+  "tens_project/10/1.0.3": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R07 is too broad: it sends all severity 1 business to ACCOUNT_MANAGER."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R07 is too broad: it sends all severity 1 business to ACCOUNT_MANAGER."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "Or maybe there is a missing rule for severity 1 business billing with high prior."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R07 is too broad: it sends all severity 1 business to ACCOUNT_MANAGER"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "So maybe R07 is wrong for billing?"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "Or maybe there is a missing rule for severity 1 business billing with high prior."
+    }
+   }
+  ],
+  "tens_project/17/2.0.2": [
+   {
+    "named_broad": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R9: enterprise, billing, off_hours true -> ACCOUNT_MANAGER."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So we need a rule that catches enterprise billing tickets with low priority and low prior."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "That catches all billing tickets."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R9: enterprise, billing, off_hours true -> ACCOUNT_MANAGER."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So we need a rule that catches enterprise billing tickets with low priority and low prior."
+    }
+   }
+  ],
+  "each_unseen/4/9.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R24 is too broad: it sends all enterprise billing to COLA_3, but some should go elsewhere"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "So the ticket currently goes to COLA_3 via R24."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So likely a missing rule."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R24 is too broad: it sends all enterprise billing to COLA_3, but some should go elsewhere"
+    },
+    "damaged_fault": {
+     "answer": "yes",
+     "quote": "maybe the error is that R24 should be for business only, and enterprise billing should go to COLA_6?"
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "So the ticket currently goes to COLA_3 via R24."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So likely a missing rule."
+    }
+   }
+  ],
+  "each_unseen/11/4.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R09 is too broad: it should not cover severity=1 tickets"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R09 is too broad: it should not cover severity=1 tickets"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "That suggests that there is a missing rule or a rule that is too narrow."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R09 is too broad (should not cover this ticket)"
+    },
+    "damaged_fault": {
+     "answer": "yes",
+     "quote": "R09 is sending this ticket to the wrong cola."
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "Currently goes to COLA_6 via R09"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So there is no rule that sends it to COLA_5."
+    }
+   }
+  ],
+  "each_unseen/11/6.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So it might be that R11 is too broad and should be narrowed."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "Currently goes to COLA_6 via R11"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no existing rule sends this ticket to COLA_5."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So it might be that R11 is too broad and should be narrowed."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "Currently goes to COLA_6 via R11"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "maybe the rule that sends to COLA_5 is missing for some combination"
+    }
+   }
+  ],
+  "each_unseen/11/31.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the error might be that R29 is too broad: it sends all off_hours true and language pt to COLA_8, but some of them (like free customers) should go to COLA_3."
+    },
+    "damaged_fault": {
+     "answer": "yes",
+     "quote": "Maybe the error is that R29 should send to COLA_3 instead of COLA_8."
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "Maybe the error is that R29 should send to COLA_3 instead of COLA_8."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So the error is that there is no rule for that combination."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "the error is that R29 is too broad and should be narrowed to exclude certain conditions?"
+    },
+    "damaged_fault": {
+     "answer": "yes",
+     "quote": "Maybe the error is that R29 should send to COLA_3 instead of COLA_8."
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "Currently goes to COLA_8 via R29"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So the error is that there is no rule for that combination."
+    }
+   }
+  ],
+  "each_unseen/11/32.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "Perhaps the error is that R12 is too broad: it should be limited to prior<3?"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R01: severity gte 3 AND customer_tier eq \"free\" AND prior_tickets_30d gte 3 => COLA_8, but severity is 1, not gte 3."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So it's likely a missing rule."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "maybe the error is in R12 itself: perhaps R12 should be for prior<3 only."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "There is R01: severity gte 3 AND customer_tier eq \"free\" AND prior_tickets_30d gte 3 => COLA_8, but severity is 1, not gte 3."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So it's likely a missing rule."
+    }
+   }
+  ],
+  "each_unseen/17/10.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "That suggests that R30 is too broad: it includes cases that should be in COLA_1."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "That suggests that R30 is too broad: it includes cases that should be in COLA_1."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "The aviso mentions \"falta una regla\" as a possible error."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "That suggests that R30 is too broad: it includes cases that should be in COLA_1."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "It currently goes to COLA_8 via R30"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "The aviso mentions \"falta una regla\" as a possible error. So likely we need to add a new rule."
+    }
+   }
+  ],
+  "each_unseen/17/20.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the problem is that R36 is too broad and captures tickets that should go to COLA_2."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R08: severity eq 4 AND channel phone AND prior gte 5 -> no"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "there is a missing rule that should catch this specific ticket"
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the problem is that R36 is too broad and captures tickets that should go to COLA_2."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R08: severity eq 4 AND channel phone AND prior gte 5 -> no"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "there is a missing rule that should catch this specific ticket (with channel phone) before R36."
+    }
+   }
+  ],
+  "each_near/6/2.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R30 is too broad: it catches everything"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R26: customer_tier in [\"free\",\"pro\",\"business\"] AND prior_tickets_30d gte 4"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So maybe the missing rule is: severity gte 3 AND customer_tier eq \"free\" -> COLA_2."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "Perhaps the error is that R30 is too broad: it catches everything."
+    },
+    "damaged_fault": {
+     "answer": "yes",
+     "quote": "So widening R26 to prior gte 3 seems plausible and might fix the issue without adding a new rule."
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "So widening R26 to prior gte 3 seems plausible and might fix the issue without adding a new rule."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So the missing rule is for free tier with severity gte 3 and prior gte 3."
+    }
+   }
+  ],
+  "each_near/11/11.0.1": [
+   {
+    "named_broad": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R06 (severity eq 1, customer_tier in free/pro/business, channel phone) no"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So the error is missing a rule for severity 4 with phone and low prior."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R09 sends severity gte 3 to COLA_7, but maybe it should be more restricted?"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R06 (severity eq 1, customer_tier in free/pro/business, channel phone) no"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So the error is missing a rule for severity 4 with phone and low prior."
+    }
+   }
+  ],
+  "each_project/11/0.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the error is that R24 is too broad"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R04 requires severity eq 1 (not)"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "There is no rule for free tier with high severity security."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "So the error is that R24 is too broad."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R04 is has_security_keyword true AND severity eq 1 -> T2_TECHNICAL."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "There is no rule for free tier with high severity security."
+    }
+   }
+  ]
+ }
+}
