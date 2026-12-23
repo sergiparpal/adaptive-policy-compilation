@@ -5140,6 +5140,22 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    notices from a reviewer who never errs.
    [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
    *Why its changes repair and seldom break*.
+   **[NOTE 2026-12-23, later still] Which change undoes a break, why the model
+   nests, and why moves break, read POST-RUN.** Of what the changes broke as
+   tried, 0.839 was put right at a later ask whose notices showed it, and
+   nothing in the next round. Of what later changes put right, 0.484 came from
+   revising the rule that broke and 0.211 from a rule nested in it. Points
+   repaired first and broken again were put right less often, in every session,
+   and not only because they broke later. The model nests inside the rule a
+   notice names, 179 times in 207, and calls that rule too broad: at a narrowed
+   rule it is another rule, and at a rule given another queue the reasoning
+   reads the queue as breadth. Of what the moves broke as tried, 0.854 lay at
+   pairs the base held in the policy's order. All ten clauses frozen on the
+   smoke run and `tens_unseen` held, the bet with them, two of its five
+   sessions on almost no material. So the churn ends right where a later notice
+   shows what a change broke.
+   [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
+   *Three readings the changes left free*.
 
 ---
 
