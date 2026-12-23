@@ -3113,6 +3113,7 @@ The first command is blocking and writes nothing:
 
     python3 -m model_edit.run --dry-run                                         # ME-g1..ME-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_edit.score                                # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m model_edit.changes                              # POST-RUN: why its changes repair and seldom break
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke                 # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side
 
@@ -3134,8 +3135,17 @@ and said what each line asks of a repairer. The model's changes seldom broke
 what was right. Read a stand-in's table as a line's demand, never as a forecast.
 
 **It wrote few damaged rules back as they were**, and repaired with rules of its
-own. Why its changes repair and seldom break, no reading has classed: the records
-keep every answer, its reasoning and each change's fate.
+own.
+
+**Read POST-RUN, its changes churn, and the churn ends mostly right.** Tried
+one at a time on the list each came to, the changes the check let in broke a
+large part of what they repaired, and later changes put most of it right again,
+where no ticket arrives nearly as much as where one does. The check kept out
+little. The model repaired mostly with rules nested in a rule of another queue,
+even where the damage was a rule narrowed, widened or given another queue, and
+its replacements seldom found the damaged rule. **A change read alone is not
+what the list keeps of it**: a plan that bands what a repairer breaks should read
+the last list, and the changes one at a time beside it, before saying why.
 
 **A ceiling priced at listed rates runs under the bill.** The sessions were
 billed above §2.6's rates, as the smoke run had been. A plan whose ceiling is

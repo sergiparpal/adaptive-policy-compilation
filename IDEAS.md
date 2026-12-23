@@ -221,7 +221,8 @@ note. **At a reported error, a model that writes the repair, beside that edit
 and the ticket's own row, closed on December 23, 2026**: `PLAN_MODEL_EDIT.md`,
 seven signed rows, six held and one reported, written up in
 `results_model_edit/`. Two items of `PLAN_EDIT.md`'s section carry a note.
-This is a list of things not done,
+**One thing it left free was read POST-RUN the same day**, and the item it
+answers is struck in place. This is a list of things not done,
 none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -994,10 +995,27 @@ It beat both free repairs on nearly every base, asked either way, and where one
 thing was wrong it almost never ended below the base. It repaired with rules of
 its own and broke little, most of it where no ticket arrived. What that leaves:
 
-- **Why its changes repair and seldom break.** The records keep every answer,
+- ~~**Why its changes repair and seldom break.** The records keep every answer,
   its reasoning and each change's fate. Which changes write a damage back, which
   broaden or move a rule, which are exceptions, and what the check refused, no
-  reading has classed. Free, POST-RUN.
+  reading has classed. Free, POST-RUN.~~ **Read POST-RUN on 2026-12-23, and
+  free** (`FINDINGS_MODEL_EDIT.md`, *Why its changes repair and seldom break*).
+  By churn that ends mostly right: as tried, its changes broke about two fifths
+  of what they repaired, and later changes put most of it right again, where no
+  ticket arrives as well as where one does. The check kept out little. It
+  repaired mostly with rules nested in a rule of another queue; the changes
+  that write a damaged rule back as it was carry about three tenths of the
+  repair, and its replacements found the damaged rule about one time in five.
+- **Which later change undoes a break, and when.** The reading's record keeps
+  what each change did against the list it came to, not which later change put
+  which point right again, nor whether that point had been right in the base or
+  repaired first. Free, with `model_edit/changes.py`'s functions.
+- **Why the model nests a rule where the damage is a rule narrowed, widened or
+  given another queue**, instead of mending the damaged rule. Its notes and
+  reasoning are kept, uncoded. Free, with a codebook frozen on one session.
+- **Why moves break so much as tried.** A move reorders a rule against every
+  rule it overlaps, and which of those orders were the damage's is not read.
+  Free.
 - **The model without being told the damages.** The system prompt names the ways
   a list can be damaged, and a deployment would not know its faults so well.
   Calls, and a plan.
@@ -1029,6 +1047,15 @@ Lessons it leaves:
   billed above §2.6's rates, as the smoke run had been, and the ceiling read the
   rates. Here the bill stood far below the ceiling. A plan with a tighter one
   should price it at the smoke run's bills.
+- **A change read alone is not what the list keeps of it.** Read POST-RUN, the
+  model's changes broke far more as tried than the last lists owe, because later
+  changes put most of it right again. A plan that bands what a repairer breaks
+  should read the last list, as this plan's rows did, and read the changes one at
+  a time beside it before saying why. **And a clause that fails on the
+  development set is a bet on the held-out runs**: on the smoke run's ten
+  notices the later changes had not put right more of the breakage where
+  tickets arrive than elsewhere, the drafter bet that forty would, and they did
+  not by the line.
 
 ---
 

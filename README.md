@@ -3221,7 +3221,8 @@ adaptive-policy-compilation/
 │   ├── loop.py              §3's loop and its check, handed whoever answers; the free repairs under the model's limit · names no truth
 │   ├── run.py               the smoke run and the six sessions, four runs at a time, each resumable from its partial file; the only module that spends
 │   ├── gates.py             ME-g1..ME-g4 · blocking; the material drawn again, the texts and the request, and the loop served by stand-ins on PLAN_EDIT.md's bases
-│   └── score.py             Stage C · ME-a to ME-f and the readings of ME-g, gated on PLAN_MODEL_EDIT.md; every run played again from its answers and held to its record
+│   ├── score.py             Stage C · ME-a to ME-f and the readings of ME-g, gated on PLAN_MODEL_EDIT.md; every run played again from its answers and held to its record
+│   └── changes.py           POST-RUN · why its changes repair and seldom break: each change's form, what it did as tried and what the last list owes it; frozen on the smoke run
 │
 ├── edges/                W · what the edges declared at write time bought
 │   ├── plan.py              the gate and §8's constants; §0's three lines

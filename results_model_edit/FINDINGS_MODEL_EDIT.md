@@ -30,6 +30,14 @@ it was written from: `01249a6`, the last session's.
   root, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §11 of the
   plan foresaw. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-23, later] And a POST-RUN record.** [`changes.json`](changes.json)
+is the POST-RUN reading of one thing this record left free.
+- **It was written from `87de31c`**, on the reading's branch: the commit that
+  adds the reading and its expectation.
+- **Its code digest is `3c02ade81e37b3d5`**, because `model_edit/changes.py` was
+  added. `code_dirty` is false, and `git_dirty` is true for the same
+  placeholders.
+
 **This record owns every figure in it.**
 
 **What it asked.** `PLAN_EDIT.md` repaired damaged lists with no model. At each
@@ -589,9 +597,202 @@ moves it:
 11. **Why its changes repair and seldom break.** The records keep every answer,
     its reasoning and each change's fate, and no reading has classed them. A
     POST-RUN reading could.
+
+    **[NOTE 2026-12-23, later] Read POST-RUN: by churn that ends mostly right.**
+    As tried, the changes the check let in broke about two fifths of what they
+    repaired, and the last lists owe a tenth of that; later changes put the rest
+    right again, mostly where no ticket arrives. The check kept out little. The
+    model repaired mostly with rules nested in a rule of another queue, and its
+    replacements found the damaged rule about one time in five. *Why its changes
+    repair and seldom break*, below.
 12. **One run a base.** At temperature 0 this model still answers the same text
     in different ways, so a base's outcome is one draw. The rows count bases, as
     §2.3 of the plan chose.
+
+---
+
+## Why its changes repair and seldom break — POST-RUN
+
+**Opened at Sergi's word on 2026-12-23, after the record above.** *What this
+does not settle*, above, names one thing the records can answer without a call:
+why the model's changes repair and seldom break, its eleventh item. This reading
+answers it on the records alone. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m model_edit.changes`, on
+2026-12-23, from `87de31c` with its code clean, on the reading's branch.
+- **The commit.** `87de31c` carries the reading and its expectation, written on
+  the smoke run and committed before the reading ran on any of the six
+  sessions. Nothing was added after the run.
+- **The record was committed alone**, as `f9191dd` on the same branch.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `3c02ade81e37b3d5`.
+- **The record is [`changes.json`](changes.json).** Its three gates passed:
+  - every run played again from its recorded answers gives back its record;
+  - inside every round, each change tried on the list it came to is made or
+    refused as the record says, with the refusal's kind, and the round ends on
+    the recorded list;
+  - what each run's last list owes its changes and rows adds up to the repaired
+    and broken traffic `score.json` keeps for that run.
+
+**The smoke run is the development set**: two of `PLAN_EDIT.md`'s bases under
+both arms, ten notices a run, 29 changes made. Every clause reads the six
+sessions' 120 runs. What is read after the verdicts is marked so; it is read
+from the same record.
+
+### How a change is read
+
+**Each change is tried here as the loop tried it**, on the list as it stood
+when the change came. Its **form** is read off that list:
+- **a new rule** is an *exception* when it lies strictly inside a rule of
+  another queue, a *point* when it fixes every attribute, and *other* otherwise;
+- **a replacement** is a *move* when it keeps the region and the queue, a
+  *requeue* when it keeps the region only, a *widening* or a *narrowing* when it
+  keeps the queue over a region strictly around or inside the old one, a
+  *reshape* when it keeps the queue over another region, and a *recast* when it
+  keeps neither.
+
+**What a change does** is read by the policy's truth, by traffic. *As tried* is
+what it puts right and wrong against the list it came to, for a refused change
+as if it had been made. *Owed* is what the run's last list owes it: each point
+the last list moved from the base goes to the last change, or row, that put it
+there. So what each form is owed adds up to what the runs repaired and broke.
+Every share below is summed over the 120 runs, each run's traffic weighed as a
+share of the traffic.
+
+**A change aims at a damage** when that damage's region, Stage C's, holds more
+of what the change repairs as tried than any other damage's region does. The
+region is the traffic the base loses that undoing that damage alone puts right.
+1,164 of the 1,714 changes made aim at one; the rest repair nothing inside any
+damage's region.
+
+### What the changes were, and what each did
+
+| form | made | refused, nothing right · a right ticket broken | owed, of the repaired | owed, of the broken | broken for each unit repaired, as tried | the same, owed | write a damage back | replace a damaged rule |
+|---|---|---|---|---|---|---|---|---|
+| exception | 713 | 30 · 8 | 0.363 | 0.380 | 0.342 | 0.065 | 23 | — |
+| other new rule | 19 | 1 · 0 | 0.033 | 0.011 | 0.305 | 0.021 | 3 | — |
+| move | 392 | 50 · 28 | 0.190 | 0.376 | 0.883 | 0.122 | 5 | 60 |
+| requeue | 97 | 5 · 6 | 0.156 | 0.042 | 0.220 | 0.016 | 44 | 63 |
+| widening | 95 | 4 · 9 | 0.044 | 0.047 | 0.582 | 0.066 | 9 | 10 |
+| narrowing | 383 | 115 · 27 | 0.195 | 0.140 | 0.216 | 0.044 | 35 | 72 |
+| reshape | 9 | 3 · 0 | 0.004 | 0.004 | 2.345 | 0.066 | 2 | 1 |
+| recast | 6 | 1 · 4 | 0.013 | 0.000 | 0.655 | 0.000 | 0 | 2 |
+| a ticket's own row | 733 rows | — | 0.003 | 0.000 | 0.000 | 0.000 | — | — |
+
+- **No change was a point.** The model never wrote a ticket's own row; every
+  row on the last lists is the loop's.
+- **14 changes were not valid**, which the check refused before trying them.
+  With the 209 that put nothing right and the 82 that broke a right ticket,
+  they are the 305 `FINDINGS_MODEL_EDIT.md` counts.
+
+**Read after the verdicts, by the damage each change aims at**:
+
+| the damage aimed at | changes | with the form that undoes it | as an exception | the commonest other form |
+|---|---|---|---|---|
+| a rule left out | 313 | 186, a new rule | 183 | move, 47 |
+| a rule narrowed | 212 | 26, a widening | 110 | move, 38 |
+| a rule widened | 289 | 87, a narrowing | 103 | move, 70 |
+| a rule given another queue | 158 | 48, a requeue | 73 | move, 17 |
+| a rule moved | 192 | 128, a move | 15 | narrowing, 45 |
+
+### What the changes broke, and what the last lists still owe
+
+**As tried, the changes made broke 0.408 of the traffic they repaired**, and
+0.643 of what the runs ended up repairing. The last lists owe 0.096 of it.
+
+| session | owed, of what the changes broke as tried | at an arriving ticket, as tried | at an arriving ticket, owed |
+|---|---|---|---|
+| `tens_unseen` | 0.168 | 0.248 | 0.160 |
+| `tens_near` | 0.150 | 0.199 | 0.149 |
+| `tens_project` | 0.065 | 0.237 | 0.155 |
+| `each_unseen` | 0.121 | 0.250 | 0.090 |
+| `each_near` | 0.052 | 0.198 | 0.139 |
+| `each_project` | 0.035 | 0.225 | 0.112 |
+| **all six** | 0.096 | 0.233 | 0.129 |
+
+- **The arriving tickets hold 0.2295 of the traffic**, at 1,743 tickets. As
+  tried, the breakage fell on them as the traffic does.
+- **The last column is `FINDINGS_MODEL_EDIT.md`'s** share of what each session
+  broke at a ticket an arrival had, read again here from the changes.
+- **The check refused 82 changes as breaking**, and as tried they would have
+  broken 0.130 of what the changes made broke as tried: 2.71 times as much a
+  change.
+
+### The expectation
+
+Written in the module's docstring on the smoke run, and committed before the
+reading ran on any of the six sessions, in `87de31c` on the reading's branch. It
+is not signed, and it is on no scoreboard.
+
+| clause | reading | |
+|---|---|---|
+| X1, in every session the rows are owed at most 1/20 of the repaired traffic | the largest, `each_unseen`'s, 0.0083 | **holds** |
+| X2, the changes that write a damage back are owed at most 1/3 of the repaired traffic | 0.3027 | **holds** |
+| X3, of the made changes that aim at a damage, at most 1/2 have the form that undoes its kind | 475 of 1,164, 0.4081 | **holds** |
+| X4, of the made changes that replace a rule, at least 1/4 replace a rule a damage made | 208 of 982, 0.2118 | **fails** |
+| X5, the exceptions are owed less broken traffic for each unit of repaired traffic than the replacing changes together | 0.0645, against 0.0624 | **fails** |
+| X6, a change refused as breaking would have broken, as tried, at least twice what a made change broke | 2.71 times: 82 refused, 1,714 made | **holds** |
+| X7, summed, the changes refused as breaking would have broken less, as tried, than the made changes broke | 0.1299 of it | **holds** |
+| X8, the last lists owe at most 1/2 of what the made changes broke as tried | 0.0958 | **holds** |
+| X9, the bet, the share of the breakage as tried at an arriving ticket at least twice that share of what the last lists owe | 0.2326, against 0.1289: 1.80 times | **fails** |
+
+**Six of the nine hold, and the bet fails.** On the smoke run X8 and X9 had
+failed. The account bet that the forty notices of a session would undo the
+breakage the ten of the smoke run left, and at the tickets that arrive. The
+first half held, far from its line; the second did not. Read after the verdicts,
+X9 reaches twice in two sessions of six, `each_unseen` and `each_project`. X4
+and X5 were trusted, and failed: X5 by a hair.
+
+### What it says
+
+- **The changes break, and later changes put most of it right again.** As
+  tried, the changes the check let in broke about two fifths of what they
+  repaired, and the last lists owe a tenth of that breakage. The rest was put
+  right again by later changes, whether the point had been right in the base or
+  had been repaired before it broke. So the model seldom breaks in the end
+  because its changes churn and the churn ends mostly right, not because each
+  change is safe.
+- **The check is not why.** It refused the larger harms, one change at a time,
+  but what it kept out would have broken about an eighth of what the changes it
+  let in broke.
+- **What the later changes put right is not mainly where tickets arrive.** As
+  tried, the breakage fell on the arriving tickets as the traffic does. What
+  the last lists still owe falls there less, but not by half, and most of what
+  the changes broke where no ticket ever arrived was put right too, which no
+  notice could show. The changes that undo it put regions right, not only the
+  tickets that showed them.
+- **The model repairs mostly with exceptions.** At every kind of damage but a
+  moved rule, its commonest change is a rule nested in a rule of another queue.
+  For a rule left out that is the undoing form. For a rule narrowed, widened or
+  given another queue it is not: the model nests a rule of the right queue in a
+  rule of another queue, instead of mending the damaged rule.
+- **No form is safe, and moves are the riskiest.** Exceptions are owed about as
+  much breakage for what they repair as the replacements together. A move
+  breaks, as tried, nearly as much as it repairs, and the moves are owed more of
+  the last lists' breakage than of their repair. Requeues are the precise form:
+  two in three replace a damaged rule, and they are owed a sixth of the repair
+  and a twenty-fifth of the breakage.
+- **Its replacements find the damaged rule about one time in five**, and the
+  requeues two times in three. **Writing a damage back carries three tenths of
+  the repair.**
+
+### What it does not settle
+
+1. **Which later change undoes a break, and when**: in the same answer, the
+   next round, or a later ask, and at a notice in the broken region or
+   elsewhere; and whether the point broken had been right in the base or had
+   been repaired first. The record keeps what each change did against the list
+   it came to, not which later change undid which point. Free, with the
+   module's functions.
+2. **Why the model nests a rule where the damage is a rule narrowed, widened or
+   given another queue.** Its notes and reasoning are kept, uncoded. Free, with
+   a codebook frozen on one session.
+3. **Why moves break so much as tried.** A move reorders the rule against every
+   rule it overlaps, and which of those orders were the damage's is not read.
+   Free.
+4. **Whether later changes would still undo the breakage under a reviewer who
+   errs**, or with fewer notices than forty. Calls, and a plan.
 
 ---
 
@@ -603,12 +804,16 @@ moves it:
 | [`tens_unseen.json`](tens_unseen.json), [`tens_near.json`](tens_near.json), [`tens_project.json`](tens_project.json) | Stage B: `tens`'s three sessions, twenty runs each: every ask with its messages' digest, its answer and reasoning, each change's fate, every list's digest and the last list whole, and `call_attempts` |
 | [`each_unseen.json`](each_unseen.json), [`each_near.json`](each_near.json), [`each_project.json`](each_project.json) | Stage B: `each`'s three sessions, the same |
 | [`score.json`](score.json) | Stage C: the checks, the six verdicts with each base's win, and the readings of `ME-g`: every free repair on every base, every model run read again, and the bill |
+| [`changes.json`](changes.json) | POST-RUN: why the model's changes repair and seldom break. The forms, the three gates, the nine clauses on the smoke run and on the six sessions, each session's tallies by form, and every change of every run with its form, its place, what it repaired and broke as tried and what the last list owes it |
 | `FINDINGS_MODEL_EDIT.md` | this record |
 
 The code is `model_edit/`: `plan.py`, `material.py`, `texts.py`, `loop.py`,
-`run.py`, `gates.py` and `score.py`, with `tests/test_model_edit.py`.
+`run.py`, `gates.py` and `score.py`, with `tests/test_model_edit.py`. The
+POST-RUN reading is `model_edit/changes.py`, with
+`tests/test_model_edit_changes.py`.
 
     python3 -m model_edit.run --dry-run                                     # ME-g1..ME-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_edit.score                            # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m model_edit.changes                          # POST-RUN: why its changes repair and seldom break
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke             # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side
