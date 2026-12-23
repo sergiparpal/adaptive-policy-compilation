@@ -1,5 +1,39 @@
 # PLAN_MODEL_EDIT — at a reported error, a model writes the repair, beside two repairs that cost nothing
 
+> **[CLOSED 2026-12-23] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-19, before any figure of its rows existed. The smoke run and the six
+> sessions ran on 2026-12-22 and 23, launched by the agent at his word, and the
+> stage ran once, on 2026-12-23. The seven rows were read from it.
+> - **`ME-a` to `ME-f` hold**, none of them thinly. `ME-b`'s hold was the
+>   drafter's bet.
+> - `ME-g` is reported.
+>
+> **The figures are owned by
+> [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md)**,
+> those of the free repairs on these bases and the bills included, and no result
+> is to be read off this file. The scoreboard is in [`STATUS.md`](STATUS.md).
+>
+> **The first outcome of *What it would change* is the one that applies.** A
+> model has something to add at a reported error from the notices alone, and
+> where one thing is wrong it can be left to run, under a reviewer who never
+> errs.
+>
+> **Two things went otherwise than this file argues.** The findings give both.
+> - **Four of §0's six expectations failed.** It expected `ME-a`, `ME-c`, `ME-d`
+>   and `ME-e` refuted, and all four held. Its reasons were that this model
+>   nests its draft in the rule that decided (`PLAN_REPORTED.md`), and that the
+>   edit, built on the hidden policy, closes most of the gap there. Whether the
+>   model nested is not read. It beat both free repairs either way.
+> - **The asks came under §1's estimate, and the bill above §2.6's rates.** A
+>   run that repairs hears fewer notices. The sessions were billed above the
+>   rates the ceiling read, as the smoke run had been, and stayed far under it.
+>
+> **The line immediately below says `unsigned`, and that who launches the runs
+> is still Sergi's to say.** Both were this file's status while it was drafted.
+> The first has been false since 2026-12-19, and the second since 2026-12-22.
+> The line is kept unedited and this banner is its correction. The banner
+> touches no line of §0, adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-17, unsigned.** Sergi accepted §2's
 choices as drafted on 2026-12-18, before the package was written. Who launches
 the runs (§2.6) is still his to say. The package was written on 2026-12-18, and
