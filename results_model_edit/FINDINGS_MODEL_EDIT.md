@@ -32,11 +32,15 @@ it was written from: `01249a6`, the last session's.
 
 **[NOTE 2026-12-23, later] And a POST-RUN record.** [`changes.json`](changes.json)
 is the POST-RUN reading of one thing this record left free.
-- **It was written from `87de31c`**, on the reading's branch: the commit that
-  adds the reading and its expectation.
+- **It was written from `87de31c`**, on the branch of #377: the commit that
+  adds the reading and its expectation. On `main` that commit is `43027ab`,
+  with the same subject, tree and `git patch-id --stable`.
 - **Its code digest is `3c02ade81e37b3d5`**, because `model_edit/changes.py` was
   added. `code_dirty` is false, and `git_dirty` is true for the same
-  placeholders.
+  placeholders. The digest is the same at #377's last commit on `main`,
+  `9093f8b`: no file it reads changed between them.
+- **The reading, its record and the section below** reached `main` in #377,
+  merged by rebase on 2026-12-23 at Sergi's word, once CI was green.
 
 **This record owns every figure in it.**
 
@@ -619,11 +623,13 @@ why the model's changes repair and seldom break, its eleventh item. This reading
 answers it on the records alone. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m model_edit.changes`, on
-2026-12-23, from `87de31c` with its code clean, on the reading's branch.
+2026-12-23, from `87de31c` with its code clean, on the branch of #377. On
+`main` that commit is `43027ab`.
 - **The commit.** `87de31c` carries the reading and its expectation, written on
   the smoke run and committed before the reading ran on any of the six
   sessions. Nothing was added after the run.
-- **The record was committed alone**, as `f9191dd` on the same branch.
+- **The record was committed alone**, as `f9191dd` on the branch of #377. On
+  `main` that commit is `a5daa5c`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `3c02ade81e37b3d5`.
@@ -722,8 +728,8 @@ damage's region.
 ### The expectation
 
 Written in the module's docstring on the smoke run, and committed before the
-reading ran on any of the six sessions, in `87de31c` on the reading's branch. It
-is not signed, and it is on no scoreboard.
+reading ran on any of the six sessions, in `87de31c` on the branch of #377,
+`43027ab` on `main`. It is not signed, and it is on no scoreboard.
 
 | clause | reading | |
 |---|---|---|
