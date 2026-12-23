@@ -1030,12 +1030,21 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
   moves move a rule no moved damage displaced, to repair something else, and
   turn orders the base had right. The moves of a displaced rule pass mostly the
   damage's own pairs, and break little.
-- **Why a point repaired and broken again is put right less at the same point
+- ~~**Why a point repaired and broken again is put right less at the same point
   of its run.** Read POST-RUN, lateness carries part of it, not all. Free, with
-  `model_edit/readings.py`'s functions.
-- **What the nest reading's codebook misses.** Its codes are phrases, read only
+  `model_edit/readings.py`'s functions.~~ **Read POST-RUN on 2026-12-23, and
+  free** (`FINDINGS_MODEL_EDIT.md`, *Why a point repaired first is put right
+  less, and what the codebook misses*). Its break is small, so fewer notices
+  land on it before they end, and a later notice shows it less often. Shown, it
+  is put right about as often, and at the same expectation of reports as often.
+  Its size carries more of the gap than its lateness.
+- ~~**What the nest reading's codebook misses.** Its codes are phrases, read only
   in the sentences that name a rule by its identifier. The reasonings are kept:
-  a reading by hand would say how much the codes miss. Free.
+  a reading by hand would say how much the codes miss. Free.~~ **Read POST-RUN
+  on 2026-12-23, and free** (the same section). A little breadth, said in other
+  words or in a sentence that names no rule, and it counted none that was not
+  there. Read by hand, the damaged rule's own fault is said about as seldom as
+  the codebook found, and every reasoning read a rule missing.
 - **The model without being told the damages.** The system prompt names the ways
   a list can be damaged, and a deployment would not know its faults so well.
   Calls, and a plan.
@@ -1082,6 +1091,19 @@ Lessons it leaves:
   every session should say in its docstring what it reads where the share's
   material is almost none, and a reading should set that material beside the
   verdict, as this one did.
+- **A gap between two kinds of point can be the gap between their breaks.**
+  Read POST-RUN, points repaired first and broken again were put right less
+  because the breaks they lie in are small, and fewer notices land on them. At
+  the same expectation of notices they were put right as often. A reading that
+  sets two kinds of point side by side should standardize by what decides how
+  often a notice lands on each, before it credits the kind.
+- **A reader by hand can search a text instead of reading it.** Read POST-RUN,
+  one of the eight subagents that coded the nests by hand read two reasonings
+  in part and searched the rest, and another searched the directory of the
+  other sheets. An audit of what each reader received, by shares and without
+  the text, caught both. A reading by hand should audit its readers before it
+  gathers their codes, and say in its protocol which rule decides what is sent
+  back.
 
 ---
 
