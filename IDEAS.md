@@ -222,8 +222,9 @@ and the ticket's own row, closed on December 23, 2026**: `PLAN_MODEL_EDIT.md`,
 seven signed rows, six held and one reported, written up in
 `results_model_edit/`. Two items of `PLAN_EDIT.md`'s section carry a note.
 **One thing it left free was read POST-RUN the same day**, and the item it
-answers is struck in place. This is a list of things not done,
-none of them developed and in no order of precedence.
+answers is struck in place. **Three more were read POST-RUN the same day
+too**, and the three items they answer are struck in place. This is a list of
+things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -1006,16 +1007,35 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
   repaired mostly with rules nested in a rule of another queue; the changes
   that write a damaged rule back as it was carry about three tenths of the
   repair, and its replacements found the damaged rule about one time in five.
-- **Which later change undoes a break, and when.** The reading's record keeps
+- ~~**Which later change undoes a break, and when.** The reading's record keeps
   what each change did against the list it came to, not which later change put
   which point right again, nor whether that point had been right in the base or
-  repaired first. Free, with `model_edit/changes.py`'s functions.
-- **Why the model nests a rule where the damage is a rule narrowed, widened or
+  repaired first. Free, with `model_edit/changes.py`'s functions.~~ **Read
+  POST-RUN on 2026-12-23, and free** (`FINDINGS_MODEL_EDIT.md`, *Three readings
+  the changes left free*). At a later ask whose notices show it, mostly by
+  revising the rule that broke or by a rule nested in it; little in its own
+  answer, and nothing in the next round. A point repaired and broken again is
+  put right less often, and not only because it breaks later.
+- ~~**Why the model nests a rule where the damage is a rule narrowed, widened or
   given another queue**, instead of mending the damaged rule. Its notes and
-  reasoning are kept, uncoded. Free, with a codebook frozen on one session.
-- **Why moves break so much as tried.** A move reorders a rule against every
+  reasoning are kept, uncoded. Free, with a codebook frozen on one session.~~
+  **Read POST-RUN on 2026-12-23, and free** (the same section). It nests inside
+  the rule the notice names, and calls that rule too broad. At a narrowed rule
+  the notice names the rule that took its points; at a rule given another queue
+  the reasoning reads the wrong queue as breadth; at a widened rule it narrows
+  more often than it nests.
+- ~~**Why moves break so much as tried.** A move reorders a rule against every
   rule it overlaps, and which of those orders were the damage's is not read.
-  Free.
+  Free.~~ **Read POST-RUN on 2026-12-23, and free** (the same section). Most
+  moves move a rule no moved damage displaced, to repair something else, and
+  turn orders the base had right. The moves of a displaced rule pass mostly the
+  damage's own pairs, and break little.
+- **Why a point repaired and broken again is put right less at the same point
+  of its run.** Read POST-RUN, lateness carries part of it, not all. Free, with
+  `model_edit/readings.py`'s functions.
+- **What the nest reading's codebook misses.** Its codes are phrases, read only
+  in the sentences that name a rule by its identifier. The reasonings are kept:
+  a reading by hand would say how much the codes miss. Free.
 - **The model without being told the damages.** The system prompt names the ways
   a list can be damaged, and a deployment would not know its faults so well.
   Calls, and a plan.
@@ -1056,6 +1076,12 @@ Lessons it leaves:
   notices the later changes had not put right more of the breakage where
   tickets arrive than elsewhere, the drafter bet that forty would, and they did
   not by the line.
+- **A clause read in every session can hold on a sliver.** Read POST-RUN, the
+  bet that points repaired first are put right less held in the two `tens`
+  sessions on almost none of their breakage. A clause that reads a share in
+  every session should say in its docstring what it reads where the share's
+  material is almost none, and a reading should set that material beside the
+  verdict, as this one did.
 
 ---
 

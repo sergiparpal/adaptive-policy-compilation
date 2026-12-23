@@ -42,6 +42,15 @@ is the POST-RUN reading of one thing this record left free.
 - **The reading, its record and the section below** reached `main` in #377,
   merged by rebase on 2026-12-23 at Sergi's word, once CI was green.
 
+**[NOTE 2026-12-23, later still] And a second POST-RUN record.**
+[`readings.json`](readings.json) is the POST-RUN reading of three things the
+first left free.
+- **It was written from `4e4d362`**, on the reading's branch: the commit that
+  adds the reading and its expectation.
+- **Its code digest is `1d1e4a2e131a15e6`**, because `model_edit/readings.py`
+  was added. `code_dirty` is false, and `git_dirty` is true for the same
+  placeholders.
+
 **This record owns every figure in it.**
 
 **What it asked.** `PLAN_EDIT.md` repaired damaged lists with no model. At each
@@ -791,14 +800,285 @@ and X5 were trusted, and failed: X5 by a hair.
    been repaired first. The record keeps what each change did against the list
    it came to, not which later change undid which point. Free, with the
    module's functions.
+
+   **[NOTE 2026-12-23, later still] Read POST-RUN: at a later ask whose notices
+   show it, mostly by a change to the rule that broke.** Of the breakage as
+   tried, 0.839 was put right at a later ask whose notices held a point it had
+   left broken, and none in the next round. Of what later changes put right,
+   0.484 came from revising the rule the break wrote and 0.211 from a rule
+   nested in it. Points repaired first and broken again were put right less
+   often, in every session. *Three readings the changes left free*, below.
 2. **Why the model nests a rule where the damage is a rule narrowed, widened or
    given another queue.** Its notes and reasoning are kept, uncoded. Free, with
    a codebook frozen on one session.
+
+   **[NOTE 2026-12-23, later still] Read POST-RUN: it nests inside the rule the
+   notice names, and calls that rule too broad.** 179 of 207 such nests lie
+   inside a rule the notice named. At a narrowed rule that rule is almost never
+   the narrowed one; at a rule given another queue the reasoning reads the
+   wrong queue as breadth. *Three readings the changes left free*, below.
 3. **Why moves break so much as tried.** A move reorders the rule against every
    rule it overlaps, and which of those orders were the damage's is not read.
    Free.
+
+   **[NOTE 2026-12-23, later still] Read POST-RUN: most moves move a rule no
+   moved damage displaced, and turn orders the base had right.** 0.854 of what
+   the moves broke as tried lay at pairs the base held in the policy's order.
+   The moves of a displaced rule broke 0.378 for each unit they repaired, the
+   others 0.948. *Three readings the changes left free*, below.
 4. **Whether later changes would still undo the breakage under a reviewer who
    errs**, or with fewer notices than forty. Calls, and a plan.
+
+---
+
+## Three readings the changes left free — POST-RUN
+
+**Opened at Sergi's word on 2026-12-23, after the reading above.** Its *What it
+does not settle* names three things the records can answer without a call:
+which later change undoes a break, and when; why the model nests a rule where
+the damage is a rule narrowed, widened or given another queue; and why moves
+break so much as tried. This reading answers them on the records alone. It
+spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m model_edit.readings`, on
+2026-12-23, from `4e4d362` with its code clean, on the reading's branch.
+- **The commit.** `4e4d362` carries the reading and its expectation, written on
+  the smoke run and `tens_unseen` and committed before the reading ran on any
+  of the other five sessions. Nothing was added after the run.
+- **The record was committed alone**, as `c4bdef6` on the same branch.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false, and the code digest is
+  `1d1e4a2e131a15e6`.
+- **The record is [`readings.json`](readings.json).** Its five gates passed:
+  - every run played again from its recorded answers gives back its record;
+  - inside every round, each change tried on the list it came to is made or
+    refused as the record says, and the round ends on the recorded list;
+  - every change read again gives back `changes.json`'s, field by field;
+  - each break's parts add up to what it broke as tried, and what no later
+    change puts right at points the base had right adds up, in each run, to the
+    broken traffic `score.json` keeps for that run;
+  - each move's pairs add up to what it repaired and broke as tried.
+
+**The smoke run and `tens_unseen` are the development set**: 24 runs and 338
+changes made, rows aside. The smoke run alone held four nests and six moves,
+too few to freeze a codebook on. Every clause reads the other five sessions'
+100 runs, and their 1,405 changes made. What is read after the verdicts is
+marked so; it is read from the same record.
+
+### How it is read
+
+- **A break** is what a made change put wrong as tried, by traffic, as the
+  reading above reads it. Each of its points goes to the first later change or
+  row that puts it right again, or to none.
+  - **An ask meets a break** when it begins with some of it still broken, and
+    **is shown it** when its new notices hold such a point.
+  - **A later change revises** the rule the break wrote when it replaces that
+    rule, or a later version of it, and **nests** when it is a new rule
+    strictly inside it.
+- **A nest** is one of the reading above's exceptions, aimed at a rule
+  narrowed, widened or given another queue.
+  - **What the notice named** is the rules each notice line named at the
+    tickets the change put right: the rule that decided, or each rule of a
+    clash.
+  - **What the reasoning said of a rule** is read in the sentences of the
+    round's reasoning that name its identifier. A codebook frozen on the
+    development set reads three codes there, in English and Spanish: too
+    broad, too narrow, a wrong queue. A tens round's reasoning covers its whole
+    answer.
+- **A move's points** each go to the rule whose order with the moved rule
+  changed there. A pair of rules that carry the policy's names is classed by
+  the policy's order and the base's.
+  - **The rules a move passes** are those of another queue that cross its rule,
+    whose order with it the move turns.
+
+### When and by what a break is undone
+
+| session | in the same answer | in the next round | at a later ask shown it | at a later ask not shown it | by a row | left, right in the base | left, repaired first |
+|---|---|---|---|---|---|---|---|
+| `tens_near` | 0.000 | 0.000 | 0.826 | 0.020 | 0.000 | 0.150 | 0.004 |
+| `tens_project` | 0.045 | 0.000 | 0.876 | 0.005 | 0.004 | 0.065 | 0.005 |
+| `each_unseen` | 0.000 | 0.000 | 0.761 | 0.063 | 0.015 | 0.121 | 0.040 |
+| `each_near` | 0.000 | 0.000 | 0.890 | 0.041 | 0.001 | 0.052 | 0.016 |
+| `each_project` | 0.000 | 0.000 | 0.886 | 0.065 | 0.000 | 0.035 | 0.014 |
+| **all five** | 0.008 | 0.000 | 0.839 | 0.047 | 0.006 | 0.080 | 0.021 |
+
+- **Each figure is a share of the breakage as tried.** *Left, right in the
+  base* is what the reading above calls owed.
+- **No break was undone in the next round of its ask**, and little in its own
+  answer: none in `each`, where no answer had two changes made.
+
+**The asks that met a break**, counted once for each break they met:
+
+| session | asks | shown it | not shown it, of those | what those undid, of what later asks undid | an ask shown it, against one not, on average |
+|---|---|---|---|---|---|
+| `tens_near` | 34 | 21 | 0.382 | 0.023 | 25.8 times |
+| `tens_project` | 64 | 46 | 0.281 | 0.006 | 68.2 times |
+| `each_unseen` | 3,736 | 256 | 0.931 | 0.077 | 163.4 times |
+| `each_near` | 1,141 | 130 | 0.886 | 0.044 | 169.4 times |
+| `each_project` | 1,152 | 167 | 0.855 | 0.068 | 80.5 times |
+
+**By what**, pooled over the five sessions, by the form of the change that
+broke:
+
+| the change that broke | of the breakage | undone by a later change | of that, by revising its rule | by a rule nested in it | by another change | undone by a row | left |
+|---|---|---|---|---|---|---|---|
+| move | 0.362 | 0.921 | 0.548 | 0.159 | 0.293 | 0.007 | 0.072 |
+| exception | 0.306 | 0.860 | 0.657 | 0.268 | 0.075 | 0.008 | 0.132 |
+| narrowing | 0.170 | 0.863 | 0.223 | 0.040 | 0.736 | 0.004 | 0.133 |
+| widening | 0.068 | 0.901 | 0.536 | 0.234 | 0.230 | 0.005 | 0.094 |
+| requeue | 0.043 | 0.895 | 0.000 | 0.865 | 0.135 | 0.001 | 0.105 |
+| reshape | 0.031 | 0.983 | 0.358 | 0.010 | 0.632 | 0.000 | 0.016 |
+| recast | 0.018 | 1.000 | 0.000 | 0.572 | 0.428 | 0.000 | 0.000 |
+| other new rule | 0.002 | 0.862 | 0.000 | 0.220 | 0.780 | 0.001 | 0.138 |
+| **all** | 1 | 0.893 | 0.484 | 0.211 | 0.306 | 0.006 | 0.101 |
+
+**The points broken**, by whether the base had them right:
+
+| session | of the breakage, at points repaired first | undone, right in the base | undone, repaired first | where in its run it broke, right in the base | where, repaired first |
+|---|---|---|---|---|---|
+| `tens_near` | 0.004 | 0.849 | 0.013 | 0.085 | 0.667 |
+| `tens_project` | 0.013 | 0.934 | 0.619 | 0.227 | 0.549 |
+| `each_unseen` | 0.164 | 0.855 | 0.759 | 0.289 | 0.422 |
+| `each_near` | 0.089 | 0.943 | 0.816 | 0.238 | 0.340 |
+| `each_project` | 0.112 | 0.961 | 0.875 | 0.229 | 0.307 |
+| **all five** | 0.101 | 0.911 | 0.794 | 0.239 | 0.382 |
+
+- **Where in its run** is the ask of the change that broke, as a share of the
+  run's asks counted from the first, weighed by what it broke. Runs of one ask
+  are left out.
+- **Read after the verdicts, the breakage at points repaired first was undone
+  less within each half of its run too**: pooled, 0.906 against 0.955 in the
+  first half of the asks, and 0.525 against 0.735 in the second. More of it
+  fell in the second half: 0.294 of it, against 0.191 of the rest.
+- **Read after the verdicts, what is left fell late, or where no notice showed
+  it.** The second half of the runs' asks holds 0.593 of the breakage left, and
+  0.202 of the breakage. Breaks no later ask was shown hold 0.504 of what is
+  left and 0.077 of the breakage: they kept about two thirds of themselves
+  broken, 0.632 where a later ask met them and 0.709 where none did. A break a
+  later ask was shown kept 0.054.
+
+### Why a nest
+
+At the changes made that aim at a rule narrowed, widened or given another
+queue:
+
+| the damage aimed at | changes | nests | inside a rule the notice named | the damaged rule among those named | inside the damaged rule | a named rule called too broad | its own fault said, of those with the damaged rule on the list | mends | their own fault said, the same |
+|---|---|---|---|---|---|---|---|---|---|
+| a rule narrowed | 177 | 87 | 69 | 1 | 1 | 70 | 6 of 80 | 25 | 5 of 23 |
+| a rule widened | 208 | 64 | 57 | 32 | 43 | 56 | 32 of 56 | 79 | 47 of 60 |
+| a rule given another queue | 131 | 56 | 53 | 45 | 42 | 51 | 5 of 47 | 40 | 14 of 36 |
+
+- **Its own fault** is *too narrow* for a narrowed rule, *too broad* for a
+  widened one and *a wrong queue* for a rule given another queue, said in the
+  sentences that name the damaged rule. A **mend** is a widening, a narrowing
+  or a requeue, as the damage asks.
+- **Read after the verdicts, at a rule given another queue the reasoning read
+  the queue as breadth.** Of the 47 nests whose list showed the damaged rule,
+  the reasoning called it too broad at 40 and said its queue was wrong at 5. Of
+  the 36 requeues that mend it with the rule shown, at 26 and at 14.
+
+### Why a move breaks
+
+| moves made | moves | aimed at a moved damage | broken for each unit repaired, as tried | of what they broke, at pairs the base held in the policy's order, turned | rules passed, held by the base in the policy's order · against it · the model's own or a row |
+|---|---|---|---|---|---|
+| of the rule a moved damage displaced | 37 | 35 | 0.378 | 1.000 | 27 · 129 · 4 |
+| of another rule | 270 | 61 | 0.948 | 0.841 | 532 · 54 · 311 |
+
+- **The other moves aimed at a widened rule 46 times**, at a rule left out 38,
+  a narrowed rule 34, a rule given another queue 14, and at no damage 77. They
+  passed 11 rules more that the base lacks.
+- **Of what they broke**, 0.091 lay at pairs with a rule of the model's own,
+  and 0.061 where no single pair turned.
+- **Read after the verdicts, a quarter of what the other moves repaired put
+  back an order an earlier change had turned**: 0.258 of it lay at pairs the
+  base held in the policy's order, which the list no longer did. 0.267 lay at
+  pairs with a rule of the model's own.
+
+### The expectation
+
+Written in the module's docstring on the smoke run and `tens_unseen`, and
+committed before the reading ran on any of the other five sessions, in
+`4e4d362` on the reading's branch. It is not signed, and it is on no
+scoreboard.
+
+| clause | reading | |
+|---|---|---|
+| U1, in every session the later asks undo more of the breakage as tried than the same answer, the next round and the rows together | the closest, `each_unseen`'s, 0.8242 against 0.0151 | **holds** |
+| U2, in every session an ask shown a break undoes, on average, at least ten times as much of it as an ask that met it and was not shown it | the least, `tens_near`'s, 25.8 times | **holds** |
+| U3, at least 1/2 of the breakage later changes undo is undone by a change that revises the rule that broke it or nests a rule inside it | 0.6944 | **holds** |
+| U4, the bet, in every session the breakage at points the base had right is undone in a larger share than the breakage at points repaired first | the closest, `each_project`'s, 0.9609 against 0.8753 | **holds** |
+| V1, at least 1/2 of what the moves break as tried lies at pairs the base held in the policy's order, which the move sets against it | 0.8538 | **holds** |
+| V2, the moves of a rule a moved damage displaced break, as tried, less for each unit they repair than the other moves | 0.3778 against 0.9476: 37 moves and 270 | **holds** |
+| V3, the other moves pass at least twice as many rules the base held in the policy's order with them as rules it held against | 532 against 54, 9.85 times | **holds** |
+| N1, at least 1/2 of the nests at a rule narrowed, widened or given another queue lie strictly inside a rule the notice named | 179 of 207, 0.8647 | **holds** |
+| N2, at least 1/2 of those nests come with a reasoning that calls a rule the notice named too broad | 177 of 207, 0.8551 | **holds** |
+| N3, of the nests at a rule narrowed or given another queue, the list showing it, at most 1/4 come with a reasoning that says its own fault | 11 of 127, 0.0866 | **holds** |
+
+**All ten hold, and the bet with them.** On the development set the smoke run
+had failed U4, and N1 and N3 on four nests and one. U4 holds in `tens_near` and
+`tens_project` on almost nothing: points repaired first carry 0.004 and 0.013 of
+their breakage. In the three `each` sessions they carry 0.089 to 0.164 of it,
+and the clause holds there with room. The drafter had trusted U1, V1 and V3
+most, called U3 a guess, and warned that N2 and N3 rest on a codebook frozen on
+one session.
+
+### What it says
+
+- **A break is undone where a later notice shows it.** The check keeps every
+  noticed ticket right, so a change breaks only where no notice has looked, and
+  almost nothing it breaks is put right in its own answer or round. Most of the
+  breakage was put right at a later ask whose notices held a point it had left
+  broken. Such an ask undid, on average, 26 to 169 times what an ask that met
+  the break without showing it did. In `each`, where one ticket comes at a
+  time, most asks that met a break were not shown it.
+- **The later change mostly works on the rule that broke.** Of what later
+  changes put right, about half came from revising the rule the break wrote,
+  and a fifth from a rule nested in it. A move or an exception that broke was
+  mostly revised. A requeue that broke was never requeued again: rules nested
+  in it put its breakage right. What a narrowing broke, other rules mostly put
+  right, as the drafter guessed.
+- **A point repaired and broken again is put right less often**, in every
+  session: the bet. Its breakage fell later in its run, and read after the
+  verdicts it was put right less within each half of the run too, so lateness
+  carries part of it, not all. In `tens` such points were almost none of the
+  breakage.
+- **What is left was broken late, or where no notice looked.** Read after the
+  verdicts, the second half of the runs' asks holds three fifths of what is
+  left. A break no later ask was shown kept two thirds of itself broken, and
+  one a later ask was shown a twentieth.
+- **A move breaks the orders the base had right.** Most moves, 270 of 307, move
+  a rule no moved damage displaced, and most of those repair something else: a
+  rule widened, left out or narrowed, or nothing a damage explains. They pass
+  mostly rules the base held in the policy's order, turn them, and break nearly
+  as much as they repair. The moves of a displaced rule pass mostly the
+  damage's own pairs, and break little. Read after the verdicts, a quarter of
+  what the other moves repair puts back an order an earlier change had turned:
+  the order churns too.
+- **The model nests inside the rule the notice names, and calls it too broad.**
+  At a narrowed rule the notice names the rule that took its points, almost
+  never the narrowed one, and the model nests an exception in it. At a rule
+  given another queue the notice names the damaged rule, and the model reads
+  its wrong queue as breadth and nests inside it. At a widened rule, where too
+  broad is right, it narrowed the rule more often than it nested.
+
+So the churn ends mostly right because a later notice shows what a change
+broke, and the model repairs there, mostly on the rule that broke it. What the
+last lists still owe was broken late, or where no notice came, under forty
+notices from a reviewer who never errs.
+
+### What it does not settle
+
+1. **Why a point repaired and broken again is put right less at the same point
+   of its run.** Lateness carries part of it. The record keeps each break's
+   parts by when and by what, and the module's functions read further. Free.
+2. **What the codebook misses.** Its codes are phrases, read only in the
+   sentences that name a rule by its identifier. A reasoning that calls a rule
+   too broad in other words, or names it otherwise, is not counted, so N2's
+   share is a floor. N3's could miss a fault said in other words too. The
+   reasonings are kept: a reading by hand would say how much. Free.
+3. **Whether the churn ends right under a reviewer who errs, or with fewer
+   notices**: the reading above's fourth item. A false notice would show a
+   break where there is none. Calls, and a plan.
 
 ---
 
@@ -811,15 +1091,17 @@ and X5 were trusted, and failed: X5 by a hair.
 | [`each_unseen.json`](each_unseen.json), [`each_near.json`](each_near.json), [`each_project.json`](each_project.json) | Stage B: `each`'s three sessions, the same |
 | [`score.json`](score.json) | Stage C: the checks, the six verdicts with each base's win, and the readings of `ME-g`: every free repair on every base, every model run read again, and the bill |
 | [`changes.json`](changes.json) | POST-RUN: why the model's changes repair and seldom break. The forms, the three gates, the nine clauses on the smoke run and on the six sessions, each session's tallies by form, and every change of every run with its form, its place, what it repaired and broke as tried and what the last list owes it |
+| [`readings.json`](readings.json) | POST-RUN: three readings the changes left free. The codebook, the five gates, the ten clauses on the development set and on the five other sessions, each session's tallies, and every change of every run with its rule's lineage, when and by what each of its breaks was undone, what the notice named and the reasoning said of it, and a move's pairs |
 | `FINDINGS_MODEL_EDIT.md` | this record |
 
 The code is `model_edit/`: `plan.py`, `material.py`, `texts.py`, `loop.py`,
 `run.py`, `gates.py` and `score.py`, with `tests/test_model_edit.py`. The
-POST-RUN reading is `model_edit/changes.py`, with
-`tests/test_model_edit_changes.py`.
+POST-RUN readings are `model_edit/changes.py` and `model_edit/readings.py`, with
+`tests/test_model_edit_changes.py` and `tests/test_model_edit_readings.py`.
 
     python3 -m model_edit.run --dry-run                                     # ME-g1..ME-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_edit.score                            # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m model_edit.changes                          # POST-RUN: why its changes repair and seldom break
+    PYTHONHASHSEED=0 python3 -m model_edit.readings                         # POST-RUN: which change undoes a break, why the model nests, why moves break
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke             # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side

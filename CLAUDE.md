@@ -3114,6 +3114,7 @@ The first command is blocking and writes nothing:
     python3 -m model_edit.run --dry-run                                         # ME-g1..ME-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_edit.score                                # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m model_edit.changes                              # POST-RUN: why its changes repair and seldom break
+    PYTHONHASHSEED=0 python3 -m model_edit.readings                             # POST-RUN: which change undoes a break, why the model nests, why moves break
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke                 # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side
 
@@ -3146,6 +3147,16 @@ even where the damage was a rule narrowed, widened or given another queue, and
 its replacements seldom found the damaged rule. **A change read alone is not
 what the list keeps of it**: a plan that bands what a repairer breaks should read
 the last list, and the changes one at a time beside it, before saying why.
+
+**Read POST-RUN, the churn ends right where a later notice shows what a change
+broke.** A change breaks only where no notice has looked, and later changes put
+it right at the asks whose notices fall in what it broke, mostly on the rule
+that broke it. The model nests inside the rule a notice names, which it reads as
+too broad: at a narrowed rule that rule is another, and at a rule given another
+queue it reads the queue as breadth. Most moves turn orders the base had right,
+to repair something else. **A clause read in every session can hold on a
+sliver**: the bet held in two sessions on almost none of their breakage. A
+reading should set the material beside the verdict.
 
 **A ceiling priced at listed rates runs under the bill.** The sessions were
 billed above §2.6's rates, as the smoke run had been. A plan whose ceiling is
