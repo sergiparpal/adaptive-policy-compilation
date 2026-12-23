@@ -1,0 +1,187 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-23T21:08:05Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "616bc88bdc6ea63a7c88f6f471604e99007b590f",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "17d56b44191e27b9"
+ },
+ "what": "model_edit/missed.py's hand reading, the pilot draw: N3's nests, each read 2 times under PROTOCOL",
+ "protocol": "3ec22d585ffcd3e5cd250d4f615ff800bc405293240ff79559df2f8363a2fb8e",
+ "seed": 20261224,
+ "sample": [
+  "tens_unseen/2/2.0.1",
+  "tens_unseen/13/2.0.4",
+  "tens_unseen/18/1.0.5",
+  "tens_unseen/18/2.0.5"
+ ],
+ "coded_by": "two codings a nest, made on 2026-12-23 by two subagents of the agent, run on the Agent tool's sonnet model, one writing every first coding and the other every second; each was given the brief kept here and the four sheet files alone, told to open nothing else in the repository and to run no command that searches it, and saw neither the codebook's codes nor the other coding. The first searched its four sheet files with grep and sed to copy its passages, which the brief had not allowed, and said so; the second said it had typed some passages from its reading of the sheets. Every passage was found in its reasoning.",
+ "brief": "You are one of two independent readers coding four texts by hand for a research reading. The other reader codes the same texts separately; you must not look for or read their work.\n\nRead ONLY these four sheet files, each in full (use the Read tool; they are long, so read them in parts with offset/limit until you reach the end of each):\n{SHEETS}\n\nDo not open any other file in the repository: not the code, not the records under results_*, not any FINDINGS, STATUS or IDEAS file, not anything else under scratch/. Do not run commands that search the repository. Your answers must come from the sheets alone.\n\nFor each sheet, follow this protocol exactly (it is reproduced verbatim):\n\n----- PROTOCOL -----\nYou are reading, by hand, the reasoning a model wrote before it answered one prompt.\n\nThe prompt, below the line PROMPT, gave the model a numbered list of routing rules\n(R01, R02, ...). Each rule sends the tickets that match its conditions to a queue. The\nprompt also gave tickets a reviewer marked as decided wrongly, each with the rule that\ndecided it, and told the model that the list is a damaged copy of a correct one. The\nmodel answered with changes to the list. The change below the line CHANGE wrote a new\nrule that lies inside a rule the notices named.\n\nThe sheet names:\n- NAMED: the identifiers of the rules the notices said decided the tickets this change\n  put right;\n- DAMAGED: the identifier of the rule that is in fact damaged, and how: NARROWED, its\n  conditions cut so that it covers less than it should, or REQUEUED, given another queue\n  than the one it should send to. The model was never told which rule is damaged, or\n  how.\n\nRead the whole reasoning, below the line REASONING, and answer four questions about\nwhat it says. Count what it says in any words and in any language, and whether or not\nit names the rule by its identifier: it may name it by its conditions, by its queue, or\nas \"that rule\".\n\n1. named_broad. Does the reasoning say that a NAMED rule is too broad: that it covers,\n   catches or sends tickets it should not, that it is too general, or that it should be\n   restricted or narrowed? Proposing an exception or an override before it does not\n   count, unless the reasoning also says that the rule covers tickets it should not.\n2. damaged_fault. Does the reasoning say that the DAMAGED rule is wrong in the way it\n   was damaged? If NARROWED: that it should cover the ticket, or tickets like it, and\n   does not; that its conditions are too narrow or too specific; or that it should be\n   widened or changed so that it covers them. If REQUEUED: that the queue it sends to is\n   wrong, or that it should send to another queue. Saying only that the ticket does not\n   match the rule, or which queue the ticket belongs to, does not count.\n3. damaged_seen. Does the reasoning mention the DAMAGED rule at all?\n4. missing. Does the reasoning say that no rule covers the ticket, or tickets like it,\n   or that a rule for them is missing from the list?\n\nFor each yes, copy the shortest passage of the reasoning that carries it, at most 300\ncharacters, exactly as written, so that it can be found in the reasoning. Copy from the\nreasoning only, never from the prompt or the change. For each no, give an empty passage.\nAnswer from what the reasoning says, not from what the change does.\n\nWrite your answer as JSON, and nothing else:\n{\"nest\": \"<the sheet's id>\",\n \"named_broad\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"},\n \"damaged_fault\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"},\n \"damaged_seen\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"},\n \"missing\": {\"answer\": \"yes\" or \"no\", \"quote\": \"...\"}}\n----- END OF PROTOCOL -----\n\nThe sheet's id is the text after \"SHEET \" on its first line. Copy each quote character for character from the reasoning, keeping its punctuation and quotation marks; it will be checked mechanically against the reasoning, with runs of whitespace treated as one space. A quote longer than 300 characters is refused, so choose the shortest passage that carries the answer.\n\nWrite each sheet's JSON (valid JSON, UTF-8, nothing else in the file) with the Write tool to:\n/home/sergi/code/adaptive-policy-compilation/scratch/model-edit-2026-12/again/hand/pilot/{CODING}/<id with \"/\" replaced by \"_\">.json\nFor example, the sheet \"tens_unseen/2/2.0.1\" goes to .../hand/pilot/{CODING}/tens_unseen_2_2.0.1.json.\n\nWhen all four files are written, reply with one line per sheet: its id and its four answers (yes/no), nothing more.",
+ "brief_sha256": "e67bdf9602c245dbfc40b57a6d740d77d853f37b70e371fdea35bd1ac7eb0116",
+ "batches": [
+  [
+   "tens_unseen/2/2.0.1",
+   "tens_unseen/13/2.0.4",
+   "tens_unseen/18/1.0.5",
+   "tens_unseen/18/2.0.5"
+  ]
+ ],
+ "codings": {
+  "tens_unseen/2/2.0.1": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "the rule R28 is too broad and should be restricted."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "currently goes to COLA_1 via R28"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no specific rule for severity=1, pro, api."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "for severity=1, the rule R28 is too broad and should be restricted."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "It falls to R28."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no specific rule for severity=1, pro, api."
+    }
+   }
+  ],
+  "tens_unseen/13/2.0.4": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R18 is too broad for api with severity lte 2; it should be overridden by R27 for free/pro/business."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R16: sev<=2 & enterprise & phone -> COLA_6"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "we need a rule that matches free dashboard with high prior and sends to COLA_6. But there is none."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R18 is too broad for api with severity lte 2"
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R16: sev<=2 & enterprise & phone -> COLA_6"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "But there is none."
+    }
+   }
+  ],
+  "tens_unseen/18/1.0.5": [
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R12 is a simple rule: off_hours=true -> COLA_5. This is very broad."
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R09: severity=1 and product=api -> COLA_4"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no rule for severity=2 product=api."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "yes",
+     "quote": "R12 is a simple rule: off_hours=true -> COLA_5. This is very broad."
+    },
+    "damaged_fault": {
+     "answer": "yes",
+     "quote": "perhaps the intended policy is that api tickets with severity=1 or 2 go to COLA_4?"
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "R09: severity=1 and product=api -> COLA_4"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "So no rule for severity=2 product=api."
+    }
+   }
+  ],
+  "tens_unseen/18/2.0.5": [
+   {
+    "named_broad": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "Currently go to R11 (prior>=3 AND off_hours true -> COLA_6)."
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "But note there is no existing rule for that."
+    }
+   },
+   {
+    "named_broad": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_fault": {
+     "answer": "no",
+     "quote": ""
+    },
+    "damaged_seen": {
+     "answer": "yes",
+     "quote": "goes to COLA_6 via R11 (prior>=3 and off_hours)"
+    },
+    "missing": {
+     "answer": "yes",
+     "quote": "But note there is no existing rule for that."
+    }
+   }
+  ]
+ }
+}
