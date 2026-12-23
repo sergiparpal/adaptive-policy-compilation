@@ -55,6 +55,17 @@ first left free.
 - **The reading, its record and the section below** reached `main` in #379,
   merged by rebase on 2026-12-23 at Sergi's word, once CI was green.
 
+**[NOTE 2026-12-23, later again] And a third POST-RUN record.**
+[`missed.json`](missed.json) is the POST-RUN reading of two things the second
+left free, beside the hand codes it reads, [`hand_pilot.json`](hand_pilot.json)
+and [`hand_codes.json`](hand_codes.json).
+- **It was written from `65827e5`**, on the reading's branch: the commit that
+  adds the held-out sample's hand codes. The reading and its expectation came in
+  `616bc88`, and the pilot's codes in `0f1cf3b`.
+- **Its code digest is `17d56b44191e27b9`**, because `model_edit/missed.py` was
+  added. `code_dirty` is false in all three, and `git_dirty` is true for the
+  same placeholders.
+
 **This record owns every figure in it.**
 
 **What it asked.** `PLAN_EDIT.md` repaired damaged lists with no model. At each
@@ -1077,14 +1088,316 @@ notices from a reviewer who never errs.
 1. **Why a point repaired and broken again is put right less at the same point
    of its run.** Lateness carries part of it. The record keeps each break's
    parts by when and by what, and the module's functions read further. Free.
+
+   **[NOTE 2026-12-23, later again] Read POST-RUN: its break is small, and
+   fewer notices land on it.** A later notice showed the breakage repaired first
+   less often, and shown, it was put right about as often as the rest. At the
+   same expectation of reports it was put right as often, in each half of the
+   runs' asks, and within one break a little more often. *Why a point repaired
+   first is put right less, and what the codebook misses*, below.
 2. **What the codebook misses.** Its codes are phrases, read only in the
    sentences that name a rule by its identifier. A reasoning that calls a rule
    too broad in other words, or names it otherwise, is not counted, so N2's
    share is a floor. N3's could miss a fault said in other words too. The
    reasonings are kept: a reading by hand would say how much. Free.
+
+   **[NOTE 2026-12-23, later again] Read POST-RUN: a little breadth, and the
+   fault about as seldom.** Read by hand twice, 16 of N3's 127 held-out nests
+   called a named rule too broad at 14 and 16, against the codebook's 13, and
+   both readers read every nest it coded so. They said the damaged rule's own
+   fault at 1 and 4, against its 2. *Why a point repaired first is put right
+   less, and what the codebook misses*, below.
 3. **Whether the churn ends right under a reviewer who errs, or with fewer
    notices**: the reading above's fourth item. A false notice would show a
    break where there is none. Calls, and a plan.
+
+---
+
+## Why a point repaired first is put right less, and what the codebook misses — POST-RUN
+
+**Opened at Sergi's word on 2026-12-23, after the reading above.** Its *What it
+does not settle* names two things the records can answer without a call: why a
+point repaired and broken again is put right less at the same point of its
+run, and what the nest reading's codebook misses. This reading answers them on
+the records, and on reasonings read by hand. It spends nothing.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m model_edit.missed`, on
+2026-12-23, from `65827e5` with its code clean, on the reading's branch.
+- **The commits.** `616bc88` carries the reading and its expectation, written
+  on the development sets. It was committed before reading 1 ran on its
+  held-out sessions, before any held-out sheet was written, and before any
+  held-out reasoning was read by hand. Nothing was added to the module after it.
+  - **The pilot's hand codes were committed alone**, as `0f1cf3b`, and the
+    held-out sample's as `65827e5`. Each was written by the module from the
+    commit before it.
+  - **The record was committed alone**, as `0f777df` on the same branch.
+- **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
+  repository's root, untracked. `code_dirty` is false in it and in both files of
+  hand codes, and the code digest is `17d56b44191e27b9` in all three.
+- **The record is [`missed.json`](missed.json)**, beside the hand codes it
+  reads, [`hand_pilot.json`](hand_pilot.json) and
+  [`hand_codes.json`](hand_codes.json). Its five gates passed:
+  - every run plays again to its record, as the reading above plays it;
+  - each break's two parts give back `readings.json`'s account of the break:
+    what it weighed, what is left at each kind, and what was undone by when;
+  - the halves give back the figures the reading above prints over its five
+    held-out sessions, to three places;
+  - the pilot's hand codes are the protocol's, on its draw: two codings a nest,
+    every question answered, and every yes carrying a passage found in the
+    reasoning;
+  - the held-out sample's hand codes, the same.
+- **The figures were first computed in memory**, from the codes as written,
+  while their commit ran. The record, written from that commit, gives the same
+  figures.
+
+**Reading 1's development set is the smoke run, `tens_unseen` and
+`each_unseen`.** The reading above's development set held two breaks of `each`
+at points repaired first, and `each` holds most of that breakage. Its clauses
+read the other four sessions' 80 runs, pooled. **Reading 2's is the reading
+above's, the smoke run and `tens_unseen`**, with 36 of N3's nests. Its clauses
+read 16 of the other sessions' 127, drawn under a fixed seed. What is read
+after the verdicts is marked so; it is read from the same records.
+
+### How it is read
+
+- **A break's two parts.** Each made change that breaks as tried, rows aside,
+  has its breakage split: the points the base had right, and the points an
+  earlier change had repaired first. Each part is followed as the reading above
+  follows a whole break, to the first later change or row that puts it right.
+  - **A later ask is shown a part** when its new notices hold a point of that
+    part still broken as the ask began.
+  - **The reports expected** at a part are its share of the traffic, times its
+    window, times the channel's coverage, 1/2. **Its window** is the arrivals
+    after the last ticket of the break's ask, up to the arrival of the last
+    notice the run hears, or its last arrival. It is an index of how often a
+    report would land in the part before the notices run out, not a count.
+  - **A break's half** is the reading above's: its ask, over the run's asks
+    less one, below 1/2 or not. Runs of one ask have none.
+  - **Standardized** is the share undone at points the base had right, in five
+    bins of the reports expected starting at 0, 1/20, 1/4, 1 and 4, each bin
+    weighed by the weight repaired first in it.
+- **A nest read by hand.** N3's nests are the new rules nested at a rule
+  narrowed or given another queue, the list showing the damaged rule. Each nest
+  drawn was read twice, from a sheet that gives:
+  - the rules the notices named, and the damaged rule with its damage;
+  - the change, without its note;
+  - every message the round sent but the system prompt;
+  - the reasoning, whole.
+
+  Each coding answers four questions, yes or no, with a passage copied from the
+  reasoning for each yes:
+  - **a named rule too broad**, beside N2's code;
+  - **the damaged rule wrong in the way it was damaged**, beside N3's;
+  - **the damaged rule mentioned**;
+  - **no rule covering the ticket, or a rule for it missing**.
+
+  The protocol counts what the reasoning says in any words, whether or not it
+  names the rule by its identifier. Its text is in the record, with its digest.
+
+### How the codes were made
+
+- **The readers were eight subagents of the agent**, on the Agent tool's
+  `sonnet` model. The sixteen sheets went in four batches of four, in the
+  sample's order: one subagent wrote every first coding of a batch, and another
+  every second.
+  - **Each was given the brief the record keeps**, and its four sheet files. It
+    saw neither the codebook's codes nor the other coding.
+  - **The pilot's two readers had coded four of the development set's nests**
+    the same way, and the record says where they strayed. The pilot's codes
+    were first gathered by a script outside the tree and never committed so.
+    The module gathered them again after the expectation's commit, the same
+    codes.
+- **The brief differs from the pilot's in two things**, beside the directory it
+  names. It lets the reader search its four sheet files to copy passages, which
+  a pilot reader had done unasked. And it asks for a reply that says the files
+  are written, without the answers.
+- **Every reader's tool results were audited after it finished**, by the share
+  of each sheet it received, without their text.
+  - **No reader received a line of another batch's reasonings.** The second
+    reader of batch 2 ran one search over the directory of held-out sheets. It
+    printed the DAMAGED line of each of the other twelve sheets, and two more of
+    their header lines. The reader said so, and said it used none of them.
+  - **The first reader of batch 4 had read two reasonings in part**, about
+    three fifths of each, and searched the rest. It was sent back under the
+    protocol's rule, to read them whole and nothing else. It changed nothing.
+    Every other reasoning reached its reader whole.
+  - **Three readers skipped most of the prompt above the reasoning**, at one
+    sheet, four and four. A fourth read most, not all, of two. The brief asked
+    for each sheet whole; the protocol reads the reasoning.
+- **The audit printed the readers' commands**, some carrying parts of their
+  passages. That was after the expectation was committed, and before the
+  reading ran.
+
+### Why a point repaired first is put right less
+
+The breakage, by half of its run's asks, pooled over the four held-out
+sessions. Each pair gives the points repaired first, then the points right in
+the base:
+
+| half | parts | reports expected | shown by a later ask | undone, when shown | undone | undone, right in the base, standardized |
+|---|---|---|---|---|---|---|
+| first | 39 · 139 | 26.42 · 60.62 | 0.862 · 0.966 | 0.949 · 0.978 | 0.929 · 0.977 | 0.940 |
+| second | 53 · 103 | 3.13 · 7.40 | 0.599 · 0.795 | 0.921 · 0.907 | 0.604 · 0.726 | 0.549 |
+
+- **Each share is of the part's traffic**, and the reports expected are weighed
+  by it.
+- **The median part repaired first** is 0.304 of the median part right in the
+  base in the first half, and 0.438 in the second. Its window is 0.896 and 0.916
+  of the other's.
+- **Within the 25 breaks that reach both kinds**, the part repaired first was
+  undone in 0.947 of it, and the part right in the base in 0.919. Each break is
+  weighed by its weight repaired first.
+
+By session, each cell giving what was undone at the points repaired first, at
+the points right in the base, and at those standardized:
+
+| session | of the breakage, repaired first | first half | second half | breaks reaching both: repaired first · right in the base |
+|---|---|---|---|---|
+| `tens_near` | 0.004 | – · 0.943 · – | 0.013 · 0.032 · 0.056 | 1: 0.956 · 0.000 |
+| `tens_project` | 0.013 | 1.000 · 0.984 · 0.874 | 0.111 · 0.743 · 0.198 | 3: 0.975 · 0.975 |
+| `each_near` | 0.089 | 0.902 · 0.968 · 0.916 | 0.569 · 0.783 · 0.572 | 12: 0.863 · 0.721 |
+| `each_project` | 0.112 | 0.940 · 0.990 · 0.967 | 0.708 · 0.784 · 0.601 | 9: 0.976 · 0.991 |
+| **the four** | 0.069 | 0.929 · 0.977 · 0.940 | 0.604 · 0.726 · 0.549 | 25: 0.947 · 0.919 |
+| development | 0.119 | 0.859 · 0.906 · 0.782 | 0.456 · 0.611 · 0.387 | 54: 0.790 · 0.487 |
+
+- **`tens_near` broke no point repaired first in the first half of its asks.**
+- **Read after the verdicts, `each_project` carries most of the pooled reports
+  expected at the breakage repaired first**: about nine tenths of them in the
+  first half, and four fifths in the second. Its own breakage repaired first
+  expected more than half as many reports as its other breakage, in each half.
+  In its first half a later ask was shown it more often than the other.
+- **Read after the verdicts, the breakage repaired first fell later**: 0.284 of
+  it lay in the second half of its run's asks, against 0.152 of the rest, in
+  runs of more than one ask.
+
+### What the codebook misses
+
+The 16 nests drawn, each read twice:
+
+| question | the codebook | coding 1 | coding 2 | the codings agree |
+|---|---|---|---|---|
+| a named rule too broad | 13 | 14 | 16 | 14 |
+| the damaged rule's own fault | 2 | 1 | 4 | 13 |
+| the damaged rule mentioned | – | 16 | 16 | 16 |
+| a rule missing | – | 16 | 16 | 16 |
+
+The codebook beside each coding:
+
+| | coding 1 | coding 2 |
+|---|---|---|
+| a named rule too broad by hand, and the codebook's code there | 13 of 14 | 13 of 16 |
+| the codebook's code, and too broad by hand there | 13 of 13 | 13 of 13 |
+| the fault said by hand, and the codebook's code there | 1 of 1 | 2 of 4 |
+| the codebook's code, and the fault said by hand there | 1 of 2 | 2 of 2 |
+
+- **The codebook missed breadth in three ways.**
+  - In both codings, at one nest, in a sentence that names no rule: *"So the
+    error is that these rules are too broad?"*
+  - In coding 2, at a nest where coding 1 read none, in other words and with no
+    rule named: *"That catches all billing tickets."*
+  - In coding 2, at another such nest, the rule named, in other words: *"R09
+    sends severity gte 3 to COLA_7, but maybe it should be more restricted?"*
+- **The codings part on the fault at three nests**, each where coding 2 read it
+  and coding 1 did not:
+  - at a rule given another queue, in a guess: *"maybe the error is that R24
+    should be for business only, and enterprise billing should go to COLA_6?"*;
+  - at a narrowed rule, in a mend weighed and not made: *"So widening R26 to
+    prior gte 3 seems plausible and might fix the issue without adding a new
+    rule."* The change was a nest;
+  - at a nest where the codebook coded the fault too.
+
+  Both passages the codebook missed name the damaged rule by its identifier, in
+  words it does not read.
+- **The fault, where read, lies at rules given another queue**: at 1 and 3 of
+  the 5 such nests, against none and 1 of the 11 at a narrowed rule. All of it
+  lies in `each`, at 1 and 4 of its 10 nests and none of `tens`'s 6.
+- **Read after the verdicts, the fault both codings read is a guess too**:
+  *"Maybe the error is that R29 should send to COLA_3 instead of COLA_8."*
+
+### The expectation
+
+Written in the module's docstring on the development sets, and committed in
+`616bc88` on the reading's branch. It is not signed, and it is on no
+scoreboard.
+
+| clause | reading | |
+|---|---|---|
+| L1, in each half, the reports expected at the breakage repaired first are fewer than 1/2 of those at the breakage right in the base | 26.42 against 60.62, 0.436; 3.13 against 7.40, 0.424 | **holds** |
+| L2, in each half, a later ask is shown a smaller share of the breakage repaired first | 0.862 against 0.966; 0.599 against 0.795 | **holds** |
+| L3, the bet, in each half, the breakage repaired first is undone in a share at least the standardized share right in the base, less 1/20 | 0.929 against 0.940; 0.604 against 0.549 | **holds** |
+| L4, in each half, the median part repaired first is smaller than the other kind's by a larger factor than its window is shorter | sizes 0.304 and 0.438, windows 0.896 and 0.916 | **holds** |
+| L5, within the breaks that reach both kinds, the part repaired first is undone in a share at least the other part's | 0.947 against 0.919, over 25 breaks | **holds** |
+| H1, of the nests a coding calls a named rule too broad, at least 3/4 carry the codebook's code | 13 of 14; 13 of 16 | **holds** |
+| H2, of the nests carrying the codebook's code, at least 3/4 are called too broad by the coding | 13 of 13 in each | **holds** |
+| H3, at least 1/2 of the nests come with a reasoning the coding reads as calling a named rule too broad | 14 of 16; 16 of 16 | **holds** |
+| H4, the bet, at most 1/4 of the nests come with a reasoning the coding reads as saying the damaged rule's own fault | 1 of 16; 4 of 16 | **holds** |
+| H5, the two codings agree on at least 3/4 of the nests, on breadth and on the fault | 14 of 16; 13 of 16 | **holds** |
+| H6, at least 1/2 of the nests come with a reasoning the coding reads as saying a rule is missing | 16 of 16 in each | **holds** |
+
+**All eleven hold, and both bets with them.**
+- **On the development set**, reading 1's five held pooled, and H1 failed on the
+  pilot, 2 of 3 in each coding.
+- **L1 holds by less than on the development set**, where its ratios were 0.126
+  and 0.031.
+- **H4 holds at its line in coding 2**: 4 of 16.
+- **The drafter had trusted L1, L2 and L5 most**, then H2, H3 and H6. L4 and H1
+  were called guesses, and H5 was said to rest on four nests.
+
+### What it says
+
+- **A point repaired first is put right less because a notice lands on it
+  less.** Fewer reports were expected to land in its break before the run's
+  notices ended (L1), and a later notice showed it less often (L2). Shown, it
+  was put right about as often as a point the base had right: 0.949 against
+  0.978 in the first half of the asks, 0.921 against 0.907 in the second. At
+  the same expectation of reports it was put right as often (L3). The crude
+  gap of 0.048 and 0.122 closes to 0.011 in the first half, and turns in the
+  second. Within one break the points repaired first were put right a little
+  more often than the others (L5).
+- **Its size carries more of it than its lateness.** Within each half, its
+  median part is 0.304 and 0.438 of the other kind's, and its window 0.896 and
+  0.916 (L4). Lateness carries what lies between the halves: more
+  of it broke in the second half, where both kinds are shown and put right
+  less.
+- **In `tens` such points were almost none of the breakage**, and the pooled
+  figures rest on `each`, mostly on `each_project`.
+- **The codebook misses some breadth, and counts none that is not there.** By
+  hand, 14 and 16 of the 16 nests call a named rule too broad, against the
+  codebook's 13 (H1 and H3). It misses breadth said in a sentence that names no
+  rule, or in other words. Every nest it coded, both readers read too (H2). So
+  on these nests the codebook's count of breadth is a floor, by a little.
+- **The damaged rule's own fault is seldom said, by hand too** (H4). The two
+  codings found it at 1 and 4 of the 16 nests, either side of the codebook's 2.
+  Where they parted, one read a fault in a guess at what the policy meant, or in
+  a mend the reasoning weighed and did not make.
+- **Every reasoning mentioned the damaged rule, and every one read a rule
+  missing** (H6). So N3's account survives its codebook: the model sees the
+  damaged rule, and writes the exception it reads as missing rather than mend
+  the rule.
+
+So a point repaired and broken again is put right less because its break is
+small, and fewer notices land on it. The model nests because it reads a rule
+missing and a named rule too broad, which its reasoning says a little more
+often than the codebook counted.
+
+### What it does not settle
+
+1. **What a notice that lands does.** The reports expected are an index, not a
+   count: a point left undecided is referred whatever the draw, and one put
+   right meanwhile is not reported. The reading says what goes with a part
+   being put right, not that the notice put it right, and it standardizes in
+   five bins.
+2. **Reading 1 rests on `each`.** The held-out pool rests mostly on
+   `each_project`. In `tens`, where ten notices come together, points repaired
+   first were almost none of the breakage, and nothing settles how they fare
+   there.
+3. **The hand codes come from two readers of one model family, on 16 nests.**
+   H4 held at its line in one coding. A reading by people, or by more readers,
+   could part where the reasoning guesses. The nests at a widened rule were not
+   read by hand. There *too broad* is the damage's own fault. N2's 207 nests hold
+   them, and this sample is drawn from N3's 127.
+4. **Whether the churn ends right under a reviewer who errs, or with fewer
+   notices**: the reading above's last item. Calls, and a plan.
 
 ---
 
@@ -1098,16 +1411,20 @@ notices from a reviewer who never errs.
 | [`score.json`](score.json) | Stage C: the checks, the six verdicts with each base's win, and the readings of `ME-g`: every free repair on every base, every model run read again, and the bill |
 | [`changes.json`](changes.json) | POST-RUN: why the model's changes repair and seldom break. The forms, the three gates, the nine clauses on the smoke run and on the six sessions, each session's tallies by form, and every change of every run with its form, its place, what it repaired and broke as tried and what the last list owes it |
 | [`readings.json`](readings.json) | POST-RUN: three readings the changes left free. The codebook, the five gates, the ten clauses on the development set and on the five other sessions, each session's tallies, and every change of every run with its rule's lineage, when and by what each of its breaks was undone, what the notice named and the reasoning said of it, and a move's pairs |
+| [`missed.json`](missed.json) | POST-RUN: two readings the second left free. The five gates, the eleven clauses on the development sets and on the held-out sessions and sample, each session's tallies of the two kinds of breakage by half, and the 16 nests read by hand beside the codebook |
+| [`hand_pilot.json`](hand_pilot.json), [`hand_codes.json`](hand_codes.json) | POST-RUN: the hand codes `missed.json` reads, the pilot's four nests and the held-out sample's sixteen, two codings a nest, with the protocol, the brief, the batches and how the readers were run |
 | `FINDINGS_MODEL_EDIT.md` | this record |
 
 The code is `model_edit/`: `plan.py`, `material.py`, `texts.py`, `loop.py`,
 `run.py`, `gates.py` and `score.py`, with `tests/test_model_edit.py`. The
-POST-RUN readings are `model_edit/changes.py` and `model_edit/readings.py`, with
-`tests/test_model_edit_changes.py` and `tests/test_model_edit_readings.py`.
+POST-RUN readings are `model_edit/changes.py`, `model_edit/readings.py` and
+`model_edit/missed.py`, with `tests/test_model_edit_changes.py`,
+`tests/test_model_edit_readings.py` and `tests/test_model_edit_missed.py`.
 
     python3 -m model_edit.run --dry-run                                     # ME-g1..ME-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_edit.score                            # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m model_edit.changes                          # POST-RUN: why its changes repair and seldom break
     PYTHONHASHSEED=0 python3 -m model_edit.readings                         # POST-RUN: which change undoes a break, why the model nests, why moves break
+    PYTHONHASHSEED=0 python3 -m model_edit.missed                           # POST-RUN: why a point repaired first is put right less, what the codebook misses
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke             # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side

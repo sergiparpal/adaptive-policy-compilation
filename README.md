@@ -3229,7 +3229,8 @@ adaptive-policy-compilation/
 │   ├── gates.py             ME-g1..ME-g4 · blocking; the material drawn again, the texts and the request, and the loop served by stand-ins on PLAN_EDIT.md's bases
 │   ├── score.py             Stage C · ME-a to ME-f and the readings of ME-g, gated on PLAN_MODEL_EDIT.md; every run played again from its answers and held to its record
 │   ├── changes.py           POST-RUN · why its changes repair and seldom break: each change's form, what it did as tried and what the last list owes it; frozen on the smoke run
-│   └── readings.py          POST-RUN · which change undoes a break, why the model nests, why moves break: each break followed to what undoes it, the notice and the reasoning at each nest, a move's pairs; frozen on the smoke run and tens_unseen
+│   ├── readings.py          POST-RUN · which change undoes a break, why the model nests, why moves break: each break followed to what undoes it, the notice and the reasoning at each nest, a move's pairs; frozen on the smoke run and tens_unseen
+│   └── missed.py            POST-RUN · why a point repaired first is put right less, what the nests' codebook misses: each break split by the kind of point, with its reports expected and its half; 16 nests read twice by hand, beside the codebook; frozen on the development sets and a pilot
 │
 ├── edges/                W · what the edges declared at write time bought
 │   ├── plan.py              the gate and §8's constants; §0's three lines

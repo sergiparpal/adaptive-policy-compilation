@@ -3115,6 +3115,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m model_edit.score                                # Stage C, free, from the sessions
     PYTHONHASHSEED=0 python3 -m model_edit.changes                              # POST-RUN: why its changes repair and seldom break
     PYTHONHASHSEED=0 python3 -m model_edit.readings                             # POST-RUN: which change undoes a break, why the model nests, why moves break
+    PYTHONHASHSEED=0 python3 -m model_edit.missed                               # POST-RUN: why a point repaired first is put right less, what the codebook misses
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke                 # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side
 
@@ -3157,6 +3158,17 @@ queue it reads the queue as breadth. Most moves turn orders the base had right,
 to repair something else. **A clause read in every session can hold on a
 sliver**: the bet held in two sessions on almost none of their breakage. A
 reading should set the material beside the verdict.
+
+**Read POST-RUN, a point repaired first is put right less because its break is
+small.** Fewer notices land on it before the run's notices end, and shown, it is
+put right about as often as a point the base had right. Its size carries more of
+the gap than its lateness. **A gap between two kinds of point can be the gap
+between their breaks**: standardize by how often a notice can land on each
+before crediting the kind. **And the nest reading's codebook holds by hand.** Two
+readers found breadth a little more often than its phrases did, and nowhere it
+had not, and the damaged rule's own fault about as seldom. **A reader by hand
+can search a text instead of reading it**: audit what each received, by shares,
+before gathering its codes.
 
 **A ceiling priced at listed rates runs under the bill.** The sessions were
 billed above §2.6's rates, as the smoke run had been. A plan whose ceiling is

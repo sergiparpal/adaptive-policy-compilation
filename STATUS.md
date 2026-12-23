@@ -5156,6 +5156,21 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    shows what a change broke.
    [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
    *Three readings the changes left free*.
+   **[NOTE 2026-12-23, later again] Why a point repaired first is put right
+   less, and what the nest codebook misses, read POST-RUN.** Points repaired
+   first and broken again lie in small breaks: by median, 0.304 and 0.438 the
+   size of the rest, in the two halves of the runs' asks. Fewer reports were
+   expected to land in them before the notices ran out, and a later notice
+   showed them less often. Shown, they were put right about as often, and at
+   the same expectation of reports as often. Read by hand twice, 16 of the 127
+   nests at a rule narrowed or given another queue called a named rule too
+   broad at 14 and 16, against the codebook's 13. They said the damaged rule's
+   own fault at 1 and 4, against its 2, and every one read a rule missing. All
+   eleven clauses frozen on the development sets held, both bets with them. So
+   the gap at points repaired first is the size of their breaks, and the
+   codebook's reading of why the model nests holds by hand.
+   [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
+   *Why a point repaired first is put right less, and what the codebook misses*.
 
 ---
 
