@@ -45,11 +45,15 @@ is the POST-RUN reading of one thing this record left free.
 **[NOTE 2026-12-23, later still] And a second POST-RUN record.**
 [`readings.json`](readings.json) is the POST-RUN reading of three things the
 first left free.
-- **It was written from `4e4d362`**, on the reading's branch: the commit that
-  adds the reading and its expectation.
+- **It was written from `4e4d362`**, on the branch of #379: the commit that
+  adds the reading and its expectation. On `main` that commit is `efd05fe`,
+  with the same subject, tree and `git patch-id --stable`.
 - **Its code digest is `1d1e4a2e131a15e6`**, because `model_edit/readings.py`
   was added. `code_dirty` is false, and `git_dirty` is true for the same
-  placeholders.
+  placeholders. The digest is the same at #379's last commit on `main`,
+  `703362b`: no file it reads changed between them.
+- **The reading, its record and the section below** reached `main` in #379,
+  merged by rebase on 2026-12-23 at Sergi's word, once CI was green.
 
 **This record owns every figure in it.**
 
@@ -841,11 +845,13 @@ break so much as tried. This reading answers them on the records alone. It
 spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m model_edit.readings`, on
-2026-12-23, from `4e4d362` with its code clean, on the reading's branch.
+2026-12-23, from `4e4d362` with its code clean, on the branch of #379. On
+`main` that commit is `efd05fe`.
 - **The commit.** `4e4d362` carries the reading and its expectation, written on
   the smoke run and `tens_unseen` and committed before the reading ran on any
   of the other five sessions. Nothing was added after the run.
-- **The record was committed alone**, as `c4bdef6` on the same branch.
+- **The record was committed alone**, as `c4bdef6` on the branch of #379. On
+  `main` that commit is `1b38b1b`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false, and the code digest is
   `1d1e4a2e131a15e6`.
@@ -998,8 +1004,8 @@ queue:
 
 Written in the module's docstring on the smoke run and `tens_unseen`, and
 committed before the reading ran on any of the other five sessions, in
-`4e4d362` on the reading's branch. It is not signed, and it is on no
-scoreboard.
+`4e4d362` on the branch of #379, `efd05fe` on `main`. It is not signed, and it
+is on no scoreboard.
 
 | clause | reading | |
 |---|---|---|
