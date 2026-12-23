@@ -119,6 +119,7 @@ THREADS = {
     "FA": ("results_family/score.json", ("rows",)),
     "HD": ("results_handed/score.json", ("rows",)),
     "ED": ("results_edit/score.json", ("rows",)),
+    "ME": ("results_model_edit/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -181,6 +182,7 @@ TABLES = {
     "results_family/FINDINGS_FAMILY.md": ("FA",),
     "results_handed/FINDINGS_HANDED.md": ("HD",),
     "results_edit/FINDINGS_EDIT.md": ("ED",),
+    "results_model_edit/FINDINGS_MODEL_EDIT.md": ("ME",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {

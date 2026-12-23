@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 17, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 23, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -217,7 +217,10 @@ technical review it touches carry a note. **At a reported error, an edit with
 no model, on policies it had never met, closed on December 17, 2026**:
 `PLAN_EDIT.md`, eight signed rows, three held, four refuted and one reported,
 written up in `results_edit/`. Two items of `PLAN_HANDED.md`'s section carry a
-note.
+note. **At a reported error, a model that writes the repair, beside that edit
+and the ticket's own row, closed on December 23, 2026**: `PLAN_MODEL_EDIT.md`,
+seven signed rows, six held and one reported, written up in
+`results_model_edit/`. Two items of `PLAN_EDIT.md`'s section carry a note.
 This is a list of things not done,
 none of them developed and in no order of precedence.
 
@@ -229,6 +232,24 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **At a reported error, a model that writes the repair.** December 23, 2026,
+  `PLAN_MODEL_EDIT.md`, $2.2262 billed. `PLAN_EDIT.md` had set the bar: an edit
+  with no model, and the ticket's own row on top. The loops' own model, with
+  reasoning on and no manual, was told at each reported error what the list
+  decided and the right queue, and that the list is a damaged copy. A change
+  stood only if it put a noticed ticket right and wronged none that was right.
+  It ran on twenty new policies of `PLAN_SENSITIVITY.md`'s family with six
+  damages, the same with one, and twenty copies of the hidden policy, asked at
+  every notice or ten at a time, forty notices a run at most.
+  - **It beat both free repairs on nearly every base**, on the new policies
+    under queue names that say nothing and on the hidden policy's copies, asked
+    either way.
+  - **Where one thing was wrong, it almost never harmed.** The edit could not be
+    left to run there, and the model could, under a reviewer who never errs.
+  - **It repaired with rules of its own**, and seldom wrote a damaged rule back
+    as it was. Ten at a time did at least as well, at a fraction of the calls.
+
+  What it leaves is in its own section below. `results_model_edit/`.
 - **At a reported error, an edit with no model.** December 17, 2026,
   `PLAN_EDIT.md`, zero calls. `PLAN_HANDED.md` had repaired a base with a model
   told the true queue, and nothing without a model stood beside it. An edit that
@@ -889,6 +910,10 @@ What that leaves:
   model that writes the rule has to beat the edit, and beat the ticket's own row
   on top, which never harms and closes about an eighth of the gap. Off the hidden
   policy it needs a manual for each policy, and calls. A plan.
+  **[NOTE 2026-12-23] Asked without a manual, by `PLAN_MODEL_EDIT.md`.** The
+  loops' own model, told the list is a damaged copy and shown only the list and
+  the notices, beat both free repairs on nearly every base, new policies and
+  the hidden one's copies alike. What a manual would add is still not read.
 - **A model that names the queue.** Told only that a decision was wrong, the edit
   does harm, so somebody has to give the queue's name. How often the model gives
   the right one at a reported error, told what the base decided, is asks alone on
@@ -899,6 +924,9 @@ What that leaves:
   are the three where its median base ended below. Free, with its own plan and on
   other policies: the twenty are spent, since this edit's figures on them are
   known.
+  **[NOTE 2026-12-23] Twenty more are spent too.** `PLAN_MODEL_EDIT.md` drew
+  twenty new policies of the family and ran this edit on them as a control, so
+  its figures there are known as well.
 - **An edit that checks itself.** Before an edit it would count the arrivals
   nobody complained about that the edit decides otherwise. On the hidden policy
   it stood up better to a reviewer who errs, and left two recorded compiles worse
@@ -945,6 +973,62 @@ Lessons it leaves:
 - **An estimate made on an idle machine is not one for a shared machine.** The
   suite inside the first check took five times what the drafter had measured,
   because other sessions shared the processors.
+
+---
+
+## What `PLAN_MODEL_EDIT.md` opens and does not resolve
+
+Closed December 23, 2026, at $2.2262 billed. At each reported error the loops'
+own model, with reasoning on and no manual, wrote the changes a damaged list
+needs, shown the list, the new notices with what the list decided, and the
+tickets of earlier ones. It was told the list is a damaged copy, and the ways it
+can be damaged. A change stood only if it put a noticed ticket right and wronged
+none that was right. It was asked at every notice or ten at a time, forty
+notices a run at most, under the channel at coverage 1/2. Beside it ran
+`PLAN_EDIT.md`'s edit and the ticket's own row, on three groups of twenty bases:
+new policies of `PLAN_SENSITIVITY.md`'s family under queue names that say
+nothing, with six damages and with one, and copies of the hidden policy with
+six.
+
+It beat both free repairs on nearly every base, asked either way, and where one
+thing was wrong it almost never ended below the base. It repaired with rules of
+its own and broke little, most of it where no ticket arrived. What that leaves:
+
+- **Why its changes repair and seldom break.** The records keep every answer,
+  its reasoning and each change's fate. Which changes write a damage back, which
+  broaden or move a rule, which are exceptions, and what the check refused, no
+  reading has classed. Free, POST-RUN.
+- **The model without being told the damages.** The system prompt names the ways
+  a list can be damaged, and a deployment would not know its faults so well.
+  Calls, and a plan.
+- **A reviewer who errs.** The check trusts every notice, and one wrong ticket
+  in a hundred spoiled the edit. `PLAN_ERRING.md`'s reviewers could stand in.
+  Calls, and a plan.
+- **Inside a loop, or beside a manual.** The plan's own next question. A base a
+  loop grew, or one a model compiled, has faults no program put there. Calls,
+  and a plan.
+- **The names or the policy.** `project` changes both against `unseen`. Copies
+  of the hidden policy under neutral names, or new policies with names that mean
+  something, would part them. Calls.
+- **More than one draw a base, and another model.** Each base ran once, under
+  one model. Calls.
+
+Lessons it leaves:
+
+- **A mechanism read in one protocol need not carry to another.** §0 expected
+  the model asked at every notice to nest its draft in the rule that decided, as
+  it had in `PLAN_REPORTED.md`'s loop. Told here that the list is a damaged
+  copy, and shown the earlier notices, it put right most of what was wrong
+  beyond the tickets, and four of the drafter's six expectations failed. Whether
+  it nested is not read. A plan that bets on a mechanism from
+  another protocol should say in §0 what its own protocol changes.
+- **Blind stand-ins say what a line asks, not what a model does.** §0 said so,
+  and its table priced the harm of a wrong guess. The model's changes seldom
+  broke what was right. A plan should not read its stand-ins as a forecast.
+- **A ceiling priced at listed rates runs under the bill.** The sessions were
+  billed above §2.6's rates, as the smoke run had been, and the ceiling read the
+  rates. Here the bill stood far below the ceiling. A plan with a tighter one
+  should price it at the smoke run's bills.
 
 ---
 
