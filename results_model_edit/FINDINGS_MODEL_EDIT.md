@@ -3,12 +3,17 @@
 Record opened on December 23, 2026, under
 [`PLAN_MODEL_EDIT.md`](../PLAN_MODEL_EDIT.md). Sergi signed §0 on 2026-12-19,
 before any figure below existed. The signature was committed alone on
-2026-12-22, as `e57e92d` on the branch `plan-model-edit`.
+2026-12-22, as `e57e92d` on the branch of #375, which is `eaa7efd` on `main`.
 - **The plan, its package, the signature, the smoke run, the six sessions, the
-  stage and this record** are commits of that branch. None of them has reached
-  `main` yet.
-- **A merge by rebase would give them new hashes.** The hashes here are the
-  branch's, and once it merges a follow-up names `main`'s beside them.
+  stage, this record, the indexes and the banner that closes the plan** reached
+  `main` in #375, merged by rebase on 2026-12-23 at Sergi's word, once CI was
+  green.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `5d4a5ca` is `7fc8405`, the signature's `e57e92d` is `eaa7efd`, the last
+  session's `01249a6` is `1fce798`, and the stage's `de10020` is `5a9181a`.
+  Every record's `_env` names a commit of the branch, as it was when the record
+  was written.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -16,8 +21,10 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `01249a6`, the last session's.
 - **Its code digest is `6d160d829b31d567`, and `code_dirty` is false.** The
-  smoke run and the six sessions have the same digest, and so does the package's
-  commit, `5d4a5ca`: no line of code changed between the package and the stage.
+  smoke run and the six sessions have the same digest. Rebuilt from git's trees,
+  it is the same at the package's commit, the signature's, the last session's,
+  the stage's and #375's last, `d6a972d`: no line of code changed between the
+  package and the stage.
 - **`git_dirty` is true in every record, for files that are not the
   repository's.** Empty placeholder files sat untracked in the repository's
   root, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §11 of the
@@ -199,8 +206,8 @@ four rows, 18 or 17 in the last two.
   each last list as the loop had read it: 120 runs.
 - **It played `told`, `table` and `undo`** on the sixty bases, over the whole
   stream and under the model's limit.
-- **The record** is [`score.json`](score.json), committed alone as `de10020`.
-  Zero API calls.
+- **The record** is [`score.json`](score.json), committed alone as `de10020`,
+  `5a9181a` on `main`. Zero API calls.
 
 **The blocking checks passed again before it read a record.**
 - **`ME-g1`, the material.** The suite is green: 5,119 tests, 5 skipped. The
