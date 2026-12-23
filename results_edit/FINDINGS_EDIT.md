@@ -704,6 +704,14 @@ here moves it. Items 5 and 9 add to it.
    and calls. What this gives is the bar: a model that writes the rule at a
    reported error has to beat the edit on the same notices, and `table`, which
    never harms.
+   **[NOTE 2026-12-23] Asked since on twenty other policies of the family, with
+   no manual.** `PLAN_MODEL_EDIT.md` had the loops' own model write the changes
+   at each reported error, told that the list is a damaged copy and shown the
+   notices alone, beside this edit and `table` run again on its own bases. It
+   ended above both on most of them, and where one thing was wrong it almost
+   never harmed
+   ([`results_model_edit/FINDINGS_MODEL_EDIT.md`](../results_model_edit/FINDINGS_MODEL_EDIT.md)).
+   No verdict here moves.
 2. **Whether a model can name the queue** at a reported error, which is what the
    edit has to be told.
 3. **Errors that hold across a region.** The reviewers here err ticket by

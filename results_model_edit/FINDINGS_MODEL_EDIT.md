@@ -1,0 +1,607 @@
+# At a reported error, a model writes the repair, beside two repairs that cost nothing — findings
+
+Record opened on December 23, 2026, under
+[`PLAN_MODEL_EDIT.md`](../PLAN_MODEL_EDIT.md). Sergi signed §0 on 2026-12-19,
+before any figure below existed. The signature was committed alone on
+2026-12-22, as `e57e92d` on the branch `plan-model-edit`.
+- **The plan, its package, the signature, the smoke run, the six sessions, the
+  stage and this record** are commits of that branch. None of them has reached
+  `main` yet.
+- **A merge by rebase would give them new hashes.** The hashes here are the
+  branch's, and once it merges a follow-up names `main`'s beside them.
+
+**Every hour here is UTC**, as the records keep it. The machine's commits carry
+CET, an hour ahead.
+
+The stage's record, [`score.json`](score.json), names in its `_env` the commit
+it was written from: `01249a6`, the last session's.
+- **Its code digest is `6d160d829b31d567`, and `code_dirty` is false.** The
+  smoke run and the six sessions have the same digest, and so does the package's
+  commit, `5d4a5ca`: no line of code changed between the package and the stage.
+- **`git_dirty` is true in every record, for files that are not the
+  repository's.** Empty placeholder files sat untracked in the repository's
+  root, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §11 of the
+  plan foresaw. No module reads them, and no commit staged one.
+
+**This record owns every figure in it.**
+
+**What it asked.** `PLAN_EDIT.md` repaired damaged lists with no model. At each
+reported error its edit widened one rule of the queue the notice named and
+placed it, and on policies it had never met it closed less than half of what was
+wrong and broke what had been right. Putting the ticket's own row on top never
+harmed and closed little. This plan asked whether a model that writes the change
+does better than both.
+- **The bases** are three groups of twenty lists of 29 rules. `unseen` holds
+  twenty policies nobody had drawn before, with six damages each. `near` holds
+  the same twenty with one damage each: a rule left out, narrowed, widened,
+  given another queue or moved, four of each. `project` holds twenty copies of
+  the hidden policy with six damages each.
+- **The channel** is `PLAN_CHANNEL.md`'s, over the corpus's 2,000 arrivals: a
+  notice names the right queue at every arrival the list leaves undecided, and
+  at about half of those it decides wrongly. Each base is run once, under one
+  draw.
+- **The model** is the loops' own, `deepseek/deepseek-v4-flash`, on DeepInfra's
+  fp8 endpoint, with reasoning on. It reads the list, the ticket, what the list
+  decided there and by which rule, the queue the notice names, and the tickets
+  of earlier notices. It is told that the list is a damaged copy and the five
+  ways it can be damaged. It is given no manual, and on `unseen` and `near` the
+  queues are named `COLA_1` to `COLA_8`.
+- **It is asked in two ways.** `each` asks at every notice; `tens` at every
+  tenth, with the ten together. Either hears forty notices; after them, and for
+  any ticket an ask leaves, the ticket's own row goes on top.
+- **A change is made only if it puts right a ticket some notice named and wrongs
+  none that was right**, a check that reads no truth. The model is asked once
+  more if tickets are left, told what became of each change.
+- **The free repairs** are `PLAN_EDIT.md`'s, run again on these bases: `told`,
+  its edit whole, and `table`, the ticket's own row. Both hear every notice.
+  `undo` knows the damages, as the most a notice could bring.
+
+**The stage ran on 2026-12-23 and adjudicated the six signed rows. All six hold,
+and none is thin. `ME-g` is reported.** Stage B cost 1,462 calls in the six
+sessions, $1.9362 at §2.6's rates and $2.2004 billed.
+
+- **Asked at every notice, the model ends above both free repairs on 17 of the
+  20 `unseen` policies** (`ME-a` holds), **and asked ten at a time, on 19**
+  (`ME-b` holds, the bet). The median policy's run closes 0.819 and 0.874 of its
+  gap by traffic, where `told` closes 0.414 and `table` 0.129.
+- **On the hidden policy's copies it does so on 20 and 19 of 20** (`ME-c` and
+  `ME-d` hold): a median of 0.974 and 0.976 of the gap, where `told` closes
+  0.707.
+- **Where one thing is wrong, it leaves the base better than it found it on 20
+  and 19 of 20** (`ME-e` and `ME-f` hold). Of the model's 120 runs, one ended
+  below the base it was handed.
+- **It repairs nearly all that is wrong and breaks little.** Over each session's
+  runs it put right 0.894 to 0.989 of what the bases had wrong, and broke 0.020
+  to 0.095 times as much of what they had right. Most of what it broke lay at
+  tickets that never arrived.
+- **It seldom writes a damaged rule back as it was.** Asked at every notice on
+  `unseen`, its last lists hold 9 of 120 damaged rules as the policy has them.
+  It repairs with rules of its own.
+- **Ten at a time does at least as well, at a fraction of the calls.** `tens`
+  ends above `each` on 12, 10 and 11 of the bases in the three groups, and below
+  on 8, 5 and 7, for 208 calls against 1,254.
+- **No run of the model reaches `undo`**, which knows the damages.
+
+**What follows, by the plan's own terms.** *"If one way of asking beats both
+free repairs on the new policies, a model has something to add at a reported
+error from the notices alone. A later plan can then ask what it adds inside a
+loop, or beside a manual."* Both ways do. And *"the bases where one thing is
+wrong say whether the model can be left to run. The edit could not."* This model
+could, under a reviewer who never errs.
+
+**The drafter called two of the six verdicts.** §0 expected `ME-b` and `ME-f` to
+hold and the other four to be refuted. The bet was `ME-b`, and it held. The four
+refutations it expected all held instead.
+
+> **PROVENANCE: PRE-REGISTERED.** `ME-a` to `ME-f` were signed before any of
+> their figures existed, and none of their bands was set on a development set.
+> **`ME-g` is reported, not adjudicated.**
+> - **The readings chosen after the verdicts say so where they stand**: the
+>   notices each run heard, the runs that ended below their base, the bases each
+>   row lost, and the ties on `near`. They read figures the records hold, and
+>   move no verdict.
+>
+> **WHAT WAS SEEN BEFORE THE STAGE.** §0 declares what the drafter had seen
+> before the signature: `PLAN_EDIT.md`'s record and its bases read again, the
+> hidden policy's rules, the stand-ins' table, §13's texts filled in for two of
+> that plan's bases, and this plan's bases counted and never run. No answer of
+> this model to any of §13's texts.
+>
+> **Between the signature and the stage** the smoke run and the six sessions
+> ran, and nothing else on these bases. No free repair ran on them before the
+> stage (rule B).
+> - **The consoles and the commits showed counts** (rule C): for each run, the
+>   notices it heard, its asks, attempts, tokens and seconds; for each session,
+>   its attempts, providers, finishes, tokens and spend at §2.6's rates. A run
+>   that repairs hears fewer notices, so those counts said something of the
+>   outcome, as rule C allowed.
+> - **The smoke check** said that some change was made, which §8 asks of it.
+> - **No answer, list, change's fate or row** was read before the stage, and
+>   nothing was replayed outside it. The bills by generation id were read after
+>   it.
+
+**Each figure names its surface.**
+- **Every row reads the traffic**, as `PLAN_EDIT.md`'s did: each of the 134,400
+  combinations weighs its probability under `harness/domain.py`'s sampling
+  distribution. It is an exact share, where the corpus is a sample of 2,000
+  drawn from it.
+- **The space**, where every combination weighs the same, stands beside it in
+  `ME-g`.
+- **The arrivals** are the corpus's. Counts of arrivals and of notices are
+  counts over those 2,000.
+
+**The words.**
+- **A base's gap** is the share of the traffic it decides wrongly. A ticket left
+  in conflict, or that no rule matches, counts as wrong.
+- **The gap closed** by a run is the part of that gap its last list no longer
+  loses: 1 when nothing is lost, 0 when the run ends where it began, negative
+  when it ends below.
+- **A run ends above another** when it decides strictly more of the traffic
+  right. A tie counts against the claim.
+- **A run** is one base under one arm. Each base was run once by each arm, so a
+  base's value is one run's.
+
+**A verdict is *thin*** when one base would turn it: 15 or 14 of 20 in the first
+four rows, 18 or 17 in the last two.
+
+---
+
+## What was run
+
+**Stage B**, at Sergi's word, by the agent, detached from its harness.
+- **The smoke run** was launched on 2026-12-22 at 22:11, at Sergi's *"Sí,
+  lánzala"*, on two of `PLAN_EDIT.md`'s bases, policy 0 and copy `hidden/0`,
+  with six damages, under draw r1, both arms, ten notices each. Its checks ran
+  first, from 22:11, and its calls from 22:20 to 22:24.
+  - **It passed its check**: 23 asks, 22 of them first asks; every attempt that
+    reached the model was served by DeepInfra, reasoned and ended `stop`; none
+    was refused for the rate; some change was made.
+  - **Its bill**, read by generation id: $0.0259 for 23 attempts, 19% above the
+    $0.0217 §2.6's rates give. §2.6 leaves that to Sergi, and he had the agent
+    launch the six sessions with the ceiling as §2.6 prices it (*"Sí,
+    lánzalas"*).
+- **The six sessions** were run by a supervisor, one at a time in §8's order,
+  each through one launch. Inside a session four runs went side by side, each
+  strictly in order. It committed each record alone through the pre-commit hook,
+  with a message that gives no queue, no rule and no score, and never pushed.
+
+| session | launched | calls from | record written | how long | runs | asks | second asks | attempts | tokens read | written | reasoning | at §2.6's rates | billed |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `tens_unseen` | 22:43 | 22:52 | 23:13 | 30 min | 20 | 70 | 19 | 89 | 380,029 | 1,049,943 | 1,004,815 | $0.2080 | $0.2234 |
+| `tens_near` | 23:20 | 23:29 | 23:37 | 17 min | 20 | 36 | 3 | 39 | 127,321 | 281,025 | 269,658 | $0.0570 | $0.0588 |
+| `tens_project` | 23:43 | 23:52 | 00:08 | 25 min | 20 | 63 | 17 | 80 | 330,588 | 753,996 | 722,416 | $0.1522 | $0.1682 |
+| `each_unseen` | 00:14 | 00:24 | 01:48 | 1 h 34 min | 20 | 569 | 40 | 609 | 2,177,350 | 3,833,574 | 3,730,559 | $0.7989 | $0.9172 |
+| `each_near` | 01:53 | 02:01 | 02:36 | 43 min | 20 | 236 | 20 | 256 | 825,507 | 1,556,337 | 1,514,003 | $0.3214 | $0.3685 |
+| `each_project` | 02:42 | 02:50 | 03:30 | 48 min | 20 | 361 | 28 | 389 | 1,226,298 | 1,874,304 | 1,812,397 | $0.3987 | $0.4643 |
+| **all six** |  |  |  | 4 h 48 min | 120 | 1,335 | 127 | 1,462 | 5,067,093 | 9,349,179 | 9,053,848 | **$1.9362** | **$2.2004** |
+
+- **Every attempt reached the model**, was served by DeepInfra and ended `stop`.
+  None failed and none was refused for the rate, so every ask is one attempt and
+  no run was resumed.
+- **An attempt read 3,466 tokens and wrote 6,395 on average**, 9,053,848 of the
+  9,349,179 written being reasoning. §1 of the plan had assumed 6,000 tokens an
+  answer.
+- **The asks came under §1's estimate** of 1,500 to 3,000, and the hours inside
+  its three to seven: a run that repairs hears fewer notices. 98 of the 120 runs
+  heard fewer than forty.
+- **The bill**, read by generation id after the stage: $2.2004 for all 1,462
+  attempts, every lookup answered, every attempt billed by DeepInfra. That is
+  14% above §2.6's rates; the smoke run's bills had been 19% above. With the
+  smoke run, Stage B came to $2.2262 billed and $1.9579 at §2.6's rates, under
+  the ceiling of five dollars, which read §2.6's rates.
+
+**Stage C**, `PYTHONHASHSEED=0 python3 -m model_edit.score`, on 2026-12-23 from
+`01249a6`, at Sergi's *"Lanza la etapa C"*, detached from the agent's harness.
+- **It started at 09:51:51 and ended at 10:00:15**, through one launch. The
+  checks took almost all of it, and the scoring 13.9 seconds.
+- **It played every run again from its recorded answers**, each list held to its
+  digest. Every list came back as recorded, and a fresh rung 2 engine decided
+  each last list as the loop had read it: 120 runs.
+- **It played `told`, `table` and `undo`** on the sixty bases, over the whole
+  stream and under the model's limit.
+- **The record** is [`score.json`](score.json), committed alone as `de10020`.
+  Zero API calls.
+
+**The blocking checks passed again before it read a record.**
+- **`ME-g1`, the material.** The suite is green: 5,119 tests, 5 skipped. The
+  policies and the bases give §7's digests, and §1's counts came back.
+- **`ME-g2`, the texts and the request.** The texts are §13's, every rule reads
+  back, the names are the group's, the request is the loops', and the model's
+  path names no truth.
+- **`ME-g3`, the loop**, served by stand-ins on `PLAN_EDIT.md`'s bases.
+- **`ME-g4`.** One signature line, signed.
+
+### The material
+
+The stage printed §1's table again, the same to every digit:
+
+| group | gap by traffic, quartiles | least · most | gap over the space, quartiles | wrong arrivals, median | tickets noticed, least · median | no rule · absent · beaten |
+|---|---|---|---|---|---|---|
+| `unseen` | 0.0603 · 0.1351 · 0.1889 | 0.0236 · 0.5497 | 0.0934 · 0.1087 · 0.2125 | 273 | 18 · 130.5 | 0.00 · 0.34 · 0.66 |
+| `near` | 0.0180 · 0.0299 · 0.0933 | 0.0101 · 0.1875 | 0.0067 · 0.0282 · 0.0483 | 56 | 8 · 27.5 | 0.00 · 0.35 · 0.65 |
+| `project` | 0.0730 · 0.1424 · 0.2200 | 0.0369 · 0.3747 | 0.0834 · 0.1103 · 0.1988 | 265 | 28 · 125.5 | 0.07 · 0.40 · 0.52 |
+
+- **Fewer than forty tickets** would be noticed, if nothing were changed, on 3,
+  13 and 1 of the bases, in the table's order. The tickets noticed, capped at
+  forty a base, come to 2,110.
+- **A damage shows** on 2, 0 and 3 of the bases: a narrowed or widened rule
+  allows severities 2 and 4 and not 3, which no undamaged rule does.
+
+---
+
+## The six rows
+
+| row | arm | bases | statistic, by traffic | line | count | verdict |
+|---|---|---|---|---|---|---|
+| `ME-a` | `each` | `unseen` | ends above `told` and above `table` | ≥ 15 of 20 | **17** of 20, **0.85** | **holds** |
+| `ME-b` | `tens` | `unseen` | ends above `told` and above `table` | ≥ 15 of 20 | **19** of 20, **0.95** | **holds** |
+| `ME-c` | `each` | `project` | ends above `told` and above `table` | ≥ 15 of 20 | **20** of 20, **1.00** | **holds** |
+| `ME-d` | `tens` | `project` | ends above `told` and above `table` | ≥ 15 of 20 | **19** of 20, **0.95** | **holds** |
+| `ME-e` | `each` | `near` | ends above the untouched base | ≥ 18 of 20 | **20** of 20, **1.00** | **holds** |
+| `ME-f` | `tens` | `near` | ends above the untouched base | ≥ 18 of 20 | **19** of 20, **0.95** | **holds** |
+
+`ME-g` is reported, and everything below that is not in the table is its.
+
+**None is thin.** One base more or less turns no verdict.
+
+**Each base under every arm**, by traffic: its gap, the share of it each arm's
+run closes, `told`'s after forty notices, and whether each way of asking ends
+above both free repairs (`ME-a` to `ME-d`) or above the base (`ME-e` and
+`ME-f`). A `near` base is named with its one damage.
+
+`unseen`:
+
+| base | gap | `each` | `tens` | `told` | `table` | `undo` | `told`, forty | `each` wins | `tens` wins |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0.2107 | 0.959 | 0.946 | 0.869 | 0.163 | 1.000 | 0.860 | yes | yes |
+| 1 | 0.1481 | 0.353 | 0.834 | 0.805 | 0.151 | 1.000 | 0.643 | **no** | yes |
+| 2 | 0.0564 | 0.698 | 0.768 | 0.226 | 0.037 | 1.000 | −0.090 | yes | yes |
+| 3 | 0.1916 | 0.476 | 0.815 | 0.730 | 0.156 | 0.999 | −0.137 | **no** | yes |
+| 4 | 0.0869 | 0.934 | 0.096 | 0.010 | 0.026 | 1.000 | −0.824 | yes | yes |
+| 5 | 0.1295 | 0.543 | 0.665 | 0.232 | 0.065 | 0.999 | −0.748 | yes | yes |
+| 6 | 0.0414 | 0.668 | 0.949 | −1.746 | 0.077 | 0.987 | −3.170 | yes | yes |
+| 7 | 0.1118 | 0.730 | 0.927 | 0.546 | 0.210 | 1.000 | 0.271 | yes | yes |
+| 8 | 0.2381 | 0.832 | 0.958 | 0.815 | 0.223 | 0.998 | −0.037 | yes | yes |
+| 9 | 0.5497 | 0.781 | 0.796 | 0.936 | 0.154 | 1.000 | 0.624 | **no** | **no** |
+| 10 | 0.0570 | 0.873 | 0.908 | −0.010 | 0.062 | 1.000 | −0.121 | yes | yes |
+| 11 | 0.1408 | 0.811 | 0.958 | 0.643 | 0.111 | 1.000 | 0.258 | yes | yes |
+| 12 | 0.0236 | 0.828 | 0.864 | −0.589 | 0.025 | 0.990 | −0.589 | yes | yes |
+| 13 | 0.1735 | 0.937 | 0.880 | 0.331 | 0.121 | 1.000 | 0.321 | yes | yes |
+| 14 | 0.1807 | 0.895 | 0.889 | 0.792 | 0.098 | 1.000 | 0.592 | yes | yes |
+| 15 | 0.0703 | 0.806 | 0.748 | 0.356 | 0.136 | 0.986 | 0.194 | yes | yes |
+| 16 | 0.4306 | 0.994 | 0.931 | 0.817 | 0.168 | 0.999 | 0.259 | yes | yes |
+| 17 | 0.1713 | 0.743 | 0.805 | 0.471 | 0.109 | 0.994 | 0.775 | yes | yes |
+| 18 | 0.0723 | 0.886 | 0.868 | 0.182 | 0.235 | 1.000 | −1.397 | yes | yes |
+| 19 | 0.0414 | 0.979 | 0.959 | −0.445 | 0.221 | 0.997 | −0.445 | yes | yes |
+
+`near`:
+
+| base | gap | `each` | `tens` | `told` | `table` | `undo` | `told`, forty | `each` wins | `tens` wins |
+|---|---|---|---|---|---|---|---|---|---|
+| 0, `out` | 0.1181 | 0.778 | 0.852 | 0.540 | 0.063 | 1.000 | −0.550 | yes | yes |
+| 1, `cut` | 0.0989 | 0.933 | 0.994 | 0.734 | 0.217 | 1.000 | 0.463 | yes | yes |
+| 2, `wide` | 0.0221 | 0.723 | 0.743 | −1.486 | 0.152 | 1.000 | −11.286 | yes | yes |
+| 3, `queue` | 0.1875 | 0.882 | 1.000 | 0.650 | 0.062 | 1.000 | −0.576 | yes | yes |
+| 4, `moved` | 0.0179 | 0.977 | 0.531 | 0.990 | 0.140 | 1.000 | 0.990 | yes | yes |
+| 5, `out` | 0.0316 | 0.977 | 1.000 | −0.706 | 0.240 | 1.000 | −3.531 | yes | yes |
+| 6, `cut` | 0.0101 | 0.970 | −0.065 | 0.915 | 0.285 | 1.000 | 0.915 | yes | **no** |
+| 7, `wide` | 0.0109 | 1.000 | 1.000 | 1.000 | 0.068 | 1.000 | 1.000 | yes | yes |
+| 8, `queue` | 0.0250 | 1.000 | 1.000 | −1.386 | 0.086 | 1.000 | −2.290 | yes | yes |
+| 9, `moved` | 0.0388 | 1.000 | 1.000 | 1.000 | 0.046 | 1.000 | 1.000 | yes | yes |
+| 10, `out` | 0.0185 | 0.950 | 1.000 | −0.636 | 0.049 | 1.000 | −2.263 | yes | yes |
+| 11, `cut` | 0.0281 | 0.831 | 0.954 | 1.000 | 0.049 | 1.000 | 1.000 | yes | yes |
+| 12, `wide` | 0.0164 | 0.854 | 1.000 | −2.607 | 0.063 | 1.000 | −8.313 | yes | yes |
+| 13, `queue` | 0.0222 | 1.000 | 1.000 | −2.914 | 0.278 | 1.000 | −12.046 | yes | yes |
+| 14, `moved` | 0.0373 | 1.000 | 0.535 | −1.966 | 0.038 | 1.000 | −1.972 | yes | yes |
+| 15, `out` | 0.0764 | 0.900 | 1.000 | 0.907 | 0.069 | 1.000 | 0.907 | yes | yes |
+| 16, `cut` | 0.0495 | 0.972 | 0.922 | 1.000 | 0.102 | 1.000 | 1.000 | yes | yes |
+| 17, `wide` | 0.1594 | 1.000 | 1.000 | 0.698 | 0.228 | 1.000 | −0.469 | yes | yes |
+| 18, `queue` | 0.0172 | 1.000 | 0.989 | −1.445 | 0.346 | 1.000 | −1.445 | yes | yes |
+| 19, `moved` | 0.1162 | 0.808 | 0.852 | −0.341 | 0.039 | 1.000 | −0.876 | yes | yes |
+
+`project`:
+
+| base | gap | `each` | `tens` | `told` | `table` | `undo` | `told`, forty | `each` wins | `tens` wins |
+|---|---|---|---|---|---|---|---|---|---|
+| hidden/0 | 0.0520 | 0.993 | 0.993 | −0.222 | 0.024 | 1.000 | −0.348 | yes | yes |
+| hidden/1 | 0.2030 | 0.993 | 0.998 | 0.802 | 0.084 | 1.000 | 0.790 | yes | yes |
+| hidden/2 | 0.0754 | 0.928 | 0.968 | −0.320 | 0.051 | 0.999 | −0.269 | yes | yes |
+| hidden/3 | 0.2170 | 0.955 | 0.985 | 0.883 | 0.140 | 0.993 | 0.842 | yes | yes |
+| hidden/4 | 0.2210 | 0.978 | 0.989 | 0.637 | 0.143 | 1.000 | 0.620 | yes | yes |
+| hidden/5 | 0.0964 | 0.974 | 0.978 | 0.917 | 0.079 | 0.990 | 0.917 | yes | yes |
+| hidden/6 | 0.2254 | 0.898 | 0.966 | 0.816 | 0.183 | 1.000 | 0.575 | yes | yes |
+| hidden/7 | 0.1543 | 0.991 | 0.989 | 0.720 | 0.118 | 0.997 | −0.048 | yes | yes |
+| hidden/8 | 0.0994 | 0.974 | 0.934 | 0.600 | 0.136 | 0.996 | −0.109 | yes | yes |
+| hidden/9 | 0.1055 | 0.854 | 0.873 | 0.782 | 0.111 | 1.000 | 0.782 | yes | yes |
+| hidden/10 | 0.1443 | 0.923 | 0.746 | 0.519 | 0.115 | 0.994 | 0.465 | yes | yes |
+| hidden/11 | 0.0722 | 0.968 | 0.940 | 0.829 | 0.076 | 0.986 | 0.829 | yes | yes |
+| hidden/12 | 0.2676 | 0.986 | 0.989 | 0.970 | 0.246 | 0.989 | 0.959 | yes | yes |
+| hidden/13 | 0.0369 | 0.880 | 0.819 | −0.976 | 0.019 | 0.945 | −1.935 | yes | yes |
+| hidden/14 | 0.1406 | 0.981 | 0.975 | 0.443 | 0.104 | 1.000 | 0.403 | yes | yes |
+| hidden/15 | 0.1502 | 0.991 | 0.991 | 0.586 | 0.098 | 1.000 | 0.459 | yes | yes |
+| hidden/16 | 0.0662 | 0.866 | 0.529 | 0.695 | 0.101 | 1.000 | −0.021 | yes | **no** |
+| hidden/17 | 0.0451 | 0.762 | 0.860 | 0.223 | 0.061 | 1.000 | −1.918 | yes | yes |
+| hidden/18 | 0.3747 | 0.979 | 1.000 | 0.943 | 0.158 | 1.000 | 0.835 | yes | yes |
+| hidden/19 | 0.2401 | 0.998 | 0.998 | 0.845 | 0.159 | 0.998 | 0.818 | yes | yes |
+
+- **`ME-a` lost policies 1, 3, 9**, and `ME-b` policy 9, whose gap is the
+  largest of the twenty and where `told` closes 0.936.
+- **`ME-d` lost `hidden/16`**, where `tens` closed 0.529.
+- **`ME-f` lost base 6**, a narrowed rule, where `tens` ended below the base, at
+  −0.065. It is the one run of the model's 120 that ended below.
+
+**What the drafter expected.** Two of the six verdicts came out as §0 wrote
+them.
+- **The bet held.** §0 bet that `tens` would beat both free repairs on `unseen`,
+  because *"ten notices together show a fault that one hides"*.
+- **`ME-a` and `ME-e` held where §0 expected them refuted.** Its reason was that
+  this model, told at a reported error which rule had decided, wrote its draft
+  inside that rule (`PLAN_REPORTED.md`), and such an exception leaves the fault
+  where it was. Asked at every notice, the model closed 0.819 of the median
+  policy's gap, and broke little.
+- **`ME-c` and `ME-d` held where §0 expected them refuted.** Its reason was that
+  the edit was built on the hidden policy, and `told` closes most of the gap
+  there. It closed 0.707, and the model 0.974 and 0.976.
+- **The stand-ins had said what decides is the harm of a wrong guess.** A
+  repairer that finds a fault at one notice in ten and otherwise does nothing
+  holds `ME-a`'s line. The model wrote few damaged rules back, and its changes
+  broke little.
+
+### What the verdicts say
+
+- **`ME-a` and `ME-b`: from the notices alone, a model has something to add at a
+  reported error**, on policies whose queue names say nothing. A later plan can
+  ask what it adds inside a loop, or beside a manual.
+- **`ME-c` and `ME-d`: on the project's own policy too**, where the edit was
+  built. Whether the names or the policy make the difference between `unseen`
+  and `project` this plan cannot say (§6 of the plan): `project` changes both.
+- **`ME-e` and `ME-f`: this model can be left to run on a base that is nearly
+  right**, under a reviewer who never errs. The edit could not.
+- **They do not say by how much.** `ME-g` gives that, below.
+
+**The rows lean on each other.** The two ways of asking read the same bases, and
+`unseen` and `near` the same twenty policies.
+
+---
+
+## The readings of `ME-g`
+
+### Every base under every arm
+
+The gap each arm's runs close, by traffic and over the space, with each free
+repair's after forty notices. Quartiles over the twenty bases of a group.
+
+| group | arm | gap closed by traffic, quartiles | least | below zero | gap closed over the space, quartiles | after forty notices, by traffic |
+|---|---|---|---|---|---|---|
+| `unseen` | `each` | 0.714 · 0.819 · 0.914 | 0.353 | 0 | 0.233 · 0.508 · 0.772 | the run itself |
+| `unseen` | `tens` | 0.801 · 0.874 · 0.939 | 0.096 | 0 | 0.379 · 0.625 · 0.776 | the run itself |
+| `unseen` | `told` | 0.096 · 0.414 · 0.799 | −1.746 | 4 | −0.999 · −0.277 · 0.273 | −0.517 · 0.079 · 0.456 |
+| `unseen` | `table` | 0.071 · 0.129 · 0.165 | 0.025 | 0 | 0.006 · 0.009 · 0.014 | 0.071 · 0.129 · 0.165 |
+| `unseen` | `undo` | 0.998 · 1.000 · 1.000 | 0.986 | 0 | 0.996 · 1.000 · 1.000 | 0.998 · 1.000 · 1.000 |
+| `near` | `each` | 0.868 · 0.971 · 1.000 | 0.723 | 0 | 0.541 · 0.775 · 1.000 | the run itself |
+| `near` | `tens` | 0.852 · 0.997 · 1.000 | −0.065 | 1 | 0.707 · 0.995 · 1.000 | the run itself |
+| `near` | `told` | −1.416 · 0.595 · 0.952 | −2.914 | 9 | −12.690 · −0.251 · 0.745 | −2.277 · −0.563 · 0.952 |
+| `near` | `table` | 0.056 · 0.077 · 0.222 | 0.038 | 0 | 0.005 · 0.011 · 0.027 | 0.056 · 0.077 · 0.222 |
+| `near` | `undo` | 1.000 · 1.000 · 1.000 | 1.000 | 0 | 1.000 · 1.000 · 1.000 | 1.000 · 1.000 · 1.000 |
+| `project` | `each` | 0.910 · 0.974 · 0.988 | 0.762 | 0 | 0.792 · 0.842 · 0.963 | the run itself |
+| `project` | `tens` | 0.904 · 0.976 · 0.990 | 0.529 | 0 | 0.782 · 0.911 · 0.984 | the run itself |
+| `project` | `told` | 0.481 · 0.707 · 0.837 | −0.976 | 3 | −0.135 · 0.326 · 0.502 | −0.079 · 0.520 · 0.824 |
+| `project` | `table` | 0.077 · 0.108 · 0.141 | 0.019 | 0 | 0.004 · 0.007 · 0.010 | 0.077 · 0.108 · 0.141 |
+| `project` | `undo` | 0.994 · 1.000 · 1.000 | 0.945 | 0 | 0.934 · 1.000 · 1.000 | 0.994 · 1.000 · 1.000 |
+
+- **Over the space the model closes less of the gap than by traffic.** The
+  notices come from arrivals, which are drawn by the traffic, so what is wrong
+  where little arrives is seldom noticed.
+- **`told` stopped at forty notices closes less**, and on `near` the median base
+  ends below where it began, at −0.563. The model heard forty at most, and the
+  free repairs every notice.
+- **`table` never harms, and closes about a tenth.** `undo` closes the whole gap
+  or nearly, stopped or not.
+
+### What the model repairs and breaks
+
+Over each session's twenty runs, by traffic: what its last lists put right, as a
+share of what the bases had wrong; what they broke, against the same; how much
+of what they broke lay at a ticket one of the 2,000 arrivals had; the runs that
+broke nothing; and the runs that ended below the base.
+
+| session | repaired, of what was wrong | broken, against what was wrong | of what it broke, where an arrival came | runs that broke nothing | runs that ended below the base |
+|---|---|---|---|---|---|
+| `tens_unseen` | 0.931 | 0.086 | 0.160 | 1 | 0 |
+| `tens_near` | 0.989 | 0.065 | 0.149 | 13 | 1 |
+| `tens_project` | 0.983 | 0.028 | 0.155 | 8 | 0 |
+| `each_unseen` | 0.894 | 0.095 | 0.090 | 2 | 0 |
+| `each_near` | 0.968 | 0.060 | 0.139 | 9 | 0 |
+| `each_project` | 0.980 | 0.020 | 0.112 | 7 | 0 |
+
+- **Of what it broke, 0.84 to 0.91 lay at tickets that never arrived**, which no
+  notice could have shown.
+- **`PLAN_EDIT.md`'s `told` broke 0.320 times what was wrong** on its own bases
+  with six damages
+  ([`results_edit/FINDINGS_EDIT.md`](../results_edit/FINDINGS_EDIT.md)). That
+  figure is of other bases, and is set here for scale only.
+
+**By kind of damage**: of the traffic the base had wrong and undoing that damage
+alone would put right, the share the last list put right, over how many damages.
+
+| session | left out (`out`) | narrowed (`cut`) | widened (`wide`) | another queue (`queue`) | moved (`moved`) |
+|---|---|---|---|---|---|
+| `tens_unseen` | 0.911 of 27 | 0.937 of 23 | 0.886 of 25 | 0.978 of 22 | 0.949 of 23 |
+| `tens_near` | 0.964 of 4 | 0.990 of 4 | 1.000 of 4 | 0.999 of 4 | 0.995 of 4 |
+| `tens_project` | 0.984 of 22 | 0.982 of 18 | 0.998 of 29 | 0.988 of 21 | 0.929 of 30 |
+| `each_unseen` | 0.847 of 27 | 0.914 of 23 | 0.823 of 25 | 0.978 of 22 | 0.948 of 23 |
+| `each_near` | 0.941 of 4 | 0.956 of 4 | 0.979 of 4 | 0.981 of 4 | 0.982 of 4 |
+| `each_project` | 0.964 of 22 | 0.985 of 18 | 0.995 of 29 | 0.982 of 21 | 0.958 of 30 |
+
+**By kind of error**, as §1 of the plan splits what a base loses: where no rule
+matches, where no rule of the right queue holds the ticket (*absent*), and where
+one does and loses (*beaten*). The share of each the last lists put right:
+
+| session | no rule matches | no rule of the right queue holds it (*absent*) | one does, and loses (*beaten*) |
+|---|---|---|---|
+| `tens_unseen` | — | 0.918 | 0.937 |
+| `tens_near` | — | 0.998 | 0.985 |
+| `tens_project` | 1.000 | 0.987 | 0.978 |
+| `each_unseen` | — | 0.874 | 0.904 |
+| `each_near` | — | 0.980 | 0.961 |
+| `each_project` | 1.000 | 0.973 | 0.983 |
+
+### The damaged rules written back
+
+A damage is written back when the last list holds the policy's rule as the
+policy has it, and a moved rule also between the policy's rules on either side
+of it that the list holds. A rule that repairs the same tickets in another way
+is not counted.
+
+| session | damages written back exactly | of | runs with one or more | the ask after which it first stands, median |
+|---|---|---|---|---|
+| `tens_unseen` | 15 | 120 | 12 | 1.0 |
+| `tens_near` | 9 | 20 | 9 | 1.0 |
+| `tens_project` | 45 | 120 | 19 | 1.0 |
+| `each_unseen` | 9 | 120 | 8 | 6.0 |
+| `each_near` | 4 | 20 | 4 | 1.5 |
+| `each_project` | 37 | 120 | 17 | 3.0 |
+
+- **The model repairs with rules of its own.** It wrote the damaged rule back
+  for a minority of the damages in every session, and fewest asked at every
+  notice.
+- **Ten at a time wrote more of them back than one at a time**, in every group:
+  15 of 120 against 9 of 120 on `unseen`, 9 of 20 against 4 of 20 on `near`, and
+  45 of 120 against 37 of 120 on `project`. That is the bet's reason, read as
+  strictly as a count can read it.
+- **On `project` it wrote more back than on `unseen`.** The queue names may
+  help, or the policy; `project` changes both.
+
+### The asks and the changes
+
+| session | notices heard, median | least · most | asks | second asks | tickets a second ask put right | changes made | refused: put nothing right | refused: broke a ticket | refused: not valid | rows after forty | rows after an ask |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `tens_unseen` | 33.5 | 10 · 40 | 70 | 19 | 40 | 309 | 25 | 16 | 3 | 242 | 21 |
+| `tens_near` | 12.5 | 8 · 40 | 36 | 3 | 10 | 68 | 15 | 0 | 0 | 3 | 1 |
+| `tens_project` | 28.0 | 10 · 40 | 63 | 17 | 41 | 190 | 45 | 6 | 4 | 32 | 26 |
+| `each_unseen` | 30.5 | 8 · 40 | 569 | 40 | 32 | 561 | 64 | 26 | 2 | 379 | 8 |
+| `each_near` | 5.5 | 1 · 40 | 236 | 20 | 15 | 231 | 33 | 15 | 0 | 10 | 5 |
+| `each_project` | 15.0 | 6 · 34 | 361 | 28 | 22 | 355 | 27 | 19 | 5 | 0 | 6 |
+
+- **A run that repairs hears fewer notices.** On `near` the median run asked at
+  every notice heard 5.5, and on `project` no such run reached forty.
+- **No ask failed.** Every answer held JSON.
+- **The check refused 305 of the 2,019 changes the answers proposed**: 209 put
+  nothing right, 82 would have wronged a ticket that was right, and 14 were not
+  valid.
+- **The rows after forty notices** fall mostly in `unseen`, where the gaps are
+  largest.
+
+### The two ways of asking side by side
+
+Base by base, `each` against `tens`; and each against both free repairs stopped
+after forty notices, and against `undo` stopped the same way.
+
+| group | `each` above `tens` | tied | `tens` above `each` | `each` above both, forty | `tens` above both, forty | above `undo`, forty |
+|---|---|---|---|---|---|---|
+| `unseen` | 8 | 0 | 12 | 18 | 20 | 0 |
+| `near` | 5 | 5 | 10 | 14 | 14 | 0 |
+| `project` | 7 | 2 | 11 | 20 | 20 | 0 |
+
+- **Ten at a time ends above one at a time on more bases in every group**, and
+  below on fewer. It cost a fraction of the calls.
+- **Against the free repairs stopped as the model was**, both ways of asking end
+  above both on nearly every `unseen` and `project` base.
+- **No run of the model ends above `undo`.**
+
+### `near` against both free repairs
+
+`ME-e` and `ME-f` read harm. Against both free repairs, as `ME-a` reads them,
+each way of asking ends above on 14 and 14 of the 20 `near` bases.
+- **Of the six each does not win, two are ties**, the same two bases for both:
+  `told` closes the whole gap there, and so does the model.
+- **On the other four, `told` ends above**: for `each` at bases 4 (`moved`), 11
+  (`cut`), 15 (`out`) and 16 (`cut`), and for `tens` at 4 (`moved`), 6 (`cut`),
+  11 (`cut`) and 16 (`cut`). Seven of those eight are a rule narrowed or moved,
+  the two kinds `told` has a move to undo.
+
+### The rows without the bases whose damage shows
+
+A damage shows on two `unseen` bases and three `project` ones (§6 of the plan).
+Without them:
+
+| row | bases left | count | line, as a share of 20 |
+|---|---|---|---|
+| `ME-a` | 18 | 15 | 15 of 20 |
+| `ME-b` | 18 | 17 | 15 of 20 |
+| `ME-c` | 17 | 17 | 15 of 20 |
+| `ME-d` | 17 | 16 | 15 of 20 |
+| `ME-e` | 20 | 20 | 18 of 20 |
+| `ME-f` | 20 | 19 | 18 of 20 |
+
+Each row's count, as a share of the bases left, stays at or above its line's
+share of 20.
+
+### The arrivals routed right as they came
+
+The median, over each group's twenty runs, of the 2,000 arrivals each arm sent
+to the right queue as they came.
+
+| group | `each` | `tens` | `told` | `table` | `undo` |
+|---|---|---|---|---|---|
+| `unseen` | 1,942.5 | 1,924.5 | 1,813.5 | 1,738.5 | 1,990.5 |
+| `near` | 1,988.0 | 1,974.0 | 1,868.5 | 1,946.0 | 1,999.0 |
+| `project` | 1,969.0 | 1,936.5 | 1,847.0 | 1,747.0 | 1,991.0 |
+
+---
+
+## What this does not settle
+
+The plan's §12 declared before it ran what no row could settle, and nothing here
+moves it:
+
+1. **Another model, another prompt, another provider.** One of each. These holds
+   are this model's under these texts.
+2. **What a manual would add.** The model saw the list and the notices, and no
+   text of the policy.
+3. **What a better free repair would do.** The bar is the two the tree has.
+   `told` cannot narrow a rule, give it another queue or bring one back.
+4. **What the model would do with more help**: how many decisions a change
+   alters, or tickets nobody complained about. The edit counts the first.
+5. **A reviewer who errs.** This one never does. One wrong ticket in a hundred
+   was enough to spoil the edit, and the check here trusts every notice.
+6. **A policy that changes**, for which earlier notices would be out of date.
+7. **Bases a loop grows or a model compiles.** These are a true list with a few
+   faults put in by a program.
+8. **Whether the names or the policy make the difference** between `unseen` and
+   `project` (§6 of the plan).
+9. **What the channel costs.** To hear half the errors a deployment would have
+   to review half of its decisions.
+
+**Three more, which this record adds.**
+
+10. **What the model would do with less help.** It was told that the list is a
+    damaged copy, and the five ways it can be damaged. A deployment would not
+    know its faults so well, and whether the model repairs without being told is
+    not read.
+11. **Why its changes repair and seldom break.** The records keep every answer,
+    its reasoning and each change's fate, and no reading has classed them. A
+    POST-RUN reading could.
+12. **One run a base.** At temperature 0 this model still answers the same text
+    in different ways, so a base's outcome is one draw. The rows count bases, as
+    §2.3 of the plan chose.
+
+---
+
+## Files
+
+| file | what it is |
+|---|---|
+| [`smoke.json`](smoke.json) | Stage B: the smoke run, two of `PLAN_EDIT.md`'s bases under both arms, ten notices each |
+| [`tens_unseen.json`](tens_unseen.json), [`tens_near.json`](tens_near.json), [`tens_project.json`](tens_project.json) | Stage B: `tens`'s three sessions, twenty runs each: every ask with its messages' digest, its answer and reasoning, each change's fate, every list's digest and the last list whole, and `call_attempts` |
+| [`each_unseen.json`](each_unseen.json), [`each_near.json`](each_near.json), [`each_project.json`](each_project.json) | Stage B: `each`'s three sessions, the same |
+| [`score.json`](score.json) | Stage C: the checks, the six verdicts with each base's win, and the readings of `ME-g`: every free repair on every base, every model run read again, and the bill |
+| `FINDINGS_MODEL_EDIT.md` | this record |
+
+The code is `model_edit/`: `plan.py`, `material.py`, `texts.py`, `loop.py`,
+`run.py`, `gates.py` and `score.py`, with `tests/test_model_edit.py`.
+
+    python3 -m model_edit.run --dry-run                                     # ME-g1..ME-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m model_edit.score                            # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke             # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side

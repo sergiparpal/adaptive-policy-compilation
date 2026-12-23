@@ -187,7 +187,8 @@ since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, and
 since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
 since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
 since 2026-12-10 `family/ask.py`, and since 2026-12-11 `handed/run.py` and
-`handed/ask.py`, all thirty-two below. It
+`handed/ask.py`, and since 2026-12-18 `model_edit/run.py`, all thirty-three
+below. It
 refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
@@ -3067,6 +3068,84 @@ to say that its author had seen them.
 and the suite inside the first check took several times what the drafter had
 measured. Say whether an estimate assumes an idle machine.
 
+**`PLAN_MODEL_EDIT.md` closed on 2026-12-23: at a reported error, a model writes
+the repair, beside two repairs that cost nothing.** Seven signed rows: six
+adjudicated and held, and one reported. Sergi signed §0 on 2026-12-19, before
+any figure it governs existed.
+- **What it asked.** `PLAN_EDIT.md` had set the bar a model has to clear at a
+  reported error: its edit, and the ticket's own row on top. The loops' own
+  model, with reasoning on and no manual, was shown a damaged list, the new
+  notices and the tickets of earlier ones. It was told that the list is a
+  damaged copy, and the ways it can be damaged. A check that reads no truth kept
+  a change only if it put a noticed ticket right and wronged none that was
+  right. It heard forty notices a run at most, under `PLAN_CHANNEL.md`'s channel
+  at coverage 1/2.
+  - **`each`** asks at every notice, and **`tens`** at every tenth, with the ten
+    together.
+  - **The bases** are three groups of twenty: new policies of
+    `PLAN_SENSITIVITY.md`'s family with six damages and with one, shown under
+    queue names that say nothing, and copies of the hidden policy with six. One
+    run a base.
+  - **Beside them**, `PLAN_EDIT.md`'s edit and the ticket's own row ran again on
+    the same bases, at no cost, with a reference that knows the damages.
+  - **Every row reads the traffic**, as `PLAN_EDIT.md`'s did.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_model_edit/FINDINGS_MODEL_EDIT.md`, and `STATUS.md` indexes its
+  figures.
+- **What spent.** Stage C is free and reproduces from the committed records.
+  Stage B spent: its records are guarded, and a re-run neither overwrites them
+  nor gives the same answers back, so a paid session does not start without
+  Sergi asking for it.
+- **The gate.** Both writers in `model_edit/` refuse while the plan carries a
+  blank signature line. The gate reads `PLAN_MODEL_EDIT.md` and no other plan,
+  and counts every such line.
+- **What it calls.** `edit/`, `sensitivity/`, `placement/`, `reasoned_loop/`,
+  `corrections/`, `authorship/`, `reuse/` and `rung2/` are called by it, with
+  their callees, and not edited. Its asker is `corrections/ask.py`'s at-once
+  asker, unchanged, with `placement/`'s pin.
+- **It hands the model the reviewer's queue by `PLAN_CORRECTIONS.md`'s one
+  route**, and no manual. Its three modules on the model's path are watched as
+  the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m model_edit.run --dry-run                                         # ME-g1..ME-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m model_edit.score                                # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke                 # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side
+
+**A model that writes the repair beats both free repairs, on policies it had
+never met and on the hidden one's copies, asked at every notice or ten at a
+time** (`ME-a` to `ME-d` hold, `ME-b` the bet). **Where one thing was wrong it
+almost never harmed** (`ME-e` and `ME-f` hold), which the edit could not. That
+is a model told how its list is damaged, under a reviewer who never errs. A plan
+that carries the claim further should take one of the two away.
+
+**A mechanism read in one protocol did not carry to this one.** §0 expected the
+model asked at every notice to nest its draft in the rule that decided, as it
+had in `PLAN_REPORTED.md`'s loop, and four of its six expectations failed. A
+plan that bets on a mechanism from another protocol should say in §0 what its
+own protocol changes.
+
+**Blind stand-ins price a line, not a model.** §0's stand-ins guessed blindly,
+and said what each line asks of a repairer. The model's changes seldom broke
+what was right. Read a stand-in's table as a line's demand, never as a forecast.
+
+**It wrote few damaged rules back as they were**, and repaired with rules of its
+own. Why its changes repair and seldom break, no reading has classed: the records
+keep every answer, its reasoning and each change's fate.
+
+**A ceiling priced at listed rates runs under the bill.** The sessions were
+billed above §2.6's rates, as the smoke run had been. A plan whose ceiling is
+tight should price it at the smoke run's bills.
+
+**Its sessions were launched by the agent, as §2.6 let Sergi choose.** A
+supervisor ran them one at a time, four runs at a time inside each, committed
+each record alone through the hook, and pushed nothing. No session met a refusal
+for the rate or an outage. Stage C ran detached from the agent's harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -3079,7 +3158,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py` through that subclass, unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -3178,7 +3257,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `decided/ask.py`, and since 2026-12-02, `reported/run.py`, and since 2026-12-03,
 `default/ask.py`, and since 2026-12-05, `missing/run.py`, and since 2026-12-09,
 `reviewer/ask.py`, and since 2026-12-10, `family/ask.py`, and since 2026-12-11,
-`handed/run.py` and `handed/ask.py`.
+`handed/run.py` and `handed/ask.py`, and since 2026-12-18,
+`model_edit/run.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 
