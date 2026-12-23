@@ -5127,6 +5127,19 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    errs. What it adds inside a loop, beside a manual, or under a reviewer who
    errs, is not read.
    [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md).
+   **[NOTE 2026-12-23, later] Why its changes repair and seldom break, read
+   POST-RUN.** As tried on the list each came to, the changes the check let in
+   broke 0.408 of what they repaired, and the last lists owe 0.096 of that
+   breakage: later changes put the rest right again, where no ticket arrives
+   nearly as much as where one does. What the check refused would have broken 0.130 of
+   what it let in. The model repaired mostly with rules nested in a rule of
+   another queue, at every kind of damage but a moved rule, and its replacements
+   found the damaged rule 208 times in 982. Six of nine clauses frozen on the
+   smoke run held, and the bet failed. So the model seldom breaks in the end
+   because its changes churn and the churn ends mostly right, under forty
+   notices from a reviewer who never errs.
+   [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
+   *Why its changes repair and seldom break*.
 
 ---
 
