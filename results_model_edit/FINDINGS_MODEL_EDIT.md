@@ -59,12 +59,19 @@ first left free.
 [`missed.json`](missed.json) is the POST-RUN reading of two things the second
 left free, beside the hand codes it reads, [`hand_pilot.json`](hand_pilot.json)
 and [`hand_codes.json`](hand_codes.json).
-- **It was written from `65827e5`**, on the reading's branch: the commit that
+- **It was written from `65827e5`**, on the branch of #381: the commit that
   adds the held-out sample's hand codes. The reading and its expectation came in
-  `616bc88`, and the pilot's codes in `0f1cf3b`.
+  `616bc88`, and the pilot's codes in `0f1cf3b`. On `main` those three commits
+  are `b598da0`, `286bee5` and `767ea3f`, each with the same subject, tree and
+  `git patch-id --stable`.
 - **Its code digest is `17d56b44191e27b9`**, because `model_edit/missed.py` was
   added. `code_dirty` is false in all three, and `git_dirty` is true for the
-  same placeholders.
+  same placeholders. The digest is the same at #381's last commit on `main`,
+  `2710b94`: no file it reads changed between them.
+- **The reading, its records and the section below** reached `main` in #381,
+  merged by rebase on 2026-12-24 at Sergi's word. GitHub's auto-merge merged it
+  on the first green `ci-complete`, and the other run's passed two minutes
+  later.
 
 **This record owns every figure in it.**
 
@@ -1122,15 +1129,18 @@ run, and what the nest reading's codebook misses. This reading answers them on
 the records, and on reasonings read by hand. It spends nothing.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m model_edit.missed`, on
-2026-12-23, from `65827e5` with its code clean, on the reading's branch.
+2026-12-23, from `65827e5` with its code clean, on the branch of #381. On
+`main` that commit is `b598da0`.
 - **The commits.** `616bc88` carries the reading and its expectation, written
-  on the development sets. It was committed before reading 1 ran on its
-  held-out sessions, before any held-out sheet was written, and before any
-  held-out reasoning was read by hand. Nothing was added to the module after it.
+  on the development sets; on `main` it is `286bee5`. It was committed before
+  reading 1 ran on its held-out sessions, before any held-out sheet was
+  written, and before any held-out reasoning was read by hand. Nothing was
+  added to the module after it.
   - **The pilot's hand codes were committed alone**, as `0f1cf3b`, and the
-    held-out sample's as `65827e5`. Each was written by the module from the
-    commit before it.
-  - **The record was committed alone**, as `0f777df` on the same branch.
+    held-out sample's as `65827e5`. On `main` they are `767ea3f` and
+    `b598da0`. Each was written by the module from the commit before it.
+  - **The record was committed alone**, as `0f777df` on the branch of #381. On
+    `main` that commit is `7a7c8bf`.
 - **Its `_env` says `git_dirty`**, for the sandbox's empty placeholders in the
   repository's root, untracked. `code_dirty` is false in it and in both files of
   hand codes, and the code digest is `17d56b44191e27b9` in all three.
@@ -1317,8 +1327,8 @@ The codebook beside each coding:
 ### The expectation
 
 Written in the module's docstring on the development sets, and committed in
-`616bc88` on the reading's branch. It is not signed, and it is on no
-scoreboard.
+`616bc88` on the branch of #381, `286bee5` on `main`. It is not signed, and it
+is on no scoreboard.
 
 | clause | reading | |
 |---|---|---|
