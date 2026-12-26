@@ -1,12 +1,13 @@
 # PLAN_SELFCHECK — at a reported error, an edit with no model that checks itself against its own log
 
-**Status: drafted by Claude on 2026-12-26, unsigned.** Under hard rule 2 of
+**Status: drafted by Claude on 2026-12-26, unsigned.** Sergi accepted §2's
+choices as drafted on the same day, before the package was written. The package
+is written next, and its blocking checks are run before the signature. §0 then
+gains a dated *What writing the package showed*. Under hard rule 2 of
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored
-and no record is written until Sergi has signed §0.** The signature has to land
-before any figure named here exists, in its own commit, staged by name. Nothing
-here costs a call, and §9 says why the gate binds anyway. **The package is not
-written yet**: it comes after Sergi has read §2's choices, and before the
-signature.
+and no record is written until Sergi has signed §0**, before any figure named
+here exists, in a commit of its own, staged by name. Nothing here costs a call,
+and §9 says why the gate binds anyway.
 
 **This plan exists because `PLAN_EDIT.md`'s edit breaks what nobody complains
 about.**
