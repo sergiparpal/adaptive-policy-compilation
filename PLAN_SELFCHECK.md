@@ -2,9 +2,9 @@
 
 **Status: drafted by Claude on 2026-12-26, unsigned.** Sergi accepted §2's
 choices as drafted on the same day, before the package was written. The package
-is written next, and its blocking checks are run before the signature. §0 then
-gains a dated *What writing the package showed*. Under hard rule 2 of
-`CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored
+was written next, and its blocking checks passed that evening, all but the
+signature. §0 says, dated, *what writing the package showed*. Under hard rule 2
+of `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored
 and no record is written until Sergi has signed §0**, before any figure named
 here exists, in a commit of its own, staged by name. Nothing here costs a call,
 and §9 says why the gate binds anyway.
@@ -251,6 +251,23 @@ auditable.**
   notes, which give its arms and lines. Its rehearsal's figures were not opened.
 - **The code**: `edit/`, `model_edit/material.py`, `channel/plan.py` and
   `reuse/plan.py`'s gate.
+- **What writing the package showed, on 2026-12-26.** No arm has run on any of
+  the twenty new policies. **No row, line, weight, arm or expectation moved.**
+  - The package was written anew, and `SC-g1` to `SC-g3` passed. On the
+    rehearsal's starts, with `told` and `table` read from `PLAN_EDIT.md`'s
+    record, it gave the figures of the tables above: 287 were compared as
+    printed, and none differs.
+  - **The stage was tried end to end on two policies already spent**,
+    `PLAN_EDIT.md`'s 3 and 8, in place of the twenty, and its file is no record
+    of the plan. It printed the rows over those two, a part of the rehearsal:
+    `SC-a` 27 of 30, `SC-b` 0.3021, `SC-c` 3 of 6, `SC-d` +0.0271, `SC-e`
+    +0.0191, `SC-f` +0.0308 and `SC-g` +0.0097.
+  - **Two readings of `SC-h` were worded so that they have one value** (§8).
+    What each quarter's edits broke became what stands broken at the end of each
+    quarter, since a later edit can undo what an earlier one broke. Harm where
+    no silent pass was logged became harm at tickets that never arrive.
+  - §3 says how the coin's seed names the rehearsal's bases, and §7 which draws
+    its checks run and what else they hold.
 
 **What the drafter expects, written down so the scoreboard can score it.**
 **`SC-a`, `SC-d`, `SC-e`, `SC-f` and `SC-g` hold; `SC-b` and `SC-c` are
@@ -310,14 +327,15 @@ and loses (*beaten*).
 - **81 of the 100 bases with one damage lose less than a tenth of the traffic.**
   Those are the ones `PLAN_EDIT.md`'s edit gambled on.
 
-**The cost.** Zero calls, and a machine's time. The rehearsal played the six
-arms it first had on 612 starts, in 16 minutes on 13 processes, beside other
-work on the same machine. The stage has 5,460 runs: seven new arms, and `told`
-and `table` each under three reviewers, on 420 starts. By the seconds the
-rehearsal and `PLAN_EDIT.md`'s record give each arm, they are 26,000 seconds of
-one processor, some 35 minutes on 13. With the suite, the rehearsal again
-(`SC-g2`) and every final list installed in a fresh engine, about an hour and a
-half. It is to be measured with the package written, before signature.
+**The cost.** Zero calls, and a machine's time. **Measured with the package
+written, on 2026-12-26**: the dry run took 21 minutes on 13 processes, with the
+suite beside it and other work on the same machine. The stage has 5,460 runs:
+seven new arms, and `told` and `table` each under three reviewers, on 420
+starts. By the seconds the rehearsal and `PLAN_EDIT.md`'s record give each arm,
+they are 33,000 seconds of one processor, some 50 minutes at the dry run's pace.
+The checks run first, so the stage takes about an hour and a quarter in all.
+That outlives a background command of the agent's harness, so it is launched
+detached from it.
 
 ---
 
@@ -402,7 +420,9 @@ the coin:                 f"PLAN_SELFCHECK/coin/{i}/{level}/{k}"
 ```
 
 The rehearsal's bases, reviewers and recorded compiles keep that plan's own
-seeds, because they are its bases.
+seeds, because they are its bases. **The coin's seed is this plan's there too**,
+with the base's name in `PLAN_EDIT.md` where `i` stands: an index, `hidden/{j}`
+or a compile's identifier, whose missing level is written `None`.
 
 **A ticket's row** is a rule that holds one combination and no more. **The rules
 alone** are the list without its tickets' rows, decided as any list is.
@@ -582,8 +602,8 @@ figure exists**.
   and held to the drafter's by what it decides.
   - **With the check off it is `told`**: the same list, rule by rule, after the
     same notices, as `edit/editor.py` leaves, on the hidden policy's first two
-    copies at each level, under the true reviewer and the one who errs at one
-    ticket in 100.
+    copies at each level, the first in draw 1 and the second in draw 2, under
+    the true reviewer and the one who errs at one ticket in 100.
   - **With a coin that never falls it is `table`**: the same decision at every
     point and every arrival.
   - **On the rehearsal's bases** the seven new arms' final lists give the digest
@@ -593,13 +613,17 @@ figure exists**.
     the four recorded compiles, whose level is null.
   - **A plain version chooses the same.** It shares no code with the check,
     keeps the log as a plain list and installs every candidate in a fresh rung 2
-    engine. On the hidden policy's first copy at each level, under both
-    reviewers, it ends with the same list after the first 14 notices.
+    engine. On the hidden policy's first copy at each level, in draw 1 and under
+    both reviewers, it ends with the same list after the first 14 notices, and
+    has refused as many placements.
 - **SC-g3 — What must hold does, and the check reads no truth.** On the hidden
   policy's first copy at each level, every arm run whole:
   - every final list, installed in a fresh rung 2 engine, decides every point as
     the stage read it;
   - every noticed ticket ends decided as its notice says;
+  - `table` breaks nothing under the true reviewer;
+  - `told`, under the true reviewer and the one who errs at 1 in 100, ends as
+    the package's own loop does with the check off;
   - the module that holds the check names no truth and no weight, in a name or
     in a string literal, as `ED-g3` reads `edit/editor.py`.
 - **SC-g4 — The signature**, §9.
@@ -620,13 +644,21 @@ it has come back. Then:
 2. `SC-a` to `SC-g`, each with its label.
 
 **What stops it.** A final list that a fresh rung 2 engine decides otherwise, or
-a run that breaks what `SC-g3` asks, is an instrument failure and not a row.
+a run that breaks what `SC-g3` asks, is an instrument failure and not a row. The
+rehearsal's runs are held to the same.
 
 **What the record keeps.** What `PLAN_EDIT.md`'s kept for each base and each
-run, a run to a line, and four counts more: the silent passes logged, the
-placements the check refused, the notices at which it left only the ticket's
-row, and the silent passes its edits turned. Shares that a row reads are kept
-as exact fractions, with their decimals beside them.
+run, a run to a line, and more:
+- five counts of the check: the silent passes logged, the placements that
+  counted before it, those it refused, the notices at which it left only the
+  ticket's row, and the silent passes its edits turned, less those they won
+  back;
+- each coin's `p`;
+- of what a run broke, the part at tickets that never arrive;
+- what stood broken at the end of each quarter of the arrivals.
+
+Shares that a row reads are kept as exact fractions, with their decimals beside
+them.
 
 **SC-h, reported:**
 
@@ -637,12 +669,15 @@ as exact fractions, with their decimals beside them.
   err.
 - **`SC-d` to `SC-g` at three and at six damages.**
 - **What each arm repairs and what it breaks**, and how much of what it breaks
-  no notice ever touched and no silent pass was ever logged at.
+  lies at tickets no notice ever touched, and at tickets that never arrive.
+  Every arrival brings a notice, or is logged, or is served by its ticket's row,
+  so the second is the harm no log could see.
 - **By kind of damage**, at one damage, for every arm.
 - **What the check costs in rows**: how many notices end in a row, and how many
   arrivals are routed right as they came.
-- **When in the run the harm comes**: what is broken by the edits accepted in
-  each quarter of the arrivals. The log is empty at the start (§6.2).
+- **When in the run the harm comes**: what stands broken at the end of each
+  quarter of the arrivals. The log is empty at the start (§6.2). `table` and the
+  slowest arm, `told` under the reviewer who errs at 1 in 20, are left out.
 - **`weighs_1` and `weighs_7`**, the check under a wrong belief of the coverage.
 - **The rehearsal's bases and the four recorded compiles**, as this package
   measures them, so that §0's figures have an owner.
@@ -675,7 +710,7 @@ pinned by tests:**
   = 1/100`.
 - **The digests** of §7, and §1's counts.
 
-**The layout**, to be built before signature so that the checks can run first.
+**The layout**, built before signature so that the checks could run first.
 The naming is Sergi's to overrule:
 
 ```
