@@ -114,7 +114,7 @@ under the reviewers who err.
 | **SC-g** | **Under that reviewer too, it is worth a point more than the rows.** | the same, `checked_100` less `table`, both told by the reviewer who errs at one ticket in 100 | **≥ 0.01** | **< 0.01** |
 | **SC-h** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm, level and surface; the kinds of damage; what each run repairs and breaks; the rows it leaves; when the harm comes; the check with another weight; the rehearsal's bases and the four recorded compiles | — | — |
 
-**Signed by Sergi: ______________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-26)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when
 leaving out one policy, with all its bases and runs, would turn it.
