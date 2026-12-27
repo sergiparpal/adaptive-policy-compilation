@@ -3255,6 +3255,80 @@ beside a check should say in §0 which of the two it matches.
 agent's harness. The signature was committed alone, and the stage ran from that
 commit.
 
+**`PLAN_DRIFT.md` closed on 2026-12-28: at a reported error, the edit with no
+model when the policy changes, and when the reviewer misreads a rule.** Ten
+signed rows: nine adjudicated, five held and four refuted, and one reported.
+Sergi signed §0 on 2026-12-27, before any figure it governs existed.
+- **What it asked.** `PLAN_EDIT.md`'s edit defends every notice it heard, and
+  `PLAN_SELFCHECK.md`'s every decision nobody reported. This plan ran both
+  where those memories are wrong, on twenty new policies of
+  `PLAN_SENSITIVITY.md`'s family, under `PLAN_CHANNEL.md`'s channel at coverage
+  1/2, three draws a base.
+  - **The policy changes.** At arrival 1,000 of 2,000 one of its rules is left
+    out, narrowed, widened, given another queue or moved. The runs start from
+    the old policy's list with six known damages, or from that list as it was.
+  - **The reviewer misreads one rule** all through the run, beside a reviewer
+    who errs at as many arrivals, scattered.
+  - **Beside the two edits** stand the edit without a memory, both with
+    memories that empty at the change or keep the last 500 arrivals, and the
+    tickets' own rows.
+  - **Every row reads the traffic**, as `PLAN_EDIT.md`'s did.
+- **Where it is written up.** The record is `results_drift/FINDINGS_DRIFT.md`,
+  and `STATUS.md` indexes its figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_DRIFT.md` and no other plan, and counts every such
+  line.
+- **What it calls.** `edit/`, `selfcheck/`, `model_edit/material.py`,
+  `channel/`, `manual/`, `sensitivity/`, `erring/`, `rung2/` and `reuse/` are
+  called by it and not edited. `drift/loop.py` names no truth, and a test pins
+  it. Every final list the stage reads is installed into a fresh rung 2 engine
+  first.
+
+The first command is blocking and writes nothing:
+
+    python3 -m drift.score --dry-run          # DR-g1..DR-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m drift.score   # DR-a to DR-i, the readings of DR-j
+
+**When the policy changes under a damaged base, the edit goes on gaining**
+(`DR-a` holds), **and its memory of notices is worth keeping** (`DR-b` holds).
+Neither emptying that memory at the change nor a window over it pays its line
+(`DR-c` refuted, thin, the bet, and `DR-d` refuted). What forgetting gains where
+the policy changed, it loses elsewhere, where the old notices were still holding
+edits back.
+
+**A list that was right cannot be left to the edit alone when its policy
+changes** (`DR-e` refuted). It learns nearly all of the change, and breaks what
+nobody complains about, as where one thing is wrong.
+
+**The check that made the edit safer is what holds it back when the policy
+moves** (`DR-h` holds), **and a window is enough to free it** (`DR-i` holds).
+The log takes the old policy's silence for evidence against the new one, and the
+checked edit learns about half of the change. A plan that gives a repair a
+memory should say in §0 how that memory ends. The free control for a plan whose
+policy can move is the checked edit with a window, which no row banded.
+
+**A misread rule costs less than as many scattered errors** (`DR-f` holds), and
+the edit still leaves too many runs below their base (`DR-g` refuted). It learns
+the mistake, and the check does not stop it, since several notices in one region
+are what the check trusts. A plan that brings a reviewer who errs should say in
+§0 how the errors fall.
+
+**A median that falls between two halves is thin by build.** Half of the
+policies gained from forgetting and half lost, and `DR-c` read the gap between
+them. A plan that bands a median over few policies should say in §0 what a split
+in halves means, or band how many gain.
+
+**A row can be chosen on a rehearsal, if the plan says so.** `DR-i` was added
+for what its arm had done on policies already spent. §0 and the scoreboard say
+it. Its hold says that the reading carries to new draws of the same family, and
+nothing more.
+
+**Its stage was launched by the agent, at Sergi's word**, detached from the
+agent's harness. The signature was committed alone, and the stage ran from that
+commit. The machine was shared with another project's work, and the stage took
+longer than §1 had measured.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17

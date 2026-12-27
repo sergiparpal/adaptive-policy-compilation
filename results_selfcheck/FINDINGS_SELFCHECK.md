@@ -810,6 +810,11 @@ with its record.
    trusts several notices in one region over one alone, so a reviewer who
    misreads a rule would be believed (§6.4 of the plan). And a log of silent
    passes would hold old answers.
+   **[NOTE 2026-12-28] Both asked since**, by `PLAN_DRIFT.md`, on twenty other
+   policies of the family. The check did believe a misread rule. Its log did
+   hold it back when the policy changed, and a window of 500 arrivals freed it
+   ([`results_drift/FINDINGS_DRIFT.md`](../results_drift/FINDINGS_DRIFT.md)). No
+   verdict here moves.
 4. **A channel whose coverage nobody knows**, beyond `weighs_1` and `weighs_7`,
    and one that hears late.
 5. **Bases a model compiles or a loop grows.** Damaged lists are neither. The

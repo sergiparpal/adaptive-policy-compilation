@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 27, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 28, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -229,8 +229,12 @@ struck in place. **An edit with no model that checks itself against its own
 log closed on December 27, 2026**: `PLAN_SELFCHECK.md`, eight signed rows,
 five held, two refuted and one reported, written up in `results_selfcheck/`.
 The item it answers is struck in place. Two more of `PLAN_EDIT.md`'s section
-carry a note, and one of `PLAN_MODEL_EDIT.md`'s. This is a list of things not
-done, none of them developed and in no order of precedence.
+carry a note, and one of `PLAN_MODEL_EDIT.md`'s. **Both edits when the policy
+changes, and when the reviewer misreads a rule, closed on December 28, 2026**:
+`PLAN_DRIFT.md`, ten signed rows, five held, four refuted and one reported,
+written up in `results_drift/`. The two items of `PLAN_EDIT.md`'s section it
+answers are struck in place, and four elsewhere carry a note. This is a list of
+things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -240,6 +244,25 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The edit with no model when the policy changes, and when the reviewer
+  misreads a rule.** December 28, 2026, `PLAN_DRIFT.md`, zero calls.
+  `PLAN_EDIT.md`'s edit defends every notice it heard, and `PLAN_SELFCHECK.md`'s
+  every decision nobody reported. One rule of the policy changed halfway through
+  the arrivals, over a base with six damages and over the old policy's own list.
+  In another case the reviewer misread one rule all through the run. Both edits
+  ran whole, and with memories that forget, on twenty new policies of the same
+  family.
+  - **From a damaged base a change is no reason to stop the edit**, and its
+    memory of notices is worth keeping whole.
+  - **From a list that was right the edit alone ends too many runs below it.**
+    The check alone stops that and learns about half of the change, because it
+    takes the old policy's silence for evidence. With a window on both memories
+    it learns most of it, and no run ended below its base.
+  - **A misread rule costs less than as many scattered errors.** The edit learns
+    the mistake, checked or not, and breaks elsewhere about what it breaks without
+    one.
+
+  What it leaves is in its own section below. `results_drift/`.
 - **An edit with no model that checks itself.** December 27, 2026,
   `PLAN_SELFCHECK.md`, zero calls. `PLAN_EDIT.md`'s edit broke what nobody had
   complained about, and its record asked for a check first. The edit was given a
@@ -910,6 +933,80 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_DRIFT.md` opens and does not resolve
+
+Closed December 28, 2026, at zero calls. It ran `PLAN_EDIT.md`'s edit and
+`PLAN_SELFCHECK.md`'s checked one in two cases that both records had left open.
+In the first, one rule of the policy is left out, narrowed, widened, given
+another queue or moved at arrival 1,000 of 2,000, over 1/20 to 1/4 of the
+traffic. In the second, the reviewer misreads one rule all through the run,
+beside a reviewer who errs at as many arrivals, scattered.
+
+It ran on twenty new policies of `PLAN_SENSITIVITY.md`'s family. From a base
+with six damages nearly every run ended above the list the edit had at the
+change. From the old policy's own list one run in four ended below it. Forgetting
+the old notices was worth less than its line. Forgetting the old silence was
+worth three times its line to the checked edit, and a window that does not know
+when the policy changed did nearly as well as emptying the log on the day. The
+misread rule cost less than the scattered errors, and the edit learnt it whole.
+What that leaves:
+
+- **The checked edit with a window, left to run.** Where the policy changed it
+  ended above its base in every run here. On the rehearsal's policies it had
+  ended below in a few runs from the damaged bases and in none from the right
+  ones. No row banded it, and both sets of policies are spent for it. With no
+  change it still ended a few runs below bases with six damages, and nobody has
+  read it with one damage, where the checked edit alone missed its line. Free,
+  with its own plan and on other policies.
+- **How long the window should be.** 500 arrivals is a quarter of the run and
+  was not chosen by looking. A shorter one learns a change sooner and checks
+  less. Free, and a plan.
+- **When a policy has changed.** No arm tries to notice. After a change the
+  notices land where silence had been, and the check counts both already. An
+  edit that emptied its log on that sign could be set beside the window. Free,
+  and a plan.
+- **A change that is small, gradual or one of several.** The smaller changes
+  were the harder ones to leave to the edit from a right list: what it breaks
+  elsewhere did not shrink with them. Free, and a plan.
+- **A reviewer who learns of the change late.** Here they name the new queue
+  from the first arrival after it. One who goes on naming the old one for a
+  while is a misreading that ends. A window forgets it afterwards, and a whole
+  memory does not. Free, and a plan.
+- **What defends a list from a misread rule.** Neither memory does, and the
+  check trusts it, since several notices in one region are what it weighs. A
+  second reviewer, or one question about the region before a broad change, is
+  another lever. Free here with the hidden policy's answers, and a plan.
+- **A model's repairs when the policy changes.** `PLAN_MODEL_EDIT.md`'s model is
+  shown the tickets of earlier notices, and its check keeps a change only if it
+  wrongs none of them. An old answer would refuse the right change. The free arm
+  to set beside it is the checked edit with a window. Calls, and a plan.
+- **Why forgetting the notices helped half of the policies and hurt the rest.**
+  How many answers were old does not part them. The record keeps where each
+  run's harm lies, and not its path. Free, POST-RUN.
+
+Lessons it leaves:
+
+- **A memory that defends what was right defends what was right before.** The
+  check's log made the edit safer on a policy that stays, and held back about
+  half of what it had to learn on one that moves. A plan that gives a repair a
+  memory should say in §0 how the memory ends.
+- **The two memories do not forget alike.** Dropping old notices freed the edit
+  to undo its own repairs elsewhere, and cost what it gained. Dropping old
+  silence cost far less than it gave. Read what each memory protects before setting one
+  window for both.
+- **A median that falls between two halves is thin by build.** Half of the
+  policies gained from forgetting and half lost, some by several points, and the
+  row read the gap between the halves. A plan that bands a median over few policies
+  should say in §0 what a split in halves means, or band how many gain.
+- **A reviewer's error counts by its shape.** As many wrong names cost more
+  scattered than in one region. A plan that brings a reviewer who errs should
+  say which kind, and give both where it can.
+- **A row chosen on a rehearsal is worth a replication.** `DR-i` was added for
+  what the rehearsal had shown. It held, near the lower edge of what the
+  rehearsal's own draws had given. The scoreboard says so beside the thread.
+
+---
+
 ## What `PLAN_SELFCHECK.md` opens and does not resolve
 
 Closed December 27, 2026, at zero calls. It gave `PLAN_EDIT.md`'s edit a log of
@@ -1043,13 +1140,19 @@ What that leaves:
   policies: it keeps what stands broken at the end of each quarter of the
   arrivals, for this edit too. More stands after the first than at the end. It
   does not keep at which rules.
-- **A reviewer who errs by region.** Here each ticket is misread or not on its
+- ~~**A reviewer who errs by region.** Here each ticket is misread or not on its
   own. One who misreads a rule errs the same way wherever it applies, and the
-  edit's memory would defend the mistake. Free. A plan.
-- **A policy that changes.** The memory would hold old answers. The review that
+  edit's memory would defend the mistake. Free. A plan.~~ **Asked on December
+  28, 2026, by `PLAN_DRIFT.md`, and free** (`results_drift/`). The edit learns
+  the mistake, and it costs less than as many scattered errors (`DR-f` holds).
+- ~~**A policy that changes.** The memory would hold old answers. The review that
   led to the plan read it once, on the hidden policy, and the edit ended worse
   than leaving the base alone (§0 of the plan). It needs a way to forget. Free
-  for the edit, and a plan.
+  for the edit, and a plan.~~ **Asked by the same plan, and free.** From a base
+  with six damages the edit goes on gaining with its memory whole (`DR-a` and
+  `DR-b` hold), and forgetting old notices does not pay a point (`DR-c` and
+  `DR-d` refuted). From a list that was right it needs the check, and the check
+  needs a window (`DR-i` holds).
 - **The traffic, for the older records.** Every rung 2 base on record can be read
   on it at zero calls. It answers what the corpus estimates, without the corpus's
   sampling. Free, POST-RUN.
@@ -1153,6 +1256,8 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
   `PLAN_SELFCHECK.md`'s edit reads what nobody complained about before each
   change, and where much is wrong it stood up to a reviewer who errs at one
   ticket in a hundred.
+  **[NOTE 2026-12-28] And the kind of error matters.** As many errors held in
+  one rule cost that free arm less than scattered ones (`PLAN_DRIFT.md`).
 - **Inside a loop, or beside a manual.** The plan's own next question. A base a
   loop grew, or one a model compiled, has faults no program put there. Calls,
   and a plan.
@@ -1250,6 +1355,9 @@ labels and without. What that leaves:
 - **Drift under a manual that lags.** The gap here is fixed. A policy that
   moves under the manual is the technical review's item, still not run. Calls,
   and a plan.
+  **[NOTE 2026-12-28] Its free half has run**, with no manual and no loop:
+  `PLAN_DRIFT.md` moved the policy under an edit with no model. The arm to set
+  beside a loop is the checked edit with a window.
 - **A trigger that does not read the truth.** The channel reads the label, as
   every channel loop's, at a rate of one half. A reviewer who errs, or who
   notices late, is not here. Calls.
@@ -5660,6 +5768,8 @@ its critique was already this file's:**
   leaves one threshold vague, compiled once, and a loop that learns from
   corrections. Told the true queue or what the base decided, it closed the gap
   in every run. Drift itself has still not run.
+  **[NOTE 2026-12-28]** `PLAN_DRIFT.md` ran drift without a model or a manual.
+  Under a manual that keeps the old policy it has still not run.
 - **The rarest queue under the two first-call texts.** `WR-b` cannot tell the
   text from the period: the control arm went from a fifteenth of the queue to
   all of it between periods, under the same draws. The review proposed asking
@@ -7307,6 +7417,9 @@ too, in part, by `PLAN_FAMILY.md`: see its item below.
 
 - Novelty rung: new attributes or values halfway through the corpus
 - Concept drift: the hidden policy changes at t=N/2 -> does it retire rules?
+  **[NOTE 2026-12-28] Run in part by `PLAN_DRIFT.md`**, for an edit with no
+  model and on twenty other policies. That edit retires no rule: it widens one
+  and places it. A loop under a policy that changes has still not run.
 - Inexpressibility -> measure regret vs. the best representable policy
 - Empirical impasse: parameterized feedback channel (coverage, delay, noise).
   **Partially done** in rung 4, in offline mode and with a fourth parameter —
