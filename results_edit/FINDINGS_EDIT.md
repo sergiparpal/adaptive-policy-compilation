@@ -717,7 +717,16 @@ here moves it. Items 5 and 9 add to it.
 3. **Errors that hold across a region.** The reviewers here err ticket by
    ticket. One who misreads a rule would err the same way wherever it applies,
    and the memory would defend the mistake.
+   **[NOTE 2026-12-28] Asked since**, by `PLAN_DRIFT.md`, on twenty other
+   policies of the family. The edit learnt the mistake, and it cost less than as
+   many scattered errors
+   ([`results_drift/FINDINGS_DRIFT.md`](../results_drift/FINDINGS_DRIFT.md)). No
+   verdict here moves.
 4. **A policy that changes.** A memory of notices would hold old answers.
+   **[NOTE 2026-12-28] Asked since**, by the same plan. From a base with six
+   damages this edit went on gaining, and forgetting old notices did not pay its
+   line. From a list that was right it ended too many runs below it. No verdict
+   here moves.
 5. **Another edit.** One that can narrow a rule, change its queue or bring one
    back would match the damages better. One that checks itself against its own
    log was tried on the hidden policy before the signature, and left for a plan
