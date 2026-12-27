@@ -1,5 +1,43 @@
 # PLAN_DRIFT — at a reported error, an edit with no model, when the policy changes and when the reviewer misreads a rule
 
+> **[CLOSED 2026-12-28] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-27, before any figure of its rows existed. The stage ran once, that
+> night, launched by the agent at his word, and the nine rows were read from it.
+> - **`DR-a`, `DR-b`, `DR-f`, `DR-h` and `DR-i` hold**, none of them thinly.
+> - **`DR-c`, `DR-d`, `DR-e` and `DR-g` are refuted**, `DR-c` thinly. `DR-c`'s
+>   refutation was the drafter's bet.
+> - `DR-j` is reported.
+>
+> **The figures are owned by
+> [`results_drift/FINDINGS_DRIFT.md`](results_drift/FINDINGS_DRIFT.md)**, and no
+> result is to be read off this file. The rehearsal's figures in §0 are of
+> policies already spent, and stand as what the drafter had seen. The scoreboard
+> is in [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, these outcomes apply.**
+> - **Only the first of `DR-a` and `DR-e` holds**, so the edit is worth having
+>   where much was wrong already, and a list that was right needs something
+>   else.
+> - **Neither way of forgetting the notices pays**, so that memory stays whole.
+> - **The log has to be emptied, and a plain window does it.** The free control
+>   for a policy that can move is the checked edit with a window.
+> - **Errors that hold together cost less than scattered ones**, and a paid plan
+>   that wants a reviewer who errs should take that kind.
+>
+> **The nine verdicts were the ones §0 expected.** It had rehearsed every arm on
+> policies of the same family, so that says the reading carries to new draws.
+> Two things went otherwise than this file argues, and the findings give both.
+> - **`DR-c` is thin.** In §0's rehearsal no single policy turned it. Here half of
+>   the policies gained from forgetting and half lost, and leaving out any one of
+>   several turns it.
+> - **The stage took longer than §1 measured**, on a machine shared with other
+>   work.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-27. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-27, unsigned.** Sergi asked for the draft
 that day, and on the same day accepted §2's choices as drafted, `DR-i` included,
 before the package was written. The package was then written, and its blocking
