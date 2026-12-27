@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 23, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 27, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -223,8 +223,14 @@ seven signed rows, six held and one reported, written up in
 `results_model_edit/`. Two items of `PLAN_EDIT.md`'s section carry a note.
 **One thing it left free was read POST-RUN the same day**, and the item it
 answers is struck in place. **Three more were read POST-RUN the same day
-too**, and the three items they answer are struck in place. This is a list of
-things not done, none of them developed and in no order of precedence.
+too**, and the three items they answer are struck in place. **The last two
+were read POST-RUN the same day as well**, and the two items they answer are
+struck in place. **An edit with no model that checks itself against its own
+log closed on December 27, 2026**: `PLAN_SELFCHECK.md`, eight signed rows,
+five held, two refuted and one reported, written up in `results_selfcheck/`.
+The item it answers is struck in place. Two more of `PLAN_EDIT.md`'s section
+carry a note, and one of `PLAN_MODEL_EDIT.md`'s. This is a list of things not
+done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -234,6 +240,24 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **An edit with no model that checks itself.** December 27, 2026,
+  `PLAN_SELFCHECK.md`, zero calls. `PLAN_EDIT.md`'s edit broke what nobody had
+  complained about, and its record asked for a check first. The edit was given a
+  log of the arrivals it had decided in silence. It refuses a change that would
+  turn more than three of them for each notice it puts right, the number the
+  channel's coverage gives, and leaves the ticket a row of its own. It ran on
+  twenty new policies of the same family, beside the edit alone, the tickets'
+  rows and the edit accepted as often by a coin.
+  - **It stops most of the harm at no cost in repair**, and the log is what does
+    it: a coin that refuses as often does no better than no check.
+  - **It still cannot be left to run on a base that is nearly right.** Fewer
+    runs end below their base than without the check, and more than the line
+    allowed. They lose little, and every one starts from a base with little
+    wrong.
+  - **Where much is wrong it stands up to a reviewer who errs now and then**,
+    which the edit alone did not.
+
+  What it leaves is in its own section below. `results_selfcheck/`.
 - **At a reported error, a model that writes the repair.** December 23, 2026,
   `PLAN_MODEL_EDIT.md`, $2.2262 billed. `PLAN_EDIT.md` had set the bar: an edit
   with no model, and the ticket's own row on top. The loops' own model, with
@@ -886,6 +910,69 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_SELFCHECK.md` opens and does not resolve
+
+Closed December 27, 2026, at zero calls. It gave `PLAN_EDIT.md`'s edit a log of
+the arrivals it had decided and nobody reported. Before a change it counts those
+the change would decide otherwise, and refuses it if they are more than three
+for each notice it puts right. The three comes from the channel's coverage, one
+half: it is where a change breaks as much as it repairs, on average. A change
+refused leaves the ticket's own row on top.
+
+It ran on twenty new policies of `PLAN_SENSITIVITY.md`'s family, damaged as
+`PLAN_EDIT.md`'s were, under the same channel. Where one thing was wrong it
+repaired as much as the edit alone and broke a third as much. It earned more
+than the tickets' rows and more than the edit accepted as often by a coin. It
+still left more runs below their base than its line allowed. Where six things
+were wrong it closed about two thirds of the gap, and stood up to a reviewer who
+errs at one ticket in a hundred. What that leaves:
+
+- **A stricter check.** `weighs_1`, which allows one silent decision for each
+  notice in place of three, ended above its base in more runs than the line
+  asked, here and on `PLAN_EDIT.md`'s policies, and was worth as much in the
+  median policy. It repairs less. No row banded it, and both sets of policies
+  have shown it. Free, with its own plan and on other policies.
+- **The log while it is empty.** Twice as much stood broken after the first
+  quarter of the arrivals as at the end. An edit that only leaves rows until its
+  log has filled, or that goes over its early changes again once it has, would
+  act where the check is blind. Free, and a plan.
+- **What no log can hold.** Nine tenths of what the check lets through lies at
+  tickets that never arrive. Before a broad change, somebody could be asked
+  about a ticket that has not come. The hidden policy's answers make that free
+  here, and a deployment would pay for each. A plan.
+- **The check on a model's changes.** `PLAN_MODEL_EDIT.md`'s model writes its
+  own, and its check looked only at the noticed tickets. Read POST-RUN, that
+  kept out little, and its changes broke much before later ones put it right.
+  This check reads silence too. Whether it would spare the churn, or refuse the
+  repairs with it, takes calls to ask in a run. On the recorded changes, one at a
+  time, it is free, POST-RUN.
+- **The two kinds of damage it still sinks at**, a rule left out and a rule
+  given another queue. The edit has no move that undoes them. That is *An edit
+  with the missing moves*, in `PLAN_EDIT.md`'s section.
+- **Why it refuses what it refuses.** The record keeps each run's counts and
+  what stood broken at each quarter, and not its path. Free, POST-RUN.
+
+Lessons it leaves:
+
+- **A check set to break even does not promise that a run ends better.** Three
+  silent decisions for a notice is where a change breaks as much as it repairs
+  on average. The row counted how often a run ended below its base, which asks
+  for more. A plan that bands how often should set its check for that, or say in
+  §0 why breaking even would do.
+- **A rehearsal one run above its line says nothing about the next draw.** The
+  bet had held there by one run. §0 drew the policies again and said how often
+  it would fall. It fell, inside what those draws had shown. Bet on the margin a
+  rehearsal leaves, not on the side it fell.
+- **A coin matched by its share is not matched by its count.** The coin accepted
+  edits at the check's share of the notices. Its lists were right less often, so
+  it heard twice the notices and made twice the edits. A plan that sets a blind
+  control should say in §0 which of the two it matches.
+- **Count how far below beside how often.** The runs that still sank lost a
+  small part of what the edit's had. A row that counts runs below reads both
+  alike.
+
+---
+
 ## What `PLAN_EDIT.md` opens and does not resolve
 
 Closed December 17, 2026, at zero calls. It set an edit with no model on the
@@ -929,12 +1016,19 @@ What that leaves:
   **[NOTE 2026-12-23] Twenty more are spent too.** `PLAN_MODEL_EDIT.md` drew
   twenty new policies of the family and ran this edit on them as a control, so
   its figures there are known as well.
-- **An edit that checks itself.** Before an edit it would count the arrivals
+  **[NOTE 2026-12-27] And twenty more.** `PLAN_SELFCHECK.md` ran it on policies
+  of its own. With a check beside it the edit still sinks most often at a rule
+  left out or given another queue, two of the three kinds that need a move it
+  lacks.
+- ~~**An edit that checks itself.** Before an edit it would count the arrivals
   nobody complained about that the edit decides otherwise. On the hidden policy
   it stood up better to a reviewer who errs, and left two recorded compiles worse
   than it found them in some draws (§0 and §11 of the plan). All that this edit
   broke lies at tickets no notice touched, which is where such a check looks.
-  Free, with its own plan and on other policies.
+  Free, with its own plan and on other policies.~~ **Asked on December 27, 2026,
+  by `PLAN_SELFCHECK.md`, and free** (`results_selfcheck/`). The check stops
+  most of the harm at no cost in repair, and still leaves too many runs below
+  their base where little is wrong (`SC-a` refuted).
 - **The count of notices as an alarm.** With one damage, every run that used ten
   notices or fewer ended above its base, and about two in three of those past
   fifty ended below. It reads nothing beyond the notices. The reading was chosen
@@ -945,6 +1039,10 @@ What that leaves:
   outside the record, and saw the harm come with the first edits, mostly at rules
   nobody had damaged. No record owns that. A POST-RUN reading would, and it would
   not be a blind bet. Free.
+  **[NOTE 2026-12-27] In part, by `PLAN_SELFCHECK.md`'s record**, on its own
+  policies: it keeps what stands broken at the end of each quarter of the
+  arrivals, for this edit too. More stands after the first than at the end. It
+  does not keep at which rules.
 - **A reviewer who errs by region.** Here each ticket is misread or not on its
   own. One who misreads a rule errs the same way wherever it applies, and the
   edit's memory would defend the mistake. Free. A plan.
@@ -1051,6 +1149,10 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
 - **A reviewer who errs.** The check trusts every notice, and one wrong ticket
   in a hundred spoiled the edit. `PLAN_ERRING.md`'s reviewers could stand in.
   Calls, and a plan.
+  **[NOTE 2026-12-27] There is a free arm to set beside it.**
+  `PLAN_SELFCHECK.md`'s edit reads what nobody complained about before each
+  change, and where much is wrong it stood up to a reviewer who errs at one
+  ticket in a hundred.
 - **Inside a loop, or beside a manual.** The plan's own next question. A base a
   loop grew, or one a model compiled, has faults no program put there. Calls,
   and a plan.
