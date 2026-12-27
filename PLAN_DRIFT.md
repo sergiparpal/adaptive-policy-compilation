@@ -122,7 +122,7 @@ And six of this plan's, which §3 makes exact.
 | **DR-i** | **A plain window is worth a point to the checked edit too.** *Added after the rehearsal had been read.* | the same, `checked_window` less `checked` | **≥ 0.01** | **< 0.01** |
 | **DR-j** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm, start and surface; the kinds of change; where the harm and the repair lie; the arrivals routed right on the way; what a window costs when nothing changes; the check under the two reviewers; the rehearsal's bases | — | — |
 
-**Signed by Sergi: ____________________ (date: ____________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-27)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when
 leaving out one policy, with all its bases and runs, would turn it.
