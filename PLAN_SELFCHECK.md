@@ -1,5 +1,45 @@
 # PLAN_SELFCHECK — at a reported error, an edit with no model that checks itself against its own log
 
+> **[CLOSED 2026-12-27] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-26, before any figure of its rows existed. The stage ran once, that
+> night, launched by the agent at his word, and the seven rows were read from
+> it.
+> - **`SC-c`, `SC-d`, `SC-e`, `SC-f` and `SC-g` hold**, none of them thinly.
+> - **`SC-a` and `SC-b` are refuted**, neither of them thinly. `SC-a`'s hold was
+>   the drafter's bet.
+> - `SC-h` is reported.
+>
+> **The figures are owned by
+> [`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md)**,
+> and no result is to be read off this file. The rehearsal's figures in §0 are
+> of policies already spent, and stand as what the drafter had seen. The
+> scoreboard is in [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, the last outcome applies whole and the first by
+> half.**
+> - **The edit cannot be left to run on a base that is nearly right.** It earned
+>   more than the rows there, and ended below its base too often.
+> - **The next paid plan with a reviewer who errs has a free arm to beat.** The
+>   row that read whole runs under that reviewer read six damages. It says
+>   nothing for a base that is nearly right.
+> - **The check is not a way of not editing, and its log does the choosing.**
+>
+> **Three things went otherwise than this file argues.** The findings give the
+> figures of all three.
+> - **Two of §0's seven expectations failed.** It expected `SC-a` to hold,
+>   thinly, and it was refuted, and not thinly. It expected `SC-c` refuted, and
+>   it held. Both values fell inside the draws §0 had taken of the rehearsal.
+> - **A stricter check would have met `SC-a`'s line.** §2.2 took the weight from
+>   the coverage and kept the others as readings. One silent pass for each
+>   notice ended above its base more often than three did. No row banded it, so
+>   it is a lead and no result.
+> - **The stage took longer than §1 measured**, by about a quarter of an hour.
+>
+> **The line immediately below says `unsigned`.** That was this file's status
+> while it was drafted, and it has been false since 2026-12-26. The line is kept
+> unedited and this banner is its correction. The banner touches no line of §0,
+> adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-26, unsigned.** Sergi accepted §2's
 choices as drafted on the same day, before the package was written. The package
 was written next, and its blocking checks passed that evening, all but the
