@@ -1,11 +1,13 @@
 # PLAN_DRIFT — at a reported error, an edit with no model, when the policy changes and when the reviewer misreads a rule
 
 **Status: drafted by Claude on 2026-12-27, unsigned.** Sergi asked for the draft
-that day. No package is written yet, and §7's checks wait for it. Under hard
-rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is
-scored and no record is written until Sergi has signed §0**, before any figure
-named here exists, in a commit of its own, staged by name. Nothing here costs a
-call, and §9 says why the gate binds anyway.
+that day, and on the same day accepted §2's choices as drafted, `DR-i` included,
+before the package was written. The package is written next, and its blocking
+checks are run before the signature. §0 then gains a dated *What writing the
+package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft a band and
+may not sign it. **Nothing is scored and no record is written until Sergi has
+signed §0**, before any figure named here exists, in a commit of its own, staged
+by name. Nothing here costs a call, and §9 says why the gate binds anyway.
 
 **This plan exists because the edit with no model trusts everything it was
 told.**
