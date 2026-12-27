@@ -2,8 +2,18 @@
 
 Record opened on December 27, 2026, under
 [`PLAN_SELFCHECK.md`](../PLAN_SELFCHECK.md). Sergi signed §0 on 2026-12-26,
-before any figure below existed, in a commit of its own: `bf7d899`, on the
-branch `plan-selfcheck`.
+before any figure below existed, in a commit of its own: `bf7d899` on the branch
+of #383, which is `c2e012c` on `main`.
+- **The plan, its package, the signature, the stage, this record, the indexes
+  and the banner that closes the plan** reached `main` in #383, merged by rebase
+  on 2026-12-27 at Sergi's word. GitHub's auto-merge merged it on the first
+  green `ci-complete`, and the other run's passed four minutes later, on the
+  same head.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `3bc1ce6` is `d27e42c`, the signature's `bf7d899` is `c2e012c`, and the
+  stage's `12d38e0` is `f16bfbe`. The record's `_env` names a commit of the
+  branch, as it was when the record was written.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry
 CET, an hour ahead.
@@ -11,8 +21,9 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `bf7d899`, the signature's.
 - **Its code digest is `b50640ccee78861c`, and `code_dirty` is false.** The
-  digest reads the code's Python files. None changed from the package's commit,
-  `3bc1ce6`, through the record's own.
+  digest reads the code's Python files. Rebuilt from git's trees, it is the same
+  at the package's commit, the signature's, the record's own and #383's last,
+  `22ceac5`: none of those files changed between them.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as §10 of the plan foresaw. No module
@@ -131,8 +142,8 @@ runs, would turn it.
 
 ## What was run
 
-`PYTHONHASHSEED=0 python3 -m selfcheck.score`, on 2026-12-26, from `bf7d899`. It
-ran detached from the agent's harness.
+`PYTHONHASHSEED=0 python3 -m selfcheck.score`, on 2026-12-26, from `bf7d899`,
+`c2e012c` on `main`. It ran detached from the agent's harness.
 - **It started at 22:55:19 and ended at 00:24:42 of the next day**, and was
   launched once. It counted 5,362 seconds: 1,546 of checks, the suite and the
   rehearsal's runs among them, and 3,813 on the twenty policies.
@@ -141,7 +152,7 @@ ran detached from the agent's harness.
 - **Every final list was installed into a fresh rung 2 engine**, which decided
   every point as the stage had read it: 9,744 runs.
 - **The record** is [`score.json`](score.json), 4.3 MB, a run a line, committed
-  alone after the stage. Zero API calls.
+  alone after the stage as `12d38e0`, `f16bfbe` on `main`. Zero API calls.
 - **A recount** from the record's runs, written apart from the scorer, gives the
   same rows, verdicts and labels, and the same 1,868 values behind the tables.
 
