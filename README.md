@@ -79,6 +79,7 @@ up in four places at once.
 | **HD** · the loop from a base compiled once from the prose manual | `PLAN_FAMILY.md`'s compile of level 2's prose manual by the loop's own model, with reasoning off, installed as the seed of `PLAN_PLACEMENT.md`'s v1c loop under level 2's system prompt, with reasoning on, pinned to DeepInfra, under the channel at coverage 1/2, three runs an arm, told at a reported error nothing, what the base decided and by which rule, or the ticket's true queue, beside the prose compiled again at once with each `l` run's labels and without, at 97 calls, to see whether the loop repairs the one region the compile left vague and keeps the rest — closed 2026-12-12 | [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md) |
 | **ED** · at a reported error, an edit with no model, on policies it had never met | an edit that at each notice widens one rule of the queue the reviewer names, just enough to hold the ticket, places it, and never undoes an earlier notice, run under the channel at coverage 1/2 and its three draws on twenty policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules with one, three or six known damages, beside arms that drop one part of it, that are told only "wrong" or that hear a reviewer who errs, the ticket's own row on top, and a reference that knows the damages, read by the exact share of arrivals at zero calls, to see whether the repair `PLAN_HANDED.md` paid a model for takes one — closed 2026-12-17 | [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md) |
 | **ME** · at a reported error, a model writes the repair, beside two that cost nothing | the loops' own model, with reasoning on, pinned to DeepInfra and given no manual, told at each reported error what a damaged list decided and the right queue, and that the list is a damaged copy, writing changes a check that reads no truth keeps only if they put a noticed ticket right and wrong none that was right, asked at every notice or ten at a time, forty notices a run, under the channel at coverage 1/2 on twenty new policies of `PLAN_SENSITIVITY.md`'s family with six damages and with one, under queue names that say nothing, and on twenty copies of the hidden policy, beside `PLAN_EDIT.md`'s edit and the ticket's own row, read by the exact share of arrivals, at 1,485 calls, to see whether a model adds anything to a free repair — closed 2026-12-23 | [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md) |
+| **SC** · at a reported error, an edit with no model that checks itself against its own log | `PLAN_EDIT.md`'s edit, with one condition more: it keeps a log of the arrivals it decided that nobody complained about, and refuses a change that would turn more than three of them for each notice it puts right, the number the channel's coverage gives, run under that channel and its three draws on twenty new policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules with one, three or six known damages, beside the same edit without the check, accepted as often by a coin, and the tickets' own rows, each also under a reviewer who errs, read by the exact share of arrivals at zero calls, to see whether a repair that costs nothing can be left to run where little is wrong — closed 2026-12-27 | [`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1647,6 +1648,44 @@ PYTHONHASHSEED=0 python3 -m model_edit.readings                             # PO
 PYTHONHASHSEED=0 python3 -m model_edit.missed                               # POST-RUN · why a point repaired first is put right less, what the nests' codebook misses · under a minute
 PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --smoke                 # Stage B: spends — only if asked
 PYTHONHASHSEED=0 .venv/bin/python -m model_edit.run --session tens_unseen   # then §8's order, never side by side
+```
+
+**[`PLAN_SELFCHECK.md`](PLAN_SELFCHECK.md) closed on 2026-12-27**: at a reported
+error, an edit with no model that checks itself against its own log. Sergi signed
+§0 on 2026-12-26, before any of its rows' figures existed.
+- **What it asked.** `PLAN_EDIT.md`'s edit broke what nobody had complained
+  about. This plan gave it a log of the arrivals it had decided in silence. A
+  change is refused if it would turn more than three of them for each notice it
+  puts right, and then the ticket gets a row of its own. The three comes from
+  the channel's coverage, one half, and nobody fitted it. It ran on twenty new
+  policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules with one,
+  three or six known damages, under `PLAN_CHANNEL.md`'s channel and its three
+  draws. Beside `checked`:
+  - `told` is that plan's edit, whole, and `table` the ticket's own row;
+  - `coin` accepts an edit as often as the check did, blindly, once a notice,
+    and `coin_each` refuses each placement as often, blindly;
+  - `weighs_1` and `weighs_7` are the check of someone who believes that every
+    error is reported, or one in four;
+  - `_100` and `_20` are the same arms under a reviewer who errs at one ticket
+    in 100, or in 20.
+- **What it scored.** How many runs end above the base they were handed, how
+  much of the gap they close, and what the check is worth over the edit alone,
+  the rows and the coin, by the exact share of arrivals.
+- **Why.** `PLAN_EDIT.md`'s record said that its edit cannot be left to run on a
+  base that is nearly right, and that it needs a check first.
+
+Its record is
+[`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md).
+Its gate reads that plan and no other, counts its signature line, and guards its
+one writer. `edit/`, `model_edit/material.py`, `channel/`, `manual/`,
+`sensitivity/`, `rung2/` and `reuse/` are called by it and not edited.
+**Everything in it is free**, and reproduces from the committed records. The
+stage runs the suite and the checks first, 26 minutes of them, and then took
+about an hour of its own, over thirteen processes.
+
+```bash
+python3 -m selfcheck.score --dry-run          # SC-g1..SC-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m selfcheck.score   # the stage · SC-a to SC-g, and SC-h
 ```
 
 What each of them should produce is in the record it belongs to; the corrected

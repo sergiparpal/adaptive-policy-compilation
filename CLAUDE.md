@@ -3179,6 +3179,82 @@ supervisor ran them one at a time, four runs at a time inside each, committed
 each record alone through the hook, and pushed nothing. No session met a refusal
 for the rate or an outage. Stage C ran detached from the agent's harness.
 
+**`PLAN_SELFCHECK.md` closed on 2026-12-27: at a reported error, an edit with no
+model that checks itself against its own log.** Eight signed rows: seven
+adjudicated, five held and two refuted, and one reported. Sergi signed §0 on
+2026-12-26, before any figure it governs existed.
+- **What it asked.** `PLAN_EDIT.md`'s edit broke what nobody had complained
+  about. This plan gave it a log of the arrivals it had decided in silence, and
+  ran it on twenty new policies of `PLAN_SENSITIVITY.md`'s family, damaged in
+  known ways, under `PLAN_CHANNEL.md`'s channel at coverage 1/2, three draws a
+  base.
+  - **The check** refuses a change that would turn more than three silent
+    decisions for each notice it puts right. The three comes from the coverage.
+    A change refused leaves the ticket's own row on top.
+  - **Beside it** stand that plan's edit unchanged, the tickets' rows alone, and
+    the edit accepted as often by a coin. The check, the edit and the rows also
+    run under a reviewer who errs.
+  - **Every row reads the traffic**, as `PLAN_EDIT.md`'s did.
+- **Where it is written up.** The record is
+  `results_selfcheck/FINDINGS_SELFCHECK.md`, and `STATUS.md` indexes its
+  figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The gate.** Its one writer refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_SELFCHECK.md` and no other plan, and counts every
+  such line.
+- **What it calls.** `edit/`, `model_edit/material.py`, `channel/`, `manual/`,
+  `sensitivity/`, `rung2/` and `reuse/` are called by it and not edited.
+  `selfcheck/check.py` names no truth, and a test pins it. Every final list the
+  stage reads is installed into a fresh rung 2 engine first.
+
+The first command is blocking and writes nothing:
+
+    python3 -m selfcheck.score --dry-run          # SC-g1..SC-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m selfcheck.score   # SC-a to SC-g, the readings of SC-h
+
+**A check that reads its own silence stops most of the harm, and the edit still
+cannot be left alone on a base that is nearly right** (`SC-a` refuted, the bet).
+It repaired as much as the edit without it and broke far less (`SC-d` holds). It
+earned more than the tickets' own rows (`SC-e` holds), and its log chose better
+than a coin that accepted edits as often (`SC-f` holds). A plan that patches a
+base it trusts should give the patch such a log, and band where little is wrong.
+
+**Refusing gives a repair no move it lacks** (`SC-b` refuted). The runs that
+still ended below were mostly at a rule left out or given another queue, which
+the edit has no move to undo.
+
+**Where much is wrong, the check stands up to a reviewer who errs now and then**
+(`SC-c` holds), and there a paid plan with such a reviewer has a free arm to
+beat. Where little is wrong it earns more than the rows in the median policy
+(`SC-g` holds), and still ends below its base more often than they do. A plan
+that bands one of the two should report the other.
+
+**A check set to break even does not promise that a run ends better.** Its
+weight came from the channel's coverage, and sits where a change breaks as much
+as it repairs on average. The row counted how often a run ended below its base,
+which asks for more, and a stricter weight that no row banded met the line. A
+plan that bands how often should set its check for that, on policies that have
+not shown it.
+
+**A rehearsal one run above its line is not a hold foreseen.** The bet had
+barely held there, and §0 had drawn the policies again and said how often it
+would fall. A plan that rehearses on draws of the same family should bet on the
+margin the rehearsal leaves, and not on the side it fell.
+
+**A log is blind at the start and where nothing arrives.** More stood broken
+after the first quarter of the arrivals than at the end, and nearly all that
+stayed broken lay at tickets that never come. A plan that trusts a log should
+say in §0 what acts before the log has filled.
+
+**A blind control matched by its share is not matched by its count.** The coin
+accepted edits at the check's share of the notices, heard more notices because
+its lists were right less often, and so edited more. A plan that sets a coin
+beside a check should say in §0 which of the two it matches.
+
+**Its stage was launched by the agent, at Sergi's word**, detached from the
+agent's harness. The signature was committed alone, and the stage ran from that
+commit.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17

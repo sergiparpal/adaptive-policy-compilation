@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 23, 2026. **Not a history** — that is the four
+What is known, as of December 27, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -46,8 +46,9 @@ What is known, as of December 23, 2026. **Not a history** — that is the four
 [`results_reviewer/FINDINGS_REVIEWER.md`](results_reviewer/FINDINGS_REVIEWER.md),
 [`results_family/FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md),
 [`results_handed/FINDINGS_HANDED.md`](results_handed/FINDINGS_HANDED.md),
-[`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md) and
-[`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
+[`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md),
+[`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md) and
+[`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -133,7 +134,9 @@ true queue, in `PLAN_HANDED.md`**: seven more, closed on 2026-12-12 — plus **a
 edit with no model at each reported error, on policies it had never met, in
 `PLAN_EDIT.md`**: eight more, closed on 2026-12-17 — plus **a model that writes
 the repair at each reported error, beside that edit and the ticket's own row,
-in `PLAN_MODEL_EDIT.md`**: seven more, closed on 2026-12-23.
+in `PLAN_MODEL_EDIT.md`**: seven more, closed on 2026-12-23 — plus **that edit
+with a check against its own log, on policies it had never met, in
+`PLAN_SELFCHECK.md`**: eight more, closed on 2026-12-27.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -1040,6 +1043,36 @@ third recovers 61% of what full supervision buys, on corpus test.
 > §0 expected four of the six refuted. One model and one prompt, a reviewer who
 > never errs, lists damaged by a program, and a model told how they are damaged.
 > [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md).
+>
+> **[NOTE 2026-12-27] An edit with no model that checks itself against its own
+> log stops most of its harm, and not all of it.**
+> [`PLAN_SELFCHECK.md`](PLAN_SELFCHECK.md) gave `PLAN_EDIT.md`'s edit a log of
+> the arrivals it had decided and nobody complained about. A change that would
+> turn more than three of them for each notice it puts right is refused, and the
+> ticket gets a row of its own. The three comes from the channel's coverage. It
+> ran at zero calls on twenty new policies of the same family. Every figure here
+> is by **traffic**.
+> - **With one damage, 260 of 300 runs ended above the base they were handed**
+>   (`SC-a` refuted, the bet). The line asked for 270, and the edit alone gave
+>   188. All 40 that ended below lie on bases that lose less than a tenth of the
+>   traffic.
+> - **With six damages it closed 0.6761 of the gap**, the median of the twenty
+>   (`SC-b` refuted), against a line of 0.80. No run of the 60 ended below.
+> - **Under a reviewer who errs at one ticket in a hundred, 56 of 60 ended above
+>   with six damages** (`SC-c` holds). With one damage, 187 of 300 did.
+> - **With one damage the check is worth 0.0195 over the edit alone** (`SC-d`
+>   holds), and the checked edit 0.0348 over the tickets' own rows (`SC-e`
+>   holds). Under that reviewer the checked edit is worth 0.0196 over the rows
+>   (`SC-g` holds).
+> - **The log chooses**: refusing by it is worth 0.0335 over a coin that accepts
+>   edits as often (`SC-f` holds).
+> - **It repairs as much as the edit alone and breaks a third as much**, with
+>   one damage. Nine tenths of what it still breaks lies at tickets that never
+>   arrive, which no log holds.
+>
+> One hand wrote the damages, the edit and the check, and the family is the
+> hidden policy's neighbourhood.
+> [`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md).
 
 ---
 
@@ -1093,7 +1126,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Three hundred and eight rows have been signed before the figures they name existed. This
+**Three hundred and sixteen rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1171,7 +1204,8 @@ a count behind it.
 | **HD** · the loop from a base compiled once from the prose manual, told nothing, the decision, or the true queue (§0 of `PLAN_HANDED.md`) | 7 | 6 | **0** | 0 | 6 | 1 |
 | **ED** · at a reported error, an edit with no model, on policies it had never met (§0 of `PLAN_EDIT.md`) | 8 | 7 | **4** | 0 | 3 | 1 |
 | **ME** · at a reported error, a model writes the repair, beside two that cost nothing (§0 of `PLAN_MODEL_EDIT.md`) | 7 | 6 | **0** | 0 | 6 | 1 |
-| **total** | **308** | **258** | **96** | **2** | **160** | **45** |
+| **SC** · at a reported error, an edit with no model that checks itself against its own log (§0 of `PLAN_SELFCHECK.md`) | 8 | 7 | **2** | 0 | 5 | 1 |
+| **total** | **316** | **265** | **98** | **2** | **165** | **46** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1183,7 +1217,7 @@ a count behind it.
 `CA-d`, `IM-c`, `DE-e`, `DE-f`, `RP-a`, `RP-f`, `DF-a`, `DF-d`, `DF-e`,
 `MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`, `ER-c`, `ER-d`, `AG-a`,
 `AG-b`, `AG-d`, `AG-e`, `AG-f`, `RV-a`, `RV-b`, `RV-d`, `RV-e`, `ED-a`,
-`ED-b`, `ED-d`, `ED-f`.
+`ED-b`, `ED-d`, `ED-f`, `SC-a`, `SC-b`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1200,12 +1234,13 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `QU-e`, `NE-a`, `NE-b`, `NE-c`, `NE-d`, `NE-e`, `ER-a`, `ER-b`, `ER-e`,
 `ER-f`, `AG-c`, `RV-c`, `FA-a`, `FA-c`, `FA-d`, `FA-e`, `FA-f`, `HD-a`,
 `HD-b`, `HD-c`, `HD-d`, `HD-e`, `HD-f`, `ED-c`, `ED-e`, `ED-g`, `ME-a`,
-`ME-b`, `ME-c`, `ME-d`, `ME-e`, `ME-f`.
+`ME-b`, `ME-c`, `ME-d`, `ME-e`, `ME-f`, `SC-c`, `SC-d`, `SC-e`, `SC-f`,
+`SC-g`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
-`RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`.
+`RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`, `SC-h`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1246,16 +1281,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 96 of 258 = **37.2%**
-refuted; without them, 94 of 252 = **37.3%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 98 of 265 = **37.0%**
+refuted; without them, 96 of 259 = **37.1%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 96 of 251 = **38.2%** and 94
-of 245 = **38.4%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 98 of 258 = **38.0%** and 96
+of 252 = **38.1%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1667,6 +1702,23 @@ of 245 = **38.4%**, which is the reading the calibration note should take.
 >   refuted. The table, the named lists, the count in the heading and the ratios
 >   moved together, and the test above read them. The gap between the first two
 >   is still 0.1 points as printed, and the paragraph that gives it says so.
+>
+> **[NOTE 2026-12-27] Recomputed with the `SC` thread, in the same commit as its
+> row.** Eight rows were signed and seven adjudicated: five held and two were
+> refuted, none of them thinly. One was reported.
+> - **Its drafter had rehearsed every arm on `PLAN_EDIT.md`'s twenty policies**,
+>   draws of the same family. No band was set there: three lines are ones Sergi
+>   had signed for that plan, and the other four are its line for the worth of a
+>   part. §0 of `PLAN_SELFCHECK.md` says that a hold says the reading
+>   generalises, and not that the drafter foresaw it. Each row stays in every
+>   ratio.
+> - **Two verdicts were not the ones its drafter expected.** `SC-a`, the bet,
+>   was expected to hold, thinly, and was refuted. `SC-c` was expected refuted,
+>   and held. Each row counts by its verdict, as every row does.
+> - **The four ratios moved with the rest**, all four down. The table, the named
+>   lists, the count in the heading and the ratios moved together, and the test
+>   above read them. The gap between the first two is still 0.1 points as
+>   printed, and the paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1762,7 +1814,9 @@ which owns all seven; and `ED` from
 [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md), which owns all
 eight; and `ME` from
 [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
-which owns all seven.
+which owns all seven; and `SC` from
+[`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md),
+which owns all eight.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
 > closed after it, from `H` on 2026-10-17 to `Z` on 2026-10-20, each moved the
@@ -5171,6 +5225,14 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    codebook's reading of why the model nests holds by hand.
    [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
    *Why a point repaired first is put right less, and what the codebook misses*.
+   **[NOTE 2026-12-27] And whether the free edit can be left to run, asked by
+   `PLAN_SELFCHECK.md` at zero calls.** With a check against its own log it
+   broke a third of what it breaks alone where one thing was wrong, and repaired
+   as much. It still ended below its base in 40 runs of 300 there (`SC-a`
+   refuted, the bet). Where much is wrong it stood up to a reviewer who errs at
+   one ticket in a hundred (`SC-c` holds), which gives a paid plan with such a
+   reviewer a free arm to beat. It has not run beside a model on the same bases.
+   [`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md).
 
 ---
 
@@ -5290,6 +5352,11 @@ records inherits it.
     and no manual; its FINDINGS lists what that leaves
     ([`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
     *What this does not settle*).
+  - **[NOTE 2026-12-27] A fourth.** `PLAN_SELFCHECK.md` ran an edit with no
+    model that checks itself on twenty more policies of that family, on the same
+    2,000 tickets
+    ([`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md),
+    *What this does not settle*).
 - **The providers.** The records keep each call's provider from
   `PLAN_RANKING.md` on, and none before.
   - **Not pinned** up to `PLAN_APPLY.md`, where one name was served by several
@@ -5350,6 +5417,10 @@ records inherits it.
     rule wherever it applies is not there.
   - **[NOTE 2026-12-23]** `PLAN_MODEL_EDIT.md`'s reviewer never errs, and its
     model hears forty notices a run at most.
+  - **[NOTE 2026-12-27]** `PLAN_SELFCHECK.md`'s check is told the coverage, and
+    its reviewers who err do it ticket by ticket too. One who misreads a whole
+    rule sends several notices in one region, which that check takes for
+    evidence.
 - **These tickets, these bases, one split.** A reading carries to what it read.
   - **Tickets.** `PLAN_REVIEWER.md`'s names reading carries across draws of the
     prompts it read. Whether it carries to other tickets, other bases' arrivals
@@ -5361,4 +5432,5 @@ records inherits it.
       them.
     - **[NOTE 2026-12-23]** So are `PLAN_MODEL_EDIT.md`'s, by the same
       program, and its model was told the ways they are damaged.
+    - **[NOTE 2026-12-27]** And `PLAN_SELFCHECK.md`'s, by the same program.
   - **Split.** `PLAN_SPOTCHECK.md` reads split 0 alone.

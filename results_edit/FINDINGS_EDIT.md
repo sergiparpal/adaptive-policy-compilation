@@ -723,6 +723,12 @@ here moves it. Items 5 and 9 add to it.
    log was tried on the hidden policy before the signature, and left for a plan
    of its own (§11 of the plan, item 5). Each is another lever, and would need
    other policies: these twenty are spent.
+   **[NOTE 2026-12-27] The one that checks itself was asked since**, by
+   `PLAN_SELFCHECK.md`, on twenty other policies of the family. It repaired as
+   much as this edit and broke far less, and where one thing was wrong it still
+   ended below its base too often for the line `ED-b` had
+   ([`results_selfcheck/FINDINGS_SELFCHECK.md`](../results_selfcheck/FINDINGS_SELFCHECK.md)).
+   No verdict here moves.
 6. **Bases a model compiles or a loop grows.** Damaged lists are neither. The
    four recorded compiles are all the hidden policy's.
 7. **Other shapes and other domains.** The family is the hidden policy's
