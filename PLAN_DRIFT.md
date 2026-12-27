@@ -2,12 +2,12 @@
 
 **Status: drafted by Claude on 2026-12-27, unsigned.** Sergi asked for the draft
 that day, and on the same day accepted §2's choices as drafted, `DR-i` included,
-before the package was written. The package is written next, and its blocking
-checks are run before the signature. §0 then gains a dated *What writing the
-package showed*. Under hard rule 2 of `CLAUDE.md` a model may draft a band and
-may not sign it. **Nothing is scored and no record is written until Sergi has
-signed §0**, before any figure named here exists, in a commit of its own, staged
-by name. Nothing here costs a call, and §9 says why the gate binds anyway.
+before the package was written. The package was then written, and its blocking
+checks run, before the signature (§0, *What writing the package showed*). Under
+hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it.
+**Nothing is scored and no record is written until Sergi has signed §0**, before
+any figure named here exists, in a commit of its own, staged by name. Nothing
+here costs a call, and §9 says why the gate binds anyway.
 
 **This plan exists because the edit with no model trusts everything it was
 told.**
@@ -271,6 +271,20 @@ auditable.**
   policy's truth. No arm has run on any of them.
 - **The code**: `edit/`, `selfcheck/`, `model_edit/material.py`,
   `channel/plan.py` and `reuse/plan.py`'s gate.
+- **What writing the package showed, on 2026-12-27.** No arm has run on any of
+  the twenty new policies. **No row, line, weight, arm or expectation moved.**
+  - The package was written anew, and `DR-g1` to `DR-g3` passed. It played the
+    rehearsal whole, and gave §7's digest of its 6,540 runs. The figures of the
+    three tables of §0 that it measures were compared as printed, 86 of them,
+    and none differs.
+  - **The stage was tried end to end on two policies already spent**,
+    `PLAN_EDIT.md`'s 3 and 8, in place of the twenty, and its file is no record
+    of the plan. It printed the rows over those two, a part of the rehearsal:
+    `DR-a` 30 of 30, `DR-b` +0.2472, `DR-c` −0.0017, `DR-d` −0.0384, `DR-e` 26
+    of 30, `DR-f` +0.0543, `DR-g` 3 of 18, `DR-h` +0.0315 and `DR-i` +0.0403.
+  - **One reading of `DR-j` was worded so that it has one value** (§8): how much
+    traffic a change moves is read in two halves.
+  - §7 says what else its checks hold, and §1 the times measured.
 
 **What the drafter expects, written down so the scoreboard can score it.**
 **`DR-a`, `DR-b`, `DR-f`, `DR-h` and `DR-i` hold; `DR-c`, `DR-d`, `DR-e` and
@@ -348,13 +362,14 @@ but the arrivals and the answers.
 
 **The cost.** Zero calls, and a machine's time. The stage has 6,540 runs: eight
 arms on 600 starts under a change, four on 360 under the two reviewers, and five
-on 60 with neither. The rehearsal had as many, and took about 22,000 seconds of
-one processor, on a machine shared with other work. So the stage is about half
-an hour on 13 processes, and as much again for the rehearsal's runs, which it
-plays first. The dry run plays a third of those, beside the suite. All of it is
-to be measured with the package written, before signature. The stage outlives a
-background command of the agent's harness, so it is to be launched detached from
-it.
+on 60 with neither. The rehearsal has as many. **Measured with the package
+written, on 2026-12-27**, on a machine shared with other work: the rehearsal's
+runs took 14,045 seconds of one processor, and 654 of them, played as the stage
+plays them, 89 seconds on 13 processes. The dry run, which plays a third of the
+rehearsal beside the suite, took 9.9 minutes. The stage does that, then the rest
+of the rehearsal and its own runs, so it is about 35 minutes, and longer where
+the machine is busy. It outlives a background command of the agent's harness, so
+it is to be launched detached from it.
 
 ---
 
@@ -693,7 +708,8 @@ figure exists**.
     leave the same list, rule by rule, and serve every arrival the same, as
     `edit/editor.py`'s, and `checked` as `selfcheck/check.py`'s, with as many
     placements refused. On `PLAN_EDIT.md`'s bases 0 to 4 with six damages, each
-    in one draw.
+    in one draw. `table` is held to `edit/editor.py`'s there too, by what it
+    serves and what its final list decides.
   - **On the rehearsal's runs of draw r1** the final lists give the digest
     `b9fdf3f487848e13af03a511bddc8310d8de7b6ad5da1ff8d4fc5784034b8869`.
     The stage gives the whole rehearsal's before it plays a new policy:
@@ -701,15 +717,19 @@ figure exists**.
     Each is of the rows `[what, i, start, change or number, k, arm, the traffic
     decided right at the end to twelve decimals, the notices]`, sorted by each
     row's JSON: 2,180 rows, and 6,540.
-  - **The log forgets what it should.** Over one run, the counts it keeps are
-    those of a plain list of what was heard, after each hundredth arrival.
-- **DR-g3 — What must hold does, and the edit reads no truth.** On the
-  rehearsal's policy 0, with each kind of change, in draw r1, every arm run
-  whole from both starts:
+  - **The log forgets what it should.** Over one run of `checked_window` and one
+    of `checked_forgets`, the counts it keeps are those of a plain list of what
+    was heard, after each hundredth arrival, on the list the run has and on the
+    one it started from: 80 readings.
+- **DR-g3 — What must hold does, and the edit reads no truth.** On every run of
+  the rehearsal's draw r1, policy 0's among them, run whole: 2,180 runs at
+  260,204 notices. The stage asks the same of every run it plays.
   - every final list, installed in a fresh rung 2 engine, decides every point as
     the stage read it;
   - in `told`, `forgets`, `checked` and `checked_forgets`, every ticket noticed
-    since the memory was last emptied ends decided as its last notice says;
+    since the memory was last emptied ends decided as its last notice says; in
+    `window` and `checked_window`, every ticket noticed in the last 500
+    arrivals; in `table`, every one;
   - on the right base no notice comes before the change, and `forgets` ends as
     `told` does;
   - the module that holds the loop names no truth and no weight, in a name or in
@@ -757,7 +777,8 @@ them.
 - **Every arm from every start, on both surfaces**: what the final list decides
   right, with its quartiles, and the runs above, level with and below the
   untouched base, and `frozen`.
-- **By kind of change**, for every arm, and by how much traffic it moves.
+- **By kind of change**, for every arm, and by how much traffic it moves: the
+  changes up to the median one, and those above it.
 - **Where the harm and the repair lie**: where the policy changed, and
   elsewhere.
 - **The arrivals routed right after the change.** A final list says where a run
