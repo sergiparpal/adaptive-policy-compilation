@@ -31,4 +31,9 @@ are pending a re-run. Pinning the new values here would create a second official
 figure that no FINDINGS backs.
 
     python3 -m unittest discover -v       # everything, zero API calls
+    python3 -m tests.parallel             # the same, split across processes
 """
+
+from tests.shared_space import share
+
+share()

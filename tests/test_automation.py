@@ -53,7 +53,9 @@ HOOK = REPO / ".githooks" / "pre-commit"
 WORKFLOW = REPO / ".github" / "workflows" / "tests.yml"
 DEPENDABOT = REPO / ".github" / "dependabot.yml"
 
-SUITE = "unittest discover"
+# Not `unittest discover` since 2026-12-28. The runner that splits the suite
+# answers for every test that discovery finds: tests/test_parallel.py.
+SUITE = "-m tests.parallel"
 
 
 class TestThePreCommitHook(unittest.TestCase):

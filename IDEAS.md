@@ -7345,6 +7345,17 @@ all have the same root and are not closed by writing code.
   the interpreter that produced the records. The workflow additionally checks,
   after running the suite, that `results*/` is still intact, instead of trusting
   that the suite does not write there.
+- **The suite, split across processes** (December 28, 2026). It had grown to
+  seven minutes in the hook, and one of CI's jobs that day took fifteen against a
+  cap of twenty.
+  - **What it was.** One process on runners with four CPUs; and `rung2`'s
+    `Space()`, a table that never changes, built 185 times.
+  - **What was done.** `tests/parallel.py` hands whole modules to several
+    processes, and fails if one dies or if a test never starts.
+    `tests/shared_space.py` builds the table once per process, for the tests alone.
+  - **What stays in one process.** `python3 -m unittest discover`, and
+    `distiller.yml`'s two jobs, under pytest. The cap of the one with coverage
+    went from 30 minutes to 45.
 - **The LLM path, tested end to end and without spending** (August 7, 2026). The
   double (`tests/doubles.py`) does not replace the proposer but the **SDK
   client**, one rung lower, so `OpenRouterProposer` and `OpenRouterProposer2` run

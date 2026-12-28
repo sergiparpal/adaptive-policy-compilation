@@ -3573,9 +3573,10 @@ same endpoint before spending: a 200 alone proves nothing.
 
 ## Sequence, with mandatory stops
 
-### Preliminary step — The test suite (zero API calls, seconds)
+### Preliminary step — The test suite (zero API calls, minutes)
 
-    python3 -m unittest discover
+    python3 -m tests.parallel        # split across processes; what the hook and CI run
+    python3 -m unittest discover     # the same tests, in one process
 
 It runs on the standard library and does not write to `results*/`: it calls the
 measurement functions, never the `main()`s. It pins the invariants (the DSL

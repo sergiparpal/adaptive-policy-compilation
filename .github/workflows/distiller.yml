@@ -50,8 +50,10 @@ jobs:
     runs-on: ubuntu-latest
     # A cap, not a target, as in tests.yml, whose comment dates what the suite
     # takes. With coverage and one context per test it took 2.5 times as long
-    # as without, measured locally on 2026-10-31.
-    timeout-minutes: 30
+    # as without, measured locally on 2026-10-31. It was thirty minutes until
+    # 2026-12-28, the day after a run took 27 min 46 s. pytest-cov keeps one
+    # context per test here, so this run is not split as tests.yml's is.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
