@@ -113,7 +113,7 @@ new policies.
 | **MD-g** | **The log makes the model's lists better.** | by traffic, of the 20 policies, those where `logged` less `plain`, summed over the three groups, is above zero | **≥ 15 of 20** | **≤ 14** |
 | **MD-h** | *Reported, not adjudicated.* **What reading the rows needs.** | §9's readings: every run under every arm, where the repair and the harm lie, how soon a change is learned, the changes refused and why, the free arms the rows do not name, and what it cost | — | — |
 
-**Signed by Sergi: ______________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-28)**
 
 **A verdict is labelled *thin*** when one run, or in `MD-g` one policy, would
 turn it: 15 or 14 of 20 in five rows, 18 or 17 in `MD-d`, 17 or 16 in `MD-e`.
