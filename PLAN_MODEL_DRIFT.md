@@ -1,5 +1,41 @@
 # PLAN_MODEL_DRIFT — at a reported error, a model writes the repair, when the policy changes and when the reviewer misreads a rule
 
+> **[CLOSED 2026-12-28] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-28, before any figure of its rows existed. The smoke run, the three
+> sessions and the stage ran that same day, each launched by the agent at
+> Sergi's word, and the seven rows were read from them.
+> - **`MD-a`, `MD-b`, `MD-c`, `MD-d` and `MD-e` hold**, `MD-c` thinly. `MD-e`
+>   was the drafter's bet.
+> - **`MD-f` and `MD-g` are refuted**, both thinly.
+> - `MD-h` is reported.
+>
+> **The figures are owned by
+> [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md)**,
+> and no result is to be read off this file. §0's figures are of policies
+> already spent, and stand as what the drafter had seen. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, these outcomes apply.**
+> - **`MD-a` and `MD-b` hold**, so a model is worth its price where a policy can
+>   move, beside the free repair built for that. A later plan can put it to work
+>   on a list a loop has grown.
+> - **`MD-e` holds**, so a model can be left to run under a reviewer who
+>   misreads a rule.
+> - **`MD-f` and `MD-g` do not say whether the model needs the log.** Each fell
+>   one short of its line. `MD-a` to `MD-c` say little of the model by
+>   themselves, as §0 warned.
+>
+> **Six of the seven verdicts were the ones §0 expected.** Two things went
+> otherwise than this file argues, and the findings give both.
+> - **`MD-f` was to hold.** In each run it lost, the model without its log broke
+>   more elsewhere than the model with it.
+> - **No run reached §2.6's limit of notices**, so it stopped nothing.
+>
+> **The status line immediately below says `unsigned`.** That was this file's
+> status while it was drafted, and it has been false since the signature. The
+> line is kept unedited and this banner is its correction. The banner touches no
+> line of §0, adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-28, unsigned.** Sergi asked for the draft
 that day, and on the same day accepted §2's choices as drafted, before the
 package was written. **`MD-e`'s line at 17 of 20 (§2.9) was put to Sergi beside
