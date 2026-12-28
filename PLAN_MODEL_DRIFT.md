@@ -1,11 +1,14 @@
 # PLAN_MODEL_DRIFT — at a reported error, a model writes the repair, when the policy changes and when the reviewer misreads a rule
 
 **Status: drafted by Claude on 2026-12-28, unsigned.** Sergi asked for the draft
-that day. §2's choices are still Sergi's to accept, and the package is not
-written: the draft rests on a prototype in the drafter's git-ignored kit. Under
-hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **No
-call is made, nothing is scored and no record is written until Sergi has signed
-§0**, in a commit of its own, staged by name.
+that day, and on the same day accepted §2's choices as drafted, before the
+package was written. **`MD-e`'s line at 17 of 20 (§2.9) was put to Sergi beside
+18, and Sergi chose 17.** The draft rests on a prototype in the drafter's
+git-ignored kit. The package is written next, and its blocking checks are run
+before the signature. §0 then gains a dated *What writing the package showed*.
+Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it.
+**No call is made, nothing is scored and no record is written until Sergi has
+signed §0**, in a commit of its own, staged by name.
 
 **This plan exists because a model's repairs have only been tried on a policy
 that stood still and a reviewer who was always right.**
