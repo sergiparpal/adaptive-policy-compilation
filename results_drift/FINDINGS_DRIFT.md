@@ -737,6 +737,13 @@ with its record.
    earlier notices, and its check kept a change only if it wronged none that was
    right. An old answer would then refuse the right change. That costs calls,
    and needs its own plan.
+   **[NOTE 2026-12-28] Asked since**, by `PLAN_MODEL_DRIFT.md`, on twenty other
+   policies of the family, one run each. With this record's window and check the
+   model ended above both checked edits on 17 of 20 policies from a right list,
+   on 17 of 20 from a damaged one and on 15 of 20 under a misreading (`MD-a`,
+   `MD-b` and `MD-c` hold, the last thin). With the window alone it did so on 14
+   of 20 damaged lists (`MD-f` refuted, thin).
+   [`../results_model_drift/FINDINGS_MODEL_DRIFT.md`](../results_model_drift/FINDINGS_MODEL_DRIFT.md).
 2. **A policy that moves under a manual.** Here no text says what the policy is.
    What a loop does when its prompt keeps the old one is still open.
 3. **More than one change, a small one or a gradual one.** This one is a single
@@ -761,9 +768,15 @@ with its record.
    banded either, and both sets of policies are spent for that arm. When nothing
    changed it still ended below its base in 4 of 60 runs with six damages, and
    nobody has read it with one.
+   **[NOTE 2026-12-28] Read since on the same twenty policies as that model**, and
+   by no row there either. It ended above the list it was handed in 20 of 20 runs
+   from a right list and in 20 of 20 from a damaged one, by traffic.
 10. **The checked edit with a window under a reviewer who misreads.** It did not
     run there. A window would forget a misreading only if the reviewer stopped
     repeating it.
+    **[NOTE 2026-12-28] It has run since**, beside that model. It ended above the
+    list it was handed in 15 of 20 runs, and 0.885 of the misread traffic ended
+    as the reviewer said.
 11. **What defends a list from a misreading.** Neither memory does, and the
     check trusts it. A second reviewer, or a question about the region, is
     another lever.

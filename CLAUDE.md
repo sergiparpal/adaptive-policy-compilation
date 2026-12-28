@@ -187,9 +187,8 @@ since 2026-11-28 `impasse/run.py`, and since 2026-11-30 `decided/ask.py`, and
 since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
 since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
 since 2026-12-10 `family/ask.py`, and since 2026-12-11 `handed/run.py` and
-`handed/ask.py`, and since 2026-12-18 `model_edit/run.py`, all thirty-three
-below. It
-refuses to run while §0 of **the
+`handed/ask.py`, and since 2026-12-18 `model_edit/run.py`, and since 2026-12-28
+`model_drift/run.py`, all thirty-four below. It refuses to run while §0 of **the
 plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
 `--sample` run — a gate that stops before the client is even constructed, with no
@@ -3329,6 +3328,99 @@ agent's harness. The signature was committed alone, and the stage ran from that
 commit. The machine was shared with another project's work, and the stage took
 longer than §1 had measured.
 
+**`PLAN_MODEL_DRIFT.md` closed on 2026-12-28: at a reported error, a model
+writes the repair, when the policy changes and when the reviewer misreads a
+rule.** Eight signed rows: seven adjudicated, five held and two refuted, and one
+reported. Sergi signed §0 on 2026-12-28, before any figure it governs existed.
+- **What it asked.** `PLAN_MODEL_EDIT.md`'s model had repaired lists under a
+  policy that stood still and a reviewer who never erred. This plan asked the
+  same model, with reasoning on and no manual, for the repairs in the two cases
+  `PLAN_DRIFT.md` had run without one. It was asked at every tenth notice, on
+  twenty new policies of `PLAN_SENSITIVITY.md`'s family, under queue names that
+  say nothing and `PLAN_CHANNEL.md`'s channel at coverage 1/2. One run a policy.
+  - **`right`** starts from the policy's own list, and at arrival 1,000 of 2,000
+    one of its rules changes. **`damaged`** starts from that list with six known
+    damages, under the same change. **`misread`** starts from the damaged list,
+    and the reviewer misreads one rule all through the run.
+  - **`logged`** keeps the last 500 arrivals' notices and silent decisions, is
+    shown how many of those each rule made, and has a change refused that would
+    turn too many of them. **`plain`** keeps the notices alone.
+  - **One text serves every case.** It says that the list may have been
+    miscopied, that the policy may have changed and that the reviewer may misread
+    a rule, and never which.
+  - **Beside them** stand `PLAN_DRIFT.md`'s free arms, the checked edit with a
+    window and the one without among them.
+  - **Every row reads the traffic**, as `PLAN_EDIT.md`'s did.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is
+  `results_model_drift/FINDINGS_MODEL_DRIFT.md`, and `STATUS.md` indexes its
+  figures.
+- **What spent.** Stage C is free and reproduces from the committed records.
+  Stage B spent: its records are guarded, and a re-run neither overwrites them
+  nor gives the same answers back, so a paid session does not start without
+  Sergi asking for it.
+- **The gate.** Both writers in `model_drift/` refuse while the plan carries a
+  blank signature line. The gate reads `PLAN_MODEL_DRIFT.md` and no other plan,
+  and counts every such line.
+- **What it calls.** `edit/`, `drift/`, `selfcheck/`, `model_edit/`, `nested/`,
+  `escalations/`, `corrections/`, `reasoned_loop/` and `reuse/` are called by it,
+  with their callees, and not edited. Its asker is `corrections/ask.py`'s
+  at-once asker, unchanged, with `placement/`'s pin.
+- **It hands the model the reviewer's queue by `PLAN_CORRECTIONS.md`'s one
+  route**, and no manual. Its three modules on the model's path are watched as
+  the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m model_drift.run --dry-run                                   # MD-g1..MD-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m model_drift.score                          # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --smoke           # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --session right   # then misread and damaged, never side by side
+
+**Where the policy moves, a model with a log beats the best free repair the tree
+has** (`MD-a` and `MD-b` hold), **and it could be left to run** (`MD-d` and
+`MD-e` hold, `MD-e` the bet). Under a reviewer who misreads it beats it too,
+thinly (`MD-c` holds, thin). That is a model told every way its list can differ,
+on lists a program made. A plan that carries the claim further should start from
+a list a loop has grown.
+
+**Whether the model needs its log is not settled** (`MD-f` and `MD-g` refuted,
+both thin, each one short of its line). A refutation by one is not evidence that
+a part does nothing. A plan that asks what a part adds should size its row for
+that smaller difference, and not for the whole arm's.
+
+**A net can carry whoever stands on it.** Behind the log's check, programs that
+repair poorly met the lines the model was asked to meet. §0 had tried them, and
+banded an arm without the net. A plan that gives a model a check should try a
+poor repairer behind the same check before it reads a win as the model's.
+
+**The log slows the right change and guards the rest.** Without it the model
+learnt the change at its first ask and broke more elsewhere. With it, the old
+policy's silence refused changes that were right. A plan that keeps such a log
+should say in §0 what lets the right change in.
+
+**A memory that ends forgets why a repair was made.** Without the log, one run
+undid its whole repair at a later ask, for a single ticket. A plan with a window
+should say in §0 what holds a repair once its notices have left.
+
+**Told that the reviewer may misread a rule, the model learnt the misreading all
+the same.** A sentence in the prompt is no defence. A plan that wants one should
+give the model something to check the reviewer against.
+
+**The loop's last ask comes after the last arrival, and the rows read the list
+it leaves.** A plan should say in §0 whether such an ask counts, and report the
+list before it.
+
+**Count what is within reach before a line is signed.** On one policy no arm that
+obeys the reviewer could end above its list, and `MD-e` lost that one alone. The
+count was in §1, and Sergi set the line with it in view.
+
+**Its sessions were launched by the agent, at Sergi's word.** A supervisor ran
+them one at a time, four runs at a time inside each, committed each record alone
+through the hook, and pushed nothing. No session met a refusal for the rate or an
+outage. Stage C ran detached from the agent's harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -3341,7 +3433,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py` through that subclass, unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py` and `model_drift/run.py` through that subclass, unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -3441,7 +3533,7 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `default/ask.py`, and since 2026-12-05, `missing/run.py`, and since 2026-12-09,
 `reviewer/ask.py`, and since 2026-12-10, `family/ask.py`, and since 2026-12-11,
 `handed/run.py` and `handed/ask.py`, and since 2026-12-18,
-`model_edit/run.py`.
+`model_edit/run.py`, and since 2026-12-28, `model_drift/run.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 
