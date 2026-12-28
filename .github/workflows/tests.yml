@@ -50,6 +50,9 @@ jobs:
     # after its tests had printed OK. Twenty is about twice the slowest job of
     # that day. When the suite outgrows it, move it again and date the move
     # here.
+    #
+    # On 2026-12-28 the slowest job took 15 min 20 s, and the suite was split
+    # across the runner's CPUs instead of moving the cap: tests/parallel.py.
     timeout-minutes: 20
     strategy:
       fail-fast: false
@@ -83,8 +86,12 @@ jobs:
       # and that it stays that way is part of what is checked. Without `openai`
       # installed, the test comparing the live version with the pin is skipped,
       # just as locally without the venv.
+      #
+      # Split across the runner's CPUs. `-v` prints each module's time, which is
+      # what to read when the job gets slow again. The same tests in one process
+      # run under pytest in distiller.yml.
       - name: the suite
-        run: python -m unittest discover
+        run: python -m tests.parallel -v
 
       # The suite declares that it does not write to results*/. Here it is
       # checked instead of believed: if one day a test calls a `main()` that

@@ -1783,7 +1783,7 @@ figures are indexed in [`STATUS.md`](STATUS.md). And before touching anything,
 the test suite — **no API calls and no writes to `results*/`**:
 
 ```bash
-python3 -m unittest discover
+python3 -m tests.parallel        # or, in one process: python3 -m unittest discover
 ```
 
 The pre-commit hook and CI run it on their own; to enable the hook in your
@@ -2218,9 +2218,15 @@ Two different nets, with different purposes.
 ### The test suite
 
 ```bash
-python3 -m unittest discover            # 0 API calls, no writes to results*/
+python3 -m tests.parallel               # 0 API calls, no writes to results*/
+python3 -m unittest discover            # the same tests, in one process
 python3 -m unittest tests.test_ceilings -v      # a single module
 ```
+
+The first is what the hook and CI run since 2026-12-28. It finds the tests as
+`discover` does, and hands whole modules to one process per CPU, up to eight. It
+fails if a process dies or if a test it found never started, the two ways in which
+a split suite can lose tests in silence. `-v` prints each module's time.
 
 It needs no venv and **does not write to `results*/`**: it calls the measurement
 functions, never the scripts' `main()`, which do dump their JSON.
@@ -2373,6 +2379,8 @@ What it covers, and why those things:
 | `test_call_record.py` | what a paid call keeps per attempt (generation id, provider, model, both finish reasons, tokens) from a response shaped like OpenRouter's and from the bare double; that the recorder changes no request and no response; that every paid client carries it and every record path keeps it; and that no call site in the tree goes unrecorded without a stated exemption |
 | `test_ask_pool.py` | `harness/ask_pool.py`, which asks a session's prompts several at a time. With one worker it writes what `halves/ask.py`'s loop writes, line for line, through the real asker under an SDK double: answers, isolated failures, the breaker, an interrupt and the resume. With several workers it gives the same rows by position, each with its own call's attempts, and never more asks in flight than workers. It also covers the breaker read in the order the asks come back, the drain after a stop, the hold while a worker waits, and that no loop imports it (hard rule 3). **No plan uses it yet** |
 | `test_automation.py` | that the hook and the CI workflow are still there and still run what they say they run |
+| `test_parallel.py` | the runner that splits the suite, on made-up suites and real processes: that a failure, a failed set-up, a module that cannot be imported, a process that dies and a test that never starts each stop it from saying OK |
+| `test_shared_space.py` | that the table of the case space the suite's modules share is, attribute by attribute, the one `rung2/engine2.py` builds, and that what a test writes into its copy reaches no other |
 
 If a *snapshot* test fails, the expected number **is not updated**: you find out
 what changed and, if the change is legitimate, you date the erratum in the
@@ -2491,7 +2499,9 @@ Every job carries a `timeout-minutes`, the suite's twenty: it is not a speed
 target, it is what turns a hung job into a failure instead of six hours of
 runner. It was ten while the suite finished in seconds, and on 2026-11-20 ten
 minutes cancelled a job whose tests had passed; the workflow's comment dates the
-move. And superseded runs are cancelled… **except on `main`**. Here commits go
+move. On 2026-12-28 its slowest job took fifteen, and the suite was split across
+the runner's CPUs instead of moving the cap again. And superseded runs are
+cancelled… **except on `main`**. Here commits go
 straight to `main` and the workflow status is the only record that a given
 commit passed the suite; with a plain `cancel-in-progress: true`, pushing three
 commits in a row leaves the first two *cancelled* forever — they did not fail,
@@ -2738,7 +2748,7 @@ cd adaptive-policy-compilation
 python3 -m harness.ceiling_check
 
 # 1. Check that everything works WITHOUT spending anything
-python3 -m unittest discover
+python3 -m tests.parallel
 python3 run_experiment.py frontier
 
 # 1b. Make the suite run by itself before every commit. Once per clone.
@@ -3471,7 +3481,9 @@ adaptive-policy-compilation/
 │   ├── sweep.py             coverage, asymmetry, delay and noise sweeps
 │   └── sweep_ls.py          the same, with the audited optimizer
 │
-├── tests/                   the suite · `python3 -m unittest discover`
+├── tests/                   the suite · `python3 -m tests.parallel`
+│   ├── parallel.py          splits the suite across processes; the hook and CI run it
+│   ├── shared_space.py      one table of the case space for the whole suite
 │   ├── fixtures.py          corpus and exhaustive space, built once
 │   ├── doubles.py           the recorded SDK client: the LLM path without paying
 │   ├── hashseed_child.py    child process for the `PYTHONHASHSEED` control

@@ -1,6 +1,8 @@
 #!/bin/sh
 #
-# The whole suite before every commit. ~12 s, zero API calls.
+# The whole suite before every commit, zero API calls. It took seven minutes in
+# one process on 2026-12-28, and since that day it runs split across several:
+# tests/parallel.py says how, and what it refuses to call green.
 #
 # INSTALLATION, once per clone:
 #
@@ -100,5 +102,5 @@ if ! command -v python3 >/dev/null 2>&1; then
     exit 1
 fi
 
-echo "pre-commit: python3 -m unittest discover"
-python3 -m unittest discover
+echo "pre-commit: python3 -m tests.parallel"
+python3 -m tests.parallel
