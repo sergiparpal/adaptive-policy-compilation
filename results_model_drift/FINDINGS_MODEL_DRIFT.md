@@ -2,8 +2,19 @@
 
 Record opened on December 28, 2026, under
 [`PLAN_MODEL_DRIFT.md`](../PLAN_MODEL_DRIFT.md). Sergi signed §0 on 2026-12-28,
-before any figure of its rows existed, in a commit of its own: `b4c8acb`, on the
-branch `plan-model-drift`.
+before any figure of its rows existed, in a commit of its own: `b4c8acb` on the
+branch of #387, which is `7fbe044` on `main`.
+- **The plan, its package, the signature, the smoke run, the three sessions, the
+  stage, this record, the indexes and the banner that closes the plan** reached
+  `main` in #387, merged by rebase on 2026-12-28 at Sergi's word. GitHub's
+  auto-merge merged it on the first green `ci-complete`, while the other run, on
+  the same head, was still going.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `3a27bfd` is `5efbe1f`, the signature's `b4c8acb` is `7fbe044`, the last
+  session's `c7dc619` is `6db196d`, and the stage's `74fced9` is `80ebb0f`.
+  Every record's `_env` names a commit of the branch, as it was when the record
+  was written.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -11,8 +22,10 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `c7dc619`, the last session's.
 - **Its code digest is `76df16f376ab760c`, and `code_dirty` is false.** The
-  smoke run and the three sessions have the same digest: no line of code changed
-  between the package's commit, `3a27bfd`, and the stage.
+  smoke run and the three sessions have the same digest. Rebuilt from git's
+  trees, it is the same at the package's commit, the signature's, the last
+  session's, the stage's and #387's last, `2020305`: no line of code changed
+  between the package and the stage.
 - **`git_dirty` is true in every record, for files that are not the
   repository's.** Empty placeholder files sat untracked in the repository's
   root, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §11 of the
@@ -184,7 +197,8 @@ or 14 of 20 in five rows, 18 or 17 in `MD-d`, 17 or 16 in `MD-e`.
   eight dollars. A run cost 1.6 cents in the mean.
 
 **Stage C**, `PYTHONHASHSEED=0 python3 -m model_drift.score`, on 2026-12-28 from
-`c7dc619`, at Sergi's *"Lánzala"*, detached from the agent's harness.
+`c7dc619`, `6db196d` on `main`, at Sergi's *"Lánzala"*, detached from the
+agent's harness.
 - **It started at 17:50:10 and ended at 17:58:05**, through one launch. The
   checks took almost all of it, and the scoring 36.7 seconds.
 - **It played every run again from its recorded answers**, each message held to
@@ -192,8 +206,8 @@ or 14 of 20 in five rows, 18 or 17 in `MD-d`, 17 or 16 in `MD-e`.
   2 engine decided each last list as the loop had read it: 120 runs.
 - **It played the five free arms** on the sixty cells, over the whole stream,
   300 runs, each last list installed in a fresh engine too.
-- **The record** is [`score.json`](score.json), committed alone as `74fced9`.
-  Zero API calls.
+- **The record** is [`score.json`](score.json), committed alone as `74fced9`,
+  `80ebb0f` on `main`. Zero API calls.
 - **A recount** from the records, written apart from the scorer, gives the same
   rows, verdicts and labels, and the same 3,471 values behind the tables.
 
