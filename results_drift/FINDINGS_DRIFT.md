@@ -2,7 +2,16 @@
 
 Record opened on December 28, 2026, under [`PLAN_DRIFT.md`](../PLAN_DRIFT.md).
 Sergi signed §0 on 2026-12-27, before any figure below existed, in a commit of
-its own: `8a8728a`, on the branch `plan-drift`.
+its own: `8a8728a` on the branch of #385, which is `880b71f` on `main`.
+- **The plan, its package, the signature, the stage, this record, the indexes
+  and the banner that closes the plan** reached `main` in #385, merged by rebase
+  on 2026-12-28 at Sergi's word. GitHub's auto-merge merged it on the first
+  green `ci-complete`, while the other run, on the same head, was still going.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `74fb4c5` is `0b5912e`, the signature's `8a8728a` is `880b71f`, and the
+  stage's `0527852` is `212c2d5`. The record's `_env` names a commit of the
+  branch, as it was when the record was written.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry
 CET, an hour ahead.
@@ -10,8 +19,9 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `8a8728a`, the signature's.
 - **Its code digest is `b6ceb0123b04307c`, and `code_dirty` is false.** The
-  digest reads the code's Python files. None changed from the package's commit,
-  `74fb4c5`, through the record's own.
+  digest reads the code's Python files. Rebuilt from git's trees, it is the same
+  at the package's commit, the signature's, the record's own and #385's last,
+  `58f4495`: none of those files changed between them.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like, as §10 of the plan foresaw. No module
@@ -135,8 +145,8 @@ runs, would turn it.
 
 ## What was run
 
-`PYTHONHASHSEED=0 python3 -m drift.score`, on 2026-12-27, from `8a8728a`. It ran
-detached from the agent's harness.
+`PYTHONHASHSEED=0 python3 -m drift.score`, on 2026-12-27, from `8a8728a`,
+`880b71f` on `main`. It ran detached from the agent's harness.
 - **It started at 22:46:06 and ended at 23:34:35**, and was launched once. It
   counted 2,908 seconds: 639 of checks, the suite and a third of the rehearsal
   among them, 1,193 on the rest of the rehearsal, and 1,036 on the twenty
@@ -146,7 +156,7 @@ detached from the agent's harness.
 - **Every final list was installed into a fresh rung 2 engine**, which decided
   every point as the stage had read it: 13,080 runs.
 - **The record** is [`score.json`](score.json), 5.4 MB, a run a line, committed
-  alone after the stage as `0527852`. Zero API calls.
+  alone after the stage as `0527852`, `212c2d5` on `main`. Zero API calls.
 - **A recount** from the record's runs, written apart from the scorer, gives the
   same rows, verdicts and labels, and the same 13,096 values behind the tables,
   the rehearsal's among them.
