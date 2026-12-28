@@ -4,11 +4,11 @@
 that day, and on the same day accepted §2's choices as drafted, before the
 package was written. **`MD-e`'s line at 17 of 20 (§2.9) was put to Sergi beside
 18, and Sergi chose 17.** The draft rests on a prototype in the drafter's
-git-ignored kit. The package is written next, and its blocking checks are run
-before the signature. §0 then gains a dated *What writing the package showed*.
-Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it.
-**No call is made, nothing is scored and no record is written until Sergi has
-signed §0**, in a commit of its own, staged by name.
+git-ignored kit. The package was then written, and its blocking checks run,
+before the signature (§0, *What writing the package showed*). Under hard rule 2
+of `CLAUDE.md` a model may draft a band and may not sign it. **No call is made,
+nothing is scored and no record is written until Sergi has signed §0**, in a
+commit of its own, staged by name.
 
 **This plan exists because a model's repairs have only been tried on a policy
 that stood still and a reviewer who was always right.**
@@ -232,6 +232,24 @@ auditable.
     had run by then. They ran again after the correction, and only those runs
     are given here.
 - **No answer of this model to any of these texts.**
+- **What writing the package showed, on 2026-12-28.** No arm, free or paid, has
+  run on any of the twenty new policies, and no call was made. **No row, line,
+  constant, arm or expectation moved.**
+  - The package was written anew, and `MD-g1` to `MD-g3` passed. The suite
+    passes on Python 3.12 and on 3.10.
+  - **The scoring was tried end to end on the twenty policies of
+    `PLAN_DRIFT.md`'s rehearsal**, in place of the new ones. In the model's
+    place stood the program described below that finds a fault one time in four
+    and otherwise guesses half the time, and it heard every notice. The file it
+    wrote is no record of this plan. The rows came out at 16, 20, 18, 19, 17, 11
+    and 18 of 20, `MD-a` to `MD-g`. Of the program's 120 runs, 94 are among
+    those of the table below, read again, and 26 have another misreading.
+  - **The package ends its runs where the prototype did**: 92 runs of 92 with
+    that program and 188 of 188 of the free arms, wherever both had the same
+    run.
+  - **One reading of `MD-h` was worded so that it has one value** (§9): what
+    became of the notices that a change the log refused would have put right.
+  - §1 gives the times measured, and §7 what else the checks hold.
 
 **What the stand-ins showed.** In the model's place the drafter put a program
 that knows the list the reviewer speaks for. At each ask, for each rule of that
@@ -361,6 +379,11 @@ smoke run.
   rows. The smoke run's bills say how much that costs (§2.8).
 
 **What is free**: the material, the free arms, the checks and the scoring.
+**Measured with the package written, on 2026-12-28**: the dry run took 7.7
+minutes, which are the suite's: the other checks take one. The scoring of the
+twenty spent policies took 2.2 minutes, and the stage runs every check first. So
+the stage is about ten minutes, and longer where the machine is busy. Every paid
+command runs the checks before its first call.
 
 ---
 
@@ -718,8 +741,13 @@ failure stops the plan.**
     changed policy decides, on one policy for each of the five kinds.
   - **Handed changes at random**, every notice of the last 500 arrivals ends
     decided as it says, each reason a change is refused for comes up, some rule
-    is taken out, some ticket brings a second notice, and some ask fails.
-  - A fresh rung 2 engine decides every final list as the loop read it.
+    is taken out, some ticket brings a second notice, and some ask fails. On
+    three policies of the rehearsal, in the three groups and both arms.
+  - A fresh rung 2 engine decides every final list as the loop read it: 208
+    runs, at 12,141 notices.
+  - The tests hold the rest to lists of a few rules: what a second ask defends,
+    when a notice is forgotten, the log's price at its edges, and a run resumed
+    into the record it would have left whole.
 - **MD-g4 — The signature** (§10).
 
 ---
@@ -794,7 +822,8 @@ value. `results_model_drift/FINDINGS_MODEL_DRIFT.md` then owns every figure.
 - **The changes**: made, refused and for which reason; the second asks and what
   they saved; and the rows left.
 - **What the log refused**, how much of it would have put right more traffic
-  than it would have wronged, and what the model wrote in its place.
+  than it would have wronged; and of the new notices those changes would have
+  put right, how many a later change put right and how many were left to a row.
 - **`plain` against both free edits in `right` and `misread`, and against the
   untouched list.**
 - **`logged` against `checked_window` alone and `checked` alone**, and `told`,
