@@ -615,7 +615,17 @@ moves it:
    alters, or tickets nobody complained about. The edit counts the first.
 5. **A reviewer who errs.** This one never does. One wrong ticket in a hundred
    was enough to spoil the edit, and the check here trusts every notice.
+   **[NOTE 2026-12-28] Asked since of one who misreads a rule**, by
+   `PLAN_MODEL_DRIFT.md`, on twenty other policies of the family. With a log of
+   its silent decisions the model ended above its base on 19 of 20 (`MD-e`
+   holds), and learnt the misreading. One who errs at scattered tickets has
+   still not met it.
+   [`../results_model_drift/FINDINGS_MODEL_DRIFT.md`](../results_model_drift/FINDINGS_MODEL_DRIFT.md).
 6. **A policy that changes**, for which earlier notices would be out of date.
+   **[NOTE 2026-12-28] Asked since**, by the same plan, with a window of 500
+   arrivals over the model's memories. From a right list it ended above both of
+   `PLAN_DRIFT.md`'s checked edits on 17 of 20 policies (`MD-a` holds), and above
+   its base on all of them (`MD-d` holds).
 7. **Bases a loop grows or a model compiles.** These are a true list with a few
    faults put in by a program.
 8. **Whether the names or the policy make the difference** between `unseen` and

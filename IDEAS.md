@@ -233,8 +233,12 @@ carry a note, and one of `PLAN_MODEL_EDIT.md`'s. **Both edits when the policy
 changes, and when the reviewer misreads a rule, closed on December 28, 2026**:
 `PLAN_DRIFT.md`, ten signed rows, five held, four refuted and one reported,
 written up in `results_drift/`. The two items of `PLAN_EDIT.md`'s section it
-answers are struck in place, and four elsewhere carry a note. This is a list of
-things not done, none of them developed and in no order of precedence.
+answers are struck in place, and four elsewhere carry a note. **A model that
+writes the repair in those two cases, beside the checked edits, closed the same
+day**: `PLAN_MODEL_DRIFT.md`, eight signed rows, five held, two refuted and one
+reported, written up in `results_model_drift/`. The item of `PLAN_DRIFT.md`'s
+section it answers is struck in place, and seven others carry a note. This is a
+list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -244,6 +248,22 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A model's repairs when the policy changes, and when the reviewer misreads a
+  rule.** December 28, 2026, `PLAN_MODEL_DRIFT.md`, $2.0007 billed. The loops'
+  own model wrote the changes a list needs, at every tenth notice, over a right
+  list whose policy changed halfway, over a damaged one under the same change,
+  and over a damaged one under a reviewer who misreads a rule. One arm had a log
+  of its silent decisions, with the window and the check of `PLAN_DRIFT.md`'s
+  free edit. The other had the notices alone.
+  - **With the log it ended above both checked edits on most policies**, in the
+    three cases, and it could be left to run in the two that asked.
+  - **Whether it needs the log is not settled.** The two rows that asked missed
+    their line by one each.
+  - **Without the log it learns a change sooner**, breaks more elsewhere, and can
+    unlearn the change later.
+  - **Neither arm resists a misread rule.** Both learn it nearly whole.
+
+  What it leaves is in its own section below. `results_model_drift/`.
 - **The edit with no model when the policy changes, and when the reviewer
   misreads a rule.** December 28, 2026, `PLAN_DRIFT.md`, zero calls.
   `PLAN_EDIT.md`'s edit defends every notice it heard, and `PLAN_SELFCHECK.md`'s
@@ -933,6 +953,71 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_MODEL_DRIFT.md` opens and does not resolve
+
+Closed December 28, 2026, at $2.0007 billed. It took `PLAN_MODEL_EDIT.md`'s
+model to the two cases `PLAN_DRIFT.md` had run with edits that use none: a policy
+that changes one rule at arrival 1,000 of 2,000, and a reviewer who misreads one
+rule all through the run. It ran on twenty new policies of
+`PLAN_SENSITIVITY.md`'s family, one run a policy in each case and arm. One text
+told the model that the list may have been miscopied, that the policy may have
+changed and that the reviewer may misread a rule, and never which.
+
+With a log of its silent decisions it ended above the best free edit on most
+policies, and above the list it started from on nearly all. Without it the case
+was not made, by one run. What that leaves:
+
+- **Whether the model needs its log.** Both rows that asked fell one short of
+  their line, and the policies are spent. A plan would need more of them, or more
+  draws of each. Calls, and a plan.
+- **On a list a loop has grown.** The plan's own next question, now that `MD-a`
+  and `MD-b` hold. Those lists have faults no program put there, and a manual
+  may stand in the prompt. Calls, and a plan.
+- **The model without being told what can go wrong.** Its text names the ways a
+  list can differ, a change of policy among them. Calls, and a plan.
+- **Letting the right change in.** The log refused many changes that would have
+  helped, because the old policy's silence was still in it. The model could be
+  shown the same counts and left to judge, or the log could give way sooner.
+  Calls, and a plan. Which counts the refused changes met is in the records,
+  free, POST-RUN.
+- **Why the model unlearns what it learnt.** Without the log some runs undid a
+  repair at a later ask, and one undid all of it for a single ticket. Whether the
+  notices behind the repair had been forgotten by then is in the records. Free,
+  POST-RUN.
+- **What the last ask is worth.** The loop asks about what still waits when the
+  arrivals end, and that list is the one the rows read. The sessions can be
+  played again without it. Free, POST-RUN.
+- **Whether the model ever doubts the reviewer.** Its text says they may misread
+  a rule, and it wrote the misread rule all the same. Its reasoning is kept,
+  uncoded. Free, POST-RUN, with a codebook frozen on one part. A text that has it
+  ask before a broad change is another plan, with calls.
+- **More than one draw a policy, a late reviewer, several changes, another
+  model.** None is here. Calls.
+
+Lessons it leaves:
+
+- **A net can carry whoever stands on it.** Behind the log's check, programs that
+  repair poorly met the lines a model was asked to meet. §0 found that before the
+  signature, and banded an arm with no net to tell the two apart. A plan that
+  gives a model a check should try a poor repairer behind the same check first.
+- **A row that asks whether a part is needed wants more material than one that
+  asks whether the whole works.** The rows on the whole arm held with room, and
+  the two on the log's worth fell within one of their line. Size such a row for
+  the smaller difference it reads.
+- **A memory that ends forgets why a repair was made.** The window freed the
+  model to learn the new policy, and once those notices had left it nothing but
+  silence defended what they had taught. A plan whose memory ends should say in
+  §0 what holds a repair afterwards.
+- **A row that reads the last list reads the last ask.** Part of what the arms
+  had learnt at the end they learnt after the last arrival. A plan should say in
+  §0 whether an ask that no arrival follows counts.
+- **Count what is within reach before drawing a line.** On one policy the misread
+  rule covered more than the damages left wrong, so no arm that obeys could end
+  above its list. The count was made before the signature, and Sergi set the line
+  with it in view.
+
+---
+
 ## What `PLAN_DRIFT.md` opens and does not resolve
 
 Closed December 28, 2026, at zero calls. It ran `PLAN_EDIT.md`'s edit and
@@ -958,6 +1043,10 @@ What that leaves:
   change it still ended a few runs below bases with six damages, and nobody has
   read it with one damage, where the checked edit alone missed its line. Free,
   with its own plan and on other policies.
+  **[NOTE 2026-12-28, later] Read on twenty more, and still by no row.** Beside
+  `PLAN_MODEL_DRIFT.md`'s model it ended above its list on every one of the
+  twenty policies that changed, from a right list and from a damaged one. Under
+  the reviewer who misreads it ended below on five of twenty.
 - **How long the window should be.** 500 arrivals is a quarter of the run and
   was not chosen by looking. A shorter one learns a change sooner and checks
   less. Free, and a plan.
@@ -976,10 +1065,17 @@ What that leaves:
   check trusts it, since several notices in one region are what it weighs. A
   second reviewer, or one question about the region before a broad change, is
   another lever. Free here with the hidden policy's answers, and a plan.
-- **A model's repairs when the policy changes.** `PLAN_MODEL_EDIT.md`'s model is
+  **[NOTE 2026-12-28, later] Nor does a model told that it can happen.**
+  `PLAN_MODEL_DRIFT.md`'s text said that the reviewer may misread a rule, and
+  both its arms learnt the misreading nearly whole.
+- ~~**A model's repairs when the policy changes.** `PLAN_MODEL_EDIT.md`'s model is
   shown the tickets of earlier notices, and its check keeps a change only if it
   wrongs none of them. An old answer would refuse the right change. The free arm
-  to set beside it is the checked edit with a window. Calls, and a plan.
+  to set beside it is the checked edit with a window. Calls, and a plan.~~
+  **Asked the same day by `PLAN_MODEL_DRIFT.md`** (`results_model_drift/`). With
+  that arm's window and check the model ended above it on most policies (`MD-a`
+  and `MD-b` hold). With the window alone the case was not made (`MD-f` refuted,
+  thin).
 - **Why forgetting the notices helped half of the policies and hurt the rest.**
   How many answers were old does not part them. The record keeps where each
   run's harm lies, and not its path. Free, POST-RUN.
@@ -1249,6 +1345,9 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
 - **The model without being told the damages.** The system prompt names the ways
   a list can be damaged, and a deployment would not know its faults so well.
   Calls, and a plan.
+  **[NOTE 2026-12-28] Still not run.** `PLAN_MODEL_DRIFT.md`'s model was told
+  those ways too, and that the policy may have changed. It was not told which
+  had happened.
 - **A reviewer who errs.** The check trusts every notice, and one wrong ticket
   in a hundred spoiled the edit. `PLAN_ERRING.md`'s reviewers could stand in.
   Calls, and a plan.
@@ -1258,6 +1357,10 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
   ticket in a hundred.
   **[NOTE 2026-12-28] And the kind of error matters.** As many errors held in
   one rule cost that free arm less than scattered ones (`PLAN_DRIFT.md`).
+  **[NOTE 2026-12-28, later] Asked for one kind.** Under a reviewer who misreads
+  one rule the model with a log ended above its list on nearly every policy
+  (`MD-e` holds, `PLAN_MODEL_DRIFT.md`), and learnt the misreading. Scattered
+  errors, the dearer kind for the free edit, have still not met a model.
 - **Inside a loop, or beside a manual.** The plan's own next question. A base a
   loop grew, or one a model compiled, has faults no program put there. Calls,
   and a plan.
@@ -1358,6 +1461,9 @@ labels and without. What that leaves:
   **[NOTE 2026-12-28] Its free half has run**, with no manual and no loop:
   `PLAN_DRIFT.md` moved the policy under an edit with no model. The arm to set
   beside a loop is the checked edit with a window.
+  **[NOTE 2026-12-28, later]** `PLAN_MODEL_DRIFT.md` moved it under a model that
+  repairs a list, with no manual and no loop, and it ended above that arm on
+  most policies. Under a manual that lags it has still not run.
 - **A trigger that does not read the truth.** The channel reads the label, as
   every channel loop's, at a rate of one half. A reviewer who errs, or who
   notices late, is not here. Calls.
@@ -5770,6 +5876,8 @@ its critique was already this file's:**
   in every run. Drift itself has still not run.
   **[NOTE 2026-12-28]** `PLAN_DRIFT.md` ran drift without a model or a manual.
   Under a manual that keeps the old policy it has still not run.
+  **[NOTE 2026-12-28, later]** Nor under `PLAN_MODEL_DRIFT.md`, which ran it with
+  a model and no manual.
 - **The rarest queue under the two first-call texts.** `WR-b` cannot tell the
   text from the period: the control arm went from a fifteenth of the queue to
   all of it between periods, under the same draws. The review proposed asking
@@ -7420,6 +7528,9 @@ too, in part, by `PLAN_FAMILY.md`: see its item below.
   **[NOTE 2026-12-28] Run in part by `PLAN_DRIFT.md`**, for an edit with no
   model and on twenty other policies. That edit retires no rule: it widens one
   and places it. A loop under a policy that changes has still not run.
+  **[NOTE 2026-12-28, later] And by `PLAN_MODEL_DRIFT.md`, for a model that
+  repairs a list.** It can retire a rule, and seldom did: 21 of the 2,320 changes
+  its lists kept took one out.
 - Inexpressibility -> measure regret vs. the best representable policy
 - Empirical impasse: parameterized feedback channel (coverage, delay, noise).
   **Partially done** in rung 4, in offline mode and with a fourth parameter —

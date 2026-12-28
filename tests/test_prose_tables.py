@@ -122,6 +122,7 @@ THREADS = {
     "ME": ("results_model_edit/score.json", ("rows",)),
     "SC": ("results_selfcheck/score.json", ("rows",)),
     "DR": ("results_drift/score.json", ("rows",)),
+    "MD": ("results_model_drift/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -187,6 +188,7 @@ TABLES = {
     "results_model_edit/FINDINGS_MODEL_EDIT.md": ("ME",),
     "results_selfcheck/FINDINGS_SELFCHECK.md": ("SC",),
     "results_drift/FINDINGS_DRIFT.md": ("DR",),
+    "results_model_drift/FINDINGS_MODEL_DRIFT.md": ("MD",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {
