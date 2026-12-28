@@ -31,6 +31,15 @@ it was written from: `c7dc619`, the last session's.
   root, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §11 of the
   plan foresaw. No module reads them, and no commit staged one.
 
+**[NOTE 2026-12-29] And a POST-RUN record.** [`readings.json`](readings.json) is
+the POST-RUN reading of three things this record left free, beside the hand codes
+it reads, [`doubts_by_hand.json`](doubts_by_hand.json).
+- **It was written from `2bff5d9`**, on the branch `model-drift-readings`: the
+  commit that adds the reading and its expectation.
+- **Its code digest is `ec2bedd79a7780c0`**, because `model_drift/readings.py`
+  was added. `code_dirty` is false in both, and `git_dirty` is true for the same
+  placeholders.
+
 **This record owns every figure in it**, those §0 gives on policies already
 spent included.
 
@@ -398,6 +407,10 @@ them.
   reviewer, remember as much and hold to the same check. The model also waits
   for ten notices, is asked twice, can take a rule out or narrow it, and is told
   the ways a list can differ. The rows do not separate those from each other.
+  - **[NOTE 2026-12-29, POST-RUN]** Four of `MD-a`'s seventeen wins came at an ask
+    made after the last arrival. Before it `logged` is above both free edits on
+    13 of the 20 right lists, and on 16 of the 20 damaged ones (*What the last
+    ask is worth*). The rows stand as signed.
 - **`MD-c`: under a misreading too, but thinly.** What it loses to the misread
   rule no arm avoids, and it leaves less room to win elsewhere.
 - **`MD-d` and `MD-e`: this model could be left to run.** On a right list whose
@@ -827,18 +840,226 @@ them. The other five came with the record.
     once.
 12. **Whether the model needs the log.** `MD-f` and `MD-g` missed by one each.
     These twenty policies are spent for it.
-13. **What the last ask is worth.** The record says how much of the changed
+13. ~~**What the last ask is worth.** The record says how much of the changed
     region it taught, and not what the rows would read without it. The sessions'
-    records hold what a replay would need.
-14. **Why the model unlearns.** One run's last ask undid its whole repair for a
+    records hold what a replay would need.~~ **Read POST-RUN on 2026-12-28**, in
+    the section below. Without it `MD-a` would fall below its line.
+14. ~~**Why the model unlearns.** One run's last ask undid its whole repair for a
     single ticket. How often a forgotten notice is behind what `plain` broke
-    nobody has read.
-15. **How the model came to write the misread rule whole.** The text says that a
+    nobody has read.~~ **Read POST-RUN on 2026-12-28**, in the same section.
+    Changes that turn a forgotten notice's ticket lost four fifths of it.
+15. ~~**How the model came to write the misread rule whole.** The text says that a
     reviewer may misread one. Whether the reasoning ever doubts one nobody has
-    read.
+    read.~~ **Read POST-RUN on 2026-12-28**, in the same section. It hardly ever
+    doubts a queue, and where the ticket it doubts can be told, the queue was
+    right.
 16. **A better way to let the right change in.** The log refused 94 changes that
     would have helped. Showing the model the same counts without refusing, or a
     log that gives way sooner, is another plan.
+
+---
+
+## Why it unlearns, what the last ask is worth, and whether it doubts the reviewer — POST-RUN
+
+**Opened at Sergi's word on 2026-12-28, after the record above.** Its *What this
+does not settle* left three things free on the records, its items 13 to 15. This
+reading answers them. It spends nothing, moves no signed row and is no
+calibration event.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m model_drift.readings`, on
+2026-12-28, from `2bff5d9` with its code clean.
+- **`2bff5d9` carries the reading and its expectation**, committed before any
+  answer, note or reasoning of policies 5 to 19 was read. Nothing was added to
+  the module after it. The record and the hand codes were committed alone, as
+  `8aad59f`.
+- **The development set** is the smoke run and policies 0 to 4 of the three
+  sessions: 36 runs, 157 asks and 218 rounds. The twelve clauses and their lines
+  were written on it, and all twelve held there. **They read policies 5 to 19**,
+  90 runs, 45 an arm, but for `E1`, which reads all twenty as the rows do.
+- **The record is [`readings.json`](readings.json)**, beside the hand codes it
+  reads, [`doubts_by_hand.json`](doubts_by_hand.json). Its five gates passed:
+  - every run plays again to its record, round by round;
+  - every point an ask loses is owed to a change of that ask;
+  - each run's traffic, asks, changes and rows are `score.json`'s;
+  - with the last ask in place, the seven rows are `score.json`'s, policy by
+    policy;
+  - the hand codes are of the sentences found, each once.
+- **`git_dirty` is true in both** for the sandbox's placeholders. `code_dirty`
+  is false, and the code digest is `ec2bedd79a7780c0`.
+
+What is marked *after the verdicts* was read once the clauses had been, from the
+same records.
+
+### How it is read
+
+- **Repaired, and unlearned.** A point is repaired when an ask puts it right and
+  the untouched list had it wrong. Behind the repair stand the notices whose
+  tickets that change put right. At each later ask they are all remembered, some
+  of them, or all forgotten, by the loop's own window. The point is unlearned if
+  the ask leaves it wrong. A kind's rate is what the asks unlearned of it over
+  what stood of it as they began.
+- **A change wrongs a forgotten notice** when it turns a ticket that the list
+  decided as that notice said. The check defends every notice still remembered,
+  so it would have refused the change had nothing been forgotten. That is read
+  one change at a time. It is not the loop that would have run.
+- **The last ask** is the one the end of the arrivals makes, with the fewer than
+  ten tickets still waiting. Its gain is the traffic its list decides right, less
+  what the list before it did.
+- **A doubt** is a sentence of a reasoning in which one of a fixed set of phrases
+  says that a notice, the reviewer or a ticket may be wrong. Each was then read
+  by hand, without knowing the run it came from. It doubts the queue a notice
+  names or the reviewer, or what the notice says of the base or the ticket, or
+  something else. One reader coded them, who drafted the clauses.
+
+### The clauses
+
+| clause | what it says | line | held out | |
+|---|---|---|---|---|
+| `U1` | in `plain`, a repair whose notices are forgotten is lost at little more than the rate of one whose notices are remembered | at most 3/2 | 3.04 | fails |
+| `U2` | in `plain`, changes that wrong a forgotten notice lose most of what is unlearned (**the bet**) | at least 1/2 | 0.801 | holds |
+| `U3` | `logged` loses its repairs at a lower rate than `plain`, in each group | at most 3/4 | 0.056, 0.304, 0.162 | holds |
+| `U4` | little of what the last lists decide wrong had been put right before, in each arm | at most 1/4 | 0.078 `logged`, 0.251 `plain` | fails |
+| `U5` | in `plain`, the changes that wrong a forgotten notice break as much as they repair, or more | at least 1 | 1.58 | holds |
+| `E1` | without the last ask, `MD-a`, `MD-b`, `MD-d` and `MD-e` keep their side | all four | three | fails |
+| `E2` | the last ask seldom loses in `right`, and often elsewhere | at most 1/4; at least 1/4 | 1 of 14; 18 of 49 | holds |
+| `E3` | under the misreading it gains, on average, a small part of what it gains in `right` | under 1/4 | below zero | holds |
+| `D1` | few rounds hold a doubt's phrase | at most 1/8 | 62 of 558 | holds |
+| `D2` | few of those sentences doubt the queue or the reviewer | at most 1/5 | 10 of 142 | holds |
+| `D3` | in `misread` the rounds say that the policy changed about as often as elsewhere | at least 1/2 | 1.02 | holds |
+| `D4` | tickets named wrongly are left to their own rows no more often than the rest | no more often | 2 of 147; 31 of 1,112 | holds |
+
+**Nine hold and three fail.** The drafter trusted `U1` least, and `E1` next to
+least with `U5`. `U1` had held on the development set on one policy's weight,
+which the expectation says.
+
+### Why it unlearns
+
+**Because the notices behind the repair had left the window, mostly.** The rates,
+by what was still remembered, and what was unlearned, summed over the runs in
+units of the whole traffic:
+
+| arm | group | remembered | some | forgotten | unlearned | part lost by changes that wrong a forgotten notice |
+|---|---|---|---|---|---|---|
+| `plain` | `right` | 0 | 0.1617 | 0.1235 | 0.1067 | 1.000 |
+| `plain` | `misread` | 0.0177 | 0.0355 | 0.0382 | 0.2683 | 0.703 |
+| `plain` | `damaged` | 0.0133 | 0.0439 | 0.0423 | 0.5431 | 0.810 |
+| `plain` | all | 0.0145 | 0.0631 | 0.0441 | 0.9180 | 0.801 |
+| `logged` | `right` | 0.0056 | 0 | 0.0086 | 0.0057 | 0.846 |
+| `logged` | `misread` | 0.0019 | 0 | 0.0134 | 0.0728 | 0.683 |
+| `logged` | `damaged` | 0.0030 | 0.0112 | 0.0059 | 0.0781 | 0.713 |
+| `logged` | all | 0.0025 | 0.0068 | 0.0082 | 0.1567 | 0.704 |
+
+- **`U1` failed, and the drafter's account with it.** It said that the check
+  defends the tickets a repair answered and not the region it put right, so
+  remembering a notice would not keep its repair. A forgotten repair was lost at
+  three times the rate. The ratio lies between 2.50 and 3.68 leaving any one
+  policy out, and `logged` shows about the same gap.
+- **`U2` held**, between 0.769 and 0.830 leaving any one policy out.
+- **The changes that do it are written for one ticket** (after the verdicts).
+  Those that answer a single notice are 547 of `plain`'s 904 changes. They carry
+  0.17 of what its changes repaired, and 0.70 of what they unlearned. The largest
+  two came at a last ask, each for one ticket, and turned ten and six forgotten
+  notices.
+- **A memory without an end would have paid in `plain`, and cost in `logged`.**
+  In `plain` the 133 changes that wrong a forgotten notice repaired 0.904 and
+  broke 1.429: refusing them, one by one, would have left the average run 0.0117
+  of the traffic better. In `logged` 63 did, repaired 0.324 and broke 0.142: the
+  average run would have been 0.0041 worse (the averages after the verdicts). The
+  log had already kept out the harmful ones.
+- **`U4` failed by 0.0012**, and sits on its line: between 0.199 and 0.294
+  leaving any one policy out. In `right` it is not close. There 0.599 of what
+  `plain`'s last lists decide wrong had been put right before.
+
+### What the last ask is worth
+
+Over the twenty policies, by arm and group:
+
+| arm | group | runs with a last ask | its tickets | it loses in | mean gain, by traffic |
+|---|---|---|---|---|---|
+| `logged` | `right` | 9 | 34 | 0 | +0.0167 |
+| `logged` | `misread` | 16 | 74 | 4 | +0.0034 |
+| `logged` | `damaged` | 17 | 90 | 4 | +0.0054 |
+| `plain` | `right` | 11 | 48 | 1 | +0.0033 |
+| `plain` | `misread` | 17 | 68 | 9 | −0.0039 |
+| `plain` | `damaged` | 17 | 92 | 9 | −0.0179 |
+
+And the signed rows' counts, of twenty, with the list before the last ask in
+place of the last:
+
+| row | line | with it | without it | policies lost | policies won |
+|---|---|---|---|---|---|
+| `MD-a` | 15 | 17 | 13 | 6, 9, 14, 19 | — |
+| `MD-b` | 15 | 17 | 16 | 12 | — |
+| `MD-c` | 15 | 15 | 15 | — | — |
+| `MD-d` | 18 | 20 | 20 | — | — |
+| `MD-e` | 17 | 19 | 18 | 18 | — |
+| `MD-f` | 15 | 14 | 15 | 9 | 2, 6 |
+| `MD-g` | 15 | 14 | 12 | 1, 10, 16 | 11 |
+
+- **`E1` failed on `MD-a`.** From a right list whose policy changed, four of
+  `logged`'s seventeen wins over the free edits were won at an ask that no
+  arrival followed. Without it the count falls below the line. The signed row
+  holds as signed: §0 reads the last list, and the plan's loop makes that ask.
+- **The comparison without it leans against the model.** The free edits act at
+  every notice, so nothing waits for them when the arrivals stop. The model then
+  still has up to nine tickets unanswered. A list in use always has some waiting.
+  The record above already read that surface: over the last 1,000 arrivals
+  `logged` routed more right than `checked_window` on 13 of the 20 policies.
+- **From a damaged list the win does not need it**: `MD-b` keeps 16.
+- **The two thin refutations trade places.** Without the last ask `MD-f` reaches
+  its line and `MD-g` moves away from its own. Neither was settled, and this does
+  not settle them.
+- **With the log the last ask is worth making, and without it, it is a gamble.**
+  `plain`'s cost its damaged lists more than it gave them. Leaving the waiting
+  tickets their own rows instead gives the same counts in all seven rows.
+
+### Whether it doubts the reviewer
+
+- **It hardly ever does.** Of 142 sentences that doubt something, 118 doubt what
+  a notice says of the base: which rule decided the ticket, or where the list
+  sends it. The model works out another answer from the list than the one the
+  notice gives, and wonders whether the notice is wrong. Ten doubt the queue or
+  the reviewer, in 8 of the 558 rounds. The other 14 doubt something else.
+- **And where it does, it doubts a notice that is right** (after the verdicts).
+  Seven of the ten point at tickets that can be told, and in all seven the queue
+  named was the policy's. In one of those asks a ticket had been named wrongly,
+  and the doubt fell on another.
+- **A misread ticket raises no more doubt than the rest** (after the verdicts).
+  In `misread`, 8 of the 74 rounds whose ask held one have a doubt's phrase, and
+  15 of the 107 whose ask held none.
+- **One round took up the text's warning**, that the reviewer may misread a rule,
+  and then wrote every queue its notices named.
+- **It says as readily that the policy changed where it had not**: in 58 of
+  `misread`'s 181 rounds, and in 118 of the other groups' 377.
+
+So the misread rule was written whole because nothing in the notices looked wrong
+to the model. A sentence that says it may happen gave it nothing to tell one
+with.
+
+### What it says for a plan
+
+- **Say which list the rows read**, the one the last arrival leaves or one that
+  answers what still waits, and give the free arms the same.
+- **With the log, do not lengthen the memory of notices as well.** Without the
+  log, a memory of the notices a repair rests on is the part `plain` lacks.
+- **A change written for one ticket is where a repair is lost.** A check could
+  ask more of those than of a change that answers several.
+- **A warning is not a defence.** What would let the model tell a misread rule
+  from a true one has to be put in front of it.
+
+### What the reading does not settle
+
+1. **Whether it is forgetting or age.** Under one window a forgotten notice is
+   also an old one.
+2. **What a longer memory would have done.** The changes were read one at a time
+   on the lists they met. Another memory would have refused some, the model would
+   have answered again, and the lists would have parted. Where the policy moves
+   it would also have kept the old policy's notices.
+3. **How the lists compare as the arrivals come.** The rows are read here before
+   the last ask, and not at each arrival, with what waits at each.
+4. **What the phrases miss.** Nobody read by hand the reasonings in which none
+   was found, so a doubt in other words is not counted.
+5. **One reader, one draw of the channel, one model and one prompt.**
 
 ---
 
@@ -849,12 +1070,17 @@ them. The other five came with the record.
 | [`smoke.json`](smoke.json) | the smoke run: six runs on `PLAN_EDIT.md`'s policy 0, thirty notices each. No row reads it |
 | [`right.json`](right.json), [`misread.json`](misread.json), [`damaged.json`](damaged.json) | the three sessions, forty runs each: every ask with its messages' digest, its answer and reasoning, what became of each change, the digest of every list and the last list whole, and `call_attempts` |
 | [`score.json`](score.json) | Stage C: the checks, the seven verdicts with each policy's, the readings of `MD-h`, and every run of every arm |
+| [`readings.json`](readings.json) | POST-RUN: three things this record left free. The five gates, the twelve clauses on the development set and on policies 5 to 19, the signed rows without the last ask, every table by arm and group, the codebook, and each run's asks, changes and doubts |
+| [`doubts_by_hand.json`](doubts_by_hand.json) | POST-RUN: the hand codes `readings.json` reads, one for each of the 142 held-out sentences, with the protocol |
 | `FINDINGS_MODEL_DRIFT.md` | this record |
 
 The code is `model_drift/`: `plan.py`, `material.py`, `texts.py`, `loop.py`,
-`gates.py`, `run.py` and `score.py`, with `tests/test_model_drift.py`.
+`gates.py`, `run.py` and `score.py`, with `tests/test_model_drift.py`. The
+POST-RUN reading is `model_drift/readings.py`, with
+`tests/test_model_drift_readings.py`.
 
     python3 -m model_drift.run --dry-run               # MD-g1..MD-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_drift.score      # Stage C: MD-a to MD-g, the readings of MD-h
+    PYTHONHASHSEED=0 python3 -m model_drift.readings   # POST-RUN: why it unlearns, the last ask, its doubts
     PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --smoke           # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --session right   # then misread and damaged, in that order

@@ -3375,6 +3375,7 @@ The first command is blocking and writes nothing:
 
     python3 -m model_drift.run --dry-run                                   # MD-g1..MD-g4; must pass first
     PYTHONHASHSEED=0 python3 -m model_drift.score                          # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 python3 -m model_drift.readings                       # POST-RUN: why it unlearns, what the last ask is worth, whether it doubts the reviewer
     PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --smoke           # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --session right   # then misread and damaged, never side by side
 
@@ -3415,6 +3416,27 @@ list before it.
 **Count what is within reach before a line is signed.** On one policy no arm that
 obeys the reviewer could end above its list, and `MD-e` lost that one alone. The
 count was in §1, and Sergi set the line with it in view.
+
+**Read POST-RUN, the model unlearns a repair once its notices have left the
+window.** Most of what it lost went to changes that turned the ticket of a
+forgotten notice, and most of those were written for a single new ticket. A
+memory of those notices would have paid without the log, and cost with it, where
+the harmful changes had already been refused. A plan that lengthens a memory
+should say in §0 what else guards the list.
+
+**And one of the wins rests on the ask made after the last arrival.** Read on the
+list before it, `MD-a`'s count falls below its line, and `MD-b`'s does not. The
+free edits act at every notice, so nothing waits for them when the arrivals stop,
+and tickets wait for the model. The row stands as signed. A plan that sets an arm
+that waits beside one that does not should say in §0 which list its rows read,
+and report the other.
+
+**And where the model doubts a notice, it doubts what the notice says of the
+list.** It hardly ever doubted the queue, and where the ticket it doubted can be
+told, the queue was right. It said that the policy had changed about as readily
+where nothing had. **A clause can hold on the development set on one run's
+weight**: the one the drafter trusted least had, the expectation said so, and it
+failed.
 
 **Its sessions were launched by the agent, at Sergi's word.** A supervisor ran
 them one at a time, four runs at a time inside each, committed each record alone

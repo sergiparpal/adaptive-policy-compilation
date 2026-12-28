@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 28, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 29, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -237,8 +237,10 @@ answers are struck in place, and four elsewhere carry a note. **A model that
 writes the repair in those two cases, beside the checked edits, closed the same
 day**: `PLAN_MODEL_DRIFT.md`, eight signed rows, five held, two refuted and one
 reported, written up in `results_model_drift/`. The item of `PLAN_DRIFT.md`'s
-section it answers is struck in place, and seven others carry a note. This is a
-list of things not done, none of them developed and in no order of precedence.
+section it answers is struck in place, and seven others carry a note. **Three
+things its record left free were read POST-RUN the same day**, and the three
+items they answer are struck in place. This is a list of things not done, none
+of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -980,17 +982,37 @@ was not made, by one run. What that leaves:
   shown the same counts and left to judge, or the log could give way sooner.
   Calls, and a plan. Which counts the refused changes met is in the records,
   free, POST-RUN.
-- **Why the model unlearns what it learnt.** Without the log some runs undid a
+- ~~**Why the model unlearns what it learnt.** Without the log some runs undid a
   repair at a later ask, and one undid all of it for a single ticket. Whether the
   notices behind the repair had been forgotten by then is in the records. Free,
-  POST-RUN.
-- **What the last ask is worth.** The loop asks about what still waits when the
+  POST-RUN.~~ **Read POST-RUN on 2026-12-28, and free**
+  (`FINDINGS_MODEL_DRIFT.md`, *Why it unlearns, what the last ask is worth, and
+  whether it doubts the reviewer*). Mostly they had. Without the log a repair
+  whose notices are forgotten is lost far more often, and most of what is lost
+  goes to changes that turn a forgotten notice's ticket, written for one new
+  ticket. Whether it is forgetting or age one window cannot say.
+- ~~**What the last ask is worth.** The loop asks about what still waits when the
   arrivals end, and that list is the one the rows read. The sessions can be
-  played again without it. Free, POST-RUN.
-- **Whether the model ever doubts the reviewer.** Its text says they may misread
+  played again without it. Free, POST-RUN.~~ **Read POST-RUN on 2026-12-28, and
+  free** (the same section). With the log it is worth making, and without the log
+  it is a gamble. Without that ask `MD-a` would fall below its line, and `MD-b`,
+  `MD-d` and `MD-e` would not.
+- ~~**Whether the model ever doubts the reviewer.** Its text says they may misread
   a rule, and it wrote the misread rule all the same. Its reasoning is kept,
-  uncoded. Free, POST-RUN, with a codebook frozen on one part. A text that has it
-  ask before a broad change is another plan, with calls.
+  uncoded. Free, POST-RUN, with a codebook frozen on one part.~~ **Read POST-RUN
+  on 2026-12-28, and free** (the same section). Hardly ever. What it doubts is
+  what a notice says of the list, and the few queues it doubted were right where
+  the ticket can be told.
+- **A text that has the model ask before a broad change**, or that gives it
+  something to check a notice against. The warning alone did nothing. Calls, and
+  a plan.
+- **How the model's list stands beside the free edits' as the arrivals come.**
+  The rows read the last list, after an ask no arrival follows, and the reading
+  above the one before it. At each arrival some tickets wait for the model and
+  none for the edit. Free, POST-RUN: the lists can be played again.
+- **A check that asks more of a change written for one ticket.** Without the log
+  those lost most of what was unlearned and repaired little. Calls, and a plan;
+  what it would have refused can be counted free on the records.
 - **More than one draw a policy, a late reviewer, several changes, another
   model.** None is here. Calls.
 
@@ -1010,7 +1032,8 @@ Lessons it leaves:
   §0 what holds a repair afterwards.
 - **A row that reads the last list reads the last ask.** Part of what the arms
   had learnt at the end they learnt after the last arrival. A plan should say in
-  §0 whether an ask that no arrival follows counts.
+  §0 whether an ask that no arrival follows counts. **[NOTE 2026-12-29]** Read
+  POST-RUN, one of the holds rests on it.
 - **Count what is within reach before drawing a line.** On one policy the misread
   rule covered more than the damages left wrong, so no arm that obeys could end
   above its list. The count was made before the signature, and Sergi set the line

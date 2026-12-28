@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 28, 2026. **Not a history** — that is the four
+What is known, as of December 29, 2026. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -1137,6 +1137,14 @@ third recovers 61% of what full supervision buys, on corpus test.
 > so those rows say little of the model by themselves. One model, one prompt and
 > $2.0007 billed.
 > [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md).
+>
+> **[NOTE 2026-12-29] Read POST-RUN, one of those wins rests on the ask made
+> after the last arrival.** The rows read the list that ask leaves. On the list
+> before it, `logged` is above both checked edits on 13 of the 20 right lists
+> whose policy changed, under `MD-a`'s line of 15, and on 16 of the 20 damaged
+> ones. The free edits act at every notice, so nothing waits for them then, and
+> up to nine tickets wait for the model. No signed row moves (the same record,
+> *What the last ask is worth*).
 
 ---
 
@@ -5357,6 +5365,19 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    thin). Its lists are a true one, or one a program damaged: a list a loop has
    grown, and a prompt that keeps the old policy, have still not run.
    [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md).
+   **[NOTE 2026-12-29] Why it unlearns, and whether it doubts the reviewer, read
+   POST-RUN.** Without the log a repair whose notices had all left the window was
+   lost at 3.04 times the rate of one whose notices were remembered. Of what was
+   unlearned, 0.801 was lost by changes that turned a forgotten notice's ticket.
+   Refusing those would have paid without the log, and cost with it. The model
+   hardly ever doubted the reviewer: 10 of 142 sentences that doubt something
+   doubt a queue or the reviewer, and 118 what the notice says of the list. Nine
+   of twelve clauses frozen on policies 0 to 4 held, the bet among them. So a
+   longer memory of notices is a part for a model without the log, and a sentence
+   that warns of a misread rule is no defence.
+   [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md),
+   *Why it unlearns, what the last ask is worth, and whether it doubts the
+   reviewer*.
 
 ---
 
