@@ -1769,7 +1769,9 @@ committed records. **Stage B spent**: its records are guarded, and a re-run
 neither overwrites them nor gives the same answers back, so a paid session does
 not start without Sergi asking for it. The three sessions took a little over
 three hours, four runs at a time; the stage, eight minutes, most of them the
-suite.
+suite. A POST-RUN reading, `model_drift/readings.py`, says why the model
+unlearns, what the ask after the last arrival is worth and whether the model
+doubts the reviewer; it is free and takes seconds.
 
 ```bash
 python3 -m model_drift.run --dry-run                                   # MD-g1..MD-g4, blocking; writes nothing
