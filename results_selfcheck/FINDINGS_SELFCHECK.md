@@ -819,6 +819,12 @@ with its record.
    and one that hears late.
 5. **Bases a model compiles or a loop grows.** Damaged lists are neither. The
    four recorded compiles are all the hidden policy's.
+   **[NOTE 2026-12-29] Read since on bases a loop grew**, by `PLAN_GROWN.md`,
+   where this edit, as `checked`, stood beside a model. From twelve such bases it
+   ended above the untouched list on all twelve, by traffic, and left 0.955 right
+   in the median one, from 0.779. On damaged copies as wrong it left 0.978. No
+   row there bands it alone.
+   [`../results_grown/FINDINGS_GROWN.md`](../results_grown/FINDINGS_GROWN.md).
 6. **Other shapes and other domains.** The family is the hidden policy's
    neighbourhood: one ρ, one set of attributes, one set of conditions.
 7. **What a notice costs.** Hearing half the errors means reviewing half of all

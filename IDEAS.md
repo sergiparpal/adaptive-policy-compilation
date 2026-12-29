@@ -239,8 +239,11 @@ day**: `PLAN_MODEL_DRIFT.md`, eight signed rows, five held, two refuted and one
 reported, written up in `results_model_drift/`. The item of `PLAN_DRIFT.md`'s
 section it answers is struck in place, and seven others carry a note. **Three
 things its record left free were read POST-RUN the same day**, and the three
-items they answer are struck in place. This is a list of things not done, none
-of them developed and in no order of precedence.
+items they answer are struck in place. **That model on lists this project's loops
+had grown closed on December 29, 2026**: `PLAN_GROWN.md`, five signed rows, two
+held, two refuted and one reported, written up in `results_grown/`. The item it
+answers is struck in place, and three others carry a note. This is a list of
+things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -250,6 +253,19 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A model's repairs on a list a loop has grown.** December 29, 2026,
+  `PLAN_GROWN.md`, $1.1784 billed. `PLAN_MODEL_DRIFT.md`'s model with its log
+  repaired the last bases of twelve paid runs of three loops, and beside each a
+  damaged copy of the hidden policy that was as wrong, two runs a list.
+  - **On the copies it beat both checked edits** on nearly every one, as in the
+    closed plans.
+  - **On the grown lists it did not**: it won six of twelve, half of them the
+    three short lists of one loop.
+  - **A grown list is the harder kind at the same share wrong**, for the model and
+    for the free edits alike.
+  - **It repaired them by many small changes**, and left the lists longer.
+
+  What it leaves is in its own section below. `results_grown/`.
 - **A model's repairs when the policy changes, and when the reviewer misreads a
   rule.** December 28, 2026, `PLAN_MODEL_DRIFT.md`, $2.0007 billed. The loops'
   own model wrote the changes a list needs, at every tenth notice, over a right
@@ -955,6 +971,72 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_GROWN.md` opens and does not resolve
+
+Closed December 29, 2026, at $1.1784 billed. It took `PLAN_MODEL_DRIFT.md`'s
+model, with its log, to the last bases of twelve paid runs: six of two plans'
+arms L, three of `PLAN_RANKED.md`'s arm K and three of `PLAN_REASONED_LOOP.md`'s
+impasse arm. Beside each stood a copy of the hidden policy with six damages, as
+wrong by traffic. Every list ran twice under the channel, beside `PLAN_DRIFT.md`'s
+free edits.
+
+On the copies the model beat both checked edits, as before. On the grown lists it
+came out level with them. What that leaves:
+
+- **Compile again, or repair.** By the plan's own terms a grown list is to be
+  repaired by the free edit or written again, and nothing sets the two side by
+  side. `PLAN_CORRECTIONS.md`'s at-once asks compiled its loop's own labels, read
+  over the space. The same notices, compiled once at the end, beside the free
+  edit's list and by traffic, would tell. Calls, and a plan.
+- **Whether length is what makes the difference.** The model won the three short
+  lists by two to three points and few of the nine long ones, and the three are
+  one loop's. A copy whose rules are split until it is as long as a grown list,
+  or a grown list with its idle rules taken out, would part length from kind. The
+  lists are free, and the model's answers are calls. A plan.
+- **Why it breaks more on the long lists.** There it broke more than the free
+  edit that never forgets, and on the copies a third as much. Which changes broke
+  what, and what became of it, is in the sessions' records. Free, POST-RUN, with
+  `model_edit/readings.py`'s questions.
+- **Why it hardly takes the place of several rules.** The change was added for
+  these lists, its text explains it, and the model proposed it five times. Its
+  reasoning is kept, uncoded. Free, POST-RUN, with a codebook frozen on one part.
+- **Notices chosen to fall together.** Ten notices in the order they come show
+  about seven of the policy's rules on a grown list and four on a copy. Ten that
+  one rule of the list decided, or that share a queue, would show fewer. That
+  parts what an ask shows from when it is made, which this record cannot. Calls,
+  and a plan.
+- **The model after the free edit, or beside it.** On the grown lists each puts
+  right much of what the other leaves. A model asked only where the edit is
+  refused, or at what it leaves, would pay for fewer calls. Which notices the
+  edit cannot answer is free to count. A plan.
+- **Shorter lists.** Every repair leaves a grown list longer. Whether its idle
+  rules, or those inside others, can go without a loss is free to read, POST-RUN.
+- **Lists grown from another policy, or by another model.** The twelve are three
+  loops, one policy and one model, so on that question the plan is one case. New
+  loops to grow them are the only way past it. Calls, and a plan.
+- **The model without its log, a reviewer who errs, a policy that changes**, each
+  on a grown list. None is here. Calls.
+
+Lessons it leaves:
+
+- **A copy matched by its share wrong is a control worth its price.** Without the
+  copies, the grown lists' row alone could not say whether the lists were harder
+  or the model, the text or the hour had changed.
+- **Lists of one project are not independent.** §0 said so with a count of what
+  they share, and asked for the rows without each loop. Half of the wins turned
+  out to be one loop's. A plan that reads a loop's bases should do both.
+- **A line on the result needs the free arm's figure beside it.** `GL-d` asked how
+  good the model's lists end. The free edit that never forgets would have met it.
+  Band what the free arm does on the same line, or say why not.
+- **Say which list the rows read, and pay for the other.** The rows read each list
+  before the ask no arrival follows, and the last lists were kept. One refuted
+  row would have held on them, and the record can say so.
+- **A move added for a model may go unused.** The stand-ins that took several
+  places did far better than those that took one, and the model hardly tried. A
+  stand-in says what a move is worth, not whether a model will make it.
+
+---
+
 ## What `PLAN_MODEL_DRIFT.md` opens and does not resolve
 
 Closed December 28, 2026, at $2.0007 billed. It took `PLAN_MODEL_EDIT.md`'s
@@ -972,11 +1054,16 @@ was not made, by one run. What that leaves:
 - **Whether the model needs its log.** Both rows that asked fell one short of
   their line, and the policies are spent. A plan would need more of them, or more
   draws of each. Calls, and a plan.
-- **On a list a loop has grown.** The plan's own next question, now that `MD-a`
+- ~~**On a list a loop has grown.** The plan's own next question, now that `MD-a`
   and `MD-b` hold. Those lists have faults no program put there, and a manual
-  may stand in the prompt. Calls, and a plan.
+  may stand in the prompt. Calls, and a plan.~~ **Asked on 2026-12-29 by
+  `PLAN_GROWN.md`** (`results_grown/`), with no manual. It did not beat the free
+  edits there (`GL-a` refuted), and did on damaged copies as wrong (`GL-b`
+  holds).
 - **The model without being told what can go wrong.** Its text names the ways a
   list can differ, a change of policy among them. Calls, and a plan.
+  **[NOTE 2026-12-29] Still not run.** `PLAN_GROWN.md`'s text names them too, and
+  adds that several rules may share out what the policy says with one.
 - **Letting the right change in.** The log refused many changes that would have
   helped, because the old policy's silence was still in it. The model could be
   shown the same counts and left to judge, or the log could give way sooner.
@@ -1387,6 +1474,10 @@ its own and broke little, most of it where no ticket arrived. What that leaves:
 - **Inside a loop, or beside a manual.** The plan's own next question. A base a
   loop grew, or one a model compiled, has faults no program put there. Calls,
   and a plan.
+  **[NOTE 2026-12-29] Asked for bases a loop grew**, outside the loop and with no
+  manual, by `PLAN_GROWN.md`: there the model does not beat the free edits
+  (`GL-a` refuted). Inside a loop, beside a manual, or on a base a model compiled
+  it has still not run.
 - **The names or the policy.** `project` changes both against `unseen`. Copies
   of the hidden policy under neutral names, or new policies with names that mean
   something, would part them. Calls.
@@ -1475,6 +1566,8 @@ labels and without. What that leaves:
   `PLAN_EDIT.md` damaged twenty policies in one, three or six places and ran an
   edit on them at each notice. The bases with the larger gaps closed more of
   them. A loop from a base with more to repair has still not run.
+  **[NOTE 2026-12-29]** `PLAN_GROWN.md` ran a repair, with no loop, from bases
+  that decided 0.70 to 0.85 of the traffic right.
 - **A seed compiled with reasoning on.** The three answers that compiled the
   prose with reasoning on and no label each decided less of the space than the
   seed. A loop from one of them meets more to repair. Calls.

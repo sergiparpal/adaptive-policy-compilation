@@ -49,8 +49,9 @@ What is known, as of December 29, 2026. **Not a history** — that is the four
 [`results_edit/FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md),
 [`results_model_edit/FINDINGS_MODEL_EDIT.md`](results_model_edit/FINDINGS_MODEL_EDIT.md),
 [`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md),
-[`results_drift/FINDINGS_DRIFT.md`](results_drift/FINDINGS_DRIFT.md) and
-[`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md),
+[`results_drift/FINDINGS_DRIFT.md`](results_drift/FINDINGS_DRIFT.md),
+[`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md) and
+[`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -142,7 +143,9 @@ with a check against its own log, on policies it had never met, in
 when the policy changes, and when the reviewer misreads a rule, in
 `PLAN_DRIFT.md`**: ten more, closed on 2026-12-28 — plus **a model that writes
 the repair in those two cases, beside the checked edits, in
-`PLAN_MODEL_DRIFT.md`**: eight more, closed on 2026-12-28.
+`PLAN_MODEL_DRIFT.md`**: eight more, closed on 2026-12-28 — plus **that model on
+twelve lists this project's loops had grown, and on damaged copies as wrong, in
+`PLAN_GROWN.md`**: five more, closed on 2026-12-29.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -1145,6 +1148,30 @@ third recovers 61% of what full supervision buys, on corpus test.
 > ones. The free edits act at every notice, so nothing waits for them then, and
 > up to nine tickets wait for the model. No signed row moves (the same record,
 > *What the last ask is worth*).
+>
+> **[NOTE 2026-12-29, later] On a list a loop has grown, that model does not beat
+> the free edits.** [`PLAN_GROWN.md`](PLAN_GROWN.md) handed the model with its
+> log the last bases of twelve paid runs of three loops, each put in an order
+> that keeps every decision its base made, and beside each a damaged copy of the
+> hidden policy that is as wrong. Two runs a list, under two draws of the
+> channel. Every figure here is by **traffic**, and the rows read each list
+> before the ask made after the last arrival.
+> - **It ended above both checked edits on 6 of 12 grown lists** (`GL-a` refuted,
+>   the bet), and on 11 of 12 copies (`GL-b` holds). The median grown list went
+>   from 0.779 right to 0.958, where the better free edit leaves 0.955. The median
+>   copy went to 0.989, where that edit leaves 0.978.
+> - **It left more of what was wrong on the grown list in 12 of 12 pairs** (`GL-c`
+>   holds). So did the better free edit: a grown list is the harder kind for
+>   both.
+> - **It left 0.95 or more right on 8 of the 12 grown lists** (`GL-d` refuted),
+>   where the free edit that never forgets did on 10.
+> - **Half of the wins are one loop's three short lists.** Of the nine lists of 86
+>   to 124 rules it won three.
+>
+> After the last ask `GL-a` would have 8 of 12, still refuted, and `GL-d` 10,
+> which would hold, thin. Twelve lists of three loops, one policy, one stream and
+> one model; $1.1784 billed, the smoke run included.
+> [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md).
 
 ---
 
@@ -1198,7 +1225,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Three hundred and thirty-four rows have been signed before the figures they name existed. This
+**Three hundred and thirty-nine rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1279,7 +1306,8 @@ a count behind it.
 | **SC** · at a reported error, an edit with no model that checks itself against its own log (§0 of `PLAN_SELFCHECK.md`) | 8 | 7 | **2** | 0 | 5 | 1 |
 | **DR** · at a reported error, the edit with no model when the policy changes, and when the reviewer misreads a rule (§0 of `PLAN_DRIFT.md`) — *one row was set with its rehearsal read* | 10 | 9 | **4** | 0 | 5 | 1 |
 | **MD** · at a reported error, a model writes the repair when the policy changes, and when the reviewer misreads a rule (§0 of `PLAN_MODEL_DRIFT.md`) | 8 | 7 | **2** | 0 | 5 | 1 |
-| **total** | **334** | **281** | **104** | **2** | **175** | **48** |
+| **GL** · at a reported error, a model repairs a list a loop has grown (§0 of `PLAN_GROWN.md`) | 5 | 4 | **2** | 0 | 2 | 1 |
+| **total** | **339** | **285** | **106** | **2** | **177** | **49** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1292,7 +1320,7 @@ a count behind it.
 `MS-b`, `QU-a`, `QU-b`, `QU-d`, `QU-f`, `NE-f`, `ER-c`, `ER-d`, `AG-a`,
 `AG-b`, `AG-d`, `AG-e`, `AG-f`, `RV-a`, `RV-b`, `RV-d`, `RV-e`, `ED-a`,
 `ED-b`, `ED-d`, `ED-f`, `SC-a`, `SC-b`, `DR-c`, `DR-d`, `DR-e`, `DR-g`,
-`MD-f`, `MD-g`.
+`MD-f`, `MD-g`, `GL-a`, `GL-d`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1311,12 +1339,12 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `HD-b`, `HD-c`, `HD-d`, `HD-e`, `HD-f`, `ED-c`, `ED-e`, `ED-g`, `ME-a`,
 `ME-b`, `ME-c`, `ME-d`, `ME-e`, `ME-f`, `SC-c`, `SC-d`, `SC-e`, `SC-f`,
 `SC-g`, `DR-a`, `DR-b`, `DR-f`, `DR-h`, `DR-i`, `MD-a`, `MD-b`, `MD-c`,
-`MD-d`, `MD-e`.
+`MD-d`, `MD-e`, `GL-b`, `GL-c`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
-`RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`, `SC-h`, `DR-j`, `MD-h`.
+`RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`, `SC-h`, `DR-j`, `MD-h`, `GL-e`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1357,16 +1385,16 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 104 of 281 = **37.0%**
-refuted; without them, 102 of 275 = **37.1%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 106 of 285 = **37.2%**
+refuted; without them, 104 of 279 = **37.3%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
 design.** Their bands were set on a development set: the `Y` rows' on the same
 model a day earlier, and those of `V-b` to `V-d` on a pilot of 300 decisions the
 drafter had read. So they bet that a reading generalises rather than test the
-drafter's foresight. Without them the two ratios are 104 of 274 = **38.0%** and 102
-of 268 = **38.1%**, which is the reading the calibration note should take.
+drafter's foresight. Without them the two ratios are 106 of 278 = **38.1%** and 104
+of 272 = **38.2%**, which is the reading the calibration note should take.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -1829,6 +1857,18 @@ of 268 = **38.1%**, which is the reading the calibration note should take.
 >   lists, the count in the heading and the ratios moved together, and the test
 >   above read them. The gap between the first two is still 0.1 points as
 >   printed, and the paragraph that gives it says so.
+>
+> **[NOTE 2026-12-29] Recomputed with the `GL` thread, in the same commit as its
+> row.** Five rows were signed and four adjudicated: two held and two were
+> refuted, none thinly. One was reported.
+> - **Three of the four verdicts were the ones its drafter expected**, the bet,
+>   `GL-a`'s refutation, among them. `GL-d` is the one the drafter missed.
+> - **`GL-a`, `GL-c` and `GL-d` read the same runs of the model.** Each row counts
+>   once all the same.
+> - **The four ratios moved with the rest**, all four up. The table, the named
+>   lists, the count in the heading and the ratios moved together, and the test
+>   above read them. The gap between the first two is still 0.1 points as printed,
+>   and the paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -1930,7 +1970,9 @@ which owns all eight; and `DR` from
 [`results_drift/FINDINGS_DRIFT.md`](results_drift/FINDINGS_DRIFT.md), which owns
 all ten; and `MD` from
 [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md),
-which owns all eight.
+which owns all eight; and `GL` from
+[`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md), which owns
+all five.
 
 > **[ERRATUM 2026-10-21] This paragraph stopped at `V`.** The six threads that
 > closed after it, from `H` on 2026-10-17 to `Z` on 2026-10-20, each moved the
@@ -5378,6 +5420,15 @@ Not all of [`IDEAS.md`](IDEAS.md) — the ones that would change a conclusion.
    [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md),
    *Why it unlearns, what the last ask is worth, and whether it doubts the
    reviewer*.
+   **[NOTE 2026-12-29, later] And on lists a loop has grown, asked by
+   `PLAN_GROWN.md`.** From the last bases of twelve paid runs, three of them of a
+   loop that had the policy's text in its prompt, that model ended above both
+   checked edits on 6 of 12, and on 11 of 12 damaged copies as wrong (`GL-a`
+   refuted, `GL-b` holds). So its advantage is measured on lists a program
+   damaged. On a grown list the free edit that never forgets is the arm to beat,
+   and whether compiling again beats it has not run. Nor has a prompt that keeps
+   the old policy.
+   [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md).
 
 ---
 
@@ -5514,6 +5565,11 @@ records inherits it.
     change of one rule, one prompt and no manual
     ([`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md),
     *What this does not settle*).
+  - **[NOTE 2026-12-29] And back to the one policy.** `PLAN_GROWN.md` repairs
+    lists that loops had grown under the hidden policy, over the same 2,000
+    tickets they grew on. Lists grown under another policy are not there
+    ([`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md), *What
+    this does not settle*).
 - **The providers.** The records keep each call's provider from
   `PLAN_RANKING.md` on, and none before.
   - **Not pinned** up to `PLAN_APPLY.md`, where one name was served by several
@@ -5585,6 +5641,8 @@ records inherits it.
   - **[NOTE 2026-12-28, later]** Nor is it in `PLAN_MODEL_DRIFT.md`, whose
     reviewer who misreads a rule is the same one. It runs each policy under one
     draw of the channel.
+  - **[NOTE 2026-12-29]** Nor in `PLAN_GROWN.md`, whose reviewer never errs and
+    whose lists each run under two draws of the channel.
 - **These tickets, these bases, one split.** A reading carries to what it read.
   - **Tickets.** `PLAN_REVIEWER.md`'s names reading carries across draws of the
     prompts it read. Whether it carries to other tickets, other bases' arrivals
@@ -5601,4 +5659,9 @@ records inherits it.
       the old policy's own list with nothing damaged.
     - **[NOTE 2026-12-28, later]** And `PLAN_MODEL_DRIFT.md`'s, of both kinds.
       Its model was told every way a list can differ from the reviewer's policy.
+    - **[NOTE 2026-12-29] `PLAN_GROWN.md`'s are the first there that a loop
+      grew**: the last bases of twelve runs, of three loops of one model. Two of
+      them share more of what they get wrong than chance would give, so they are
+      fewer than twelve cases. Its model was told the ways such a list can differ
+      from the policy.
   - **Split.** `PLAN_SPOTCHECK.md` reads split 0 alone.

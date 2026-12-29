@@ -628,6 +628,12 @@ moves it:
    its base on all of them (`MD-d` holds).
 7. **Bases a loop grows or a model compiles.** These are a true list with a few
    faults put in by a program.
+   **[NOTE 2026-12-29] Asked since of bases a loop grew**, by `PLAN_GROWN.md`,
+   for this model with `PLAN_MODEL_DRIFT.md`'s log. By traffic it ended above
+   both of `PLAN_DRIFT.md`'s checked edits on 6 of 12 (`GL-a` refuted), and on 11
+   of 12 damaged copies as wrong (`GL-b` holds). A base a model compiled has still
+   not been asked.
+   [`../results_grown/FINDINGS_GROWN.md`](../results_grown/FINDINGS_GROWN.md).
 8. **Whether the names or the policy make the difference** between `unseen` and
    `project` (§6 of the plan).
 9. **What the channel costs.** To hear half the errors a deployment would have
