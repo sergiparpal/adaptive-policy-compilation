@@ -93,6 +93,14 @@ could have been blamed and were each ruled out by a free measurement. **It owns 
 figure** — every number in it names the record that owns it, its surface and its
 pool.
 
+**The rows from `U` to `GL` have one too.** [`LOOP_WRITEUP.md`](LOOP_WRITEUP.md)
+reads the 43 threads that asked the founding question on rung 2's engine as one
+result: the rules are reused and mostly wrong from birth, the model writes the whole
+policy in one answer when it is handed it, and what the loop lacks is to hear of its
+errors, an order for its rules and a way to keep its corrections. It leaves out `L`,
+`Y` and `H`, which belong to the pairwise thread and to rung 3, sets the published
+work beside the result, and **owns no figure** either.
+
 Each FINDINGS carries its **dated errata in place**: rungs 3 and 4 were
 re-measured on August 8, 2026 and their headline figures moved, and on August 24,
 2026 `FINDINGS3.md` §8 withdrew a conclusion of its own that §9 then measured
@@ -125,7 +133,9 @@ exactly as the FINDINGS do.
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) also owns no figure and also cites
 with the owner named, but it is not a reading of the records against each other —
 it is the **write-up** of one thread's result, and it is indexed above with the
-rungs it belongs to. It is the deliverable; these three are the criticism.
+rungs it belongs to. It is the deliverable; these three are the criticism. **Nor is a
+fifth**, [`LOOP_WRITEUP.md`](LOOP_WRITEUP.md), the write-up of the founding-question
+threads, indexed there too.
 
 **They are worth the detour before writing a new analysis**, which is what §9.8
 of the first is about: it re-derived three corrections the second had already
@@ -2986,6 +2996,7 @@ adaptive-policy-compilation/
 ├── CHAT_SUMMARY.md          see *Three documents that read the records*, above
 ├── EXTERNAL_REVIEW.md       the 2026-08-29 review from outside, adjudicated
 ├── PAIRWISE_WRITEUP.md      the P and B threads as one result; owns no figure
+├── LOOP_WRITEUP.md          the U to GL threads as one result; owns no figure
 │
 ├── harness/                 RUNG 1 — frozen spec and original engine
 │   ├── domain.py            case, actions, corpus (seed 17)          [FROZEN]
