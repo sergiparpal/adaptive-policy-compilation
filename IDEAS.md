@@ -242,7 +242,10 @@ things its record left free were read POST-RUN the same day**, and the three
 items they answer are struck in place. **That model on lists this project's loops
 had grown closed on December 29, 2026**: `PLAN_GROWN.md`, five signed rows, two
 held, two refuted and one reported, written up in `results_grown/`. The item it
-answers is struck in place, and three others carry a note. This is a list of
+answers is struck in place, and three others carry a note. **The threads from
+`PLAN_REUSE.md` to that one were written up as one result the same day**, in
+`LOOP_WRITEUP.md`, which owns no figure. The item that asked for it is struck in
+place, with two corrections to what it says of the published work. This is a list of
 things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -253,6 +256,16 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A write-up of the founding-question threads, with the work beside them.**
+  December 29, 2026, `LOOP_WRITEUP.md`, zero calls. The item had asked for the seven
+  threads from `PLAN_REUSE.md` to `PLAN_SCREEN.md`. By the time it was written there
+  were 43, up to `PLAN_GROWN.md`, and it reads them all.
+  - **It owns no figure and adds no measurement.** Every number names its record and
+    its surface, and `tests/test_prose_tables.py` reads the verdicts it cites.
+  - **It says of each paper how much of it was read.** Most were read by their
+    abstract, and none was compared by experiment.
+  - **Two things the item said of them did not survive the check**, and are corrected
+    in place where it stood.
 - **A model's repairs on a list a loop has grown.** December 29, 2026,
   `PLAN_GROWN.md`, $1.1784 billed. `PLAN_MODEL_DRIFT.md`'s model with its log
   repaired the last bases of twelve paid runs of three loops, and beside each a
@@ -6423,7 +6436,9 @@ it is pre-registrable, because none of its figures exists:
     what the manual item above tests.
 
   It is the most expensive item here, and it needs its own plan.
-- **A write-up of the founding-question threads, with the work beside them.**
+- ~~**A write-up of the founding-question threads, with the work beside them.**~~
+  **[NOTE 2026-12-29] Written: `LOOP_WRITEUP.md`**, up to `PLAN_GROWN.md`. *No longer
+  here*, above. The item stays as it was, with two corrections marked in it.
   `PAIRWISE_WRITEUP.md` reads the two pairwise threads as one result. Nothing
   does the same for `PLAN_REUSE.md`, `PLAN_FIDELITY.md`, `PLAN_EDGES.md`,
   `PLAN_AUTHORSHIP.md`, `PLAN_OVERLAP.md`, `PLAN_BLIND.md` and
@@ -6442,6 +6457,11 @@ it is pre-registrable, because none of its figures exists:
   - Johnston and Governatori (ICAIL 2003) and Governatori et al. (RuleML
     2010): inducing defeasible theories, and revising one through its
     superiority relation alone, which the second shows NP-complete;
+    **[ERRATUM 2026-12-29] Not that second one.** The RuleML 2010 paper's abstract
+    gives no complexity result. The statement read at its source is in Governatori,
+    Olivieri, Scannapieco and Cristani, *Revision of Defeasible Logic Preferences*
+    (arXiv 1206.5833), whose introduction says it proves the problem NP-complete in
+    general;
   - PRP (Qin et al., 2023), which asks each pair in both orders;
   - the selective-labels problem (Lakkaraju et al., KDD 2017), the frame for
     feedback that arrives only on errors;
@@ -6458,6 +6478,9 @@ it is pre-registrable, because none of its figures exists:
   rule is a black box's conjecture about which attributes mattered, which fits
   most errors being born with the rules (`results_reuse/FINDINGS_REUSE.md`).
   The survey calls it chunking without a trace. Zero calls.
+  **[ERRATUM 2026-12-29] *Cannot be born wrong* is too strong.** Soar's manual, in its
+  chapter on procedural knowledge learning, describes chunks that come out incorrect.
+  What stands is where the conditions come from: a trace there, a guess here.
 - **Lower value, recorded with the reason so they are not proposed again
   without it.**
   - **Bradley–Terry over the pairwise answers.** `FINDINGS3.md` §13 already
@@ -7627,7 +7650,8 @@ reads and what it leaves out.
   **[NOTE 2026-10-21] Written, because both had come about.** Figures had crept
   back into `IDEAS.md`, and a few into `CLAUDE.md`, which says none belongs
   there. And four documents carry them by design: `PAIRWISE_WRITEUP.md` and the
-  three that read the records instead of adding to them. Both objections above
+  three that read the records instead of adding to them. **[NOTE 2026-12-29]** Five,
+  with `LOOP_WRITEUP.md`, which the test reads too. Both objections above
   are met by what the test reads. It parses no prose: it reads tables and
   citations, whose anchor is the row's name. And what it guards is the
   transcription from a record to the table that owns the verdict, which no

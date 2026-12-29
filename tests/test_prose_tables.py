@@ -201,7 +201,7 @@ NOT_TABLES = {
 # The documents that copy verdicts rather than own them. The FINDINGS are read
 # by their tables instead: a citation there may name a row of another file.
 COPIES = ("STATUS.md", "IDEAS.md", "README.md", "CLAUDE.md", "PAIRWISE_WRITEUP.md",
-          "ARBITRATION_REPORT.md", "CHAT_SUMMARY.md", "EXTERNAL_REVIEW.md")
+          "LOOP_WRITEUP.md", "ARBITRATION_REPORT.md", "CHAT_SUMMARY.md", "EXTERNAL_REVIEW.md")
 
 # The adjudicated rows whose bands were set on a development set, so that the
 # scoreboard's last two ratios leave them out. Transcribed from the paragraph

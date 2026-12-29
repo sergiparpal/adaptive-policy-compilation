@@ -2022,6 +2022,11 @@ free queue-ranking baseline that makes the second readable, and the four
 candidates — budget, compilation, selection, instrument — each ruled out by a free
 measurement.
 
+**The threads from `PLAN_REUSE.md` to `PLAN_GROWN.md` are written up as one result
+too**, in [`LOOP_WRITEUP.md`](LOOP_WRITEUP.md), dated 2026-12-29. It owns no figure and
+adds no measurement. It leaves out `PLAN_PRIMACY.md`, `PLAN_WHY.md` and
+`PLAN_BOUND.md`, which are the pairwise thread's and rung 3's.
+
 **The drafter predicted three of the four**, expecting `B-b` to hold. That
 expectation is in §0 of the plan, was written before the calls, and is a fact
 about the drafter in the same way the table above is.
@@ -5458,6 +5463,10 @@ was voided for.** It is the question the project was built to answer.
 > [`results_reuse/FINDINGS_REUSE.md`](results_reuse/FINDINGS_REUSE.md) and *What is
 > established* above. The erratum of 2026-09-29 below says *the headline of this
 > section still stands*; it did when it was written, and this one supersedes it.
+
+**[NOTE 2026-12-29]** What the later threads add to that answer is read together in
+[`LOOP_WRITEUP.md`](LOOP_WRITEUP.md): why the rules are wrong, what the loop would
+need to compile the policy, and what a model adds once a list exists.
 
 Rung 1's **0.158 reuse** describes the arbitration, not the induction: 594 of its
 632 escalations (94%) were CONFLICT, exactly what specificity-based arbitration

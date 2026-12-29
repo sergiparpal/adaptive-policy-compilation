@@ -65,8 +65,10 @@ with three signed rows adjudicated. Its procedure is the plan itself; its
 write-ups are `results2/FINDINGS2.md` (Stages C and D) and `results3/FINDINGS3.md`
 §§6-10. **`PAIRWISE_WRITEUP.md` presents that thread and the next one as a single
 result** — it owns no figure and is not one of the three analytical documents
-above; it is what those fifteen sections say when read together. Almost all of it
-is free:
+above; it is what those fifteen sections say when read together.
+**`LOOP_WRITEUP.md` does the same for the founding-question threads**, from
+`PLAN_REUSE.md` to `PLAN_GROWN.md`, and is not one of the three either. Read it
+before writing another synthesis of them. Almost all of the pairwise thread is free:
 
     python3 -m rung3.floor_by_pool          # blocking six-row reproduction gate
     python3 -m rung2.pair_benchmark         # the labelled pairs and witnesses
