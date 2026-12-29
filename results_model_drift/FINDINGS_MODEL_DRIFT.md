@@ -34,11 +34,17 @@ it was written from: `c7dc619`, the last session's.
 **[NOTE 2026-12-29] And a POST-RUN record.** [`readings.json`](readings.json) is
 the POST-RUN reading of three things this record left free, beside the hand codes
 it reads, [`doubts_by_hand.json`](doubts_by_hand.json).
-- **It was written from `2bff5d9`**, on the branch `model-drift-readings`: the
-  commit that adds the reading and its expectation.
+- **It was written from `2bff5d9`**, on the branch of #390: the commit that adds
+  the reading and its expectation. On `main` that commit is `bde626b`, with the
+  same subject, tree and `git patch-id --stable`.
 - **Its code digest is `ec2bedd79a7780c0`**, because `model_drift/readings.py`
   was added. `code_dirty` is false in both, and `git_dirty` is true for the same
-  placeholders.
+  placeholders. The digest is the same at #390's last commit on `main`,
+  `93d4d61`: no line of code changed between them.
+- **The reading, its records and the section below** reached `main` in #390,
+  merged by rebase on 2026-12-29 at Sergi's word. GitHub's auto-merge merged it
+  on the first green `ci-complete`, while the other run, on the same head, was
+  still going.
 
 **This record owns every figure in it**, those §0 gives on policies already
 spent included.
@@ -867,11 +873,12 @@ reading answers them. It spends nothing, moves no signed row and is no
 calibration event.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m model_drift.readings`, on
-2026-12-28, from `2bff5d9` with its code clean.
+2026-12-28, from `2bff5d9` with its code clean, on the branch of #390. On `main`
+that commit is `bde626b`.
 - **`2bff5d9` carries the reading and its expectation**, committed before any
   answer, note or reasoning of policies 5 to 19 was read. Nothing was added to
   the module after it. The record and the hand codes were committed alone, as
-  `8aad59f`.
+  `8aad59f`, which is `21add7f` on `main`.
 - **The development set** is the smoke run and policies 0 to 4 of the three
   sessions: 36 runs, 157 asks and 218 rounds. The twelve clauses and their lines
   were written on it, and all twelve held there. **They read policies 5 to 19**,
