@@ -103,7 +103,7 @@ the channel its loop did not grow under.
 | **GL-d** | **What it leaves of a grown list decides at least nineteen tickets in twenty right.** | by traffic, of the 12 grown lists, those that `model` leaves with a mean of 0.95 or more over the two runs | **≥ 10 of 12** | **≤ 9** |
 | **GL-e** | *Reported, not adjudicated.* **What reading the rows needs.** | §9's readings: every run under every arm, the lists after the last ask, each kind of loop apart, the space and the arrivals, the rarest queues, how the model repairs, the changes refused and why, the free arms the rows do not name, and what it cost | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-29)**
 
 **A verdict is labelled *thin*** when one list, or in `GL-c` one pair, would turn
 it: 10 or 9 of 12. The label changes no verdict.
