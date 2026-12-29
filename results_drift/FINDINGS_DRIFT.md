@@ -758,6 +758,11 @@ with its record.
 7. **Bases a model compiles or a loop grows**, other shapes and other domains.
    The family is the hidden policy's neighbourhood: one ρ, one set of
    attributes, one set of conditions.
+   **[NOTE 2026-12-29] Both edits have run since on bases a loop grew**, beside a
+   model, in `PLAN_GROWN.md`, under a policy that stands still. By traffic the one
+   that never forgets left 0.955 right in the median of twelve, from 0.779, and
+   the one with a window 0.951. No row there bands them alone.
+   [`../results_grown/FINDINGS_GROWN.md`](../results_grown/FINDINGS_GROWN.md).
 8. **What a notice costs.** Hearing half the errors means reviewing half of all
    decisions, with somebody who knows of the change at once.
 9. **Whether the checked edit with a window can be left to run.** By traffic it

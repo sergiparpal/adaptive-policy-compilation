@@ -82,6 +82,7 @@ up in four places at once.
 | **SC** · at a reported error, an edit with no model that checks itself against its own log | `PLAN_EDIT.md`'s edit, with one condition more: it keeps a log of the arrivals it decided that nobody complained about, and refuses a change that would turn more than three of them for each notice it puts right, the number the channel's coverage gives, run under that channel and its three draws on twenty new policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules with one, three or six known damages, beside the same edit without the check, accepted as often by a coin, and the tickets' own rows, each also under a reviewer who errs, read by the exact share of arrivals at zero calls, to see whether a repair that costs nothing can be left to run where little is wrong — closed 2026-12-27 | [`results_selfcheck/FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md) |
 | **DR** · at a reported error, the edit with no model when the policy changes, and when the reviewer misreads a rule | `PLAN_EDIT.md`'s edit, which never undoes an earlier notice, and `PLAN_SELFCHECK.md`'s, which also reads its log of silent decisions, run whole, without the memory and with memories that forget at the change or keep the last 500 arrivals, under the channel at coverage 1/2 and its three draws on twenty new policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules one of which is left out, narrowed, widened, given another queue or moved at arrival 1,000 of 2,000, from a base with six damages and from the old policy's own list, and beside it under a reviewer who misreads one rule all through the run or errs at as many arrivals scattered, read by the exact share of arrivals at zero calls, to see whether a memory that defends what was right goes on helping when it is wrong — closed 2026-12-28 | [`results_drift/FINDINGS_DRIFT.md`](results_drift/FINDINGS_DRIFT.md) |
 | **MD** · at a reported error, a model writes the repair when the policy changes, and when the reviewer misreads a rule | `PLAN_MODEL_EDIT.md`'s model, with reasoning on and no manual, asked at every tenth notice to write the changes a list of 29 rules needs, told that the list may have been miscopied, that the policy may have changed and that the reviewer may misread a rule, and never which, on twenty new policies of `PLAN_SENSITIVITY.md`'s family under the channel at coverage 1/2, one run a policy and case: from the policy's own list and from one with six damages, with one rule changed at arrival 1,000 of 2,000, and from the damaged list under a reviewer who misreads one rule all through the run; once with the last 500 arrivals' notices and silent decisions and a check that weighs both, and once with the notices alone, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals, to see whether a model is worth its price where the policy moves or the reviewer is wrong, and whether it needs the log — closed 2026-12-28 | [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md) |
+| **GL** · at a reported error, a model repairs a list a loop has grown | `PLAN_MODEL_DRIFT.md`'s model with its log, with reasoning on, pinned to DeepInfra and given no manual, asked at every tenth notice to write the changes a list needs, and able to put one rule in the place of several, on the last bases of twelve paid runs of this project's loops, each put in an order that keeps every decision its base made, and beside each on a copy of the hidden policy with six damages drawn to be as wrong, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the draws its loop did not grow under, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals before the ask made after the last one, to see whether what a model adds on lists a program damaged carries to lists a loop has grown — closed 2026-12-29 | [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1779,6 +1780,48 @@ PYTHONHASHSEED=0 python3 -m model_drift.score                          # the sta
 PYTHONHASHSEED=0 python3 -m model_drift.readings                       # POST-RUN · why it unlearns, what the last ask is worth, whether it doubts the reviewer · seconds
 PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --smoke           # Stage B: spends — only if asked
 PYTHONHASHSEED=0 .venv/bin/python -m model_drift.run --session right   # then misread and damaged, never side by side
+```
+
+**[`PLAN_GROWN.md`](PLAN_GROWN.md) closed on 2026-12-29**: at a reported error, a
+model repairs a list a loop has grown. Sergi signed §0 on 2026-12-29, before any
+of its rows' figures existed.
+- **What it asked.** `PLAN_MODEL_EDIT.md` and `PLAN_MODEL_DRIFT.md` had a model
+  repair lists a program had damaged. This plan gave the same model, with its log
+  and no manual, lists that this project's loops had grown. It was asked at every
+  tenth notice, with reasoning on, pinned to DeepInfra's fp8 endpoint, and a
+  change of its could take the place of several rules.
+  - `grown` is the last bases of twelve paid runs: three each of
+    `PLAN_CORRECTIONS.md`'s arm L, `PLAN_RANKED.md`'s arms L and K, and
+    `PLAN_REASONED_LOOP.md`'s impasse arm. Each is a list that keeps every
+    decision its base made.
+  - `copies` is, for each, the hidden policy with six damages, drawn until it was
+    as wrong as its list by traffic.
+- **The arms.** `model`, beside `PLAN_DRIFT.md`'s free arms: `checked_window`,
+  `checked`, `told`, `window` and `table`. Two runs a list and arm, under
+  `PLAN_CHANNEL.md`'s channel at coverage 1/2.
+- **What it scored.** On how many lists of each group the model ends above both
+  checked edits, on how many pairs it leaves more of the grown list unrepaired,
+  and how many grown lists it brings to 0.95, by the exact share of arrivals.
+- **Why.** A list a deployment would repair is one its loop wrote, and no
+  program put its faults there.
+
+Its record is
+[`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md). Its gate
+reads that plan and no other, counts its signature line, and guards both
+writers. `edit/`, `drift/`, `selfcheck/`, `model_edit/`, `model_drift/`,
+`nested/`, `escalations/`, `corrections/`, `reasoned_loop/`, `authorship/` and
+`reuse/` are called by it, with their callees, and not edited. **Stage C is
+free** and reproduces from the committed records. **Stage B spent**: its records
+are guarded, and a re-run neither overwrites them nor gives the same answers
+back, so a paid session does not start without Sergi asking for it. The two
+sessions took an hour and a half, four runs at a time; the stage, seven minutes,
+three of them the suite.
+
+```bash
+python3 -m grown.run --dry-run                                   # GL-g1..GL-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m grown.score                          # the stage · GL-a to GL-d, and GL-e
+PYTHONHASHSEED=0 .venv/bin/python -m grown.run --smoke           # Stage B: spends — only if asked
+PYTHONHASHSEED=0 .venv/bin/python -m grown.run --session copies  # then grown, never side by side
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3526,7 +3569,7 @@ adaptive-policy-compilation/
     results_questions/  results_nested/  results_erring/  results_again/
     results_reviewer/  results_family/  results_handed/  results_edit/
     results_model_edit/  results_selfcheck/  results_drift/
-    results_model_drift/
+    results_model_drift/  results_grown/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

@@ -188,8 +188,8 @@ since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
 since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
 since 2026-12-10 `family/ask.py`, and since 2026-12-11 `handed/run.py` and
 `handed/ask.py`, and since 2026-12-18 `model_edit/run.py`, and since 2026-12-28
-`model_drift/run.py`, all thirty-four below. It refuses to run while §0 of **the
-plan that governs the run** is
+`model_drift/run.py`, and since 2026-12-29 `grown/run.py`, all thirty-five
+below. It refuses to run while §0 of **the plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
 `--sample` run — a gate that stops before the client is even constructed, with no
 flag that skips it, and `--dry-run` builds every question, runs every gate and
@@ -3443,6 +3443,94 @@ them one at a time, four runs at a time inside each, committed each record alone
 through the hook, and pushed nothing. No session met a refusal for the rate or an
 outage. Stage C ran detached from the agent's harness.
 
+**`PLAN_GROWN.md` closed on 2026-12-29: at a reported error, a model repairs a
+list a loop has grown.** Five signed rows: four adjudicated, two held and two
+refuted, and one reported. Sergi signed §0 on 2026-12-29, before any figure it
+governs existed.
+- **What it asked.** `PLAN_MODEL_EDIT.md` and `PLAN_MODEL_DRIFT.md` had a model
+  repair lists a program had damaged. This plan gave the same model, with
+  reasoning on and no manual, lists that this project's loops had grown. It was
+  asked at every tenth notice, under `PLAN_CHANNEL.md`'s channel at coverage 1/2.
+  Two runs a list, under the draws its loop had not grown under.
+  - **`grown`** is the last bases of twelve paid runs: `PLAN_CORRECTIONS.md`'s
+    arm L, `PLAN_RANKED.md`'s arms L and K, and `PLAN_REASONED_LOOP.md`'s impasse
+    arm. Each is put in an order that keeps every decision its base made.
+  - **`copies`** is, for each, the hidden policy with six damages, drawn until it
+    was as wrong as its list by traffic.
+  - **`model`** is `PLAN_MODEL_DRIFT.md`'s `logged`, with one move more: a change
+    may take the place of several rules. One text serves both groups, and says of
+    neither which it is.
+  - **Beside it** stand `PLAN_DRIFT.md`'s free arms, the two checked edits among
+    them.
+  - **Every row reads the traffic**, on the list as the last arrival leaves it,
+    before the ask made after it.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is `results_grown/FINDINGS_GROWN.md`,
+  and `STATUS.md` indexes its figures.
+- **What spent.** Stage C is free and reproduces from the committed records.
+  Stage B spent: its records are guarded, and a re-run neither overwrites them
+  nor gives the same answers back, so a paid session does not start without
+  Sergi asking for it.
+- **The gate.** Both writers in `grown/` refuse while the plan carries a blank
+  signature line. The gate reads `PLAN_GROWN.md` and no other plan, and counts
+  every such line.
+- **What it calls.** `edit/`, `drift/`, `selfcheck/`, `model_edit/`,
+  `model_drift/`, `nested/`, `escalations/`, `corrections/`, `reasoned_loop/`,
+  `authorship/` and `reuse/` are called by it, with their callees, and not
+  edited. Its asker is `corrections/ask.py`'s at-once asker, unchanged, with
+  `placement/`'s pin.
+- **It hands the model the reviewer's queue by `PLAN_CORRECTIONS.md`'s one
+  route**, and no manual. Its three modules on the model's path are watched as
+  the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m grown.run --dry-run                                   # GL-g1..GL-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m grown.score                          # Stage C, free, from the sessions
+    PYTHONHASHSEED=0 .venv/bin/python -m grown.run --smoke           # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m grown.run --session copies  # then grown, never side by side
+
+**What a model added on lists a program damaged did not carry to lists a loop has
+grown** (`GL-a` refuted, the bet, and `GL-b` holds). On damaged copies as wrong as
+those lists it beat both free edits, as in the closed plans. On the grown lists it
+came out level with them. A plan that pays a model to repair a loop's list should
+beat the free edit that never forgets, on such lists.
+
+**A grown list is the harder kind at the same share wrong** (`GL-c` holds), for
+the free edits as for the model. Its faults are many and small, each spread over
+several rules, and ten notices show more of them, mostly once. A repair measured
+on damaged copies of a policy says little of a repair of a loop's base.
+
+**A line on the result needs the free arm on the same line.** `GL-d` asked how
+good the model's lists end and was refuted. The free edit that never forgets
+would have met it. A plan that bands a level should say in §0 what the free arm
+does there.
+
+**Lists from one project are not independent.** Half of the model's wins on the
+grown lists were one loop's, whose lists are short and were written with the
+policy in the prompt. §0 had counted what the lists share, and asked for the rows
+without each loop. A plan that reads a tree's own bases should do both.
+
+**Say which list the rows read, and keep the other.** The rows read each list
+before the ask no arrival follows. After it `GL-d` would have held, thin, and
+`GL-a` would not. The record can say so because that ask was made and kept.
+
+**A move added for the model went almost unused.** Programs in its place needed
+to put one rule in the place of several, and the model hardly ever did, with the
+text explaining it. A stand-in says what a move is worth, never whether a model
+will make it.
+
+**It repaired the traffic more than the list.** Its changes to a grown list were
+many and small, and left it longer. A plan that wants a shorter list, or one
+nearer to the policy, should band that.
+
+**Its sessions were launched by the agent, at Sergi's word.** The agent ran the
+smoke run, and a supervisor ran the two sessions one at a time, four runs at a
+time inside each. It committed each record alone through the hook, and pushed
+nothing. No session met a refusal for the rate or an outage. Stage C ran detached
+from the agent's harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -3455,7 +3543,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py` and `model_drift/run.py` through that subclass, unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py`, `model_drift/run.py` and `grown/run.py` through that subclass, unchanged. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -3555,7 +3643,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `default/ask.py`, and since 2026-12-05, `missing/run.py`, and since 2026-12-09,
 `reviewer/ask.py`, and since 2026-12-10, `family/ask.py`, and since 2026-12-11,
 `handed/run.py` and `handed/ask.py`, and since 2026-12-18,
-`model_edit/run.py`, and since 2026-12-28, `model_drift/run.py`.
+`model_edit/run.py`, and since 2026-12-28, `model_drift/run.py`, and since
+2026-12-29, `grown/run.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

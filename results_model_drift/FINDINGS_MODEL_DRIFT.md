@@ -841,6 +841,12 @@ them. The other five came with the record.
 9. **What a manual would add**, or what one that kept the old policy would cost.
 10. **Lists a loop grows or a model compiles.** These are a true list, or one
     with a few faults a program put in, in one family.
+    **[NOTE 2026-12-29] Asked since of lists a loop grew**, by `PLAN_GROWN.md`.
+    On the last bases of twelve paid runs `logged`, able there to take several
+    rules' places at once, ended above both checked edits on 6 of 12, by traffic
+    and before its last ask (`GL-a` refuted). On copies of the hidden policy with
+    six damages, as wrong as those lists, it did so on 11 of 12 (`GL-b` holds).
+    [`../results_grown/FINDINGS_GROWN.md`](../results_grown/FINDINGS_GROWN.md).
 11. **What the channel costs.** To hear half the errors a deployment would have
     to review half of its decisions, with somebody who knows of the change at
     once.
