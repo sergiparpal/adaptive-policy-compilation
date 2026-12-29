@@ -136,3 +136,6 @@ results_model_edit/*.partial.jsonl
 # And the smoke run and the three sessions of PLAN_MODEL_DRIFT.md
 # (model_drift/run.py), a partial file a run.
 results_model_drift/*.partial.jsonl
+# And the smoke run and the two sessions of PLAN_GROWN.md (grown/run.py), a
+# partial file a run.
+results_grown/*.partial.jsonl

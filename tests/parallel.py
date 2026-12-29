@@ -63,6 +63,7 @@ FIRST = (
     "tests.test_default_rule_control",
     "tests.test_bound",
     "tests.test_model_edit",
+    "tests.test_grown",
     "tests.test_reviewer",
     "tests.test_selfcheck",
     "tests.test_family",
