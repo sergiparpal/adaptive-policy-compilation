@@ -1,5 +1,40 @@
 # PLAN_GROWN — at a reported error, a model repairs a list a loop has grown
 
+> **[CLOSED 2026-12-29] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-29, before any figure of its rows existed. The smoke run, the two
+> sessions and the stage ran that same day, each launched by the agent at
+> Sergi's word, and the four rows were read from them.
+> - **`GL-b` and `GL-c` hold.**
+> - **`GL-a` and `GL-d` are refuted.** `GL-a`'s refutation was the drafter's bet.
+> - `GL-e` is reported. No verdict is thin.
+>
+> **The figures are owned by
+> [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md)**, and no
+> result is to be read off this file. §0's figures are of bases kept out of the
+> plan, and stand as what the drafter had seen. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, these outcomes apply.**
+> - **`GL-a` is refuted and `GL-b` holds**, so what the closed plans showed is
+>   true of damaged lists and does not carry to grown ones. A grown list is then
+>   to be repaired by the free checked edit, or compiled again.
+> - **`GL-d` is refuted**, so a list the model repaired is still wrong too often
+>   to count on, on more of the twelve than the line allowed.
+>
+> **Three of the four verdicts were the ones §0 expected.** Three things went
+> otherwise than this file argues, and the findings give them.
+> - **`GL-d` was to hold.** The free edit that never forgets would have met its
+>   line.
+> - **The change that takes several places**, which §2.6 added for the grown
+>   lists, was hardly used.
+> - **No run reached §2.9's limit of notices**, and the calls fell short of §1's
+>   estimate.
+>
+> **The status line immediately below says `unsigned`.** That was this file's
+> status while it was drafted, and it has been false since the signature. The
+> line is kept unedited and this banner is its correction. The banner touches no
+> line of §0, adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-29, unsigned.** The same day Sergi took
 the drafter's recommendation wherever §2 gives one, and the package `grown/` was
 written on it. Its blocking checks have run: `GL-g1` to `GL-g3` pass, and
