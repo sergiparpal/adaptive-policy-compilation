@@ -2,8 +2,18 @@
 
 Record opened on December 29, 2026, under
 [`PLAN_GROWN.md`](../PLAN_GROWN.md). Sergi signed §0 on 2026-12-29, before any
-figure of its rows existed, in a commit of its own: `f803773`, on the branch
-`plan-grown-lists`.
+figure of its rows existed, in a commit of its own: `f803773` on the branch of
+#392, which is `e43d477` on `main`.
+- **The plan, its package, the signature, the smoke run, the two sessions, the
+  stage, this record, the indexes and the banner that closes the plan** reached
+  `main` in #392, merged by rebase on 2026-12-29 at Sergi's word, once both runs
+  of its last head were green.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `d242ad9` is `7e34108`, the signature's `f803773` is `e43d477`, the last
+  session's `dae6602` is `81f7d1f`, and the stage's `998af6d` is `100eacd`.
+  Every record's `_env` names a commit of the branch, as it was when the record
+  was written.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -11,8 +21,10 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `dae6602`, the last session's.
 - **Its code digest is `f8ac9b4e93e6a05c`, and `code_dirty` is false.** The
-  smoke run and the two sessions have the same digest: no line of code changed
-  between the package's commit, `d242ad9`, and the stage.
+  smoke run and the two sessions have the same digest. Rebuilt from git's trees,
+  it is the same at the package's commit, the signature's, the last session's,
+  the stage's and #392's last, `6d651fd`: no line of code changed between the
+  package and the stage.
 - **`git_dirty` is true in every record, for files that are not the
   repository's.** Empty placeholder files sat untracked in the repository's
   root, named `.bashrc`, `.gitconfig`, `.claude/` and the like, as §11 of the
@@ -168,7 +180,8 @@ harness.
   A run cost 3.7 cents in the mean on a grown list and 1.1 on a copy.
 
 **Stage C**, `PYTHONHASHSEED=0 python3 -m grown.score`, on 2026-12-29 from
-`dae6602`, at Sergi's *"Lánzala"*, detached from the agent's harness.
+`dae6602`, `81f7d1f` on `main`, at Sergi's *"Lánzala"*, detached from the
+agent's harness.
 - **It started at 13:51:29 and ended at 13:58:37**, through one launch, 235.6
   seconds of it the scoring.
 - **It played every run again from its recorded answers**, each message held to
@@ -177,8 +190,8 @@ harness.
   as the loop had read them: 48 runs.
 - **It played the five free arms** on the forty-eight runs, over the whole
   stream, each last list installed in a fresh engine too.
-- **The record** is [`score.json`](score.json), committed alone as `998af6d`.
-  Zero API calls.
+- **The record** is [`score.json`](score.json), committed alone as `998af6d`,
+  `100eacd` on `main`. Zero API calls.
 - **A recount** from the record's runs, written apart from the scorer, gives the
   same four counts, before the last ask and after it.
 
