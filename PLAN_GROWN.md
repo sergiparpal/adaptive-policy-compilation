@@ -1,11 +1,13 @@
 # PLAN_GROWN — at a reported error, a model repairs a list a loop has grown
 
-**Status: drafted by Claude on 2026-12-29, unsigned.** It rests on counts and on
-a prototype in the drafter's git-ignored kit. The package is not written yet. It
-is to be written, and its blocking checks run, once Sergi has answered §2 and
-before any signature. Under hard rule 2 of `CLAUDE.md` a model may draft a band
-and may not sign it. **No call is made, nothing is scored and no record is
-written until Sergi has signed §0**, in a commit of its own, staged by name.
+**Status: drafted by Claude on 2026-12-29, unsigned.** The same day Sergi took
+the drafter's recommendation wherever §2 gives one, and the package `grown/` was
+written on it. Its blocking checks have run: `GL-g1` to `GL-g3` pass, and
+`GL-g4` waits for the signature. Writing it corrected five things in this draft,
+and no row, line, text or list: §1 says which. Under hard rule 2 of `CLAUDE.md`
+a model may draft a band and may not sign it. **No call is made, nothing is
+scored and no record is written until Sergi has signed §0**, in a commit of its
+own, staged by name.
 
 **This plan exists because every list the tree has repaired was damaged by a
 program.**
@@ -374,8 +376,8 @@ under its two draws. Last, its copy.
 | the policy's own rules, as they are, of 29 | 1 · 4 · 10 | 23 · 24 · 26 |
 | rules that err somewhere | 16 · 54.5 · 79 | 7 · 11 · 15 |
 | rules of the policy wronged somewhere, of 29 | 14 · 22 · 25 | 5 · 8.5 · 20 |
-| rules that err behind one of those, weighed by traffic | 3.2 · 5.7 · 7.1 | 1.0 · 2.1 · 5.2 |
-| share of the wrong that a rule holds by lying inside the policy's | 0 · 0.260 · 0.507 | 0.002 · 0.388 · 0.935 |
+| rules that err behind one of those, weighed by traffic | 3.2 · 5.7 · 7.1 | 1.0 · 2.2 · 5.2 |
+| share of the wrong that a rule holds by lying inside the policy's | 0 · 0.259 · 0.507 | 0.002 · 0.389 · 0.935 |
 | `ONCALL_ESCALATION` recalled, by traffic | 0 · 0.329 · 0.726 | 0.109 · 0.939 · 1 |
 | `SECURITY_INCIDENT` recalled, by traffic | 0 · 0.472 · 0.787 | 0.500 · 1 · 1 |
 
@@ -399,13 +401,21 @@ runs of each group, by quartiles:
   12 of `SECURITY_INCIDENT`. No row reads a queue, and `GL-e` reports both.
 - **More than 200 tickets** would be noticed in 13 of the 24 runs on grown lists
   and 14 on the copies if nothing were changed.
-- **Most rules are right more often than wrong** in all twenty-four lists: 0.642
-  of a grown list's at the least and 0.768 in the median one, and 0.815 and 0.889
-  on the copies. §13 tells the model so. No rule of any list fixes all eight
-  attributes.
+- **Most rules are right more often than wrong** in all twenty-four lists. Of the
+  rules that decide anything, 0.642 of a grown list's at the least and 0.768 in
+  the median one, and 0.815 and 0.889 on the copies. §13 tells the model so. No
+  rule of any list fixes all eight attributes.
 - **The copies' draws.** The first draw that matched was the 5th, 14th, 5th, 1st,
   13th, 9th, 9th, 2nd, 3rd, 4th, 45th and 18th, counted from 0. The largest
   difference in the share right is 0.0099.
+
+**What writing the package corrected.** `GL-g1` counts all of this again, from
+the records. Three figures of the tables above were medians of figures already
+rounded, and moved by one in their last place. The shares of the last bullet but
+one are of the rules that decide anything, which this section did not say. §2.2's
+range of rules left out is over these twelve lists, §7's description of a rule in
+the digests was not what the digests hold, and §10 named the wrong test for the
+guarded writers.
 
 **What is bought: the model's answers in 48 runs**, twenty-four a group, and a
 smoke run.
@@ -428,14 +438,16 @@ smoke run.
 
 **What is free**: the material, the free arms, the checks and the scoring. A free
 run on a grown base took 3 seconds in the median and 43 at most, so the scoring
-is minutes, and the suite inside the checks one or two more.
+is minutes. The checks take some two minutes, the suite among them.
 
 ---
 
 ## 2. The choices that have to be made at signature time
 
-Eleven. **None has been put to Sergi yet.** Signing §0 adopts the drafter's
-choice in each unless the signature line says otherwise.
+Eleven. **Sergi took the drafter's recommendation wherever there is one on
+2026-12-29**, in asking for the package. What is left open is who launches the
+sessions, in §2.11. Signing §0 adopts the choices as they stand here unless the
+signature line says otherwise.
 
 ### 2.1 The twelve lists — the drafter recommends them
 
@@ -462,7 +474,7 @@ choice in each unless the signature line says otherwise.
   Then the rules that are first at no point are left out.
 - **It keeps every decision** (§1), and the model and the free edits already know
   how to read and edit a list. The rules left out decide nothing: between 0 and
-  219 a base.
+  219 in each of the twelve.
 - **What it costs.** The model never sees that an order was declared, or by which
   rule. K's lists are not what K's engine served.
 - **The alternatives.** Showing the rules with their edges, and changes that
@@ -791,10 +803,10 @@ nothing, and prints no figure of the lists but §1's counts. **Any failure stops
 the plan.**
 
 - **GL-g1 — The material is the one counted here.**
-  - The suite is green.
+  - The suite is green, run across processes as the pre-commit hook runs it.
   - The twelve records and the lists drawn from them give these digests, each of
-    JSON with no spaces, one entry a list in §1's order. A rule is its eight
-    attributes with the values each allows, and its queue.
+    JSON with no spaces, one entry a list in §1's order. A rule is the attributes
+    it limits, each with the values it allows, and then its queue.
 
     | what | sha256 |
     |---|---|
@@ -821,7 +833,9 @@ the plan.**
     with that arm's list and serves every arrival as it did.
   - **Handed changes at random**, some of which take several places and some of
     which take rules out, every notice of the last 500 arrivals ends decided as
-    it says, and each reason a change is refused for comes up.
+    it says, and each reason a change is refused for comes up. Half of those runs
+    hear every notice and remember 100 arrivals, so that a ticket already heard of
+    comes to be decided wrongly again.
   - A fresh rung 2 engine decides every final list as the loop read it.
   - The tests hold a change's places and identifiers to lists of a few rules, and
     a run resumed to the record it would have left whole.
@@ -835,6 +849,8 @@ the plan.**
   `PLAN_CORRECTIONS.md`'s N r1, under draw r2, and the first of
   `PLAN_MODEL_EDIT.md`'s copies of the hidden policy, under its own draw. Thirty
   notices each.
+  - **N r1's list holds one rule that fixes all eight attributes**, which the
+    prompt will call the patch of an earlier notice. None of the twenty-four does.
   - **It passes** if every answer came from the pin, reasoned, ended `stop` and
     held a list of changes, and at least one change was made. If it does not,
     nothing else starts (rule E). An attempt refused for the rate reached
@@ -877,8 +893,9 @@ early, the rows of a missing session have no value.
 `results_grown/FINDINGS_GROWN.md` then owns every figure.
 
 1. **It plays every run again from its recorded answers.** The lists that come
-   out must be the recorded ones, and a fresh rung 2 engine must decide each as
-   it was read. Otherwise the stage stops, and no row is read.
+   out must be the recorded ones, and a fresh rung 2 engine must decide the one
+   the rows read, and the last, as they were read. Otherwise the stage stops,
+   and no row is read.
 2. **It plays the free arms** on the forty-eight runs, over the whole stream.
 3. **It adjudicates `GL-a` to `GL-d`**, each with its label.
 
@@ -939,9 +956,8 @@ tests/test_grown.py
 - `grown` joins `CODE_ROOTS` in `harness/provenance.py` and the roots of the
   oracle scan. `texts.py`, `loop.py` and `run.py` are watched as the model's
   path. They carry the reviewer's queue by `PLAN_CORRECTIONS.md`'s one route.
-- `grown/run.py` joins the guarded writers and the paid call sites of
-  `tests/test_call_record.py`, and the partial files join `.gitignore`. It builds
-  no client of its own.
+- `grown/run.py` joins the guarded writers of `tests/test_writer_lists.py`, and
+  the partial files join `.gitignore`. It builds no client of its own.
 - The README's table of writers, its dry runs, its tree and its table of tests
   gain their lines.
 
