@@ -100,7 +100,7 @@ reference's goes on top.
 | **OW-h** | **Most of what goes wrong names an owner the old list never named.** | the arrivals the untouched list gets wrong: the median over the moving lists of the share whose right owner is somebody, and is the owner of no rule of the old list | **≥ 1/2** | **< 1/2** |
 | **OW-i** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm and group; the lists born in the year; the last list, over the repository's files; the shape of the changes; the arrivals nobody owns | — | — |
 
-**Signed by Sergi: ______________ (date: __________)**
+**Signed by Sergi: Sergi Parpal Torné (date: 2026-12-30)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when leaving
 out one list would turn it.
