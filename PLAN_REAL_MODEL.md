@@ -1,9 +1,11 @@
 # PLAN_REAL_MODEL — ownership lists that are moving, and what a model adds to the free rules
 
-**Status: drafted by Claude on 2026-12-30, unsigned.** Sergi asked for the draft that
-day. No line of its package exists yet. Under hard rule 2 of `CLAUDE.md` a model may draft
-a band and may not sign it. **No call is made until Sergi has signed §0**, before any
-figure its rows name exists, in a commit of its own, staged by name.
+**Status: drafted by Claude on 2026-12-30 and corrected on 2026-12-31, unsigned.** Sergi
+asked for the draft, and then for its package with §2's choices as they stand. The package
+is `real_model/`, and its checks pass. What writing it corrected here is listed at the end
+of §0. Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **No
+call is made until Sergi has signed §0**, before any figure its rows name exists, in a
+commit of its own, staged by name.
 
 **This plan exists because the free rules leave something on some lists, and nobody has
 asked a model for it.**
@@ -138,9 +140,10 @@ is of 2026-12-30.
   list changed in the year, which the script that fetched them printed beside the name. **No
   arm has run after the first quarter on any of them**, and no list, path or owner of theirs
   has been printed.
-- **A rehearsal on spent lists**: the 25 of `PLAN_REAL_DRIFT.md`'s 92 that the flag takes, and
-  12 of its development cases. In the model's place stood programs that know the answer some
-  of the time. **It moved the plan three times.**
+- **A rehearsal on spent lists**: the 25 of `PLAN_REAL_DRIFT.md`'s 92 that `early.py`'s flag
+  takes, by the median of three draws where this plan reads draw 0, and 12 of its development
+  cases. In the model's place stood programs that know the answer some of the time. **It moved
+  the plan three times.**
   1. **The check of the closed edits would have stopped the model.** Behind it even a
      proposer that never errs got 0.22 of what `reference` adds on the 25 lists. With no
      check it got 0.79. Most refusals were of right answers: when a folder changes hands,
@@ -197,6 +200,26 @@ the model is not worth a point over a program that hands over the line that fail
 drafter thinks it will be right at about half of the notices, and will err on the narrow side,
 since its text tells it what a wide answer takes away. **Trusted most**: `OM-f`. **Trusted
 least**: `OM-d`. On `STATUS.md`'s scoreboard, 117 of 306 adjudicated rows were refuted.
+
+**What writing the package corrected in this draft**, on 2026-12-31, with no line, row or
+choice of §2 moved.
+- **One sentence of the system prompt, and one of the refusal** (§13). They said that at most 2
+  of the silent decisions counted could come *after the reviewer first named this owner there*.
+  §3 counts from the first notice on a file that the new lines would decide, which leaves out
+  the files that a later line already gives to that owner. The texts now say what §3 counts.
+  On the 37 spent lists, a proposer that never errs had 1,735 answers taken, and the old words
+  would have called 35 of them refused.
+- **What §3 had left open**: a space in a pattern, which notices start `since`, what a proposer
+  that never errs does where no line is in force, and an empty answer.
+- **What a run may read.** A run is played over a year from which every later list has been
+  taken out, and `OM-g2` checks that nothing it does or says hangs on them.
+- **§7's `OM-g1` does not count again** the stars or the steps of the search, which no history
+  holds.
+- **§8**: the two smoke lists have their names, and the session starts with the lists whose
+  first quarter heard the most, since those runs are the longest.
+- **§9**: the second version plays the session too.
+- **§10's tree** has two modules more, and says where the answers stay.
+- **§0's table and §1's counts came back as they were.**
 
 ---
 
@@ -255,7 +278,7 @@ SchemaStore/schemastore · unitycatalog/unitycatalog · wasm-micro-runtime/wasm-
 - **The asks.** On the 25 lists a run asked about 57 notices on average with answers always
   right, and 88 with answers always wrong. **So 2,000 to 2,600 first asks** for a model in
   between, and the drafter expects a second for one in five.
-- **The length.** The text is 2,763 characters, and a message 10,000 in the median and 28,600
+- **The length.** The text is 2,791 characters, and a message 10,000 in the median and 28,600
   at the most. That is some 4,600 tokens read.
 - **The price.** Asked about one notice at a time, this model wrote 4,800 to 6,300 tokens on
   average in `PLAN_MODEL_EDIT.md`'s sessions that did so. At $0.06 a million tokens read and $0.22
@@ -271,7 +294,8 @@ SchemaStore/schemastore · unitycatalog/unitycatalog · wasm-micro-runtime/wasm-
 ## 2. The choices that have to be made at signature time
 
 Ten. **Signing §0 adopts the drafter's choice in each unless the signature line says
-otherwise.**
+otherwise.** Sergi has asked for the package with all of them as they stand. Who launches
+(§2.10) is still his to say.
 
 ### 2.1 New repositories, and not earlier years of the 149 — Sergi's to confirm
 
@@ -359,8 +383,8 @@ that owner in the same files.
 
 ### 2.9 The package before the signature — the drafter recommends it
 
-It is written once Sergi has settled these choices, and `--dry-run` has to pass before he
-signs. It may find errors in this draft, which are then corrected and dated in §0.
+It is written, and `--dry-run` passes but for the signature. The errors it found in this draft
+are corrected, and dated in §0.
 
 ### 2.10 The name, and who launches
 
@@ -407,10 +431,14 @@ refused, or no pattern:  the model is asked once more; then, and for line at onc
 after the 150th notice:  climbs' move
 ```
 
-- **A pattern** is read by `real_lists/paths.py`, as a line of a list is. One that GitHub would
-  not take is dropped. An answer with none left, or with more than fifty, is unreadable.
-- **An unreadable answer** is asked again with §13's message, once, and does not count as the
-  second ask.
+- **A pattern** is read by `real_lists/paths.py`, as a line of a list is. A space in it is part
+  of the name. One that GitHub would not take is dropped. An answer with none left, or with more
+  than fifty, is unreadable.
+- **An unreadable answer** is asked again with §13's message, once a notice, and does not count
+  as the second ask. An empty one stands as `...` in that conversation, since an empty turn may
+  be refused.
+- **`since` is counted from any notice of the last 500 arrivals**, a file's older ones too, where
+  `righted` reads the last of each file.
 - **`climbs`' move** is that arm's own choice on the list as it stands.
 
 **What the message holds** is §13's example, with these limits: 5 owners a folder, 40 names a
@@ -424,7 +452,9 @@ share the name. Anything else becomes `person-N`, by order of appearance in the 
 **An exact answer** (`OM-e`). Of the files known at that arrival that no later line of the
 arm's list matches, take those the answer would give to `t` and that are not `t`'s already.
 It is exact when they are the same files that the line in force would give so. Where that line
-is none, the file alone is right. An unreadable first answer is not exact.
+is none, the file alone is right. An unreadable first answer is not exact, and the line that had
+decided is not either where no line did. §0's program that is always right has no pattern to give
+where no line is in force, and `climbs`' move is made.
 
 **Scores are whole counts** and are compared as integers. The channel's draw for an arrival is
 the same in every arm.
@@ -503,6 +533,10 @@ And this plan's own, lettered:
 10. **A path can hold an instruction, or a person's name.** The first is data (rule G). The
     second is sent as it stands in a public repository.
 11. **CI runs Python 3.10 beside 3.12.** Shares are compared as fractions.
+12. **The second count of the check forgets a folder that was handed over file by file.** Each of
+    those files has its own line by then, above the new one's place, so the new lines do not
+    decide it and its notice starts no count. The check is as §0's table measured it, and the
+    texts say so.
 
 ---
 
@@ -512,7 +546,8 @@ All free. `python3 -m real_model.run --dry-run` runs them, spends nothing, write
 prints no figure of the lists but §1's counts. **Any failure stops the plan.**
 
 - **OM-g1 — The material is the one counted here.** The suite is green. The histories have
-  these digests, of `PLAN_REAL_DRIFT.md` §7's rows, and §1's counts come back.
+  these digests, of `PLAN_REAL_DRIFT.md` §7's rows, and §1's counts come back from the 145 on.
+  The stars and the search before them are not in the histories, and are not counted again.
 
   | what | sha256 |
   |---|---|
@@ -522,12 +557,11 @@ prints no figure of the lists but §1's counts. **Any failure stops the plan.**
 - **OM-g2 — The texts and the request.** The package's texts are §13's, character for
   character, the example among them. No handle of a person is in any message of the rehearsal's
   runs. The request is the loops', with their pin. No module on the model's path names a truth,
-  in a name or a string.
+  in a name or a string. A run over a year without its later lists says and decides the same.
 - **OM-g3 — The runs do what §3 says**, on the rehearsal's 37 lists.
   - With no answer at all, `model` decides every arrival as `climbs` does.
   - A second version, plain and sharing no code with the first, decides every arrival alike for
-    `line` and for three of §0's programs. The drafter's two prototypes do, on `line` and three
-    of them, but they share `real_drift/`'s code.
+    `line` and for three of §0's programs. It stands on `real_drift/plain.py`, that plan's own.
   - §0's table comes back.
   - A run resumed gives the record it would have left whole.
 - **OM-g4 — The signature** (§10).
@@ -536,17 +570,20 @@ prints no figure of the lists but §1's counts. **Any failure stops the plan.**
 
 ## 8. The calls (gated on §0)
 
-- **The smoke run**, on two spent lists: the first two by name of the 25. Twelve notices each,
-  from the second quarter.
+- **The smoke run**, on two spent lists: the first two by name of the 25, `airbytehq/airbyte` and
+  `apache/airflow`. Twelve notices each, from the second quarter.
   - **It passes** if every answer came from the pin, reasoned and ended `stop`, and at least
     twenty of the twenty-four notices got a readable one. If it does not, nothing else starts
     (rule H).
   - **Its bills, read by generation id, price the session.** They are 24 first asks, and the
     findings say so.
-- **One session**: the 33 runs, the longest first, eight at a time. It is one record,
-  `results_real_model/session.json`, with `call_attempts` from `harness/call_record.py`.
-- **A run that dies keeps what it paid for.** Each answer goes at once to a git-ignored partial
-  file, and the same command resumes there. A call served from that file keeps its own seconds.
+- **One session**: the 33 runs, eight at a time, those whose first quarter heard the most first.
+  It is one record, `results_real_model/session.json`, with `call_attempts` from
+  `harness/call_record.py`.
+- **A run that dies keeps what it paid for.** Each answer goes at once to a file of its run in
+  `scratch/real-model-2026-12/answers/`, outside git, and the same command resumes there. A call
+  served from that file keeps its own seconds. The files stay there: the record has their
+  answers' digests, and the scoring needs their words.
 - **A call refused for the rate is waited out**, as in the loops. Once every wait is spent, or
   five asks of a run have failed in a row, that run stops and waits to be resumed.
 - **A failed call is asked again with the same messages.**
@@ -575,6 +612,9 @@ histories again by them. `PYTHONHASHSEED=0 python3 -m real_model.score` writes
    read.
 2. **It plays the free arms and `reference`** on every list, in draw 0.
 3. **It adjudicates `OM-a` to `OM-f`**, each with its label.
+4. **It plays `model` and `line` again in the second version**, on the lists of up to fifty million
+   files times lines: all but `raycast/extensions`, which the record names and which is played
+   apart, before the findings are written.
 
 **`OM-g`, reported:**
 - **Every arm on every flagged list**, by quarter, and over the whole year.
@@ -605,7 +645,7 @@ skips it. `--dry-run` runs `OM-g1` to `OM-g3`.
 **Constants fixed here and pinned by tests**: the lines, 1/2, 0.01, 1/2, 9/10, 0.10 and 1/2,
 and `OM-f`'s 1/20; the floor of five notices; the flag's quarter and 1/20; draw 0; `ALL = 60`,
 `SINCE = 2` and `WINDOW = 500`; `NOTICES = 150`; `ASKS = 2`; `PATTERNS = 50`; the message's
-limits, 5, 40, 30 and 40; `AT_A_TIME = 8`; `MAX_TOKENS = 32000`; `STOP_AT = 10` dollars; §7's
+limits, 5, 40, 30, 40 and 10; `AT_A_TIME = 8`; `MAX_TOKENS = 32000`; `STOP_AT = 10` dollars; §7's
 digests and §1's counts.
 
 ```
@@ -615,10 +655,12 @@ real_model/material.py   the lists, their digests, the flag
 real_model/sample.py     Stage A: which lists, and what fixes them
 real_model/texts.py      §13, the masks and what a message holds
 real_model/loop.py       §3's arms over real_drift/play.py
-real_model/plain.py      the same from §3, sharing no code with the rest
+real_model/plain.py      the same from §3 over real_drift/plain.py, sharing no code with the rest
 real_model/run.py        the smoke run and the session; the only module that spends
 real_model/gates.py      OM-g1 to OM-g4
-real_model/score.py      the rows and the readings
+real_model/rows.py       the rows and §0's arithmetic, from whole counts
+real_model/readings.py   the readings of OM-g, from the records alone
+real_model/score.py      every run played again, and the rows and the readings written down
 tests/test_real_model.py
 ```
 
@@ -626,7 +668,8 @@ tests/test_real_model.py
 - `real_model` joins `CODE_ROOTS` in `harness/provenance.py` and the roots the oracle scan
   walks. `real_model/run.py` joins the guarded writers of `tests/test_writer_lists.py` and the
   call sites of `tests/test_call_record.py`.
-- The histories, the answers and the partial files join `.gitignore`.
+- The histories and the answers live under `scratch/`, which `.gitignore` leaves out. A file of
+  answers beside the records joins it.
 - The README's table of writers, its dry runs, its tree and its table of tests gain their lines.
 
 ---
@@ -718,7 +761,8 @@ WHAT YOU ARE SHOWN
 
 WHEN YOUR ANSWER IS REFUSED. For each reviewer's notice that it puts right, it may take
 away at most 60 of the changes remembered that drew no complaint, and at most 2 of those
-that came after the reviewer first named this owner there. Past either, it is refused.
+that came after the first notice for this owner on a file that your lines would decide.
+Past either, it is refused.
 
 Answer with one JSON object and nothing else:
 {"patterns": ["<pattern>", ...], "why": "<one sentence>"}
@@ -788,8 +832,8 @@ Write at least one pattern, in the form explained above.
 
 ```
 Refused. Those patterns put right {righted} of the reviewer's notices, and take away {turned}
-changes remembered that drew no complaint, {since} of them after the reviewer first named
-this owner there.
+changes remembered that drew no complaint, {since} of them after the first notice for this
+owner on a file that they would decide.
 
 Answer again, with other patterns, in the same form.
 ```
