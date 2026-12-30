@@ -1,10 +1,14 @@
 # PLAN_REWRITE — repair a grown list, or write it again
 
 **Status: drafted by Claude on 2026-12-30, unsigned.** It rests on counts, on
-closed records and on rehearsals over bases kept out of the plan. The package is
-not written. Under hard rule 2 of `CLAUDE.md` a model may draft a band and may
-not sign it. **No call is made, nothing is scored and no record is written until
-Sergi has signed §0**, in a commit of its own, staged by name.
+closed records and on rehearsals over bases kept out of the plan. The same day, at
+Sergi's word, the package `rewrite/` was written on §2 as the drafter recommends
+it. Its blocking checks have run: `RW-g1` to `RW-g3` pass, and `RW-g4` waits for
+the signature. Writing it corrected this draft in the places §7 lists, and in no
+row, line, figure, text or digest. Under hard rule 2 of `CLAUDE.md` a model may
+draft a band and may not sign it. **No call is made, nothing is scored and no
+record is written until Sergi has signed §0**, in a commit of its own, staged by
+name.
 
 **This plan exists because a closed plan left two ways out and compared neither.**
 - **`PLAN_GROWN.md`** closed on 2026-12-29. On twelve lists that this project's
@@ -419,7 +423,9 @@ the choices as they stand here unless the signature line says otherwise.
 - **Three passes.** Each asks every run of both arms once, in an order seeded in
   §10, so the arms share the hours.
 - **Six at a time**, through `harness/ask_pool.py`. These are asks and not loops:
-  no answer changes a later prompt.
+  no answer changes a later prompt. If the smoke run meets a refusal for the rate
+  at that pace, the passes go one ask at a time. An ask's seconds are read at the
+  pace it was asked at.
 - **A ceiling of four dollars.** Every answer's tokens are added up at $0.09 a
   million read and $0.22 written. At four dollars no new ask starts.
 
@@ -444,13 +450,20 @@ here.
 - **`PLAN_DRIFT.md` §3**: `checked`. **`PLAN_SELFCHECK.md` §3**: its log.
 - **`PLAN_STUDENTS.md` §3**: the tree, its splits, its pruning and its rules.
 
-**A run's log.** Every arrival leaves one entry: the ticket, and one of three
+**A run's log.** An arrival leaves one entry: the ticket, and one of three
 things.
 - **Silent**: the list decided it and nobody complained. The entry keeps the queue
   it was sent to.
 - **Noticed, decided**: the list sent it elsewhere, and the entry keeps the
   reviewer's queue.
 - **Noticed, undecided**: the same, where the list decided nothing.
+
+**Two arrivals leave none**, as in the log the closed plans keep, which the
+package calls.
+- **One whose ticket is noticed again later.** The last notice stands for them
+  all. That happens in `again` alone, where nothing puts a ticket right.
+- **One whose ticket already has its own row in `checked`'s list**, and is decided
+  in silence. The row decides it whatever the rules do.
 
 `again` reads the log of the untouched list serving all 2,000 arrivals. `after`
 reads the log of `checked`'s run, whose list changes as it serves.
@@ -467,7 +480,7 @@ listed as already right.
 
 ```
 the answer's rules in the answer's order, each validated as rung 2 validates one;
-    those it refuses are left out
+    those it refuses are left out, and so is one that no ticket can match
 then, for each noticed ticket the list does not send where the reviewer said:
     the ticket's own row, on top, for that queue
 ```
@@ -623,6 +636,24 @@ the plan.**
   - A fresh rung 2 engine decides every one of those lists as it was read.
 - **RW-g4 — The signature** (§10).
 
+**They have run on the package**, on Python 3.12 and on 3.10. They take two
+minutes, most of it the suite.
+
+**What writing the package corrected here**, on 2026-12-30 and before any
+signature:
+- **§3 said that every arrival leaves an entry in the log.** Two kinds leave none.
+  The figures of §0 and §1 were already counted so. Under the other reading the
+  pick is the same on the closed answers, 18 times of 18, and four of the
+  forty-eight messages change by one silent decision in a bracket.
+- **§3 did not say what becomes of a rule that no ticket can match.** Rung 2 would
+  take it, and it would never decide.
+- **§2.8 and §8 left out two terms of `harness/ask_pool.py`**: one ask at a time
+  after a refusal for the rate in the smoke run, and failures counted in the order
+  the asks come back.
+- **§8's smoke check reads every attempt that reached the model**, and not the
+  answers alone, and an answer of no use is not asked again there.
+- **§9 did not say which of two answers is the median.** It is the lower.
+
 ---
 
 ## 8. The calls (gated on §0)
@@ -636,9 +667,9 @@ the plan.**
   - **Their messages are longer than the plan's in both arms**, 53,000 and 43,000
     characters in `after` and 125,000 and 93,000 in `again`, since those lists err
     more.
-  - **It passes** if every answer came from the pin, reasoned, ended `stop` and
-    held a list with a rule the engine takes. If it does not, nothing else starts
-    (rule E).
+  - **It passes** if every attempt that reached the model came from the pin,
+    reasoned and ended `stop`, and every answer held a list with a rule the engine
+    takes. None is asked again. If it does not pass, nothing else starts (rule E).
   - **Its bills, read by generation id, price the passes.** It is two asks an arm,
     and the findings say so. The endpoint's listing also shows a flexible and a
     priority variant, so the run is read for which one served.
@@ -648,8 +679,8 @@ the plan.**
   was, its seconds and `call_attempts` from `harness/call_record.py`.
 - **A pass that dies keeps what it paid for.** Each answer goes at once to a
   git-ignored partial file, and the same command resumes there.
-- **A call refused for the rate is waited out**, and five failed asks in a row
-  stop the pass, as an outage.
+- **A call refused for the rate is waited out**, and five failed asks in a row, in
+  the order they come back, stop the pass, as an outage.
 - **A failed call is asked again with the same messages.** v1's retry message
   follows only an answer that holds no JSON.
 
@@ -686,7 +717,7 @@ them early, each run is read on the asks it has, and the findings say so.
   `PLAN_GROWN.md`'s `model`, from its record.
 - **All three answers of each run**, with their scores by the log, which one was
   picked, whether it was the best, and the rows with the first answer and with the
-  median one in its place.
+  median one in its place, the lower where there are two.
 - **Whether the log would adopt**: the picked answer's score beside that of the
   list it was written from.
 - **The rows without each of the three loops**, and each loop alone, with the
