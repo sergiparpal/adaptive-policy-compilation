@@ -764,6 +764,16 @@ outside the denominator —the convention the predictions thread already uses.
    > declares that limit before running rather than after. What is now measured is
    > the dose-response: across 13 values of ρ the curve is monotone at Spearman
    > −0.9945, and it runs the opposite way to the direction the plan drafted.
+
+   > **[NOTE 2026-12-30] The last clause has been counted, on two families of lists
+   > that are not manuals.** `PLAN_REAL_LISTS.md`, owned by
+   > `results_real_lists/FINDINGS_REAL_LISTS.md`, read 149 `CODEOWNERS` files and 35
+   > firewalls. The hidden policy crosses no more than many of them do: as much as 46
+   > of 115 ownership lists, and as 5 of 30 firewalls. Counting conditions gets some
+   > pair wrong, or ties it, in 66 of the 115 and in 20 of the 30. **What that costs
+   > is another matter**: on the files the repositories have, the counts decide right
+   > at least 19 in 20 of the contested ones in 66 lists of 90. How often a support
+   > manual has the shape is still not known.
 2. **The hybrid engine's 1.0000 is a corpus figure.** Over the exhaustive space that engine
    has not been measured, and this report has argued in §6 that the two surfaces do not even
    rank the same. It is the cheapest pending check of all the ones named here.

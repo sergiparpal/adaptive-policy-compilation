@@ -249,7 +249,10 @@ place, with two corrections to what it says of the published work. **Those lists
 repaired or written again whole, closed on December 30, 2026**: `PLAN_REWRITE.md`,
 six signed rows, three held, two refuted and one reported, written up in
 `results_rewrite/`. The item it answers is struck in place, and two others carry a
-note. This is a list of
+note. **Rule lists that people keep, read for how their rules meet, closed the same
+day**: `PLAN_REAL_LISTS.md`, nine signed rows, three held, five refuted and one
+reported, written up in `results_real_lists/`. It answers the engine's half of *A
+second domain*, for two families, and that half is struck in place. This is a list of
 things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -260,6 +263,16 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The engine's half of a second domain.** December 30, 2026,
+  `PLAN_REAL_LISTS.md`, zero calls. How often real rule lists have the shape that
+  defeats specificity, read on 149 `CODEOWNERS` files and 35 firewalls.
+  - **The shape is common in both**, and the hidden policy is no outlier in either.
+  - **On the files a repository has, it mostly costs little**, though in more lists
+    than the bet allowed.
+  - **No one order of the actions settles most lists**, and most ownership lists put
+    the exception above its default.
+
+  What it leaves is in its own section below. `results_real_lists/`.
 - **Compile a grown list again, or repair it.** December 30, 2026,
   `PLAN_REWRITE.md`, $1.1426 billed. On `PLAN_GROWN.md`'s twelve lists, by traffic,
   it set beside the free edit that never forgets a whole new list written by the
@@ -998,6 +1011,65 @@ against, a threshold a next run would have to clear.
   feedback recovers far more of what full supervision does than rung 4 credited
   (see the erratum in `FINDINGS4.md` §1), so "it would only degrade things
   further" now rests on a smaller margin than when it was written.
+
+---
+
+## What `PLAN_REAL_LISTS.md` opens and does not resolve
+
+Closed December 30, 2026, at zero calls. It read 149 `CODEOWNERS` files of
+well-known repositories and 35 firewalls for how their rules meet: how many pairs
+cross, whether counting conditions keeps their order, and whether one order of the
+actions does. What that leaves:
+
+- **The loop on an ownership list.** It is the other half of *A second domain*. The
+  files are arrivals, the owners are actions, and a model may know the repository.
+  The abstract form is committed, so a list can be chosen by its shape, one that
+  pays for it or one that does not. Patterns are not rules of the DSL, so it needs
+  an engine for them. Calls, and a plan.
+- **The free edits on lists nobody damaged for the purpose.** `PLAN_EDIT.md`,
+  `PLAN_SELFCHECK.md` and `PLAN_DRIFT.md` ran on policies of one family. An
+  ownership list damaged in known ways, with its files as traffic, is another
+  ground for them. Widening a pattern just enough to hold a file has to be defined
+  first. Free, and a plan.
+- **How far one order is from settling a list.** `PLAN_RANKED.md`'s engine needs a
+  ranking that decides most conflicts right, not all. For firewalls the record gives
+  the share the rarer direction has. For owners it takes a search over orders, by
+  pairs and by files. Free, from the abstract form, POST-RUN.
+- **What an engine would ask.** One that escalates a conflict the first time a file
+  meets it would ask for the crossing pairs that some file meets, and they are few.
+  How many asks that comes to, one priority at a time and in the order the files
+  were added, needs each repository's history. Free in calls, and fetches.
+- **Which lists pay.** Length goes with it. Whether it is the length, a few rules
+  such as `*.md`, or the rules that never act, the abstract form can say. Free,
+  POST-RUN.
+- **Families with today's lists.** Mail filters, web server locations, access
+  policies and lint overrides decide by first match, by last match or by the most
+  specific. These firewalls are ten years old, and one row rests on a single
+  laboratory's. Free in calls, and a plan.
+- **Support manuals.** The clause of `ARBITRATION_REPORT.md` §9.1 is still open for
+  them. It needs manuals, and somebody to turn them into rules.
+
+Lessons it leaves:
+
+- **A development set picked by hand misleads.** Six firewalls were picked, and one
+  order settled five of them. It settled 6 of the 21 held out. The ownership lists
+  were mostly drawn, and there no row fell outside what §0 had expected of the
+  draw. Draw the development set as the held-out one is drawn.
+- **A shape in the rules is not a cost on the arrivals.** More than half of the
+  lists that hold a violated pair still decide nearly all their files right. A plan
+  that reads a policy's shape should read beside it what the arrivals meet.
+- **A real list has rules that never act, and they count.** Part of what refuted the
+  bet was buried rules with more conditions than the rule above them, and not
+  conflicts. A plan that hands a real list to an engine should say in §0 whether
+  such rules go in.
+- **Say what a rule that matches nothing is.** One held-out list has a pattern no
+  path can match. The plan's definition puts it inside every rule, and the reader
+  the rows use did not. A second version caught it, after the verdicts, on a list
+  the stage had read once. A check by a second version should cover the lists that
+  carry most of the material.
+- **A figure that differs from the plan's is to be explained before it is
+  changed.** The package gave another count than the draft for one development
+  list. The draft was wrong, and only looking for the cause said so.
 
 ---
 
@@ -6515,14 +6587,19 @@ it is pre-registrable, because none of its figures exists:
   rungs*; another domain is not. It splits in two:
   **[NOTE 2026-12-11]** Another model has since been asked, of three closed
   asks, in `PLAN_FAMILY.md`. Another domain still has not.
-  - **The engine's half needs no LLM.** Step 0 under specificity, how often
+  **[NOTE 2026-12-30]** The engine's half has since been asked, of two families of
+  lists that people keep, in `PLAN_REAL_LISTS.md`. The loop's half has not.
+  - ~~**The engine's half needs no LLM.** Step 0 under specificity, how often
     broad overrides sit above narrow rules, and ordering from labels all run on
     any first-match rule set. That would answer the clause §9.1 of
     `ARBITRATION_REPORT.md` and its erratum leave unmeasured: how often real
     manuals have a given shape. Packet-classification rule sets are a
     candidate, since ClassBench generates synthetic filter sets from the
     statistics of real ones. Check first whether its filters carry an action at
-    all, and how prefix and range matches map onto the DSL.
+    all, and how prefix and range matches map onto the DSL.~~ **Asked on December
+    30, 2026, by `PLAN_REAL_LISTS.md`**, on ownership files and real firewalls
+    instead of ClassBench's synthetic sets. A pair the counts decide wrongly, or
+    tie, is in 66 of 115 ownership lists and in 20 of 30 firewalls. *Ordering from labels* was not run on them.
   - **The loop's half needs a domain where the model has a prior** about the
     right decision. A firewall's decisions are the company's own, which is
     what the manual item above tests.
