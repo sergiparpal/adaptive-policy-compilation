@@ -252,7 +252,11 @@ six signed rows, three held, two refuted and one reported, written up in
 note. **Rule lists that people keep, read for how their rules meet, closed the same
 day**: `PLAN_REAL_LISTS.md`, nine signed rows, three held, five refuted and one
 reported, written up in `results_real_lists/`. It answers the engine's half of *A
-second domain*, for two families, and that half is struck in place. This is a list of
+second domain*, for two families, and that half is struck in place. **Ownership lists
+whose policy moved for a year, and what follows them at no cost, closed the same day**:
+`PLAN_REAL_DRIFT.md`, nine signed rows, four held, four refuted and one reported, written
+up in `results_real_drift/`. The item it answers is struck in place, and two others carry
+a note. This is a list of
 things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -263,6 +267,17 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **The free edits on lists nobody damaged for the purpose.** December 30, 2026,
+  `PLAN_REAL_DRIFT.md`, zero calls. It took `PLAN_REAL_LISTS.md`'s 149 ownership files a
+  year earlier and played what people changed, so nobody had to invent the damage.
+  - **The checked edit can be left to run there too**, and learns less than the file's own
+    folder.
+  - **A folder that climbs gains the most of the free arms**, and does harm where nobody
+    owns most files.
+  - **On the typical list a proposer that never errs would add less than five points** to
+    it. On the lists that move most there is more.
+
+  What it leaves is in its own section below. `results_real_drift/`.
 - **The engine's half of a second domain.** December 30, 2026,
   `PLAN_REAL_LISTS.md`, zero calls. How often real rule lists have the shape that
   defeats specificity, read on 149 `CODEOWNERS` files and 35 firewalls.
@@ -1014,6 +1029,55 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REAL_DRIFT.md` opens and does not resolve
+
+Closed December 30, 2026, at zero calls. It took the 149 ownership files of
+`PLAN_REAL_LISTS.md` as they stood a year before, played the year's changes to their
+repositories, and set the edits that cost nothing beside a reference that never errs. What
+that leaves:
+
+- **A model on the lists with room.** Thirteen lists leave ten points or more above the
+  best plain rule, and 23 leave five. What a model would add is that it may know the
+  repository, and the year's changes are newer than most of what it has read. The bar is
+  the climbing folder and the plain one, on the same notices, and the prompt would carry
+  other people's lists. Calls, and a plan.
+- **Whether those lists can be told beforehand.** They are known here by a whole year's
+  failures. Whether the first quarter's say it, the committed runs can answer. Free,
+  POST-RUN. A plan for the item above should wait for it.
+- **A climbing folder that leaves nobody's files alone.** Most of its harm is a folder
+  given to somebody where no one owns the files. One guard is to ask more of the log there.
+  It would be built on lists now read, so it needs others: the earlier years of the 149 are
+  unread. Free in calls, a fetch and a plan.
+- **What the checked edit loses for want of a rule to widen.** It gives a new owner one file
+  at a time, and most wrong arrivals are a new owner's. The runs say what each notice did
+  and not what it would have done otherwise. Free, from the histories, POST-RUN.
+- **One name put in the place of another.** Half of the wrong arrivals had an owner the list
+  no longer names. How many of them one replacement would answer, and how many notices it
+  would take to see it, was not counted. Free, from the histories, POST-RUN.
+- **Lists that start from nothing.** 49 were born in the year, and the plain folder did best
+  there at the median. That is the nearest these lists come to a loop's first day. They have
+  no row. Free, and a plan.
+- **A reviewer who errs.** `PLAN_DRIFT.md`'s misread rule has a counterpart here: a team that
+  claims a folder that is not its own. Free, and a plan.
+
+Lessons it leaves:
+
+- **Set the domain's own plain rule beside the instrument.** The checked edit was the free
+  control to beat on drawn policies. On ownership lists the file's own folder beat it, and
+  anybody would have written that.
+- **Say in §0 which side of a line the lists stand on, and not only the median.** The bet
+  was won on the median list, and 23 lists of 55 stood over the line.
+- **A choice of what counts can carry a row.** Nobody was taken for an owner. Without those
+  files the bet would have been lost, by next to nothing.
+- **A free question first.** What a paid loop could earn on such lists cost no call to
+  bound, for a proposer given one region at a time.
+- **Fetch more history than the year, and check where it begins.** A clone cut by date stops
+  at the first merge that brings in an old commit. It had cut 20 of the 149 short.
+- **Hand the gate the unsigned draft.** The shared counter of blank lines looks for
+  underscores, and would have taken this draft for signed.
+
+---
+
 ## What `PLAN_REAL_LISTS.md` opens and does not resolve
 
 Closed December 30, 2026, at zero calls. It read 149 `CODEOWNERS` files of
@@ -1026,11 +1090,16 @@ actions does. What that leaves:
   The abstract form is committed, so a list can be chosen by its shape, one that
   pays for it or one that does not. Patterns are not rules of the DSL, so it needs
   an engine for them. Calls, and a plan.
-- **The free edits on lists nobody damaged for the purpose.** `PLAN_EDIT.md`,
+  **[NOTE 2026-12-30]** `PLAN_REAL_DRIFT.md` has since read what such a loop could earn
+  over a year of real changes. On the typical list it is less than one arrival in twenty
+  above a free rule (`OW-g` refuted). The lists that move most leave more, and the section
+  below says what a plan would need to choose them.
+- ~~**The free edits on lists nobody damaged for the purpose.** `PLAN_EDIT.md`,
   `PLAN_SELFCHECK.md` and `PLAN_DRIFT.md` ran on policies of one family. An
   ownership list damaged in known ways, with its files as traffic, is another
   ground for them. Widening a pattern just enough to hold a file has to be defined
-  first. Free, and a plan.
+  first. Free, and a plan.~~ **Asked on December 30, 2026, by `PLAN_REAL_DRIFT.md`**,
+  with a year of real changes in place of known damages. *No longer here*, above.
 - **How far one order is from settling a list.** `PLAN_RANKED.md`'s engine needs a
   ranking that decides most conflicts right, not all. For firewalls the record gives
   the share the rarer direction has. For owners it takes a search over orders, by
@@ -6589,6 +6658,7 @@ it is pre-registrable, because none of its figures exists:
   asks, in `PLAN_FAMILY.md`. Another domain still has not.
   **[NOTE 2026-12-30]** The engine's half has since been asked, of two families of
   lists that people keep, in `PLAN_REAL_LISTS.md`. The loop's half has not.
+  `PLAN_REAL_DRIFT.md` says what it would have to beat on one of the two.
   - ~~**The engine's half needs no LLM.** Step 0 under specificity, how often
     broad overrides sit above narrow rules, and ordering from labels all run on
     any first-match rule set. That would answer the clause §9.1 of

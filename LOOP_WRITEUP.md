@@ -679,6 +679,10 @@ generated policies of the same family. So does `PLAN_MODEL_DRIFT.md`, and
 **[NOTE 2026-12-30]** Rule lists that people keep have since been read, for how their
 rules meet ([`FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md)).
 That thread is not one of those this document presents, and no loop has met its lists.
+The edits that cost nothing have since followed the ownership lists among them through a
+year of what people changed
+([`FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md)). No model was asked
+there either.
 
 **One model in the loop.** Every loop's rules were written by
 `deepseek/deepseek-v4-flash`. A second model answered three questions asked alone,

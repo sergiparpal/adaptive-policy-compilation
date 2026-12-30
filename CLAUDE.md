@@ -3688,6 +3688,80 @@ moved to match checks nothing.
 **Its stage was launched by the agent, at Sergi's word**, detached from the agent's
 harness. The signature was committed alone, and the stage ran from that commit.
 
+**`PLAN_REAL_DRIFT.md` closed on 2026-12-30: ownership lists whose policy moved for a
+year, and what follows them at no cost.** Nine signed rows: eight adjudicated, four held
+and four refuted, and one reported. Sergi signed §0 on 2026-12-30, before any arm but the
+untouched list had run on a held-out list.
+- **What it asked.** The edits with no model had met policies a program drew and damaged.
+  This plan took `PLAN_REAL_LISTS.md`'s ownership files as they stood a year before, and
+  played every change to their repositories, one file of each. At half of the arrivals
+  the list gets wrong, the right owner is named: whoever the list of that day gives.
+  - **The free arms** are the ticket's file, its folder, `PLAN_EDIT.md`'s edit carried to
+    paths, the same with `PLAN_DRIFT.md`'s log and window, and a folder that climbs as far
+    as its own silence lets it.
+  - **`reference`** is told the whole region of the line in force. It stands for a
+    proposer that never errs, and is no ceiling.
+  - **The rows** read the arrivals: whether an arm can be left alone on the lists that
+    moved and on those that hardly did, what it is worth over the plain folder, and what
+    the reference still adds.
+- **Where it is written up.** The record is `results_real_drift/FINDINGS_REAL_DRIFT.md`,
+  and `STATUS.md` indexes its figures.
+- **Everything in it is free.** The rows reproduce from the committed runs. The dry run
+  and the stage need the histories, which are not in the repository:
+  `python3 -m real_drift.fetch` takes them again by their commits. **Never commit or print
+  a list's text, a path of its repository or an owner's name.**
+- **The gate.** Its one writer refuses while the plan carries a blank signature line. The
+  gate reads `PLAN_REAL_DRIFT.md` and no other plan, counts every such line, and takes one
+  without a name or a date for blank.
+- **What it calls.** `real_lists/`, `grown/`, `erring/`, `reuse/` and `harness/` are called
+  by it and not edited. **Its arms are not touched**: an error found in them is an erratum, with both
+  readings given.
+
+The first command is blocking and writes nothing:
+
+    python3 -m real_drift.score --dry-run          # OW-g1..OW-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m real_drift.score   # OW-a to OW-h, the readings of OW-i
+
+**An edit that weighs its notices against its own silence does no harm on lists that
+people changed** (`OW-a` and `OW-b` hold), as on the drawn ones. **It learns less than the
+rule anybody would write** (`OW-c` refuted), the file's own folder, which can do harm. A
+plan that takes the tree's repairs to a new domain should set that domain's own plain rule
+beside them, and not only the arm that won in the last one.
+
+**On the typical list a perfect proposer adds little to a free rule** (`OW-g` refuted, the
+bet). A paid loop on an ownership list should choose its lists by how much they move, say
+in §0 how it knows that beforehand, and clear the two folder rules, the plain one and the
+one that climbs.
+
+**A bet won on a median can hide the lists where it is lost.** The spread was wide, and a
+good part of the lists had more room than the line. A plan that bands a median over lists
+should report how many stand on each side of its line, and say in §0 which of the two
+decides anything.
+
+**Who counts as an owner decided a row.** The plan took nobody for an owner. Read only
+where somebody owns the file, the bet would have been lost, by next to nothing. §2 had
+named the choice, and `OW-i` read it both ways. A plan whose rows lean on such a choice
+should do both.
+
+**A rehearsal read whole tells the side of a row better than its size.** The drafter
+called the eight verdicts, and two rows still fell outside what the matched draws allowed.
+The development repositories had been picked by hand, for the second time. The scoreboard
+marks the thread as set on a development set.
+
+**Run a new plan's gate over its own draft.** `reuse/plan.py` tells a blank signature line
+by its underscores, and this draft's line had none: the shared gate would have read it as
+signed. A test that hands the gate the unsigned line catches it.
+
+**A clone cut by date is cut short.** `git` stops at the first merge that brings in an
+older commit. Ask for years more than the plan needs, cut the year out afterwards, and
+check where each history begins.
+
+**What a second reading leaves out for its size should be read before the FINDINGS.** The
+stage left one long list out. It was played after the verdicts, and nothing parted.
+
+**Its stage was launched by the agent, at Sergi's word**, detached from the agent's
+harness. The signature was committed alone, and the stage ran from that commit.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
