@@ -1927,7 +1927,9 @@ Its gate reads that plan and no other, and counts its signature line. **Everythi
 is free**, and takes some seven minutes on eight processes. **The histories are not in the
 repository**: they are other people's, and the dry run and the stage need them on disk.
 `python3 -m real_drift.fetch` takes them again by their commits. Every row reproduces
-without them, from the committed runs.
+without them, from the committed runs. A POST-RUN reading, `real_drift/early.py`, says
+whether the lists where a proposer would have something to add can be told by what was
+heard in their first quarter; it is free, takes seconds, and needs the histories too.
 
 ```bash
 python3 -m real_drift.score --dry-run          # OW-g1..OW-g4, blocking; writes nothing

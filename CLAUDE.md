@@ -3710,7 +3710,7 @@ untouched list had run on a held-out list.
   and the stage need the histories, which are not in the repository:
   `python3 -m real_drift.fetch` takes them again by their commits. **Never commit or print
   a list's text, a path of its repository or an owner's name.**
-- **The gate.** Its one writer refuses while the plan carries a blank signature line. The
+- **The gate.** Both its writers refuse while the plan carries a blank signature line. The
   gate reads `PLAN_REAL_DRIFT.md` and no other plan, counts every such line, and takes one
   without a name or a date for blank.
 - **What it calls.** `real_lists/`, `grown/`, `erring/`, `reuse/` and `harness/` are called
@@ -3721,6 +3721,7 @@ The first command is blocking and writes nothing:
 
     python3 -m real_drift.score --dry-run          # OW-g1..OW-g4; must pass first
     PYTHONHASHSEED=0 python3 -m real_drift.score   # OW-a to OW-h, the readings of OW-i
+    PYTHONHASHSEED=0 python3 -m real_drift.early   # POST-RUN: whether the lists with room can be told in their first quarter
 
 **An edit that weighs its notices against its own silence does no harm on lists that
 people changed** (`OW-a` and `OW-b` hold), as on the drawn ones. **It learns less than the
@@ -3758,6 +3759,14 @@ check where each history begins.
 
 **What a second reading leaves out for its size should be read before the FINDINGS.** The
 stage left one long list out. It was played after the verdicts, and nothing parted.
+
+**Read POST-RUN, a plan can choose its lists by what their first quarter heard.** About
+half of the lists where a proposer would have something to add are told by then, and most
+of those told do have it. The rest had not begun to move, and no signal of that quarter
+could say so. **And room over one free arm can be that arm's own harm.** On part of those
+lists the untouched list or another free arm already had what the reference added. A plan
+that pays a model should set its bar at every free arm, and not at the one that won the
+median. The lists read here are spent for such a plan.
 
 **Its stage was launched by the agent, at Sergi's word**, detached from the agent's
 harness. The signature was committed alone, and the stage ran from that commit.

@@ -1261,6 +1261,17 @@ third recovers 61% of what full supervision buys, on corpus test.
 > the files that nobody owns, `OW-e` would hold, and `OW-g` too, by two hundredths of a
 > point. One year, well-known repositories, and a reviewer who never errs.
 > [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md).
+>
+> **[NOTE 2026-12-30] About half of the lists with room can be told in their first
+> quarter, read POST-RUN.** A list has room where the proposer that never errs is worth
+> five points or more over the climbing folder in the rest of the year: 29 of the 92
+> lists that had a list to start from. What that folder was told in the first quarter
+> flags 25, and 16 of them have it. They are 0.27 of the arrivals and hold 0.55 of the
+> room. Of the 13 it leaves, 11 had hardly begun to move. Nine clauses frozen on the
+> rehearsal held, two of them by one list. **But part of that room is the climbing
+> folder's own harm**: over the best free arm of each list, chosen after the fact, 12 of
+> the 25 keep five points, and 19 of the 92. No signed row moves (the same record,
+> *Whether the lists with room can be told in their first quarter*).
 
 ---
 
