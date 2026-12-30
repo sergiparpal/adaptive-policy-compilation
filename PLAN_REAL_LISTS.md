@@ -1,5 +1,45 @@
 # PLAN_REAL_LISTS — whether rule lists people keep have the shape that defeats specificity
 
+> **[CLOSED 2026-12-30] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-30, before any statistic of its rows had been read on a held-out list. The
+> stage ran that same day, launched by the agent at Sergi's word, and the eight rows
+> were read from it.
+> - **`RE-b`, `RE-c` and `RE-h` hold.**
+> - **`RE-a`, `RE-d`, `RE-e`, `RE-f` and `RE-g` are refuted.** `RE-e` was the
+>   drafter's bet.
+> - `RE-i` is reported. No verdict is thin.
+>
+> **The figures are owned by
+> [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md)**,
+> and no result is to be read off this file. §0's figures are of the development
+> lists and of the hidden policy, and stand as what the drafter had seen. The
+> scoreboard is in [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, no outcome applies as it was drafted.**
+> - **`RE-a` is refuted and `RE-b` holds**, so the shape does not part the two
+>   families. The hidden policy is an outlier in neither.
+> - **`RE-e` is refuted**, so it is not established that nearly every list with the
+>   shape hardly pays for it. Most do, and not as many as the line asked.
+> - **`RE-f` and `RE-g` are refuted**, so one order of the actions does not settle
+>   most lists.
+> - **`RE-h` holds**, so most ownership lists can be handed as they stand to an
+>   engine that puts containment first.
+>
+> **Three of the eight verdicts were the ones §0 expected**, and two readings bear on
+> the rest. The findings give both.
+> - **`RE-c` leans on one laboratory's firewalls.** Without them it would be refuted.
+> - **Part of what refuted `RE-e` is rules that never act**, and not the shape.
+>
+> **The second version of the statistics parts from the first on one held-out list,
+> by one rule.** It was read after the verdicts, on the lists the stage had read
+> once. No row moves, the reader stays as rule C says, and the findings carry the
+> erratum.
+>
+> **The status line immediately below says `unsigned`.** That was this file's
+> status while it was drafted, and it has been false since the signature. The
+> line is kept unedited and this banner is its correction. The banner touches no
+> line of §0, adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-30, unsigned.** Under hard rule 2 of
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored
 and no record is written until Sergi has signed §0**, before any figure its rows
