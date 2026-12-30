@@ -4,8 +4,10 @@
 `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored
 and no record is written until Sergi has signed §0**, before any figure its rows
 name exists, in a commit of its own, staged by name. Nothing here costs a call,
-and §9 says why the gate binds anyway. The package is not written yet: it
-follows Sergi's word on §2, and its checks run before he signs.
+and §9 says why the gate binds anyway. **Sergi accepted §2's eight choices as
+drafted on 2026-12-30, before the package was written.** The package was written
+next, and its blocking checks pass, all but the signature. §0 says what writing
+it showed.
 
 **This plan exists because every figure in this repository is about one policy,
 or about policies drawn from it.**
@@ -139,7 +141,7 @@ auditable.**
   | `flipperdevices/flipperzero-firmware` | 52 | 51 | 0 | 42 | 0 | 0.000 | 0 | — | 1,756 | 1.000 | 1.000 |
   | `forem/forem` | 19 | 19 | 0 | 18 | 0 | 0.000 | 0 | — | 2,264 | 1.000 | 1.000 |
   | `GoogleCloudPlatform/generative-ai` | 64 | 64 | 0 | 104 | 0 | 0.000 | 0 | — | 1,440 | 1.000 | 1.000 |
-  | `grafana/grafana` | 1,356 | 1,352 | 2 | 299 | 8,821 | 0.967 | 5,288 | no | 5,965 | 0.999 | 0.995 |
+  | `grafana/grafana` | 1,356 | 1,352 | 4 | 299 | 8,821 | 0.967 | 5,288 | no | 5,965 | 0.999 | 0.995 |
   | `harvard-edge/cs249r_book` | 29 | 29 | 0 | 0 | 0 | — | 0 | — | 0 | — | — |
   | `home-assistant/core` | 2,373 | 2,373 | 0 | 2 | 28,862 | 1.000 | 1,317 | no | 2 | 1.000 | 1.000 |
   | `horizon-rust/horizon` | 18 | 18 | 0 | 1 | 0 | 0.000 | 0 | — | 1,545 | 1.000 | 1.000 |
@@ -189,6 +191,28 @@ auditable.**
   do not read it so.
 - **The documents**: `ARBITRATION_REPORT.md` §9.1, `PLAN_SENSITIVITY.md` and its
   findings, and `IDEAS.md`'s entry.
+- **What writing the package showed, on 2026-12-30, after the draft.** No row,
+  line, floor or expectation moved.
+  - **One cell of the table was wrong.** `grafana/grafana` read 2 rules below a
+    rule of others that holds them, and it has 4. The drafter's prototype looked
+    only at the first rule above that held each one, and §3 asks for any. The
+    package gave 4, a second version that shares no code with it gave the same
+    four rules, and the table now says 4. The list had such a rule either way, so
+    `RE-h` still reads 9 of 13.
+  - **The check that would have caught it did not look there.** The second
+    version was to read the development lists under 200 rules, and this one has
+    1,356. It now reads them all.
+  - **The readings of `RE-i` were tried on the development lists**, to see that
+    the code runs, and so the drafter has seen them there. By files, `RE-b` would
+    read 0 of 13, `RE-d` 4 of 13 and `RE-g` 5 of 5. With the other counts, `RE-c`
+    6 of 6, `RE-d` 10 of 15 and `RE-e` 10 of 12. `RE-e` would read 11 of 12 at
+    9/10, 9 of 12 at 99/100, 10 of 12 with containment, and 0 of 12 with a rule
+    drawn at random.
+  - **Of the held-out firewalls**, the words their dumps use were counted once
+    more, pooled over all 46 sources: protocols, states, options and targets. The
+    count found a dump that breaks a state in two, `DN AT`, and the reader now
+    joins it. The packets were sent again through every source, with the new
+    reader, and no list parted from its chains.
 
 **What the drafter expects, written down so the scoreboard can score it.**
 **`RE-a` to `RE-f` hold, and `RE-g` and `RE-h` are refuted. The bet is `RE-e`'s
@@ -263,9 +287,12 @@ the list of files short in six, and those are left out of `RE-e`.
 
 **The cost.** Zero calls, and minutes of one machine. On the 23 development
 lists the drafter's code took under a minute on eight processes, most of it on
-two lists of 1,356 and 2,373 rules. The longest held-out list has 6,706, and the
-work grows with the square, so the stage may take ten minutes. That is an
-estimate, and nothing was timed on a held-out list.
+two lists of 1,356 and 2,373 rules. The package reads the 23 in seconds, and
+`--dry-run` took two and a quarter minutes, nearly all of it the suite. The longest
+held-out list has 6,706 rules, and the work grows with the square of them. A
+made-up list of 3,000 rules that all meet took under 45 seconds, so the longest
+could take four minutes at worst, and the stage some ten. That is an estimate,
+and nothing was timed on a held-out list.
 
 ---
 
@@ -454,7 +481,8 @@ look like. The clause of §9.1 stays open for the kind it had in mind.
 posted online may have been posted because it was wrong.
 
 **6.3 — The firewalls are ten years old**, and several come from one laboratory
-and its neighbours. `RE-i` reads the rows without those.
+and its neighbours. `RE-i` reads the rows without those: the fifteen of the 35
+that the collection's README lists under its authors' own licence.
 
 **6.4 — Containment is judged against one rule at a time.** A rule that several
 rules above it cover together counts as live. In a firewall an opaque match hides
@@ -509,7 +537,7 @@ figure exists**.
     slash, which no file's path does, and the check names it as its one
     exception.
   - **Containment and overlap of patterns** agree with brute force, on every
-    pair of 21 patterns over every path of up to four segments and five names.
+    pair of 29 patterns over every path of up to four segments and six names.
   - **Firewalls**: each list decides 400 simulated packets a chain as its chains
     do when followed call by call, on every source. No packet contradicts a
     containment or a separation the reader claims.
@@ -518,7 +546,7 @@ figure exists**.
     cell.
   - On the hidden policy it gives 54, 199 and 149, and no order that settles it.
   - A second version, plain and sharing no code with the first, gives the same on
-    every development list of fewer than 200 rules.
+    every development list.
   - **The abstract form is enough**: the table comes out the same from it as from
     the texts.
 - **RE-g4 — The signature**, §9.
@@ -536,7 +564,11 @@ adjudicates `RE-a` to `RE-h`, each with its count, its denominator and its label
 
 **What the record keeps.** For each list, its §0 table row, and what the reader
 left out and why. Shares a row reads are kept as whole counts, with the decimal
-beside them.
+beside them. The abstract form keeps the 23 development lists as well.
+
+**The held-out lists of fewer than 200 rules are read twice**, by the second
+version of `RE-g3` from the texts too. Where the two part, the record names the
+list and gives both readings, and the rows read the first (§5, rule C).
 
 **RE-i, reported:**
 
@@ -580,7 +612,7 @@ pinned by tests:**
 - **The hidden policy's share**: `199/253`. **The share of files**: `19/20`.
 - **The floors**: 20 contested files, 4 crossing pairs, 10 lists to adjudicate.
 - **The digests** of §7 and §1's sizes. **The coin's seed**: `17`, with the
-  list's name.
+  list's name, and 1,000 throws a list.
 
 **The layout.** The naming is Sergi's to overrule:
 
@@ -591,6 +623,7 @@ real_lists/paths.py        ownership patterns: match, containment, overlap
 real_lists/walls.py        firewall tables as lists of boxes
 real_lists/material.py     the population, the digests, the abstract form
 real_lists/shape.py        the statistics of §3, from the abstract form alone
+real_lists/plain.py        the same from the texts, sharing no code with the rest
 real_lists/gates.py        RE-g1 to RE-g4
 real_lists/score.py        the stage: RE-a to RE-h, the readings of RE-i
 tests/test_real_lists.py
@@ -602,7 +635,8 @@ results_real_lists/FINDINGS_REAL_LISTS.md
 
 **A clone without the texts can still run the stage.** `RE-g1` and `RE-g2` check
 the texts where they are present, and say so where they are not; the rows come
-from the abstract form.
+from the abstract form. The texts' folder is `plan.TEXTS`, and the variable
+`REAL_LISTS_TEXTS` names another.
 
 **The plumbing, in the same commit as the modules**: `real_lists` joins
 `CODE_ROOTS` in `harness/provenance.py` and the roots the oracle scan walks in
