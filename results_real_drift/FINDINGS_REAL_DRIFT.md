@@ -443,6 +443,8 @@ six came with the record.
 6. **What the lists born in the year would say with a row of their own.**
 7. **Whether the lists with room can be told beforehand.** 23 have five points or more above the
    free rule, and they are known here by how much they failed over the whole year.
+   **[NOTE 2026-12-30]** Read POST-RUN: about half can, by the end of the first quarter. See
+   *Whether the lists with room can be told in their first quarter*, below.
 8. **How much of the checked edit's shortfall is that it needs a rule of the owner to widen.**
 9. **Whether one guard would keep `climbs` off the files nobody owns.** The record says that most
    of its harm is there, and tries nothing.
@@ -454,6 +456,149 @@ six came with the record.
 
 ---
 
+## Whether the lists with room can be told in their first quarter — POST-RUN
+
+**Opened at Sergi's word on 2026-12-30, after the record above.** Item 7 of its *What this
+does not settle* was free on the runs. This reading answers it. It spends nothing, moves no
+signed row and is no calibration event.
+
+**A list's first quarter tells about half of the lists where a proposer that never errs
+would have five points to add, and two in three of the lists it points at are such.** What
+it cannot tell is the lists that have not begun to move. And part of what it finds is not a
+proposer's to earn: another free arm would have it already.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_drift.early`, on 2026-12-30, from
+`cc6be00` with its code clean, on the branch `real-drift-early`.
+- **`76c6747` carries the reading and its expectation**, committed before what any
+  held-out list had heard in a quarter, or its room after one, was read. The clauses were read from it first. `cc6be00` then
+  added one table, *Against the best free arm* below, which no clause reads, and said so.
+  The record was written again from there, and its clauses, its lists and its other tables
+  came back the same.
+- **The development set** is the rehearsal: the 34 of its 57 cases that a deployment could
+  start from, of twelve repositories picked by hand. The nine clauses and their lines were
+  written on it, and all nine held there. **They read the 92 held-out lists.**
+- **The record is [`early.json`](early.json).** Its four gates passed:
+  - every history is the one `population.json` fixes, and gives back the counts of the runs;
+  - the channel and the decisions give back every run's notices;
+  - over the whole year the room is `OW-g`'s value, list by list;
+  - the lists are §1's: 55 moving, 26 quiet and 11 never wrong.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code
+  digest is `086f7f0381d32851`.
+- **A second count, written apart and sharing no code with it**, gives the nine clauses'
+  figures again. It is not committed.
+
+### How it is read
+
+- **The lists** are every one that had a rule at the start and has 200 changes or more. A
+  deployment knows that much. It does not know which of them will move.
+- **The room** of a list is what `reference` decides right less what `climbs` does, over the
+  last three quarters of its arrivals, the median over the draws. A list **has room** where
+  that is five points or more, `OW-g`'s line. 29 of the 92 have it.
+- **What is heard** is `climbs`' own notices in the first quarter, as a share of the arrivals
+  so far, doubled, since half of the wrong ones are reported. A **repeat** is a notice that
+  names an owner an earlier one had named.
+- **A list is flagged wide** where its notices put `climbs`' errors at five points or more,
+  and **narrow** where its repeats alone do. A proposer cannot save more than `climbs` gets
+  wrong, so the line is the room's own and was not looked for.
+- **The order** a signal gives is the share of the pairs, one list with room and one without,
+  in which the one with room has the higher signal. One half is chance.
+
+### The clauses
+
+| clause | what it says | line | development | held out | |
+|---|---|---|---|---|---|
+| `E1` | what is heard orders the lists | at least 3/4 | 0.813 | 0.784 | holds |
+| `E2` | the lists flagged wide have room (**the bet**) | at least 1/2 | 7 of 12 | 16 of 25 | holds |
+| `E3` | the wide flag finds the lists with room | at least 1/2 | 7 of 10 | 16 of 29 | holds |
+| `E4` | few of the lists it leaves have room | at most 1/5 | 3 of 22 | 13 of 67 | holds |
+| `E5` | the lists flagged narrow have room | at least 3/4 | 4 of 4 | 14 of 18 | holds |
+| `E6` | the truth of that quarter orders them little better | at most 1/10 more | 0.056 more | 0.015 more | holds |
+| `E7` | by half the year the repeats order them better | above | 0.905 for 0.840 | 0.840 for 0.761 | holds |
+| `E8` | the list's length at the start does not order them | 1/3 to 2/3 | 0.490 | 0.475 | holds |
+| `E9` | the lists flagged wide hold most of all the room | at least 1/2 | 0.560 | 0.549 | holds |
+
+**All nine hold, and two of them by one list.** One more list with room among those left
+would have failed `E4`, and one fewer among the narrow would have failed `E5`. `E3` had one
+list to spare. `E2` had three. The drafter trusted `E4` most, with `E6`, and `E2`, `E5` and
+`E9` least.
+
+- **One draw is enough.** A deployment hears one channel and not the median of three. By
+  draw the wide flag takes 25, 25 and 24 lists, and 16 of them have room each time.
+- **Among the 55 moving lists alone** the order is 0.724. The flag takes no quiet list, so
+  part of what it does is tell the lists that move.
+
+### What it finds, and what it leaves
+
+- **The 25 lists flagged wide** have 7.1 points of room on the median list, and those it
+  leaves 1.1. They are 0.27 of the arrivals of the three quarters and hold 0.55 of the room.
+- **The 18 flagged narrow** have 9.2 points, and hold 0.46 of the room on 0.19 of the
+  arrivals.
+- **What it misses had mostly not begun.** Of the 13 lists with room it leaves, the starting
+  list was wrong at fewer than one arrival in twenty in the first quarter in 11. At five of
+  them it had not been wrong once. `scalar/scalar` is the widest: one point of room in the
+  first quarter, and 29 after it.
+- **So waiting finds more, and leaves less to earn.** At half the year the wide flag takes 30
+  lists, 22 of the 30 that have room in the other half.
+- **It is not the channel that hides them.** With the truth of the quarter in hand the
+  order is 0.799, for the notices' 0.784.
+- **Where it is wrong, two things happen.** Nine lists are flagged wide and have no room.
+  - In five, too few of the notices were repeats. In four of those most of them named
+    somebody new, `godotengine/godot` and `envoyproxy/envoy` among them, and one notice
+    teaches nothing about the next. The narrow flag leaves the five out, and with them two
+    lists that do have room.
+  - In the other four the quarter's movement was over, and `climbs` had learned it.
+    `cube-js/cube` is one: it goes from six points of errors to none.
+
+  The drafter had expected the first and not the second.
+
+### Against the best free arm
+
+**Added once the clauses had been read, and in none of them.** Read list by list, some of the
+room turned out to be there because `climbs` does harm. On six of the 29 lists with room it
+ends below the untouched list over those three quarters. `python/cpython` is one: 16 points of
+room over `climbs`, and under two over the best free arm.
+
+So each list was read again against the best of the untouched list and the five free arms,
+over the same arrivals. The best is chosen after the fact, which no deployment can do, so
+this leans against the proposer.
+
+| | lists | with room over `climbs` | with five points over the best | median over the best |
+|---|---|---|---|---|
+| flagged wide | 25 | 16 | 12 | 3.3 points |
+| not flagged wide | 67 | 13 | 7 | 0.6 points |
+| flagged narrow | 18 | 14 | 10 | 6.3 points |
+| not flagged narrow | 74 | 15 | 9 | 1.0 points |
+
+- **10 of the 29 lists with room are not a proposer's to earn**: some free arm of the plan
+  leaves less than five points there.
+- **The flag still tells the others**: the order is 0.768. But under half of the lists flagged
+  wide keep five points, and more than half of those flagged narrow do.
+
+### What it says for a plan
+
+- **A paid plan on ownership lists can choose them.** Let the climbing folder run for a
+  quarter of the year, and take the lists where one notice in forty arrivals or more came
+  back. The narrow flag costs two lists with room of sixteen, and leaves out five of the nine
+  without.
+- **Its bar should be every free arm, and not one.** Beating `climbs` alone can be beating
+  its harm.
+- **These 92 lists are spent for it.** Which of them have room is now known. The earlier
+  years of the 149 are unread.
+- **It should say in §0 what part of the room it expects a model to get.** `reference` never
+  errs, and a model does.
+
+### What the reading does not settle
+
+1. **What a model would earn on the lists flagged.** Nothing here is a model's.
+2. **Whether a flag raised again each quarter would find the lists that start later.** Two
+   moments were read, each alone.
+3. **Whether the best free arm of a list can be told beforehand too.** It was chosen here with
+   the year in hand.
+4. **The lists born in the year.** They had no list at the start, and are not among the 92.
+5. **One year, well-known repositories, and a reviewer who never errs.**
+
+---
+
 ## Files
 
 | file | what it is |
@@ -461,13 +606,16 @@ six came with the record.
 | [`population.json`](population.json) | each history's repository, its first and last commit, its number of changes and four digests: the 148 held-out ones and the 57 development cases |
 | [`runs.json.gz`](runs.json.gz) | each list's year as numbers, and for every run which arrivals it decided right, how many notices it heard, what it did with them and how its last list does. No path and no owner |
 | [`score.json`](score.json) | the checks, the eight verdicts, the readings of `OW-i`, and what each list brings to each row |
+| [`early.json`](early.json) | the POST-RUN reading: its gates, the nine clauses, its tables, and for each list what was heard by each quarter and the room after it, the rehearsal's beside. No path and no owner |
 | `FINDINGS_REAL_DRIFT.md` | this record |
 
 The code is `real_drift/`: `plan.py`, `fetch.py`, `material.py`, `lists.py`, `play.py`,
-`plain.py`, `rows.py`, `gates.py` and `score.py`, with `tests/test_real_drift.py`. **The
+`plain.py`, `rows.py`, `gates.py` and `score.py`, with `tests/test_real_drift.py`, and
+`early.py`, the POST-RUN reading, with `tests/test_real_drift_early.py`. **The
 histories are not here**: the lists, the paths and the names are other people's.
 `real_drift/fetch.py` takes each again by its commits, for as long as its repository stands.
 **The rows reproduce without them**, from `runs.json.gz`.
 
     python3 -m real_drift.score --dry-run           # OW-g1..OW-g3; must pass first
     PYTHONHASHSEED=0 python3 -m real_drift.score    # the stage: OW-a to OW-h, the readings of OW-i
+    PYTHONHASHSEED=0 python3 -m real_drift.early    # POST-RUN: whether the lists with room can be told in their first quarter

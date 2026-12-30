@@ -256,8 +256,9 @@ second domain*, for two families, and that half is struck in place. **Ownership 
 whose policy moved for a year, and what follows them at no cost, closed the same day**:
 `PLAN_REAL_DRIFT.md`, nine signed rows, four held, four refuted and one reported, written
 up in `results_real_drift/`. The item it answers is struck in place, and two others carry
-a note. This is a list of
-things not done, none of them developed and in no order of precedence.
+a note. **One thing its record left free was read POST-RUN the same day**, whether the
+lists with room can be told in their first quarter, and that item is struck in place too.
+This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
 here is a number only where the number IS the open question — a budget to plan
@@ -1041,9 +1042,23 @@ that leaves:
   repository, and the year's changes are newer than most of what it has read. The bar is
   the climbing folder and the plain one, on the same notices, and the prompt would carry
   other people's lists. Calls, and a plan.
-- **Whether those lists can be told beforehand.** They are known here by a whole year's
+  **[NOTE 2026-12-30]** The item below has since said how such a plan can choose its lists,
+  and that its bar should be every free arm. The lists read here are spent for it. The
+  earlier years of the 149 are unread.
+- ~~**Whether those lists can be told beforehand.** They are known here by a whole year's
   failures. Whether the first quarter's say it, the committed runs can answer. Free,
-  POST-RUN. A plan for the item above should wait for it.
+  POST-RUN. A plan for the item above should wait for it.~~ **Read POST-RUN on 2026-12-30,
+  and free** (`FINDINGS_REAL_DRIFT.md`, *Whether the lists with room can be told in their
+  first quarter*). About half can, by what the climbing folder was told by then, and most
+  of the lists so flagged do have room. The rest had not begun to move. On part of them the
+  room is the climbing folder's own harm, and another free arm has it already.
+- **Which free arm to give a list.** The best one changes with the list, and it was always
+  chosen with the year in hand. Whether the notices of the first quarter say when the
+  climbing folder should give way to the plain one, or to nothing, would set the bar a model
+  has to clear. Free, from the committed runs, POST-RUN; but a deployment hears the notices
+  of one arm alone.
+- **A flag raised again each quarter.** Two moments were read, each alone. A list that starts
+  to move in the second half is told by neither. Free, POST-RUN.
 - **A climbing folder that leaves nobody's files alone.** Most of its harm is a folder
   given to somebody where no one owns the files. One guard is to ask more of the log there.
   It would be built on lists now read, so it needs others: the earlier years of the 149 are
@@ -1071,6 +1086,8 @@ Lessons it leaves:
   files the bet would have been lost, by next to nothing.
 - **A free question first.** What a paid loop could earn on such lists cost no call to
   bound, for a proposer given one region at a time.
+- **Measure what is left over every free arm, and not over one.** Part of the room over the
+  climbing folder was that folder's own harm.
 - **Fetch more history than the year, and check where it begins.** A clone cut by date stops
   at the first merge that brings in an old commit. It had cut 20 of the 149 short.
 - **Hand the gate the unsigned draft.** The shared counter of blank lines looks for
@@ -1093,7 +1110,7 @@ actions does. What that leaves:
   **[NOTE 2026-12-30]** `PLAN_REAL_DRIFT.md` has since read what such a loop could earn
   over a year of real changes. On the typical list it is less than one arrival in twenty
   above a free rule (`OW-g` refuted). The lists that move most leave more, and the section
-  below says what a plan would need to choose them.
+  *What `PLAN_REAL_DRIFT.md` opens* says how a plan could choose them.
 - ~~**The free edits on lists nobody damaged for the purpose.** `PLAN_EDIT.md`,
   `PLAN_SELFCHECK.md` and `PLAN_DRIFT.md` ran on policies of one family. An
   ownership list damaged in known ways, with its files as traffic, is another
