@@ -39,6 +39,13 @@ was not looked for.
 and one without, the share where the one with room has the higher signal, a tie counted
 for half. One half is chance.
 
+**Added the same day, once the clauses had been read, and in none of them**: the room
+over the best that costs nothing. Room over `climbs` can be `climbs`' own harm, where
+the untouched list or another free arm does better. So each list also has what
+`reference` decides right less what the best of the untouched list and the five free
+arms does, over the same arrivals. The best is chosen after the fact, which no
+deployment can do, so it leans against the model.
+
 --------------------------------------------------------------------------
 THE GATES
 --------------------------------------------------------------------------
@@ -167,6 +174,8 @@ class List(NamedTuple):
     erred: dict[int, F]                # what `climbs` got wrong so far: so does this
     heard: dict[int, dict[str, list[int]]]          # each arm's notices so far, by draw
     repeats: dict[int, list[int]]                   # and of climbs' own, the repeats
+    beyond: dict[int, F]               # after so many quarters, the room over the best free
+    gain: dict[int, F]                 # and what `climbs` is worth over the untouched list
 
 
 def by(r: Read, quarters: int) -> int:
@@ -202,7 +211,10 @@ def listed(r: Read, owners: Sequence[Any]) -> List:
         {q: {arm: [sum(j < by(r, q) for j in told[arm, d]) for d in plan.DRAWS]
              for arm in ARMS} for q in QUARTERS},
         {q: [repeated((j for j in told[CLIMBS, d] if j < by(r, q)), owners)
-             for d in plan.DRAWS] for q in QUARTERS})
+             for d in plan.DRAWS] for q in QUARTERS},
+        {q: min(r.value(REFERENCE, arm, r.all & ~first[q]) for arm in (UNTOUCHED, *plan.FREE))
+         for q in QUARTERS},
+        {q: r.value(CLIMBS, UNTOUCHED, r.all & ~first[q]) for q in QUARTERS})
 
 
 # ---------------------------------------------------------------------------
@@ -281,6 +293,29 @@ def one_draw(some: Sequence[List], flag: str, q: int = 1) -> list[dict[str, Any]
         out.append({"flagged": len(taken), "flagged_with_room": hit,
                     "right": share(hit, len(taken)),
                     "found": share(hit, sum(roomy(x, q) for x in some))})
+    return out
+
+
+def against_the_best(some: Sequence[List], q: int = 1) -> dict[str, Any]:
+    """The room over the best free arm of each list, among those a flag takes and the
+    rest; and where the room is there because `climbs` does harm."""
+    enough = lambda these: sum(x.beyond[q] >= ROOM for x in these)          # noqa: E731
+    have, lack = ([x for x in some if (x.beyond[q] >= ROOM) == is_so] for is_so in (True, False))
+    out: dict[str, Any] = {
+        "lists_with_it": len(have),
+        "of_those_with_room_over_climbs": sum(roomy(x, q) for x in have),
+        "with_room_and_climbs_below_the_untouched": sum(roomy(x, q) and x.gain[q] < 0
+                                                        for x in some),
+        "order_of_climbs_notices": share(
+            sum((a > b) * 2 + (a == b) for a in (heard(CLIMBS)(x, q) for x in have)
+                for b in (heard(CLIMBS)(x, q) for x in lack)), 2 * len(have) * len(lack))}
+    for flag, signal in FLAGS.items():
+        taken, left = ([x for x in some if (signal(x, q) >= ROOM) == is_so]
+                       for is_so in (True, False))
+        out[flag] = {"flagged": len(taken), "flagged_with_it": enough(taken),
+                     "left_with_it": enough(left),
+                     "flagged_median": median(x.beyond[q] for x in taken) if taken else None,
+                     "left_median": median(x.beyond[q] for x in left) if left else None}
     return out
 
 
@@ -411,7 +446,7 @@ def back(x: dict[str, Any]) -> List:
     q = lambda v: {int(k): f(a) for k, a in v.items()}                     # noqa: E731
     return List(x["case"], x["group"], x["arrivals"], x["rules"], f(x["year"]), q(x["room"]),
                 q(x["so_far"]), q(x["erred"]), {int(k): v for k, v in x["heard"].items()},
-                {int(k): v for k, v in x["repeats"].items()})
+                {int(k): v for k, v in x["repeats"].items()}, q(x["beyond"]), q(x["gain"]))
 
 
 def tables(some: Sequence[List]) -> dict[str, Any]:
@@ -426,6 +461,8 @@ def tables(some: Sequence[List]) -> dict[str, Any]:
         "flags_among_the_moving": {f"after {q} of 4": {f: flagged(moving, f, q) for f in FLAGS}
                                    for q in QUARTERS},
         "by_draw": {f: one_draw(some, f) for f in FLAGS},
+        "against_the_best_free_arm": {f"after {q} of 4": against_the_best(some, q)
+                                      for q in QUARTERS},
         "groups_flagged": {f: {g: sum(x.group == g and FLAGS[f](x, 1) >= ROOM for x in some)
                                for g in GROUPS} for f in FLAGS}}
 
