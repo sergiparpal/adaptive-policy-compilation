@@ -1,0 +1,372 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-30T09:18:09Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "ef34d2dae470b45f626754f6d9c82ab8e13786b7",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "dee969a1267edc11"
+ },
+ "plan": "PLAN_REWRITE.md",
+ "stage": "A",
+ "recorded_at": "2026-12-30T09:18:09+00:00",
+ "system_prompt": "Eres el responsable de mantener la base de reglas de un sistema de triaje de\ntickets. El motor simbolico decide con ella a que cola va cada ticket.\n\nLa base tendria que decidir como la politica de la empresa, y no lo hace del\ntodo: se escribio regla a regla a partir de tickets sueltos, y puede que despues\nse haya corregido aviso a aviso. La politica no la tienes delante. Las\ndiferencias que puede haber son estas:\n\n  - falta una regla, o sobra;\n  - una regla es demasiado estrecha, o demasiado amplia;\n  - una regla nombra una cola que no es la suya;\n  - una regla esta en un puesto que no es el suyo;\n  - varias reglas se reparten lo que la politica dice con una sola, y unas\n    aciertan y otras no.\n\nLa mayoria de las reglas acierta mas veces de las que falla, y hay reglas que\nfallan solo en parte de lo que deciden.\n\nUn revisor avisa de decisiones equivocadas y dice a que cola debe ir el ticket.\nNunca se equivoca, pero solo ve una parte: avisa de cada ticket que queda sin\ndecidir, y de mas o menos la mitad de los que van a una cola que no es la suya.\nQue nadie avise de un ticket no quiere decir que este bien decidido.\n\nCada regla lleva detras, entre corchetes, cuantos de los tickets que han llegado\ndecidio sin que nadie avisara. Es un indicio de que acerto en ellos, y no una\nprueba.\n\nTu tarea: escribir la base otra vez, ENTERA, para que decida como la politica en\nlos tickets de los avisos, en los que se les parecen y en los que aun no han\nllegado. Tu base sustituye a la actual: lo que no escribas se pierde. Puedes\nconservar las reglas que esten bien. Donde varias reglas digan lo mismo a trozos,\nbusca la regla que hay detras y escribela una vez, con sus excepciones. Una regla\ndemasiado estrecha deja tickets a otra regla, o sin decidir. Una demasiado amplia\nestropea decisiones que estaban bien.\n\nCOMO APLICA EL MOTOR LA BASE\n\nEl motor aplica dos niveles:\n\n  NIVEL 1, automatico: si el conjunto de casos que cubre una regla esta\n  CONTENIDO en el de otra, la mas contenida gana. Las excepciones anidadas\n  dentro de un caso general se ordenan solas.\n\n  NIVEL 2, por el orden de la lista: cuando dos reglas se solapan sin que una\n  contenga a la otra, gana la que aparece antes en la lista.\n\nPor el nivel 1, una regla no gana a las que quedan contenidas en ella, este donde\neste.\n\nUn ticket que no casa ninguna regla queda sin decidir. Toda regla necesita al\nmenos una condicion: una regla por defecto lleva una que casan todos los tickets,\ncomo severity gte 1.\n\nATRIBUTOS DISPONIBLES Y SUS DOMINIOS:\n{\"customer_tier\": [\"free\", \"pro\", \"business\", \"enterprise\"], \"severity\": [1, 2, 3, 4], \"product\": [\"dashboard\", \"billing\", \"api\", \"mobile\", \"integrations\"], \"channel\": [\"portal\", \"email\", \"chat\", \"phone\"], \"off_hours\": [false, true], \"prior_tickets_30d\": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20], \"has_security_keyword\": [false, true], \"language\": [\"en\", \"es\", \"pt\", \"de\", \"fr\"]}\n\nseverity: 1 = critica, 4 = baja.\n\nCOLAS:\n[\"T1_GENERAL\", \"T2_TECHNICAL\", \"T3_ENGINEERING\", \"BILLING_SPECIALIST\", \"SECURITY_INCIDENT\", \"ACCOUNT_MANAGER\", \"ONCALL_ESCALATION\", \"SELF_SERVICE_DEFLECT\"]\n\nOPERADORES: eq, neq, lte, gte, in\n  - lte y gte SOLO sobre severity y prior_tickets_30d\n  - in requiere una lista de valores del dominio\n\nUna regla que fija los ocho atributos es un parche de un aviso, para un solo\nticket.\n\nResponde UNICAMENTE con un objeto JSON, sin markdown, sin preambulo:\n\n{\n  \"rules\": [\n    {\"conditions\": [{\"attr\": \"...\", \"op\": \"...\", \"value\": ...}],\n     \"action\": \"<cola>\"}\n  ]\n}\n\nLas reglas van en el orden en que el motor debe aplicar el nivel 2.",
+ "gates": {
+  "RW-g1": {
+   "passes": true,
+   "problems": []
+  },
+  "RW-g2": {
+   "passes": true,
+   "problems": []
+  },
+  "RW-g3": {
+   "passes": true,
+   "problems": []
+  }
+ },
+ "messages": 48,
+ "digests": {
+  "again:corrections/l_r1:r2": "ffe1877b0a031751",
+  "again:corrections/l_r1:r3": "b875b4e7c1003281",
+  "again:corrections/l_r2:r1": "464b66e9f77ebe04",
+  "again:corrections/l_r2:r3": "2f6b30a98b21df69",
+  "again:corrections/l_r3:r1": "472391f1c1b126da",
+  "again:corrections/l_r3:r2": "6dbea635f373d850",
+  "again:ranked/l_r1:r2": "4296c950122a0890",
+  "again:ranked/l_r1:r3": "1a0b67c6f01b2ce8",
+  "again:ranked/l_r2:r1": "a22895e5ed99c056",
+  "again:ranked/l_r2:r3": "daa4710275003228",
+  "again:ranked/l_r3:r1": "5d567e273207a33f",
+  "again:ranked/l_r3:r2": "ef4948d750477897",
+  "again:ranked/k_r1:r2": "d30bf603fedb0c0c",
+  "again:ranked/k_r1:r3": "e56050f5904344e1",
+  "again:ranked/k_r2:r1": "c7abf96433a3e5a7",
+  "again:ranked/k_r2:r3": "8b645bd96cb5ad38",
+  "again:ranked/k_r3:r1": "d0448b064a2cb6d8",
+  "again:ranked/k_r3:r2": "8a68501f3e98b632",
+  "again:reasoned_loop/i_r1:r2": "7a854406e07bec4a",
+  "again:reasoned_loop/i_r1:r3": "e1c295937360d9b3",
+  "again:reasoned_loop/i_r2:r1": "b39fc4869c08e6a1",
+  "again:reasoned_loop/i_r2:r3": "e40a57aedb20258a",
+  "again:reasoned_loop/i_r3:r1": "8fd0e65c97d38bd9",
+  "again:reasoned_loop/i_r3:r2": "c21b0b136c6c168b",
+  "after:corrections/l_r1:r2": "059c36f4c6b6d2a8",
+  "after:corrections/l_r1:r3": "c8cf6cfbdfefba80",
+  "after:corrections/l_r2:r1": "83f4b9cda54284ba",
+  "after:corrections/l_r2:r3": "d33e6f03622ff44c",
+  "after:corrections/l_r3:r1": "20b04364cce7014f",
+  "after:corrections/l_r3:r2": "6c7bdf66fdf9e77b",
+  "after:ranked/l_r1:r2": "e50a3406cc18324b",
+  "after:ranked/l_r1:r3": "698894408b9e986f",
+  "after:ranked/l_r2:r1": "5cf646b79f2ad66c",
+  "after:ranked/l_r2:r3": "60fe67d8df86a326",
+  "after:ranked/l_r3:r1": "f2234b1d67ce2345",
+  "after:ranked/l_r3:r2": "39e1dc1e2695bff1",
+  "after:ranked/k_r1:r2": "3304cc69bc10056c",
+  "after:ranked/k_r1:r3": "e8f0a9225675a8fb",
+  "after:ranked/k_r2:r1": "2417b0aecd120003",
+  "after:ranked/k_r2:r3": "7c886bf9fadbd06f",
+  "after:ranked/k_r3:r1": "bf28911cbf01b37d",
+  "after:ranked/k_r3:r2": "682167f4264fad94",
+  "after:reasoned_loop/i_r1:r2": "302a243346579e38",
+  "after:reasoned_loop/i_r1:r3": "92ad7f63ae4e7e61",
+  "after:reasoned_loop/i_r2:r1": "29ef4118e7189e59",
+  "after:reasoned_loop/i_r2:r3": "5e9d96f57eb7a20b",
+  "after:reasoned_loop/i_r3:r1": "a19959ec271e0c0a",
+  "after:reasoned_loop/i_r3:r2": "72d0bbf744673e0f"
+ },
+ "counts": {
+  "again:corrections/l_r1:r2": {
+   "rules": 106,
+   "tickets": 172,
+   "still_disputed": 172,
+   "characters": 53565
+  },
+  "again:corrections/l_r1:r3": {
+   "rules": 106,
+   "tickets": 201,
+   "still_disputed": 201,
+   "characters": 60453
+  },
+  "again:corrections/l_r2:r1": {
+   "rules": 124,
+   "tickets": 233,
+   "still_disputed": 233,
+   "characters": 70957
+  },
+  "again:corrections/l_r2:r3": {
+   "rules": 124,
+   "tickets": 227,
+   "still_disputed": 227,
+   "characters": 69441
+  },
+  "again:corrections/l_r3:r1": {
+   "rules": 102,
+   "tickets": 210,
+   "still_disputed": 210,
+   "characters": 62963
+  },
+  "again:corrections/l_r3:r2": {
+   "rules": 102,
+   "tickets": 205,
+   "still_disputed": 205,
+   "characters": 61737
+  },
+  "again:ranked/l_r1:r2": {
+   "rules": 107,
+   "tickets": 229,
+   "still_disputed": 229,
+   "characters": 67330
+  },
+  "again:ranked/l_r1:r3": {
+   "rules": 107,
+   "tickets": 242,
+   "still_disputed": 242,
+   "characters": 70314
+  },
+  "again:ranked/l_r2:r1": {
+   "rules": 119,
+   "tickets": 203,
+   "still_disputed": 203,
+   "characters": 62542
+  },
+  "again:ranked/l_r2:r3": {
+   "rules": 119,
+   "tickets": 208,
+   "still_disputed": 208,
+   "characters": 63780
+  },
+  "again:ranked/l_r3:r1": {
+   "rules": 117,
+   "tickets": 177,
+   "still_disputed": 177,
+   "characters": 56103
+  },
+  "again:ranked/l_r3:r2": {
+   "rules": 117,
+   "tickets": 172,
+   "still_disputed": 172,
+   "characters": 54939
+  },
+  "again:ranked/k_r1:r2": {
+   "rules": 91,
+   "tickets": 134,
+   "still_disputed": 134,
+   "characters": 43279
+  },
+  "again:ranked/k_r1:r3": {
+   "rules": 91,
+   "tickets": 130,
+   "still_disputed": 130,
+   "characters": 42281
+  },
+  "again:ranked/k_r2:r1": {
+   "rules": 86,
+   "tickets": 149,
+   "still_disputed": 149,
+   "characters": 46117
+  },
+  "again:ranked/k_r2:r3": {
+   "rules": 86,
+   "tickets": 142,
+   "still_disputed": 142,
+   "characters": 44518
+  },
+  "again:ranked/k_r3:r1": {
+   "rules": 89,
+   "tickets": 147,
+   "still_disputed": 147,
+   "characters": 45904
+  },
+  "again:ranked/k_r3:r2": {
+   "rules": 89,
+   "tickets": 154,
+   "still_disputed": 154,
+   "characters": 47626
+  },
+  "again:reasoned_loop/i_r1:r2": {
+   "rules": 35,
+   "tickets": 239,
+   "still_disputed": 239,
+   "characters": 60413
+  },
+  "again:reasoned_loop/i_r1:r3": {
+   "rules": 35,
+   "tickets": 243,
+   "still_disputed": 243,
+   "characters": 61385
+  },
+  "again:reasoned_loop/i_r2:r1": {
+   "rules": 25,
+   "tickets": 272,
+   "still_disputed": 272,
+   "characters": 66879
+  },
+  "again:reasoned_loop/i_r2:r3": {
+   "rules": 25,
+   "tickets": 284,
+   "still_disputed": 284,
+   "characters": 69714
+  },
+  "again:reasoned_loop/i_r3:r1": {
+   "rules": 16,
+   "tickets": 180,
+   "still_disputed": 180,
+   "characters": 44194
+  },
+  "again:reasoned_loop/i_r3:r2": {
+   "rules": 16,
+   "tickets": 192,
+   "still_disputed": 192,
+   "characters": 47056
+  },
+  "after:corrections/l_r1:r2": {
+   "rules": 114,
+   "tickets": 56,
+   "still_disputed": 0,
+   "characters": 26316
+  },
+  "after:corrections/l_r1:r3": {
+   "rules": 114,
+   "tickets": 71,
+   "still_disputed": 0,
+   "characters": 29353
+  },
+  "after:corrections/l_r2:r1": {
+   "rules": 129,
+   "tickets": 92,
+   "still_disputed": 0,
+   "characters": 35655
+  },
+  "after:corrections/l_r2:r3": {
+   "rules": 132,
+   "tickets": 103,
+   "still_disputed": 0,
+   "characters": 38364
+  },
+  "after:corrections/l_r3:r1": {
+   "rules": 110,
+   "tickets": 104,
+   "still_disputed": 0,
+   "characters": 35802
+  },
+  "after:corrections/l_r3:r2": {
+   "rules": 112,
+   "tickets": 94,
+   "still_disputed": 0,
+   "characters": 34279
+  },
+  "after:ranked/l_r1:r2": {
+   "rules": 113,
+   "tickets": 89,
+   "still_disputed": 0,
+   "characters": 32619
+  },
+  "after:ranked/l_r1:r3": {
+   "rules": 114,
+   "tickets": 102,
+   "still_disputed": 0,
+   "characters": 35671
+  },
+  "after:ranked/l_r2:r1": {
+   "rules": 124,
+   "tickets": 83,
+   "still_disputed": 0,
+   "characters": 32358
+  },
+  "after:ranked/l_r2:r3": {
+   "rules": 128,
+   "tickets": 108,
+   "still_disputed": 0,
+   "characters": 38499
+  },
+  "after:ranked/l_r3:r1": {
+   "rules": 124,
+   "tickets": 87,
+   "still_disputed": 0,
+   "characters": 33468
+  },
+  "after:ranked/l_r3:r2": {
+   "rules": 123,
+   "tickets": 72,
+   "still_disputed": 0,
+   "characters": 30146
+  },
+  "after:ranked/k_r1:r2": {
+   "rules": 95,
+   "tickets": 53,
+   "still_disputed": 0,
+   "characters": 22896
+  },
+  "after:ranked/k_r1:r3": {
+   "rules": 97,
+   "tickets": 68,
+   "still_disputed": 0,
+   "characters": 26396
+  },
+  "after:ranked/k_r2:r1": {
+   "rules": 93,
+   "tickets": 65,
+   "still_disputed": 0,
+   "characters": 25389
+  },
+  "after:ranked/k_r2:r3": {
+   "rules": 97,
+   "tickets": 83,
+   "still_disputed": 0,
+   "characters": 30088
+  },
+  "after:ranked/k_r3:r1": {
+   "rules": 97,
+   "tickets": 59,
+   "still_disputed": 0,
+   "characters": 24791
+  },
+  "after:ranked/k_r3:r2": {
+   "rules": 93,
+   "tickets": 62,
+   "still_disputed": 0,
+   "characters": 24305
+  },
+  "after:reasoned_loop/i_r1:r2": {
+   "rules": 48,
+   "tickets": 85,
+   "still_disputed": 0,
+   "characters": 24049
+  },
+  "after:reasoned_loop/i_r1:r3": {
+   "rules": 47,
+   "tickets": 84,
+   "still_disputed": 0,
+   "characters": 23766
+  },
+  "after:reasoned_loop/i_r2:r1": {
+   "rules": 43,
+   "tickets": 115,
+   "still_disputed": 0,
+   "characters": 30126
+  },
+  "after:reasoned_loop/i_r2:r3": {
+   "rules": 46,
+   "tickets": 115,
+   "still_disputed": 0,
+   "characters": 30847
+  },
+  "after:reasoned_loop/i_r3:r1": {
+   "rules": 36,
+   "tickets": 79,
+   "still_disputed": 0,
+   "characters": 22297
+  },
+  "after:reasoned_loop/i_r3:r2": {
+   "rules": 38,
+   "tickets": 117,
+   "still_disputed": 0,
+   "characters": 30749
+  }
+ }
+}
