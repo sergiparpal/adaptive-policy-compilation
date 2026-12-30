@@ -468,12 +468,16 @@ it cannot tell is the lists that have not begun to move. And part of what it fin
 proposer's to earn: another free arm would have it already.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_drift.early`, on 2026-12-30, from
-`cc6be00` with its code clean, on the branch `real-drift-early`.
-- **`76c6747` carries the reading and its expectation**, committed before what any
-  held-out list had heard in a quarter, or its room after one, was read. The clauses were read from it first. `cc6be00` then
-  added one table, *Against the best free arm* below, which no clause reads, and said so.
-  The record was written again from there, and its clauses, its lists and its other tables
-  came back the same.
+`cc6be00` with its code clean, on the branch of #401. On `main` that commit is `e322133`.
+- **`76c6747` carries the reading and its expectation**, committed before what any held-out
+  list had heard in a quarter, or its room after one, was read. It is `468d4e5` on `main`.
+  The clauses were read from it first. `cc6be00` then added one table, *Against the best free
+  arm* below, which no clause reads, and said so. The record was written again from there,
+  and its clauses, its lists and its other tables came back the same.
+- **The reading, its record and this section** reached `main` in #401, merged by rebase on
+  2026-12-30 at Sergi's word. GitHub's auto-merge merged it on the first green `ci-complete`,
+  seconds before the other run, on the same head, ended green too. Each pair of commits has
+  the same subject, the same tree and the same `git patch-id --stable`.
 - **The development set** is the rehearsal: the 34 of its 57 cases that a deployment could
   start from, of twelve repositories picked by hand. The nine clauses and their lines were
   written on it, and all nine held there. **They read the 92 held-out lists.**
@@ -483,7 +487,8 @@ proposer's to earn: another free arm would have it already.
   - over the whole year the room is `OW-g`'s value, list by list;
   - the lists are §1's: 55 moving, 26 quiet and 11 never wrong.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code
-  digest is `086f7f0381d32851`.
+  digest is `086f7f0381d32851`. It is the same at #401's last commit on `main`, `20dbf78`: no
+  line of code changed between them.
 - **A second count, written apart and sharing no code with it**, gives the nine clauses'
   figures again. It is not committed.
 
