@@ -376,7 +376,8 @@ class TestNoCallSiteGoesUnrecorded(unittest.TestCase):
                                         "ranking/ask.py",
                                         "manual/ask.py",
                                         "queue_alone/ask.py",
-                                        "first_match/ask.py"})
+                                        "first_match/ask.py",
+                                        "real_model/run.py"})
 
     def test_every_exemption_says_why(self):
         for module, why in EXEMPT.items():
