@@ -9,6 +9,7 @@ WHAT IS PINNED HERE, AND WHY.
     is the stage's own value.
   * The two flags at their line, that a list flagged narrow is flagged wide, and what a
     flag takes, leaves and holds.
+  * The room over the best free arm of a list, which no clause reads.
   * The order a signal gives: a tie for half, and nothing where one side is empty.
   * The nine clauses at their edges, and that a share over nothing fails.
   * The gates: a history that is another, a run whose notices are not the channel's, a room
@@ -39,14 +40,17 @@ ALL = [True] * 200
 
 def made(case: str = "x", group: str = material.MOVES, n: int = 400, notices: int = 0,
          repeats: int = 0, room: F | int = 0, so_far: F | int = 0, rules: int = 10,
-         later: F | int | None = None, half: int | None = None) -> E.List:
+         later: F | int | None = None, half: int | None = None, beyond: F | int | None = None,
+         gain: F | int = 0) -> E.List:
     """A list whose three draws agree: what was heard by the first quarter, and the room."""
     room, half = F(room), repeats * 2 if half is None else half
     return E.List(case, group, n, rules, room,
                   {1: room, 2: room if later is None else F(later)}, {1: F(so_far), 2: F(so_far)},
                   {1: F(so_far), 2: F(so_far)},
                   {q: {arm: [notices * q] * 3 for arm in E.ARMS} for q in E.QUARTERS},
-                  {1: [repeats] * 3, 2: [half] * 3})
+                  {1: [repeats] * 3, 2: [half] * 3},
+                  {q: room if beyond is None else F(beyond) for q in E.QUARTERS},
+                  {q: F(gain) for q in E.QUARTERS})
 
 
 def a_run(n: int, wrong: dict[str, list[int]], notices: int = 0) -> rows.Read:
@@ -89,6 +93,7 @@ class TestWhatIsHeard(unittest.TestCase):
         self.assertEqual(x.room[1], F(3 - 1, 150))
         self.assertEqual(x.room[2], F(1 - 1, 100))
         self.assertEqual(x.year, r.value("reference", "climbs"))
+        self.assertEqual((x.beyond[1], x.gain[1]), (F(-1, 150), F(-3, 150)))
 
     def test_the_estimate_doubles_a_channel_that_hears_half(self):
         x = made(n=400)
@@ -132,6 +137,24 @@ class TestTheFlags(unittest.TestCase):
         self.assertEqual(E.flagged([x], E.WIDE)["flagged"], 0)
         self.assertEqual([g["flagged"] for g in E.one_draw([x], E.WIDE)], [0, 0, 1])
         self.assertEqual([g["flagged"] for g in E.one_draw([x], E.NARROW)], [0, 1, 1])
+
+
+    def test_the_room_over_the_best_that_costs_nothing(self):
+        r = a_run(200, {"climbs": [60, 70, 80, 90], "folder": [60, 70], "told": [60, 70, 80],
+                        "untouched": [60, 70, 80], "table": [60, 70, 80], "checked": [60, 70, 80]})
+        x = E.listed(r, ["a"] * 200)
+        self.assertEqual((x.room[1], x.beyond[1], x.gain[1]),
+                         (F(4, 150), F(2, 150), F(-1, 150)))
+        some = [made(notices=9, room=1), made(notices=9, room=1, beyond=0, gain=-1),
+                made(room=1, beyond=F(1, 20)), made(gain=-1)]
+        got = E.against_the_best(some)
+        self.assertEqual((got["lists_with_it"], got["of_those_with_room_over_climbs"],
+                          got["with_room_and_climbs_below_the_untouched"]), (2, 2, 1))
+        self.assertEqual(got["order_of_climbs_notices"], F(2 + 1 + 1, 8))
+        self.assertEqual(got[E.WIDE], {"flagged": 2, "flagged_with_it": 1, "left_with_it": 1,
+                                       "flagged_median": F(1, 2), "left_median": F(1, 40)})
+        self.assertEqual(got[E.NARROW]["flagged"], 0)
+        self.assertIsNone(E.against_the_best([])[E.WIDE]["left_median"])
 
 
 class TestTheOrder(unittest.TestCase):
@@ -187,7 +210,7 @@ class TestTheClauses(unittest.TestCase):
         lack = [made(notices=k, so_far=k, rules=k) for k in (1, 2, 3, 4)]
         self.assertTrue(self.says([made(notices=3, room=1, so_far=9), *lack[:2],
                                    *lack[3:], made(notices=0)])["E1"])   # three of four
-        self.assertFalse(self.says([made(notices=3, room=1), *lack[:2], lack[3]])["E1"])  # two of three
+        self.assertFalse(self.says([made(notices=3, room=1), *lack[:2], lack[3]])["E1"])
         # what the truth adds
         self.assertFalse(self.says([made(notices=3, room=1, so_far=9), *lack])["E6"])
         self.assertTrue(self.says([made(notices=9, room=1, so_far=9), *lack])["E6"])
@@ -308,8 +331,8 @@ class TestTheReading(unittest.TestCase):
         self.assertTrue(got["provenance"].startswith("POST-RUN"))
         self.assertFalse(got["adjudicates"])
         self.assertEqual(len(got["by_list"]), 2)
-        self.assertEqual(json.loads(json.dumps(E.plain(E.clauses(list(map(E.back, got["by_list"])))))),
-                         got["expectation"])
+        again = E.clauses([E.back(x) for x in got["by_list"]])
+        self.assertEqual(json.loads(json.dumps(E.plain(again))), got["expectation"])
         for word in ("@r", "@s", "c.md", "/a/"):             # no owner and no path
             self.assertNotIn(word, raw)
 
