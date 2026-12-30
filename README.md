@@ -84,6 +84,7 @@ up in four places at once.
 | **MD** · at a reported error, a model writes the repair when the policy changes, and when the reviewer misreads a rule | `PLAN_MODEL_EDIT.md`'s model, with reasoning on and no manual, asked at every tenth notice to write the changes a list of 29 rules needs, told that the list may have been miscopied, that the policy may have changed and that the reviewer may misread a rule, and never which, on twenty new policies of `PLAN_SENSITIVITY.md`'s family under the channel at coverage 1/2, one run a policy and case: from the policy's own list and from one with six damages, with one rule changed at arrival 1,000 of 2,000, and from the damaged list under a reviewer who misreads one rule all through the run; once with the last 500 arrivals' notices and silent decisions and a check that weighs both, and once with the notices alone, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals, to see whether a model is worth its price where the policy moves or the reviewer is wrong, and whether it needs the log — closed 2026-12-28 | [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md) |
 | **GL** · at a reported error, a model repairs a list a loop has grown | `PLAN_MODEL_DRIFT.md`'s model with its log, with reasoning on, pinned to DeepInfra and given no manual, asked at every tenth notice to write the changes a list needs, and able to put one rule in the place of several, on the last bases of twelve paid runs of this project's loops, each put in an order that keeps every decision its base made, and beside each on a copy of the hidden policy with six damages drawn to be as wrong, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the draws its loop did not grow under, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals before the ask made after the last one, to see whether what a model adds on lists a program damaged carries to lists a loop has grown — closed 2026-12-29 | [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md) |
 | **RW** · a list a loop has grown, repaired or written again | `PLAN_GROWN.md`'s twelve lists, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the same draws, each repaired notice by notice by `PLAN_DRIFT.md`'s checked edit, which never forgets, beside three lists written whole at the end: the loops' own model's, with reasoning on, pinned to DeepInfra and given no manual, from the untouched list and all its notices, and again from the repaired list, asked three times a run with the run's own log picking the answer, and `PLAN_STUDENTS.md`'s decision tree fitted to what the repaired list decides at the 2,000 arrivals, read by the exact share of arrivals, to see whether a grown list is better repaired or written again, and whether a model has to be the one to write it — closed 2026-12-30 | [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md) |
+| **RE** · rule lists people keep, read for how their rules meet | the `CODEOWNERS` files of 149 public repositories with 16,000 stars or more, one an organisation, where the last pattern that matches a path decides who reviews it, and the filter tables of 35 firewalls somebody published, where the first rule that matches a packet decides, each read as a first-match list with no model and no call: how many pairs of rules meet and disagree, how many of those containment does not settle, whether counting conditions keeps their order, over the rules and over the files each repository has, whether one order of the actions settles them, and whether an exception stands above its default, to see whether the shape that defeats specificity in the hidden policy is found in lists its author did not write — closed 2026-12-30 | [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1877,6 +1878,33 @@ PYTHONHASHSEED=0 python3 -m rewrite.sample                         # Stage A · 
 PYTHONHASHSEED=0 python3 -m rewrite.score                          # Stage C · RW-a to RW-e, and RW-f
 PYTHONHASHSEED=0 .venv/bin/python -m rewrite.ask --session smoke   # Stage B: spends — only if asked
 PYTHONHASHSEED=0 .venv/bin/python -m rewrite.ask --session pass1   # then pass2 and pass3, never side by side
+```
+
+**[`PLAN_REAL_LISTS.md`](PLAN_REAL_LISTS.md) closed on 2026-12-30**: rule lists
+that people keep, read for how their rules meet. Sergi signed §0 on 2026-12-30,
+before any statistic of its rows had been read on a held-out list.
+- **What it asked.** Every policy in this repository was the hidden one, or was
+  drawn from it, and one hand wrote it and the engine that fails on it. This plan
+  counted how often real lists have its shape, with no model and no call.
+- **The lists.** 149 `CODEOWNERS` files and 35 firewalls, held out. 17 and 6 more
+  were spent on drafting, and no row reads them.
+- **What it scored.** On how many lists as many of the disagreeing pairs cross as in
+  the hidden policy; on how many the counts get a pair wrong; on how many they
+  decide nearly every contested file right; on how many one order of the actions
+  settles every crossing pair; and on how many no rule is buried under another's.
+- **Why.** *One synthetic policy* is the first objection a reader raises, and
+  `ARBITRATION_REPORT.md` §9.1 had left the question open.
+
+Its record is
+[`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md).
+Its gate reads that plan and no other, and counts its signature line. **Everything
+in it is free**, and takes two minutes and a half, most of them the suite. **The
+lists' texts are not in the repository**: they are other people's. What is committed
+is each list as numbers, and every row reproduces from that.
+
+```bash
+python3 -m real_lists.score --dry-run          # RE-g1..RE-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m real_lists.score   # RE-a to RE-h, and RE-i
 ```
 
 What each of them should produce is in the record it belongs to; the corrected

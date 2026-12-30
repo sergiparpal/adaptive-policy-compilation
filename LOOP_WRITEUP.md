@@ -676,6 +676,9 @@ fail, and a plan with easy lines would fill the column of holds.
 rules in eight layers. `PLAN_EDIT.md`, `PLAN_SELFCHECK.md` and `PLAN_DRIFT.md` read
 generated policies of the same family. So does `PLAN_MODEL_DRIFT.md`, and
 `PLAN_MODEL_EDIT.md` in part. No real ticket has entered the project.
+**[NOTE 2026-12-30]** Rule lists that people keep have since been read, for how their
+rules meet ([`FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md)).
+That thread is not one of those this document presents, and no loop has met its lists.
 
 **One model in the loop.** Every loop's rules were written by
 `deepseek/deepseek-v4-flash`. A second model answered three questions asked alone,

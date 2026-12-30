@@ -125,6 +125,7 @@ THREADS = {
     "MD": ("results_model_drift/score.json", ("rows",)),
     "GL": ("results_grown/score.json", ("rows",)),
     "RW": ("results_rewrite/score.json", ("rows",)),
+    "RE": ("results_real_lists/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -193,6 +194,7 @@ TABLES = {
     "results_model_drift/FINDINGS_MODEL_DRIFT.md": ("MD",),
     "results_grown/FINDINGS_GROWN.md": ("GL",),
     "results_rewrite/FINDINGS_REWRITE.md": ("RW",),
+    "results_real_lists/FINDINGS_REAL_LISTS.md": ("RE",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {
@@ -208,7 +210,8 @@ COPIES = ("STATUS.md", "IDEAS.md", "README.md", "CLAUDE.md", "PAIRWISE_WRITEUP.m
 # The adjudicated rows whose bands were set on a development set, so that the
 # scoreboard's last two ratios leave them out. Transcribed from the paragraph
 # under the table, and checked against the marks in the table's thread column.
-DEVELOPMENT_SET = frozenset({"Y-a", "Y-b", "Y-c", "Y-d", "V-b", "V-c", "V-d"})
+DEVELOPMENT_SET = frozenset({"Y-a", "Y-b", "Y-c", "Y-d", "V-b", "V-c", "V-d",
+                             "RE-a", "RE-b", "RE-c", "RE-d", "RE-e", "RE-f", "RE-g", "RE-h"})
 
 HOLDS, REFUTED, DEAD, NONE, REPORTED = (
     "holds", "refuted", "dead zone", "not adjudicated", "reported")

@@ -219,6 +219,12 @@ and a reader who wants the magnitude to the second decimal should know that.
 arrangement. What it buys is that every member is a policy someone could execute,
 with all 29 rules live, which the first construction's members were not.
 
+> **[NOTE 2026-12-30] Lists that people keep have since been read**, though not
+> manuals: 149 `CODEOWNERS` files and 35 firewalls, in `PLAN_REAL_LISTS.md`
+> ([`FINDINGS_REAL_LISTS.md`](../results_real_lists/FINDINGS_REAL_LISTS.md)). A pair
+> violated by the counts, which every draw of this family has at ρ = 0, is in
+> 66 of 115 of the first and 20 of 30 of the second. No figure of this record moves.
+
 **ρ is one summary of a structure with more than one dimension** — §9's limit 2,
 and §3 above is it coming true.
 

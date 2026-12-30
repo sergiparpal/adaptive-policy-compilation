@@ -3619,6 +3619,75 @@ inside each. It committed each record alone through the hook, and pushed nothing
 No session met a refusal for the rate or an outage. Stage C ran detached from the
 agent's harness.
 
+**`PLAN_REAL_LISTS.md` closed on 2026-12-30: rule lists that people keep, read for
+how their rules meet.** Nine signed rows: eight adjudicated, three held and five
+refuted, and one reported. Sergi signed §0 on 2026-12-30, before any statistic of a
+row had been read on a held-out list.
+- **What it asked.** `ARBITRATION_REPORT.md` §9.1 had left open how often real
+  policies have the shape that defeats specificity. This plan counted it with no
+  model and no call, on lists where one match decides.
+  - **Ownership files** are the `CODEOWNERS` of well-known repositories, one an
+    organisation. The last pattern that matches decides, and the repository's files
+    are its arrivals.
+  - **Firewalls** are filter tables that somebody published, one a source. The first
+    rule that matches decides. They are read on their rules alone.
+  - **The rows** read how many disagreeing pairs cross, whether counting conditions
+    keeps their order, what it decides on the files, whether one order of the
+    actions settles a list, and whether exceptions stand above their defaults.
+- **Where it is written up.** The record is
+  `results_real_lists/FINDINGS_REAL_LISTS.md`, and `STATUS.md` indexes its figures.
+- **Everything in it is free** and reproduces from the committed records.
+- **The lists' texts are not in the repository.** They are other people's, and an
+  ownership file names people. What is committed is each list as numbers, with the
+  commit and the digests that fix it. The texts stay in a git-ignored folder on
+  Sergi's machine. **Never commit or print a list's text or an owner's name.**
+- **The gate.** Its one writer refuses while the plan carries a blank signature line.
+  The gate reads `PLAN_REAL_LISTS.md` and no other plan, and counts every such line.
+- **What it calls.** `harness/`, `rung2/`, `sensitivity/`, `erring/`, `grown/` and
+  `reuse/` are called by it and not edited. It reads the hidden policy only to count
+  its pairs. **Its readers are not touched**: an error found in them is an erratum,
+  with both readings given.
+
+The first command is blocking and writes nothing:
+
+    python3 -m real_lists.score --dry-run          # RE-g1..RE-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m real_lists.score   # RE-a to RE-h, the readings of RE-i
+
+**The hidden policy's shape is not peculiar to it** (`RE-a` refuted, `RE-b` holds).
+Many real lists cross as much, in both families. **No one order of the actions
+settles most of them** (`RE-f` and `RE-g` refuted), so an engine that ranks its
+queues meets on them what it met on the hidden policy.
+
+**A shape in the rules is not a cost on the arrivals** (`RE-e` refuted, the bet,
+though most lists met its line). Many lists hold a pair that counting conditions
+gets wrong and still decide nearly all their files right. A plan that takes its
+policy from a real domain should read what the arrivals meet before what the rules
+allow.
+
+**A real list has rules that never act, and an engine obeys them.** Part of what
+refuted the bet was buried rules with more conditions than the rule above them. A
+plan that hands a real list to an engine should say in §0 whether such rules go in.
+
+**A development set picked by hand misleads.** The firewalls spent on drafting were
+picked, and the row on them came out furthest from what they had shown. Draw the
+development set as the held-out one is drawn.
+
+**One laboratory carries a row** (`RE-c` holds). Without its firewalls the row would
+have been refuted, by one list. A plan whose sample has a cluster should band the
+row without it, or say in §0 what the cluster does to the verdict.
+
+**Two versions that share no code find what one cannot.** One found a wrong cell in
+the plan before the signature, and a pattern that matches nothing after it. The stage
+had read twice only the shorter lists, and the slip was in a long one. Read twice the
+lists that carry the material.
+
+**A figure that differs from the plan's is explained before it is changed.** The
+drafter first moved the expected constant to what the code gave. An expected value
+moved to match checks nothing.
+
+**Its stage was launched by the agent, at Sergi's word**, detached from the agent's
+harness. The signature was committed alone, and the stage ran from that commit.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
