@@ -1,5 +1,41 @@
 # PLAN_REAL_DRIFT — ownership lists whose policy moved for a year, and what follows it at no cost
 
+> **[CLOSED 2026-12-30] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-30, before any arm but the untouched list had run on a held-out list. The
+> stage ran that same day, launched by the agent at Sergi's word, and the eight rows
+> were read from it.
+> - **`OW-a`, `OW-b`, `OW-d` and `OW-h` hold.**
+> - **`OW-c`, `OW-e`, `OW-f` and `OW-g` are refuted.** `OW-g`'s refutation was the
+>   drafter's bet.
+> - `OW-i` is reported. No verdict is thin.
+>
+> **The figures are owned by
+> [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md)**,
+> and no result is to be read off this file. §0's figures are of the development lists,
+> and §1's of the untouched ones, and stand as what the drafter had seen. The scoreboard
+> is in [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, three outcomes apply.**
+> - **`OW-a` and `OW-b` hold**, so what the tree learned on drawn policies carries to these
+>   lists: the checked edit can be left to run.
+> - **`OW-c` is refuted**, so the free control on such a list is the file's own folder, or
+>   `climbs`. Neither can be left alone as safely.
+> - **`OW-g` is refuted**, so a paid plan on the typical ownership list would be paying for
+>   less than one arrival in twenty. The lists that move most leave more, and the findings
+>   say how many.
+>
+> **The eight verdicts were the ones §0 expected**, from a drafter who had read every arm on
+> development lists. **The bet leans on §2.4**: read without the files that nobody owns, it
+> would have been lost, by next to nothing. The findings give both readings.
+>
+> **The one list the stage did not play twice** was played by the second version after the
+> verdicts, in the same draw as the rest. No arrival parted.
+>
+> **The status line immediately below says `unsigned`.** That was this file's status while
+> it was drafted, and it has been false since the signature. The line is kept unedited and
+> this banner is its correction. The banner touches no line of §0, adds no signature line,
+> and travels alone.
+
 **Status: drafted by Claude on 2026-12-30, unsigned.** Sergi asked for the draft
 that day, and accepted §2's nine choices as drafted before the package was written.
 The package now exists, and its blocking checks pass, all but the signature. §0 says
