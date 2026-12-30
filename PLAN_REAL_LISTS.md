@@ -86,7 +86,7 @@ were spent on drafting.
 | **RE-h** | **People put the exception above its default.** | over the rules: the ownership lists where no rule lies inside a rule above it that names other owners, over those where some rule lies inside another that names other owners, on either side | **≥ 3/4** | **< 3/4** |
 | **RE-i** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings | — | — |
 
-**Signed by Sergi: ______________ (date: __________)**
+**Signed by Sergi: Sergi Parpal Torné (date: 2026-12-30)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when
 leaving out one list would turn it. **With some thirty firewalls, `RE-a`, `RE-c`
