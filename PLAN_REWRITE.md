@@ -1,5 +1,40 @@
 # PLAN_REWRITE — repair a grown list, or write it again
 
+> **[CLOSED 2026-12-30] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-30, before any figure of its rows existed. The sample, the smoke run,
+> the three passes and the stage ran that same day, each launched by the agent at
+> Sergi's word, and the five rows were read from them.
+> - **`RW-a`, `RW-b` and `RW-d` hold.** `RW-d`'s hold was the drafter's bet.
+> - **`RW-c` and `RW-e` are refuted.**
+> - `RW-f` is reported. No verdict is thin.
+>
+> **The figures are owned by
+> [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md)**,
+> and no result is to be read off this file. §0's figures are of closed answers and
+> of bases kept out of the plan, and stand as what the drafter had seen. The
+> scoreboard is in [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, these outcomes apply.**
+> - **`RW-a` holds**, so patching at each notice is the thing to do with a grown
+>   list, and a rewriting from the same traffic is not worth its calls.
+> - **`RW-b` holds**, so the repair has a free second step: a program that reads
+>   the repaired list's own decisions and writes them as a new list.
+> - **`RW-c` is refuted and `RW-d` holds**, so a model has nothing to add to a
+>   repaired list that a decision tree does not add for nothing.
+>
+> **Four of the five verdicts were the ones §0 expected.** One went otherwise, and
+> one reading bears on another. The findings give both.
+> - **`RW-e` was to hold.** The tree recalled less of the rarest queues on most of
+>   the lists, and not on as many as the line asked. Its refutation does not make
+>   the free step safe for them.
+> - **`again` has no free twin in the rows**, as §0 says. The one `RW-f` reads, the
+>   tree fitted to the untouched list and its notices, ended above it.
+>
+> **The status line immediately below says `unsigned`.** That was this file's
+> status while it was drafted, and it has been false since the signature. The
+> line is kept unedited and this banner is its correction. The banner touches no
+> line of §0, adds no signature line, and travels alone.
+
 **Status: drafted by Claude on 2026-12-30, unsigned.** It rests on counts, on
 closed records and on rehearsals over bases kept out of the plan. The same day, at
 Sergi's word, the package `rewrite/` was written on §2 as the drafter recommends
