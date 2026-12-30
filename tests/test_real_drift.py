@@ -195,11 +195,18 @@ class TestTheGate(unittest.TestCase):
         read.assert_not_called()
 
     def test_a_held_out_list_is_played_in_the_stage_alone(self):
-        """`material.held_out` gives the files. The checks count them and play none."""
+        """`material.held_out` gives the files. The checks count them and play none, and
+        `early.py`, written after the verdicts, takes the owners out of them and names no
+        module that plays."""
         named = {f.name for f in (REPO / "real_drift").glob("*.py")
                  for node in ast.walk(ast.parse(f.read_text()))
                  if isinstance(node, ast.Attribute) and node.attr == "held_out"}
-        self.assertEqual(named, {"gates.py", "score.py"})
+        self.assertEqual(named, {"gates.py", "score.py", "early.py"})
+        early = ast.parse((REPO / "real_drift/early.py").read_text())
+        reached = {a.name for node in ast.walk(early) if isinstance(node, ast.ImportFrom)
+                   for a in node.names} | {node.attr for node in ast.walk(early)
+                                           if isinstance(node, ast.Attribute)}
+        self.assertFalse(reached & {"play", "plain", "played", "held_out_runs", "again", "twice"})
         with tempfile.TemporaryDirectory() as d, mock.patch.object(play, "played") as played, \
                 mock.patch.object(play, "play") as one, mock.patch.object(plain, "Year") as long:
             path = Path(d) / "x.json.gz"
