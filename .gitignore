@@ -142,3 +142,8 @@ results_grown/*.partial.jsonl
 # And the smoke run and the three passes of PLAN_REWRITE.md (rewrite/ask.py), a
 # partial file a session.
 results_rewrite/*.partial.jsonl
+# The histories and the kept answers of PLAN_REAL_MODEL.md (real_model/) quote
+# other people's lists and paths, so they live under scratch/, ignored above.
+# Nothing of either is ever to be written beside its records.
+results_real_model/*.jsonl
+results_real_model/answers/
