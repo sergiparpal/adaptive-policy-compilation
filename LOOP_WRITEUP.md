@@ -715,6 +715,15 @@ to the model and asked for a new list
 settle*). What else is open is in [`STATUS.md`](STATUS.md) and
 [`IDEAS.md`](IDEAS.md).
 
+> **[NOTE 2026-12-30] Read since, by [`PLAN_REWRITE.md`](PLAN_REWRITE.md).** On the
+> same twelve lists the model was handed the list and its notices and asked for a
+> new one. By traffic the free edit that never forgets left a better list on 12 of
+> 12 (`RW-a` holds), and handed the repaired list the model gave back a better one on
+> none (`RW-c` refuted). A decision tree fitted to the repaired list's decisions
+> ended above it on 11 of 12 (`RW-b` holds). That thread closed the day after this
+> document was written, and is not in its count of 43.
+> [`FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md).
+
 ---
 
 ## 15. Surfaces and pools — how to read any number above

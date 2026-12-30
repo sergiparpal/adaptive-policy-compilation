@@ -83,6 +83,7 @@ up in four places at once.
 | **DR** · at a reported error, the edit with no model when the policy changes, and when the reviewer misreads a rule | `PLAN_EDIT.md`'s edit, which never undoes an earlier notice, and `PLAN_SELFCHECK.md`'s, which also reads its log of silent decisions, run whole, without the memory and with memories that forget at the change or keep the last 500 arrivals, under the channel at coverage 1/2 and its three draws on twenty new policies of `PLAN_SENSITIVITY.md`'s family, each a list of 29 rules one of which is left out, narrowed, widened, given another queue or moved at arrival 1,000 of 2,000, from a base with six damages and from the old policy's own list, and beside it under a reviewer who misreads one rule all through the run or errs at as many arrivals scattered, read by the exact share of arrivals at zero calls, to see whether a memory that defends what was right goes on helping when it is wrong — closed 2026-12-28 | [`results_drift/FINDINGS_DRIFT.md`](results_drift/FINDINGS_DRIFT.md) |
 | **MD** · at a reported error, a model writes the repair when the policy changes, and when the reviewer misreads a rule | `PLAN_MODEL_EDIT.md`'s model, with reasoning on and no manual, asked at every tenth notice to write the changes a list of 29 rules needs, told that the list may have been miscopied, that the policy may have changed and that the reviewer may misread a rule, and never which, on twenty new policies of `PLAN_SENSITIVITY.md`'s family under the channel at coverage 1/2, one run a policy and case: from the policy's own list and from one with six damages, with one rule changed at arrival 1,000 of 2,000, and from the damaged list under a reviewer who misreads one rule all through the run; once with the last 500 arrivals' notices and silent decisions and a check that weighs both, and once with the notices alone, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals, to see whether a model is worth its price where the policy moves or the reviewer is wrong, and whether it needs the log — closed 2026-12-28 | [`results_model_drift/FINDINGS_MODEL_DRIFT.md`](results_model_drift/FINDINGS_MODEL_DRIFT.md) |
 | **GL** · at a reported error, a model repairs a list a loop has grown | `PLAN_MODEL_DRIFT.md`'s model with its log, with reasoning on, pinned to DeepInfra and given no manual, asked at every tenth notice to write the changes a list needs, and able to put one rule in the place of several, on the last bases of twelve paid runs of this project's loops, each put in an order that keeps every decision its base made, and beside each on a copy of the hidden policy with six damages drawn to be as wrong, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the draws its loop did not grow under, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals before the ask made after the last one, to see whether what a model adds on lists a program damaged carries to lists a loop has grown — closed 2026-12-29 | [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md) |
+| **RW** · a list a loop has grown, repaired or written again | `PLAN_GROWN.md`'s twelve lists, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the same draws, each repaired notice by notice by `PLAN_DRIFT.md`'s checked edit, which never forgets, beside three lists written whole at the end: the loops' own model's, with reasoning on, pinned to DeepInfra and given no manual, from the untouched list and all its notices, and again from the repaired list, asked three times a run with the run's own log picking the answer, and `PLAN_STUDENTS.md`'s decision tree fitted to what the repaired list decides at the 2,000 arrivals, read by the exact share of arrivals, to see whether a grown list is better repaired or written again, and whether a model has to be the one to write it — closed 2026-12-30 | [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1832,6 +1833,50 @@ python3 -m grown.run --dry-run                                   # GL-g1..GL-g4,
 PYTHONHASHSEED=0 python3 -m grown.score                          # the stage · GL-a to GL-d, and GL-e
 PYTHONHASHSEED=0 .venv/bin/python -m grown.run --smoke           # Stage B: spends — only if asked
 PYTHONHASHSEED=0 .venv/bin/python -m grown.run --session copies  # then grown, never side by side
+```
+
+**[`PLAN_REWRITE.md`](PLAN_REWRITE.md) closed on 2026-12-30**: a list a loop has
+grown, repaired or written again. Sergi signed §0 on 2026-12-30, before any of
+its rows' figures existed.
+- **What it asked.** By `PLAN_GROWN.md`'s own terms a grown list was to be
+  repaired by the free edit or written again, and nothing had set the two side by
+  side. This plan did, on that plan's twelve lists.
+- **The arms.** Two runs a list and arm, under `PLAN_CHANNEL.md`'s channel at
+  coverage 1/2 and the draws the lists had not grown under.
+  - `checked` repairs the list at every notice with `PLAN_DRIFT.md`'s checked
+    edit, which never forgets.
+  - `again` leaves the list untouched, and at the end asks the model for a whole
+    new one from the list, what each rule decided in silence and every notice.
+  - `after` asks the same from the list `checked` leaves.
+  - `tree` is `PLAN_STUDENTS.md`'s decision tree, fitted to what `checked`'s last
+    list decides at the 2,000 arrivals.
+  - The model is the loops' own, with reasoning on and no manual, pinned to
+    DeepInfra's fp8 endpoint. It is asked three times a run, and the run's own log
+    picks one answer. Every list ends deciding each noticed ticket as it was told.
+- **What it scored.** On how many of the twelve lists one arm ends above another,
+  by the exact share of arrivals, and on how many the tree recalls less of the two
+  rarest queues.
+- **Why.** A repair leaves a grown list longer and still the loop's. If a new list
+  from the same notices were as good, the patching would not be needed.
+
+Its record is
+[`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md). Its
+gate reads that plan and no other, counts its signature line, and guards the three
+writers. `edit/`, `drift/`, `model_edit/`, `model_drift/`, `grown/`, `students/`,
+`corrections/`, `first_match/`, `nested/`, `escalations/`, `manual/`,
+`reasoned_loop/`, `authorship/`, `reuse/` and `rung2/` are called by it, with their
+callees, and not edited. **Stages A and C are free** and reproduce from the
+committed records. **Stage B spent**: its records are guarded, and a re-run neither
+overwrites them nor gives the same answers back, so a paid session does not start
+without Sergi asking for it. The three passes took an hour and twenty minutes, six
+asks at a time; the stage, four minutes, most of them the suite.
+
+```bash
+python3 -m rewrite.ask --dry-run                                   # RW-g1..RW-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m rewrite.sample                         # Stage A · the 48 messages' digests and §1's counts
+PYTHONHASHSEED=0 python3 -m rewrite.score                          # Stage C · RW-a to RW-e, and RW-f
+PYTHONHASHSEED=0 .venv/bin/python -m rewrite.ask --session smoke   # Stage B: spends — only if asked
+PYTHONHASHSEED=0 .venv/bin/python -m rewrite.ask --session pass1   # then pass2 and pass3, never side by side
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3595,7 +3640,7 @@ adaptive-policy-compilation/
     results_questions/  results_nested/  results_erring/  results_again/
     results_reviewer/  results_family/  results_handed/  results_edit/
     results_model_edit/  results_selfcheck/  results_drift/
-    results_model_drift/  results_grown/
+    results_model_drift/  results_grown/  results_rewrite/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

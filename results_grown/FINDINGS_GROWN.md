@@ -84,7 +84,9 @@ and $1.1571 billed.
 **What follows, by the plan's own terms.**
 - **`GL-a` is refuted and `GL-b` holds**, so *"what the closed plans showed is
   true of damaged lists and does not carry to grown ones. A grown list is then
-  to be repaired by the free checked edit, or compiled again."*
+  to be repaired by the free checked edit, or compiled again."* **[NOTE
+  2026-12-30]** `PLAN_REWRITE.md` has set the two side by side (item 6 of *What
+  this does not settle*).
 - **`GL-b` says that the difference is the lists.** The two groups share the
   model, the text, the queues' names, the policy, the reviewer and the moment
   the rows read.
@@ -843,6 +845,11 @@ them. The other five came with the record.
 6. **Whether repairing beats writing the list again** from the same notices. No
    figure here sets a list compiled again beside a repair, the model's or the
    free one.
+   **[NOTE 2026-12-30] Asked since on these twelve lists**, by `PLAN_REWRITE.md`.
+   By traffic `checked`'s list ended above the one the model wrote again from the
+   untouched list and its notices on 12 of 12 (`RW-a` holds). A decision tree
+   fitted to `checked`'s own decisions ended above it on 11 of 12 (`RW-b` holds).
+   [`../results_rewrite/FINDINGS_REWRITE.md`](../results_rewrite/FINDINGS_REWRITE.md).
 7. **Whether the model needs its log** on such lists.
 8. **How far a repair would go** with more arrivals. A run is one pass over
    2,000.
