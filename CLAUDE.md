@@ -190,8 +190,8 @@ since 2026-12-02 `reported/run.py`, and since 2026-12-03 `default/ask.py`, and
 since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
 since 2026-12-10 `family/ask.py`, and since 2026-12-11 `handed/run.py` and
 `handed/ask.py`, and since 2026-12-18 `model_edit/run.py`, and since 2026-12-28
-`model_drift/run.py`, and since 2026-12-29 `grown/run.py`, all thirty-five
-below. It refuses to run while §0 of **the plan that governs the run** is
+`model_drift/run.py`, and since 2026-12-29 `grown/run.py`, and since 2026-12-30
+`rewrite/ask.py`, all thirty-six below. It refuses to run while §0 of **the plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
 `--sample` run — a gate that stops before the client is even constructed, with no
 flag that skips it, and `--dry-run` builds every question, runs every gate and
@@ -3533,6 +3533,92 @@ time inside each. It committed each record alone through the hook, and pushed
 nothing. No session met a refusal for the rate or an outage. Stage C ran detached
 from the agent's harness.
 
+**`PLAN_REWRITE.md` closed on 2026-12-30: a list a loop has grown, repaired or
+written again.** Six signed rows: five adjudicated, three held and two refuted,
+and one reported. Sergi signed §0 on 2026-12-30, before any figure it governs
+existed.
+- **What it asked.** `PLAN_GROWN.md` had left two ways out for a grown list, and
+  had set neither beside the other. This plan did, on that plan's twelve lists,
+  two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the same
+  draws. Every list ends deciding each noticed ticket as it was told.
+  - **`checked`** repairs the list at every notice with `PLAN_DRIFT.md`'s checked
+    edit, which never forgets. Those are `PLAN_GROWN.md`'s runs, played again.
+  - **`again`** leaves the list untouched. At the end the loops' own model, with
+    reasoning on and no manual, writes a whole new list from it, from what each
+    rule decided in silence and from every notice.
+  - **`after`** asks the same from the list `checked` leaves.
+  - **`tree`** is `PLAN_STUDENTS.md`'s decision tree, fitted to what `checked`'s
+    last list decides at the arrivals. It hears nothing that `checked` did not.
+  - **Three answers a run**, asked in three passes. The run's own log picks one,
+    and reads no truth.
+  - **The rows read the traffic**, as `PLAN_EDIT.md`'s did, and one of them the
+    two rarest queues' share of it.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06,
+    with no bridge.
+- **Where it is written up.** The record is `results_rewrite/FINDINGS_REWRITE.md`,
+  and `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free and reproduce from the committed
+  records. Stage B spent: its records are guarded, and a re-run neither
+  overwrites them nor gives the same answers back, so a paid session does not
+  start without Sergi asking for it.
+- **The gate.** Every writer in `rewrite/` refuses while the plan carries a blank
+  signature line. The gate reads `PLAN_REWRITE.md` and no other plan, and counts
+  every such line.
+- **What it calls.** `edit/`, `drift/`, `model_edit/`, `model_drift/`, `grown/`,
+  `students/`, `corrections/`, `first_match/`, `nested/`, `escalations/`,
+  `manual/`, `reasoned_loop/`, `authorship/`, `reuse/` and `rung2/` are called by
+  it, with their callees, and not edited. Its asker is `corrections/ask.py`'s
+  at-once asker, subclassed with this plan's budget alone.
+- **It hands the model the reviewer's queues by `PLAN_CORRECTIONS.md`'s one
+  route**, and no manual. Its three modules on the model's path are watched as
+  the authority channel in `tests/test_oracle_separation.py`.
+
+The first command is blocking and writes nothing:
+
+    python3 -m rewrite.ask --dry-run                                   # RW-g1..RW-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m rewrite.sample                         # Stage A, free
+    PYTHONHASHSEED=0 python3 -m rewrite.score                          # Stage C, free, from the passes
+    PYTHONHASHSEED=0 .venv/bin/python -m rewrite.ask --session smoke   # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m rewrite.ask --session pass1   # then pass2 and pass3, never side by side
+
+**A grown list is better repaired than written again by this model** (`RW-a`
+holds), **and handed the repaired list the model gives back a worse one** (`RW-c`
+refuted). It wrote short lists, most of them new, and lost much of what the list
+had right where nobody had complained. A plan that asks a model for a whole list
+should set beside it the list the model was handed.
+
+**Once repaired, a free program can write the list again** (`RW-b` and `RW-d`
+hold, `RW-d` the bet). A decision tree fitted to the repaired list's own decisions
+came out a little above it, and well above the model's. The gain is small. A plan
+that bands how many lists gain should say in §0 how much gain is worth a list
+nobody has read.
+
+**That step is not safe for the rarest queues, though its row was refuted**
+(`RW-e` refuted). The tree recalled less of them on most lists, and not on as many
+as the line asked. A refuted *nearly always* is not a *no*. A plan that takes the
+step should bring a guard for those queues, and band it.
+
+**The surface decides who wins.** The tree learns from tickets drawn as the
+traffic draws them, and over the space it ended below the repair and both of the
+model's lists. A plan whose learner is fitted to the arrivals should report the
+space beside its rows.
+
+**A paid arm needs a free one that reads the same material.** `again` was read
+against a repair, and nothing free that read what it read had a row. The readings
+held one, a tree over the untouched list and its notices, and it beat the model.
+Band the free writer beside the paid one.
+
+**A rehearsal shows which rows to write, not how they end.** Two rows were chosen
+for what the tree had done on bases kept out of the plan. §0, the scoreboard and
+the FINDINGS say so. One held and the other did not. A plan that writes a row on a
+rehearsal should say so beside it, as `PLAN_DRIFT.md` did.
+
+**Its sessions were launched by the agent, at Sergi's word.** The agent ran the
+smoke run, and a supervisor ran the three passes one at a time, six asks at a time
+inside each. It committed each record alone through the hook, and pushed nothing.
+No session met a refusal for the rate or an outage. Stage C ran detached from the
+agent's harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -3545,7 +3631,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py`, `model_drift/run.py` and `grown/run.py` through that subclass, unchanged. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py`, `model_drift/run.py` and `grown/run.py` through that subclass, unchanged, and `rewrite/ask.py` through a subclass of it that changes the budget alone. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -3646,7 +3732,7 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `reviewer/ask.py`, and since 2026-12-10, `family/ask.py`, and since 2026-12-11,
 `handed/run.py` and `handed/ask.py`, and since 2026-12-18,
 `model_edit/run.py`, and since 2026-12-28, `model_drift/run.py`, and since
-2026-12-29, `grown/run.py`.
+2026-12-29, `grown/run.py`, and since 2026-12-30, `rewrite/ask.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 

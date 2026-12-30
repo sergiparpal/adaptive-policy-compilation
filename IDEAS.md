@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 29, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 30, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -245,7 +245,11 @@ held, two refuted and one reported, written up in `results_grown/`. The item it
 answers is struck in place, and three others carry a note. **The threads from
 `PLAN_REUSE.md` to that one were written up as one result the same day**, in
 `LOOP_WRITEUP.md`, which owns no figure. The item that asked for it is struck in
-place, with two corrections to what it says of the published work. This is a list of
+place, with two corrections to what it says of the published work. **Those lists,
+repaired or written again whole, closed on December 30, 2026**: `PLAN_REWRITE.md`,
+six signed rows, three held, two refuted and one reported, written up in
+`results_rewrite/`. The item it answers is struck in place, and two others carry a
+note. This is a list of
 things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -256,6 +260,19 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **Compile a grown list again, or repair it.** December 30, 2026,
+  `PLAN_REWRITE.md`, $1.1426 billed. On `PLAN_GROWN.md`'s twelve lists, by traffic,
+  it set beside the free edit that never forgets a whole new list written by the
+  model, from the untouched list or from the repaired one, and one written by a
+  decision tree fitted to the repaired list's own decisions.
+  - **The repair beat the model's list on every one**, whichever list the model
+    read.
+  - **The tree beat the repair on all but one**, by about a point, for nothing.
+  - **It recalled less of the two rarest queues** on most of them, though not on as
+    many as its row asked. The model's lists recalled the most.
+  - **Over the space the order turns round.**
+
+  What it leaves is in its own section below. `results_rewrite/`.
 - **A write-up of the founding-question threads, with the work beside them.**
   December 29, 2026, `LOOP_WRITEUP.md`, zero calls. The item had asked for the seven
   threads from `PLAN_REUSE.md` to `PLAN_SCREEN.md`. By the time it was written there
@@ -984,6 +1001,73 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REWRITE.md` opens and does not resolve
+
+Closed December 30, 2026, at $1.1426 billed. It took the twelve lists of
+`PLAN_GROWN.md` and asked whether such a list is better repaired notice by notice
+or written again. Beside `PLAN_DRIFT.md`'s free edit that never forgets stood three
+lists written whole at the end: the model's, from the untouched list and all its
+notices; the model's, from the repaired list; and `PLAN_STUDENTS.md`'s decision
+tree, fitted to what the repaired list decides at the 2,000 arrivals.
+
+By traffic the repair beat both of the model's, and the tree beat the repair by
+about a point. What that leaves:
+
+- **A guard for the rarest queues.** The tree is the best list by traffic, and in
+  the median list it recalls less of the two rarest queues than the repair it
+  reads. Keeping the repaired list's own rules of those queues above it, or giving
+  their tickets more weight in the fit, is free to try. Lists already spent say
+  whether it works, and a plan needs others.
+- **More labels than arrived.** The repaired list decides any ticket, so the tree
+  need not stop at the 2,000 that came. Fitted to tickets drawn afresh from the
+  traffic, or evenly over the space, it may lose less of what seldom arrives. What
+  it cannot pass is the list's own errors. Free, and a plan.
+- **The tree in the middle of a run.** It was written once, at the end. Whether its
+  list goes on taking repairs, and whether it pays to write it again every few
+  hundred arrivals, is free to run. A plan.
+- **Why the tree gains.** Its pruning, its splits and the labels it reads come
+  together. Where it departs from the list, and who is right there, is in the
+  record's runs. Free, POST-RUN.
+- **Why the model loses what the list had right.** Told that the list is mostly
+  right, and that what it does not write is lost, it wrote half as many rules and
+  most of them new. Its reasoning is kept, uncoded. Free, POST-RUN, with a codebook
+  frozen on one pass.
+- **The model's list for the rarest queues, the tree's for the rest.** The model's
+  lists recall more of those queues than any repair does. Put above the tree, its
+  rules for them might keep both. On the answers already paid for it is a POST-RUN
+  reading. A verdict needs new lists, and calls.
+- **Showing the model what its list lost.** The run's own log would have refused
+  every rewriting of the repaired list. A second ask that shows those losses, or
+  one that lets the model change the list and not write it whole, is another arm.
+  Calls, and a plan.
+- **What the catalogue would add.** The text had none, and `PLAN_GROWN.md`'s had
+  none either. The closed at-once asks had it, and no list. Calls, and a plan.
+- **Another policy, stream or model.** The lists are still three loops of one
+  model. As in the section below, new loops are the only way past it.
+
+Lessons it leaves:
+
+- **Give a free arm what the paid one reads.** The model's first list was read
+  against a repair, which reads the notices as they come. A tree given the same
+  untouched list and the same notices was only in the readings, and it beat the
+  model there. A plan that pays for a list should band a free writer of the same
+  material beside it.
+- **A rehearsal says which rows are worth asking, not how they end.** Two rows were
+  written for what the tree did on bases kept out of the plan. One carried whole
+  and the other in part. §0 and the scoreboard say so, and both count.
+- **How often is not how much.** The tree won eleven lists of twelve by a point. A
+  plan that bands a count should say in §0 what gain would be worth a list nobody
+  has read.
+- **A learner fitted to the arrivals is scored on its own ground.** The traffic is
+  the distribution its tickets came from. Over the space it ended below the repair
+  and both of the model's lists, in the median one. Report the other surface beside
+  such a row, as this plan did.
+- **A list that waits serves badly meanwhile.** The untouched list served the
+  whole stream while the model's was to be written. A plan that writes at the end
+  should report who answered until then.
+
+---
+
 ## What `PLAN_GROWN.md` opens and does not resolve
 
 Closed December 29, 2026, at $1.1784 billed. It took `PLAN_MODEL_DRIFT.md`'s
@@ -996,11 +1080,13 @@ free edits.
 On the copies the model beat both checked edits, as before. On the grown lists it
 came out level with them. What that leaves:
 
-- **Compile again, or repair.** By the plan's own terms a grown list is to be
+- ~~**Compile again, or repair.** By the plan's own terms a grown list is to be
   repaired by the free edit or written again, and nothing sets the two side by
   side. `PLAN_CORRECTIONS.md`'s at-once asks compiled its loop's own labels, read
   over the space. The same notices, compiled once at the end, beside the free
-  edit's list and by traffic, would tell. Calls, and a plan.
+  edit's list and by traffic, would tell. Calls, and a plan.~~ **Asked on December
+  30, 2026, by `PLAN_REWRITE.md`.** By traffic the free edit's list ended above the
+  model's on 12 of 12 (`RW-a` holds).
 - **Whether length is what makes the difference.** The model won the three short
   lists by two to three points and few of the nine long ones, and the three are
   one loop's. A copy whose rules are split until it is as long as a grown list,
@@ -1022,8 +1108,14 @@ came out level with them. What that leaves:
   right much of what the other leaves. A model asked only where the edit is
   refused, or at what it leaves, would pay for fewer calls. Which notices the
   edit cannot answer is free to count. A plan.
+  **[NOTE 2026-12-30]** `PLAN_REWRITE.md` asked it once after the edit, for the
+  whole list again, and it ended below the edit's on 12 of 12 (`RW-c` refuted).
+  Asked only for what the edit leaves, it has still not run.
 - **Shorter lists.** Every repair leaves a grown list longer. Whether its idle
   rules, or those inside others, can go without a loss is free to read, POST-RUN.
+  **[NOTE 2026-12-30]** A tree fitted to the repaired list's decisions is a
+  shorter list, and by traffic a slightly better one (`RW-b` holds). It keeps
+  hardly any of the list's rules, so it does not say which of them could go.
 - **Lists grown from another policy, or by another model.** The twelve are three
   loops, one policy and one model, so on that question the plan is one case. New
   loops to grow them are the only way past it. Calls, and a plan.
