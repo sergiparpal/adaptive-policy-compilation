@@ -3,16 +3,27 @@
 Record opened on December 30, 2026, under
 [`PLAN_REAL_LISTS.md`](../PLAN_REAL_LISTS.md). Sergi signed §0 on 2026-12-30,
 before any statistic of a row had been read on a held-out list, in a commit of
-its own: `513b259` on the branch `plan-real-lists`. **The commits named here are
-that branch's.** A rebase merge gives them new hashes on `main`.
+its own: `513b259` on the branch of #397, which is `ec1327d` on `main`.
+- **The plan, its package, the signature, the stage, this record, the indexes and
+  the banner that closes the plan** reached `main` in #397, merged by rebase on
+  2026-12-30 at Sergi's word. GitHub's auto-merge merged it on the first green
+  `ci-complete`, while the other run, on the same head, was still going. That run
+  ended green too.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `a36c407` is `77f7f2d`, the signature's `513b259` is `ec1327d`, and the stage's
+  `87779d3` is `4c0e7b9`. The record's `_env` names a commit of the branch, as it
+  was when the record was written.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry
 CET, an hour ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `513b259`, the signature's.
-- **Its code digest is `820a77dbdb2fe4d3`, and `code_dirty` is false.** No line
-  of code changed between the package's commit, `a36c407`, and the stage.
+- **Its code digest is `820a77dbdb2fe4d3`, and `code_dirty` is false.** Rebuilt
+  from git's trees, it is the same at the package's commit, the signature's, the
+  stage's and #397's last, `f8f6777`: no line of code changed between the package
+  and the stage.
 - **`git_dirty` is true, for files that are not the repository's.** Empty
   placeholder files sat untracked in the repository's root, named `.bashrc`,
   `.gitconfig`, `.claude/` and the like. No module reads them, and no commit
@@ -112,12 +123,14 @@ None is thin. `RE-i` is reported.** Zero API calls.
 ## What was run
 
 **The stage**, `PYTHONHASHSEED=0 python3 -m real_lists.score`, on 2026-12-30 from
-`513b259`, by the agent at Sergi's word, detached from its harness.
+`513b259`, `ec1327d` on `main`, by the agent at Sergi's word, detached from its
+harness.
 - **It ran from 15:55 to 15:58**, through one launch: 140.6 seconds, 123.4 of them
   the checks and 9.3 the reading of the 207 lists on eight processes. §1 had
   estimated ten minutes.
 - **It wrote** the population, the abstract form of the 184 held-out lists and of
-  the 23 development ones, and the record, committed alone as `87779d3`.
+  the 23 development ones, and the record, committed alone as `87779d3`, `4c0e7b9`
+  on `main`.
 - **A recount** from the record's table, written apart from the scorer, gives the
   same eight counts.
 
