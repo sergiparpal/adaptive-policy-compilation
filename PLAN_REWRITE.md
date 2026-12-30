@@ -431,9 +431,9 @@ the choices as they stand here unless the signature line says otherwise.
 
 ### 2.9 Who launches the passes, and the name
 
-- **Who launches them — Sergi's to say**, with no recommendation. The agent has
-  done so for every paid plan since `PLAN_CHANNEL.md`, through a supervisor
-  detached from its harness.
+- **Who launches them — the agent**, as Sergi said on 2026-12-30, once §0 is
+  signed. It has done so for every paid plan since `PLAN_CHANNEL.md`, through a
+  supervisor detached from its harness.
 - **The name.** `PLAN_REWRITE.md`, rows `RW-a` to `RW-f`, package `rewrite/`,
   records in `results_rewrite/`. `RW` names no thread. The naming is Sergi's to
   overrule.
