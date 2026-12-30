@@ -430,13 +430,27 @@ ONLINE_LOOP = [
     "grown/texts.py",
     "grown/loop.py",
     "grown/run.py",
+    # Added 2026-12-30 with PLAN_REWRITE.md, in which the same model writes a
+    # list that one of this project's loops grew again, whole, in one answer (§3
+    # of the plan). Its message carries the list, as the loop left it or as a
+    # repair with no model left it, under the queues' own names, how many
+    # decisions of each rule nobody complained about, and each noticed ticket
+    # with its label, by PLAN_CORRECTIONS.md's one route. No manual is sent.
+    # These three modules serve the arrivals, build every message and send them
+    # through a subclass of `corrections/ask.py`'s at-once asker, for its budget
+    # alone, so `TestTheAuthorityChannel` watches them too. The truth enters
+    # where the answers are scored (`rewrite/gates.py` and `rewrite/score.py`),
+    # through `edit/material.py`'s `hidden`, never the oracle by name.
+    "rewrite/material.py",
+    "rewrite/texts.py",
+    "rewrite/ask.py",
 ]
 
 # The names that carry the hidden policy in code without being the oracle's
 # own: its DSL transcription, the module that holds it, and the edges derived
 # from its layer order. The authority channel's proposer path may import none.
 POLICY_IN_CODE = {"HIDDEN_DSL", "ceiling_check", "hidden_priority"}
-AUTHORITY_CHANNEL = ONLINE_LOOP[-65:]
+AUTHORITY_CHANNEL = ONLINE_LOOP[-68:]
 
 
 def imports_of(path: Path) -> set[str]:
@@ -539,7 +553,7 @@ class TestTheOnlineLoopDoesNotSeeTheOracle(unittest.TestCase):
                      "decided", "reported", "default", "missing", "questions",
                      "nested", "erring", "again", "reviewer", "family", "handed",
                      "edit", "model_edit", "selfcheck", "drift",
-                     "model_drift", "grown"):
+                     "model_drift", "grown", "rewrite"):
             for f in (REPO / root).rglob("*.py"):
                 if "__pycache__" in f.parts:
                     continue
@@ -555,7 +569,7 @@ class TestTheAuthorityChannel(unittest.TestCase):
     """`PLAN_MANUAL.md` gives the proposer the policy, and says by which route.
     These tests hold it to that route: the frozen text, and nothing in code."""
 
-    def test_the_sixty_five_modules_are_the_ones_watched(self):
+    def test_the_sixty_eight_modules_are_the_ones_watched(self):
         """`PLAN_MANUAL.md`'s five, since 2026-10-23 `PLAN_APPLY.md`'s two, since
         2026-10-24 `PLAN_QUEUE_ALONE.md`'s two, since 2026-10-25
         `PLAN_FIRST_MATCH.md`'s two and `PLAN_REASONED_RULE.md`'s two, since
@@ -589,8 +603,10 @@ class TestTheAuthorityChannel(unittest.TestCase):
         run stands at, from a damaged base, and the reviewer's queue at each
         notice, since 2026-12-28 `PLAN_MODEL_DRIFT.md`'s three, which send that
         and, in one arm, how many decisions of each rule nobody complained
-        about, and since 2026-12-29 `PLAN_GROWN.md`'s three, which send all of
-        that of a list a loop grew or of a damaged copy of the policy."""
+        about, since 2026-12-29 `PLAN_GROWN.md`'s three, which send all of that
+        of a list a loop grew or of a damaged copy of the policy, and since
+        2026-12-30 `PLAN_REWRITE.md`'s three, which send it once, whole, of a
+        list a loop grew."""
         self.assertEqual(AUTHORITY_CHANNEL, ["manual/levels.py", "manual/prompts.py",
                                              "manual/compile.py", "manual/ask.py",
                                              "manual/run.py", "apply/prompts.py",
@@ -623,7 +639,8 @@ class TestTheAuthorityChannel(unittest.TestCase):
                                              "model_edit/run.py", "model_drift/texts.py",
                                              "model_drift/loop.py", "model_drift/run.py",
                                              "grown/texts.py", "grown/loop.py",
-                                             "grown/run.py"])
+                                             "grown/run.py", "rewrite/material.py",
+                                             "rewrite/texts.py", "rewrite/ask.py"])
 
     def test_no_proposer_path_module_imports_the_policy_in_code(self):
         for rel in AUTHORITY_CHANNEL:
