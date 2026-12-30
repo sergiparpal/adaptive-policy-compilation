@@ -64,6 +64,7 @@ FIRST = (
     "tests.test_bound",
     "tests.test_model_edit",
     "tests.test_grown",
+    "tests.test_rewrite",
     "tests.test_reviewer",
     "tests.test_selfcheck",
     "tests.test_family",
