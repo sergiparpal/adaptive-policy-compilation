@@ -1,10 +1,12 @@
 # PLAN_REAL_DRIFT — ownership lists whose policy moved for a year, and what follows it at no cost
 
 **Status: drafted by Claude on 2026-12-30, unsigned.** Sergi asked for the draft
-that day. Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not
-sign it. **Nothing is scored and no record is written until Sergi has signed
-§0**, before any figure its rows name exists, in a commit of its own, staged by
-name. Nothing here costs a call, and §9 says why the gate binds anyway.
+that day, and accepted §2's nine choices as drafted before the package was written.
+The package now exists, and its blocking checks pass, all but the signature. §0 says
+what writing it showed. Under hard rule 2 of `CLAUDE.md` a model may draft a band and
+may not sign it. **Nothing is scored and no record is written until Sergi has signed
+§0**, before any figure its rows name exists, in a commit of its own, staged by name.
+Nothing here costs a call, and §9 says why the gate binds anyway.
 
 **This plan exists because every edit in the tree was tried on damages a program
 drew.**
@@ -98,7 +100,7 @@ reference's goes on top.
 | **OW-h** | **Most of what goes wrong names an owner the old list never named.** | the arrivals the untouched list gets wrong: the median over the moving lists of the share whose right owner is somebody, and is the owner of no rule of the old list | **≥ 1/2** | **< 1/2** |
 | **OW-i** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every arm and group; the lists born in the year; the last list, over the repository's files; the shape of the changes; the arrivals nobody owns | — | — |
 
-**Signed by Sergi:  (date: )**
+**Signed by Sergi: ______________ (date: __________)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when leaving
 out one list would turn it.
@@ -167,10 +169,10 @@ auditable.** All of it is of 2026-12-30.
 
   | arm | moving: decided right | above `untouched` | less `untouched` | quiet: decided right | below `untouched` |
   |---|---|---|---|---|---|
-  | `untouched` | 0.7917 | — | — | 0.9885 | — |
+  | `untouched` | 0.7918 | — | — | 0.9885 | — |
   | `table` | 0.8180 | 22 of 22 | +0.0426 | 0.9894 | 0 of 8 |
   | `folder` | 0.8805 | 20 of 22 | +0.0878 | 0.9906 | 1 of 8 |
-  | `told` | 0.8342 | 20 of 22 | +0.0990 | 0.9663 | 6 of 8 |
+  | `told` | 0.8343 | 20 of 22 | +0.0990 | 0.9663 | 6 of 8 |
   | `checked` | 0.8473 | 22 of 22 | +0.0892 | 0.9917 | 1 of 8 |
   | `climbs` | 0.8945 | 22 of 22 | +0.1290 | 0.9906 | 2 of 8 |
   | `reference` | 0.9585 | 22 of 22 | +0.1724 | 0.9960 | 1 of 8 |
@@ -200,6 +202,32 @@ auditable.** All of it is of 2026-12-30.
 - **The arms were written twice**, the second time from §3's definitions, with
   another reader and no shared code. The two decided every arrival alike in the 25
   development cases of fewer than 1,000 changes, seven arms each.
+- **What writing the package showed, on 2026-12-30, after the draft.** No row, line,
+  floor or expectation moved.
+  - **The runs are the same.** The package plays the 57 cases again, 1,197 runs, and
+    every decision, notice and last list is the drafter's. The digest in §7 is
+    another because its rows are written otherwise: the draw as a number, and
+    `reference` by that name.
+  - **Two medians of the table above, `OW-f`'s figure in the next and three quartiles
+    of §1 moved by one in their last digit.** They are halfway cases, which the
+    drafter's scripts rounded either way. The package rounds a half away from zero,
+    from the exact value.
+  - **The arithmetic was drawn again**, with the lists in the order of their names and
+    a seed for each row, both fixed in §9. No probability moved by more than 0.05.
+    `OW-g` matched reads 0.51 where the draft had 0.48: the bet is still a coin flip.
+  - **The gate would have passed this plan unsigned.** `reuse/plan.py` tells a blank
+    signature line by its underscores, and the draft's line had none. The line has
+    them now, and this plan's gate also takes a line without a name or a date for
+    blank.
+  - **The second version now reads more.** It played the 25 short cases in all three
+    draws, and the other 32 in the first, whole. No arrival parted. It is fast enough
+    for the stage to play the held-out lists twice too, and §8 says which.
+  - **§3 left one tie open**: two rules of the owner give the same folder at the same
+    cost. It is the same change either way, and §3 now says which rule is named.
+  - **Where each held-out year begins was checked again**, against clones that go much
+    further back. The 148 begin at the commit §3 says, with as many changes. Fifteen
+    histories, ten of them held out, were fetched again by `real_drift/fetch.py`, and
+    each came back with its digests.
 
 **What the drafter expects, written down so the scoreboard can score it.** **`OW-a`,
 `OW-d` and `OW-h` hold, and `OW-b` holds by little; `OW-c`, `OW-e`, `OW-f` and `OW-g`
@@ -214,12 +242,12 @@ fails. The last uses §1's count and no arm.
 | row | in the rehearsal | line | holds: by repository | by case | matched | middle nine tenths, matched |
 |---|---|---|---|---|---|---|
 | `OW-a` | 22 of 22 | ≥ 0.90 | 1.00 | 1.00 | 1.00 | 1.000 to 1.000 |
-| `OW-b` | 7 of 8 | ≥ 0.90 | 0.62 | 0.36 | 0.63 | 0.808 to 1.000 |
-| `OW-c` | −0.0283 | ≥ 0.01 | 0.23 | 0.00 | 0.02 | −0.052 to −0.026 |
+| `OW-b` | 7 of 8 | ≥ 0.90 | 0.60 | 0.36 | 0.61 | 0.808 to 1.000 |
+| `OW-c` | −0.0283 | ≥ 0.01 | 0.23 | 0.00 | 0.03 | −0.052 to −0.026 |
 | `OW-d` | 22 of 22 | ≥ 0.90 | 1.00 | 1.00 | 1.00 | 1.000 to 1.000 |
-| `OW-e` | 6 of 8 | ≥ 0.90 | 0.34 | 0.03 | 0.09 | 0.692 to 0.923 |
-| `OW-f` | +0.0072 | ≥ 0.01 | 0.56 | 0.25 | 0.09 | +0.004 to +0.022 |
-| `OW-g` | +0.0355 | ≥ 0.05 | 0.14 | 0.09 | 0.48 | +0.025 to +0.060 |
+| `OW-e` | 6 of 8 | ≥ 0.90 | 0.34 | 0.04 | 0.14 | 0.692 to 0.923 |
+| `OW-f` | +0.0073 | ≥ 0.01 | 0.52 | 0.24 | 0.09 | +0.004 to +0.021 |
+| `OW-g` | +0.0355 | ≥ 0.05 | 0.16 | 0.08 | 0.51 | +0.025 to +0.060 |
 | `OW-h` | 0.6480 | ≥ 0.50 | 0.89 | 1.00 | 1.00 | 0.585 to 0.686 |
 
 - **A 1.00 there is no certainty.** Twenty-two cases of eight repositories cannot
@@ -251,7 +279,7 @@ more. Each stops at the commit that plan fixed.
 
 | quartiles | moving (55) | quiet, all (37) | born (49) |
 |---|---|---|---|
-| arrivals the untouched list gets wrong | 0.114, 0.228, 0.519 | 0.000, 0.012, 0.029 | 0.036, 0.179, 0.684 |
+| arrivals the untouched list gets wrong | 0.114, 0.228, 0.519 | 0.000, 0.012, 0.030 | 0.036, 0.180, 0.685 |
 | rules at the start | 16.5, 39, 90 | 11, 25, 44 | none |
 | rules at the end | 30, 57, 173 | 18, 30, 51 | 16, 25, 40 |
 | changes to the list in the year | 4.5, 12, 32 | 1, 3, 5 | 3, 4, 11 |
@@ -264,7 +292,8 @@ more. Each stops at the commit that plan fixed.
   the 26.
 - **It is quick.** The 57 development cases took under a minute, each with seven arms
   and three draws, and the longest started from 1,907 rules. One held-out list starts
-  from 8,641. No arm has been timed on a held-out list.
+  from 8,641. No arm has been timed on a held-out list. On a made-up list of that
+  length the seven arms take about a minute a draw.
 
 ---
 
@@ -368,7 +397,7 @@ step 3: p alone, put in the same place
 a candidate falls if a remembered notice, right before it, is wrong after it
 for checked, it also falls if  turned > 3 * righted
 of those left:  the one that changes the owner of the fewest known files,
-                and then the first by the name of its folder
+                and then the first by the name of its folder, and then the upper rule
 ```
 
 - **A rule starts at** the plain names its pattern begins with, and at the root if the
@@ -505,12 +534,14 @@ exists**.
   files and of the last]`, by repository. One of the 149 has no commit in the year, and
   so no history.
 - **OW-g2 — The arms do what §3 says.** A second version, plain and sharing no code
-  with the first, decides every arrival alike on the development cases of fewer than
-  1,000 changes. On made-up lists where the answer is known, each arm gives it.
+  with the first, decides every arrival alike on the 25 development cases of fewer than
+  1,000 changes, in the three draws. On three made-up lists where the answer is known,
+  each arm gives it in both versions.
 - **OW-g3 — The rehearsal comes back.** The package is written anew. It gives §0's two
   tables, and the 1,197 runs of the 57 cases have the digest
-  `2b8ccb31bda3db82c67197593b35776a6f31393a3260fadf4033c4979d68fa4b`, of the sorted rows
-  `[case, draw, arm, arrivals, the first twelve digits of the digest of the decisions]`.
+  `2ba91e7e4a6234f1b244420c95bb2a3df43462f687d241679661449e1f759e7c`, of the compact
+  JSON of the sorted rows `[case, draw, arm, arrivals, the first twelve digits of the
+  digest of the decisions]`.
 - **OW-g4 — The signature**, §9.
 
 ---
@@ -524,6 +555,12 @@ in `results_real_drift/runs.json.gz`, and
 **What it does.** `OW-g1` to `OW-g4` run first, and all block. Then it plays the seven
 arms on every held-out list with a change, three draws each, and adjudicates `OW-a` to
 `OW-h`, each with its value, its denominator and its label.
+
+**Played twice.** `real_drift/plain.py` plays the first draw of every held-out list again,
+whole, where its paths times its rules at the start are 25 million or fewer. That is 146
+of the 147 lists with a change, and leaves out the one that starts from 8,641 rules. **It
+blocks nothing.** The rows read the first version, and the record names each list and arm
+where the two part, which would be an erratum under §5's rule C.
 
 **What the record keeps.** For every run, which arrivals it decided right, how many
 notices it heard and how many rules it ended with. Shares are kept as whole counts,
@@ -556,7 +593,8 @@ it reads or writes anything. What the gate protects is not money but the order o
 ([`PLAN_SENSITIVITY.md`](PLAN_SENSITIVITY.md) §8).
 - **How it counts.** The gate reads `PLAN_REAL_DRIFT.md` and no other plan. Every line
   starting `**Signed by Sergi:` must be filled in, and there must be at least one. The
-  counting is `reuse/plan.py`'s, called with this plan's path.
+  counting is `reuse/plan.py`'s, called with this plan's path. A line without a name or
+  without a date counts as blank too.
 - **No flag skips the gate.** `--dry-run` runs `OW-g1` to `OW-g3` and writes nothing.
 
 **Constants fixed here, before any figure exists, not to be tuned afterwards and pinned
@@ -567,6 +605,10 @@ by tests:**
 - **The stream**: 2,000 arrivals at most, a coverage of 0.5, three draws, §3's seeds.
 - **The price and the window**: 3, and 500 arrivals.
 - **The digests** of §7 and §1's counts.
+- **The arithmetic's draws**: 2,000 times, the five closest cases, and the seed
+  `PLAN_REAL_DRIFT/arithmetic/{row}`.
+- **What is played twice**: development cases under 1,000 changes, and held-out lists up
+  to 25,000,000 paths times rules, in draw 0.
 
 **The layout.** The naming is Sergi's to overrule:
 
@@ -578,6 +620,7 @@ real_drift/material.py     the histories, their digests, the arrivals, the group
 real_drift/lists.py        lists that decide fast, over real_lists/paths.py
 real_drift/play.py         the channel and the seven arms
 real_drift/plain.py        the same from §3, sharing no code with the rest
+real_drift/rows.py         every figure, from the committed runs alone
 real_drift/gates.py        OW-g1 to OW-g4
 real_drift/score.py        the stage: OW-a to OW-h, the readings of OW-i
 tests/test_real_drift.py
