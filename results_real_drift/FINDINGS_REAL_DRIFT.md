@@ -2,17 +2,24 @@
 
 Record opened on December 30, 2026, under
 [`PLAN_REAL_DRIFT.md`](../PLAN_REAL_DRIFT.md). Sergi signed §0 on 2026-12-30, before
-any arm but the untouched list had run on a held-out list, in a commit of its own,
-`982f55c`.
+any arm but the untouched list had run on a held-out list, in a commit of its own:
+`982f55c` on the branch of #399, which is `3e23591` on `main`.
+- **The plan, its package, the signature, the stage, this record, the indexes and the
+  banner that closes the plan** reached `main` in #399, merged by rebase on 2026-12-30 at
+  Sergi's word, once both runs of CI were green on its last head.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same subject, the
+  same tree and the same `git patch-id --stable`: the package's `72b534b` is `4c317e8`, the
+  signature's `982f55c` is `3e23591`, and the stage's `a4bd2d1` is `35a3039`. The record's
+  `_env` names a commit of the branch, as it was when the record was written.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry CET, an
 hour ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit it was
 written from: `982f55c`, the signature's.
-- **Its code digest is `2d66ea70c480f9da`, and `code_dirty` is false.** The package was
-  committed as `72b534b`, and only the plan's signature line changed between that commit
-  and the stage.
+- **Its code digest is `2d66ea70c480f9da`, and `code_dirty` is false.** Rebuilt from git's
+  trees, it is the same at the package's commit, the signature's, the stage's and #399's
+  last, `d45a69e`: only the plan's signature line changed between the package and the stage.
 - **`git_dirty` is true, for files that are not the repository's.** Empty placeholder
   files sat untracked in the repository's root, named `.bashrc`, `.gitconfig`,
   `.claude/` and the like. No module reads them, and no commit staged one.
@@ -103,11 +110,12 @@ little, and it held whole.
 ## What was run
 
 **The stage**, `PYTHONHASHSEED=0 python3 -m real_drift.score`, on 2026-12-30 from `982f55c`,
-by the agent at Sergi's word, detached from its harness.
+`3e23591` on `main`, by the agent at Sergi's word, detached from its harness.
 - **It ran from 20:23 to 20:30**, through one launch: 390.5 seconds, 125.5 of them the
   checks, 130.1 the seven arms on the held-out lists, three draws each, and the rest the
   second playing, on eight processes.
-- **It wrote** the population, the runs and the record, committed alone as `a4bd2d1`.
+- **It wrote** the population, the runs and the record, committed alone as `a4bd2d1`,
+  `35a3039` on `main`.
 - **A recount** from the committed runs, written apart from the package, gives the same eight
   figures.
 
