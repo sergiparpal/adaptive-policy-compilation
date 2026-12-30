@@ -1,0 +1,11020 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-30T21:48:53Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "cc6be001ef77edbf2afc5b16c8a1104519ffcc4e",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "086f7f0381d32851",
+  "coverage": 0.5,
+  "draws": [0,1,2],
+  "room": "1/20"
+ },
+ "what": "whether the ownership lists where a proposer that never errs would add five points to climbs can be told from the notices of their first quarter",
+ "plan": "PLAN_REAL_DRIFT.md",
+ "gate": {
+  "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_DRIFT.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+  "source": "PLAN_REAL_DRIFT.md",
+  "found": 1,
+  "unsigned": 0,
+  "passes": true
+ },
+ "provenance": "POST-RUN: written after the eight verdicts, by someone who knew them. The clauses were written on the rehearsal and read on the held-out lists",
+ "surface": "over the arrivals: what is heard, on the first quarter of a list's; the room, on the rest",
+ "gates": [
+  {
+   "gate": 1,
+   "what": "the histories are those of population.json, and give back the counts of the runs",
+   "passes": true,
+   "lists": 92,
+   "part": []
+  },
+  {
+   "gate": 2,
+   "what": "the channel and the decisions give back every run's notices",
+   "passes": true,
+   "lists": 92,
+   "part": []
+  },
+  {
+   "gate": 3,
+   "what": "over the whole year the room is OW-g's value, list by list",
+   "passes": true,
+   "lists": 92,
+   "part": []
+  },
+  {
+   "gate": 4,
+   "what": "the lists are section 1's, group by group",
+   "passes": true,
+   "lists": 92,
+   "part": []
+  }
+ ],
+ "adjudicates": false,
+ "expectation": [
+  {
+   "clause": "E1",
+   "what": "what is heard orders the lists",
+   "order": {
+    "exact": "1432/1827",
+    "decimal": 0.783799
+   },
+   "holds": true
+  },
+  {
+   "clause": "E2",
+   "what": "at least half of the lists flagged wide have room (the bet)",
+   "flagged": 25,
+   "with_room": 16,
+   "right": {
+    "exact": "16/25",
+    "decimal": 0.64
+   },
+   "without_a_flag": {
+    "exact": "29/92",
+    "decimal": 0.315217
+   },
+   "holds": true
+  },
+  {
+   "clause": "E3",
+   "what": "the wide flag finds at least half of the lists with room",
+   "with_room": 29,
+   "found": {
+    "exact": "16/29",
+    "decimal": 0.551724
+   },
+   "holds": true
+  },
+  {
+   "clause": "E4",
+   "what": "of the lists it leaves, at most a fifth have room",
+   "left": 67,
+   "with_room": 13,
+   "share": {
+    "exact": "13/67",
+    "decimal": 0.19403
+   },
+   "holds": true
+  },
+  {
+   "clause": "E5",
+   "what": "the narrow flag is right three times in four",
+   "flagged": 18,
+   "with_room": 14,
+   "right": {
+    "exact": "7/9",
+    "decimal": 0.777778
+   },
+   "found": {
+    "exact": "14/29",
+    "decimal": 0.482759
+   },
+   "holds": true
+  },
+  {
+   "clause": "E6",
+   "what": "the truth of that quarter orders them little better",
+   "order": {
+    "exact": "1460/1827",
+    "decimal": 0.799124
+   },
+   "more_than_notices": {
+    "exact": "4/261",
+    "decimal": 0.015326
+   },
+   "holds": true
+  },
+  {
+   "clause": "E7",
+   "what": "by half the year the repeats order them better",
+   "first_quarter": {
+    "exact": "397/522",
+    "decimal": 0.760536
+   },
+   "half": {
+    "exact": "781/930",
+    "decimal": 0.839785
+   },
+   "holds": true
+  },
+  {
+   "clause": "E8",
+   "what": "how long the list was at the start does not order them",
+   "order": {
+    "exact": "193/406",
+    "decimal": 0.475369
+   },
+   "holds": true
+  },
+  {
+   "clause": "E9",
+   "what": "the lists flagged wide hold at least half of all the room",
+   "of_the_room": {
+    "exact": "393/716",
+    "decimal": 0.548883
+   },
+   "of_the_arrivals": {
+    "exact": "32415/120382",
+    "decimal": 0.269268
+   },
+   "holds": true
+  }
+ ],
+ "readings": {
+  "order": {
+   "after 1 of 4": {
+    "climbs' notices": {
+     "exact": "1432/1827",
+     "decimal": 0.783799
+    },
+    "climbs' repeats": {
+     "exact": "397/522",
+     "decimal": 0.760536
+    },
+    "the folder's notices": {
+     "exact": "403/522",
+     "decimal": 0.772031
+    },
+    "the untouched list's notices": {
+     "exact": "2753/3654",
+     "decimal": 0.753421
+    },
+    "with the truth, what climbs got wrong": {
+     "exact": "7/9",
+     "decimal": 0.777778
+    },
+    "with the truth, the room so far": {
+     "exact": "1460/1827",
+     "decimal": 0.799124
+    },
+    "how many rules at the start": {
+     "exact": "193/406",
+     "decimal": 0.475369
+    }
+   },
+   "after 2 of 4": {
+    "climbs' notices": {
+     "exact": "3113/3720",
+     "decimal": 0.836828
+    },
+    "climbs' repeats": {
+     "exact": "781/930",
+     "decimal": 0.839785
+    },
+    "the folder's notices": {
+     "exact": "3109/3720",
+     "decimal": 0.835753
+    },
+    "the untouched list's notices": {
+     "exact": "2903/3720",
+     "decimal": 0.780376
+    },
+    "with the truth, what climbs got wrong": {
+     "exact": "1559/1860",
+     "decimal": 0.838172
+    },
+    "with the truth, the room so far": {
+     "exact": "1577/1860",
+     "decimal": 0.847849
+    },
+    "how many rules at the start": {
+     "exact": "125/248",
+     "decimal": 0.504032
+    }
+   }
+  },
+  "order_among_the_moving": {
+   "after 1 of 4": {
+    "climbs' notices": {
+     "exact": "547/756",
+     "decimal": 0.723545
+    },
+    "climbs' repeats": {
+     "exact": "269/378",
+     "decimal": 0.71164
+    },
+    "the folder's notices": {
+     "exact": "39/56",
+     "decimal": 0.696429
+    },
+    "the untouched list's notices": {
+     "exact": "1003/1512",
+     "decimal": 0.66336
+    },
+    "with the truth, what climbs got wrong": {
+     "exact": "541/756",
+     "decimal": 0.715608
+    },
+    "with the truth, the room so far": {
+     "exact": "563/756",
+     "decimal": 0.744709
+    },
+    "how many rules at the start": {
+     "exact": "661/1512",
+     "decimal": 0.437169
+    }
+   },
+   "after 2 of 4": {
+    "climbs' notices": {
+     "exact": "43/58",
+     "decimal": 0.741379
+    },
+    "climbs' repeats": {
+     "exact": "1129/1508",
+     "decimal": 0.748674
+    },
+    "the folder's notices": {
+     "exact": "85/116",
+     "decimal": 0.732759
+    },
+    "the untouched list's notices": {
+     "exact": "71/116",
+     "decimal": 0.612069
+    },
+    "with the truth, what climbs got wrong": {
+     "exact": "1127/1508",
+     "decimal": 0.747347
+    },
+    "with the truth, the room so far": {
+     "exact": "1149/1508",
+     "decimal": 0.761936
+    },
+    "how many rules at the start": {
+     "exact": "23/52",
+     "decimal": 0.442308
+    }
+   }
+  },
+  "flags": {
+   "after 1 of 4": {
+    "wide": {
+     "lists": 92,
+     "with_room": 29,
+     "flagged": 25,
+     "flagged_with_room": 16,
+     "left_with_room": 13,
+     "right": {
+      "exact": "16/25",
+      "decimal": 0.64
+     },
+     "found": {
+      "exact": "16/29",
+      "decimal": 0.551724
+     },
+     "wrongly_left": {
+      "exact": "13/67",
+      "decimal": 0.19403
+     },
+     "room_flagged": {
+      "exact": "107/1500",
+      "decimal": 0.071333
+     },
+     "room_left": {
+      "exact": "17/1500",
+      "decimal": 0.011333
+     },
+     "of_the_room": {
+      "exact": "393/716",
+      "decimal": 0.548883
+     },
+     "of_the_arrivals": {
+      "exact": "32415/120382",
+      "decimal": 0.269268
+     }
+    },
+    "narrow": {
+     "lists": 92,
+     "with_room": 29,
+     "flagged": 18,
+     "flagged_with_room": 14,
+     "left_with_room": 15,
+     "right": {
+      "exact": "7/9",
+      "decimal": 0.777778
+     },
+     "found": {
+      "exact": "14/29",
+      "decimal": 0.482759
+     },
+     "wrongly_left": {
+      "exact": "15/74",
+      "decimal": 0.202703
+     },
+     "room_flagged": {
+      "exact": "23/250",
+      "decimal": 0.092
+     },
+     "room_left": {
+      "exact": "11/750",
+      "decimal": 0.014667
+     },
+     "of_the_room": {
+      "exact": "2969/6444",
+      "decimal": 0.460739
+     },
+     "of_the_arrivals": {
+      "exact": "11202/60191",
+      "decimal": 0.186108
+     }
+    }
+   },
+   "after 2 of 4": {
+    "wide": {
+     "lists": 92,
+     "with_room": 30,
+     "flagged": 30,
+     "flagged_with_room": 22,
+     "left_with_room": 8,
+     "right": {
+      "exact": "11/15",
+      "decimal": 0.733333
+     },
+     "found": {
+      "exact": "11/15",
+      "decimal": 0.733333
+     },
+     "wrongly_left": {
+      "exact": "4/31",
+      "decimal": 0.129032
+     },
+     "room_flagged": {
+      "exact": "16667/192600",
+      "decimal": 0.086537
+     },
+     "room_left": {
+      "exact": "1/125",
+      "decimal": 0.008
+     },
+     "of_the_room": {
+      "exact": "338/483",
+      "decimal": 0.699793
+     },
+     "of_the_arrivals": {
+      "exact": "26633/80256",
+      "decimal": 0.331851
+     }
+    },
+    "narrow": {
+     "lists": 92,
+     "with_room": 30,
+     "flagged": 23,
+     "flagged_with_room": 17,
+     "left_with_room": 13,
+     "right": {
+      "exact": "17/23",
+      "decimal": 0.73913
+     },
+     "found": {
+      "exact": "17/30",
+      "decimal": 0.566667
+     },
+     "wrongly_left": {
+      "exact": "13/69",
+      "decimal": 0.188406
+     },
+     "room_flagged": {
+      "exact": "103/1000",
+      "decimal": 0.103
+     },
+     "room_left": {
+      "exact": "13/1000",
+      "decimal": 0.013
+     },
+     "of_the_room": {
+      "exact": "902/1449",
+      "decimal": 0.622498
+     },
+     "of_the_arrivals": {
+      "exact": "3453/13376",
+      "decimal": 0.258149
+     }
+    }
+   }
+  },
+  "flags_among_the_moving": {
+   "after 1 of 4": {
+    "wide": {
+     "lists": 55,
+     "with_room": 27,
+     "flagged": 25,
+     "flagged_with_room": 16,
+     "left_with_room": 11,
+     "right": {
+      "exact": "16/25",
+      "decimal": 0.64
+     },
+     "found": {
+      "exact": "16/27",
+      "decimal": 0.592593
+     },
+     "wrongly_left": {
+      "exact": "11/30",
+      "decimal": 0.366667
+     },
+     "room_flagged": {
+      "exact": "107/1500",
+      "decimal": 0.071333
+     },
+     "room_left": {
+      "exact": "5859/134500",
+      "decimal": 0.043561
+     },
+     "of_the_room": {
+      "exact": "3537/6022",
+      "decimal": 0.587346
+     },
+     "of_the_arrivals": {
+      "exact": "10805/24824",
+      "decimal": 0.435264
+     }
+    },
+    "narrow": {
+     "lists": 55,
+     "with_room": 27,
+     "flagged": 18,
+     "flagged_with_room": 14,
+     "left_with_room": 13,
+     "right": {
+      "exact": "7/9",
+      "decimal": 0.777778
+     },
+     "found": {
+      "exact": "14/27",
+      "decimal": 0.518519
+     },
+     "wrongly_left": {
+      "exact": "13/37",
+      "decimal": 0.351351
+     },
+     "room_flagged": {
+      "exact": "23/250",
+      "decimal": 0.092
+     },
+     "room_left": {
+      "exact": "58/1345",
+      "decimal": 0.043123
+     },
+     "of_the_room": {
+      "exact": "2969/6022",
+      "decimal": 0.493026
+     },
+     "of_the_arrivals": {
+      "exact": "1867/6206",
+      "decimal": 0.300838
+     }
+    }
+   },
+   "after 2 of 4": {
+    "wide": {
+     "lists": 55,
+     "with_room": 29,
+     "flagged": 30,
+     "flagged_with_room": 22,
+     "left_with_room": 7,
+     "right": {
+      "exact": "11/15",
+      "decimal": 0.733333
+     },
+     "found": {
+      "exact": "22/29",
+      "decimal": 0.758621
+     },
+     "wrongly_left": {
+      "exact": "7/25",
+      "decimal": 0.28
+     },
+     "room_flagged": {
+      "exact": "16667/192600",
+      "decimal": 0.086537
+     },
+     "room_left": {
+      "exact": "17/500",
+      "decimal": 0.034
+     },
+     "of_the_room": {
+      "exact": "3042/4009",
+      "decimal": 0.758793
+     },
+     "of_the_arrivals": {
+      "exact": "26633/49649",
+      "decimal": 0.536426
+     }
+    },
+    "narrow": {
+     "lists": 55,
+     "with_room": 29,
+     "flagged": 23,
+     "flagged_with_room": 17,
+     "left_with_room": 12,
+     "right": {
+      "exact": "17/23",
+      "decimal": 0.73913
+     },
+     "found": {
+      "exact": "17/29",
+      "decimal": 0.586207
+     },
+     "wrongly_left": {
+      "exact": "3/8",
+      "decimal": 0.375
+     },
+     "room_flagged": {
+      "exact": "103/1000",
+      "decimal": 0.103
+     },
+     "room_left": {
+      "exact": "31947/862000",
+      "decimal": 0.037061
+     },
+     "of_the_room": {
+      "exact": "2706/4009",
+      "decimal": 0.674981
+     },
+     "of_the_arrivals": {
+      "exact": "20718/49649",
+      "decimal": 0.417289
+     }
+    }
+   }
+  },
+  "by_draw": {
+   "wide": [
+    {
+     "flagged": 25,
+     "flagged_with_room": 16,
+     "right": {
+      "exact": "16/25",
+      "decimal": 0.64
+     },
+     "found": {
+      "exact": "16/29",
+      "decimal": 0.551724
+     }
+    },
+    {
+     "flagged": 25,
+     "flagged_with_room": 16,
+     "right": {
+      "exact": "16/25",
+      "decimal": 0.64
+     },
+     "found": {
+      "exact": "16/29",
+      "decimal": 0.551724
+     }
+    },
+    {
+     "flagged": 24,
+     "flagged_with_room": 16,
+     "right": {
+      "exact": "2/3",
+      "decimal": 0.666667
+     },
+     "found": {
+      "exact": "16/29",
+      "decimal": 0.551724
+     }
+    }
+   ],
+   "narrow": [
+    {
+     "flagged": 18,
+     "flagged_with_room": 14,
+     "right": {
+      "exact": "7/9",
+      "decimal": 0.777778
+     },
+     "found": {
+      "exact": "14/29",
+      "decimal": 0.482759
+     }
+    },
+    {
+     "flagged": 15,
+     "flagged_with_room": 12,
+     "right": {
+      "exact": "4/5",
+      "decimal": 0.8
+     },
+     "found": {
+      "exact": "12/29",
+      "decimal": 0.413793
+     }
+    },
+    {
+     "flagged": 19,
+     "flagged_with_room": 15,
+     "right": {
+      "exact": "15/19",
+      "decimal": 0.789474
+     },
+     "found": {
+      "exact": "15/29",
+      "decimal": 0.517241
+     }
+    }
+   ]
+  },
+  "against_the_best_free_arm": {
+   "after 1 of 4": {
+    "lists_with_it": 19,
+    "of_those_with_room_over_climbs": 19,
+    "with_room_and_climbs_below_the_untouched": 6,
+    "order_of_climbs_notices": {
+     "exact": "1065/1387",
+     "decimal": 0.767844
+    },
+    "wide": {
+     "flagged": 25,
+     "flagged_with_it": 12,
+     "left_with_it": 7,
+     "flagged_median": {
+      "exact": "49/1500",
+      "decimal": 0.032667
+     },
+     "left_median": {
+      "exact": "3/500",
+      "decimal": 0.006
+     }
+    },
+    "narrow": {
+     "flagged": 18,
+     "flagged_with_it": 10,
+     "left_with_it": 9,
+     "flagged_median": {
+      "exact": "19441/306750",
+      "decimal": 0.063377
+     },
+     "left_median": {
+      "exact": "817/83400",
+      "decimal": 0.009796
+     }
+    }
+   },
+   "after 2 of 4": {
+    "lists_with_it": 20,
+    "of_those_with_room_over_climbs": 20,
+    "with_room_and_climbs_below_the_untouched": 3,
+    "order_of_climbs_notices": {
+     "exact": "2461/2880",
+     "decimal": 0.854514
+    },
+    "wide": {
+     "flagged": 30,
+     "flagged_with_it": 17,
+     "left_with_it": 3,
+     "flagged_median": {
+      "exact": "26983/474000",
+      "decimal": 0.056926
+     },
+     "left_median": {
+      "exact": "9/2000",
+      "decimal": 0.0045
+     }
+    },
+    "narrow": {
+     "flagged": 23,
+     "flagged_with_it": 14,
+     "left_with_it": 6,
+     "flagged_median": {
+      "exact": "59/1000",
+      "decimal": 0.059
+     },
+     "left_median": {
+      "exact": "7/1000",
+      "decimal": 0.007
+     }
+    }
+   }
+  },
+  "groups_flagged": {
+   "wide": {
+    "moving": 25,
+    "quiet": 0,
+    "never wrong": 0
+   },
+   "narrow": {
+    "moving": 18,
+    "quiet": 0,
+    "never wrong": 0
+   }
+  }
+ },
+ "by_list": [
+  {
+   "case": "DefinitelyTyped/DefinitelyTyped",
+   "group": "moving",
+   "arrivals": 1503,
+   "rules": 8641,
+   "year": {
+    "exact": "2/501",
+    "decimal": 0.003992
+   },
+   "room": {
+    "1": {
+     "exact": "1/188",
+     "decimal": 0.005319
+    },
+    "2": {
+     "exact": "5/752",
+     "decimal": 0.006649
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/751",
+     "decimal": 0.001332
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "11/375",
+     "decimal": 0.029333
+    },
+    "2": {
+     "exact": "25/751",
+     "decimal": 0.033289
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [5,4,4],
+     "folder": [5,4,4],
+     "untouched": [6,5,4]
+    },
+    "2": {
+     "climbs": [12,12,11],
+     "folder": [12,12,11],
+     "untouched": [18,20,13]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [2,1,1]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/188",
+     "decimal": 0.005319
+    },
+    "2": {
+     "exact": "5/752",
+     "decimal": 0.006649
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "89/1128",
+     "decimal": 0.078901
+    },
+    "2": {
+     "exact": "79/752",
+     "decimal": 0.105053
+    }
+   }
+  },
+  {
+   "case": "Homebrew/brew",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 1,
+   "year": {
+    "exact": "53/1000",
+    "decimal": 0.053
+   },
+   "room": {
+    "1": {
+     "exact": "53/750",
+     "decimal": 0.070667
+    },
+    "2": {
+     "exact": "53/500",
+     "decimal": 0.106
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-103/1500",
+     "decimal": -0.068667
+    },
+    "2": {
+     "exact": "-103/1000",
+     "decimal": -0.103
+    }
+   }
+  },
+  {
+   "case": "HumanSignal/label-studio",
+   "group": "moving",
+   "arrivals": 1793,
+   "rules": 20,
+   "year": {
+    "exact": "58/1793",
+    "decimal": 0.032348
+   },
+   "room": {
+    "1": {
+     "exact": "58/1345",
+     "decimal": 0.043123
+    },
+    "2": {
+     "exact": "43/897",
+     "decimal": 0.047938
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "9/448",
+     "decimal": 0.020089
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "27/896",
+     "decimal": 0.030134
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [13,16,18],
+     "folder": [15,18,18],
+     "untouched": [35,31,37]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [12,15,16]
+   },
+   "beyond": {
+    "1": {
+     "exact": "58/1345",
+     "decimal": 0.043123
+    },
+    "2": {
+     "exact": "41/897",
+     "decimal": 0.045708
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "156/1345",
+     "decimal": 0.115985
+    },
+    "2": {
+     "exact": "122/897",
+     "decimal": 0.136009
+    }
+   }
+  },
+  {
+   "case": "NVIDIA/Megatron-LM",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 37,
+   "year": {
+    "exact": "17/500",
+    "decimal": 0.034
+   },
+   "room": {
+    "1": {
+     "exact": "11/250",
+     "decimal": 0.044
+    },
+    "2": {
+     "exact": "11/200",
+     "decimal": 0.055
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "2": {
+     "exact": "13/1000",
+     "decimal": 0.013
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/100",
+     "decimal": 0.01
+    },
+    "2": {
+     "exact": "3/100",
+     "decimal": 0.03
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,3,1],
+     "folder": [3,6,1],
+     "untouched": [2,5,2]
+    },
+    "2": {
+     "climbs": [16,16,17],
+     "folder": [29,29,25],
+     "untouched": [46,44,43]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [5,5,6]
+   },
+   "beyond": {
+    "1": {
+     "exact": "11/250",
+     "decimal": 0.044
+    },
+    "2": {
+     "exact": "11/200",
+     "decimal": 0.055
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "257/1500",
+     "decimal": 0.171333
+    },
+    "2": {
+     "exact": "101/500",
+     "decimal": 0.202
+    }
+   }
+  },
+  {
+   "case": "OWASP/CheatSheetSeries",
+   "group": "moving",
+   "arrivals": 947,
+   "rules": 21,
+   "year": {
+    "exact": "211/947",
+    "decimal": 0.222809
+   },
+   "room": {
+    "1": {
+     "exact": "59/237",
+     "decimal": 0.248945
+    },
+    "2": {
+     "exact": "47/237",
+     "decimal": 0.198312
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "9/59",
+     "decimal": 0.152542
+    },
+    "2": {
+     "exact": "117/473",
+     "decimal": 0.247357
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "51/236",
+     "decimal": 0.216102
+    },
+    "2": {
+     "exact": "169/473",
+     "decimal": 0.357294
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [29,16,24],
+     "folder": [25,15,20],
+     "untouched": [17,9,13]
+    },
+    "2": {
+     "climbs": [95,74,78],
+     "folder": [42,28,38],
+     "untouched": [109,95,105]
+    }
+   },
+   "repeats": {
+    "1": [27,14,22],
+    "2": [91,70,74]
+   },
+   "beyond": {
+    "1": {
+     "exact": "23/711",
+     "decimal": 0.032349
+    },
+    "2": {
+     "exact": "13/237",
+     "decimal": 0.054852
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "45/79",
+     "decimal": 0.56962
+    },
+    "2": {
+     "exact": "164/237",
+     "decimal": 0.691983
+    }
+   }
+  },
+  {
+   "case": "OpenAPITools/openapi-generator",
+   "group": "never wrong",
+   "arrivals": 2000,
+   "rules": 25,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "PaddlePaddle/Paddle",
+   "group": "quiet",
+   "arrivals": 1537,
+   "rules": 76,
+   "year": {
+    "exact": "5/1537",
+    "decimal": 0.003253
+   },
+   "room": {
+    "1": {
+     "exact": "5/1153",
+     "decimal": 0.004337
+    },
+    "2": {
+     "exact": "5/769",
+     "decimal": 0.006502
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-3/1153",
+     "decimal": -0.002602
+    },
+    "2": {
+     "exact": "-3/769",
+     "decimal": -0.003901
+    }
+   }
+  },
+  {
+   "case": "PostHog/posthog",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 7,
+   "year": {
+    "exact": "7/2000",
+    "decimal": 0.0035
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "-1/500",
+     "decimal": -0.002
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "1/100",
+     "decimal": 0.01
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "9/500",
+     "decimal": 0.018
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,4,7],
+     "folder": [0,2,3],
+     "untouched": [0,1,2]
+    },
+    "2": {
+     "climbs": [2,11,14],
+     "folder": [2,6,6],
+     "untouched": [2,6,7]
+    }
+   },
+   "repeats": {
+    "1": [0,2,5],
+    "2": [1,8,11]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "-1/500",
+     "decimal": -0.002
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/750",
+     "decimal": 0.001333
+    },
+    "2": {
+     "exact": "1/500",
+     "decimal": 0.002
+    }
+   }
+  },
+  {
+   "case": "PowerShell/PowerShell",
+   "group": "moving",
+   "arrivals": 347,
+   "rules": 14,
+   "year": {
+    "exact": "9/347",
+    "decimal": 0.025937
+   },
+   "room": {
+    "1": {
+     "exact": "2/261",
+     "decimal": 0.007663
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "7/86",
+     "decimal": 0.081395
+    },
+    "2": {
+     "exact": "9/173",
+     "decimal": 0.052023
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "4/43",
+     "decimal": 0.093023
+    },
+    "2": {
+     "exact": "10/173",
+     "decimal": 0.057803
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [4,4,9],
+     "folder": [12,12,14],
+     "untouched": [13,14,19]
+    },
+    "2": {
+     "climbs": [6,6,16],
+     "folder": [16,14,22],
+     "untouched": [32,37,36]
+    }
+   },
+   "repeats": {
+    "1": [3,3,8],
+    "2": [5,5,15]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "14/29",
+     "decimal": 0.482759
+    },
+    "2": {
+     "exact": "47/87",
+     "decimal": 0.54023
+    }
+   }
+  },
+  {
+   "case": "RocketChat/Rocket.Chat",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 34,
+   "year": {
+    "exact": "9/2000",
+    "decimal": 0.0045
+   },
+   "room": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/500",
+     "decimal": 0.002
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "3/500",
+     "decimal": 0.006
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/100",
+     "decimal": 0.01
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [6,7,10],
+     "folder": [7,9,10],
+     "untouched": [9,11,11]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [4,5,8]
+   },
+   "beyond": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/500",
+     "decimal": 0.002
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "7/750",
+     "decimal": 0.009333
+    },
+    "2": {
+     "exact": "1/100",
+     "decimal": 0.01
+    }
+   }
+  },
+  {
+   "case": "SerenityOS/serenity",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 44,
+   "year": {
+    "exact": "1/2000",
+    "decimal": 0.0005
+   },
+   "room": {
+    "1": {
+     "exact": "1/1500",
+     "decimal": 0.000667
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/1500",
+     "decimal": 0.000667
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/150",
+     "decimal": 0.006667
+    },
+    "2": {
+     "exact": "1/100",
+     "decimal": 0.01
+    }
+   }
+  },
+  {
+   "case": "SigNoz/signoz",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 31,
+   "year": {
+    "exact": "11/125",
+    "decimal": 0.088
+   },
+   "room": {
+    "1": {
+     "exact": "12/125",
+     "decimal": 0.096
+    },
+    "2": {
+     "exact": "57/500",
+     "decimal": 0.114
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "21/250",
+     "decimal": 0.084
+    },
+    "2": {
+     "exact": "81/1000",
+     "decimal": 0.081
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "81/500",
+     "decimal": 0.162
+    },
+    "2": {
+     "exact": "179/1000",
+     "decimal": 0.179
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [44,47,38],
+     "folder": [69,63,42],
+     "untouched": [81,75,69]
+    },
+    "2": {
+     "climbs": [98,95,84],
+     "folder": [139,129,108],
+     "untouched": [175,178,170]
+    }
+   },
+   "repeats": {
+    "1": [39,41,33],
+    "2": [86,85,73]
+   },
+   "beyond": {
+    "1": {
+     "exact": "12/125",
+     "decimal": 0.096
+    },
+    "2": {
+     "exact": "57/500",
+     "decimal": 0.114
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "419/1500",
+     "decimal": 0.279333
+    },
+    "2": {
+     "exact": "157/500",
+     "decimal": 0.314
+    }
+   }
+  },
+  {
+   "case": "Significant-Gravitas/AutoGPT",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 7,
+   "year": {
+    "exact": "7/1000",
+    "decimal": 0.007
+   },
+   "room": {
+    "1": {
+     "exact": "7/750",
+     "decimal": 0.009333
+    },
+    "2": {
+     "exact": "7/500",
+     "decimal": 0.014
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "11/1500",
+     "decimal": 0.007333
+    },
+    "2": {
+     "exact": "11/1000",
+     "decimal": 0.011
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-1/500",
+     "decimal": -0.002
+    },
+    "2": {
+     "exact": "-3/1000",
+     "decimal": -0.003
+    }
+   }
+  },
+  {
+   "case": "Stirling-Tools/Stirling-PDF",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 9,
+   "year": {
+    "exact": "9/125",
+    "decimal": 0.072
+   },
+   "room": {
+    "1": {
+     "exact": "28/375",
+     "decimal": 0.074667
+    },
+    "2": {
+     "exact": "1/10",
+     "decimal": 0.1
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/50",
+     "decimal": 0.06
+    },
+    "2": {
+     "exact": "21/500",
+     "decimal": 0.042
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "7/100",
+     "decimal": 0.07
+    },
+    "2": {
+     "exact": "13/250",
+     "decimal": 0.052
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [10,17,19],
+     "folder": [15,27,34],
+     "untouched": [193,207,211]
+    },
+    "2": {
+     "climbs": [22,26,26],
+     "folder": [39,44,50],
+     "untouched": [422,429,413]
+    }
+   },
+   "repeats": {
+    "1": [6,13,15],
+    "2": [14,19,18]
+   },
+   "beyond": {
+    "1": {
+     "exact": "8/125",
+     "decimal": 0.064
+    },
+    "2": {
+     "exact": "11/125",
+     "decimal": 0.088
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "219/250",
+     "decimal": 0.876
+    },
+    "2": {
+     "exact": "112/125",
+     "decimal": 0.896
+    }
+   }
+  },
+  {
+   "case": "airbytehq/airbyte",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 50,
+   "year": {
+    "exact": "271/1000",
+    "decimal": 0.271
+   },
+   "room": {
+    "1": {
+     "exact": "133/500",
+     "decimal": 0.266
+    },
+    "2": {
+     "exact": "241/1000",
+     "decimal": 0.241
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "27/100",
+     "decimal": 0.27
+    },
+    "2": {
+     "exact": "301/1000",
+     "decimal": 0.301
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "73/250",
+     "decimal": 0.292
+    },
+    "2": {
+     "exact": "157/500",
+     "decimal": 0.314
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [79,68,71],
+     "folder": [76,69,71],
+     "untouched": [87,82,81]
+    },
+    "2": {
+     "climbs": [180,140,152],
+     "folder": [178,141,154],
+     "untouched": [234,191,203]
+    }
+   },
+   "repeats": {
+    "1": [76,65,68],
+    "2": [177,137,149]
+   },
+   "beyond": {
+    "1": {
+     "exact": "37/1500",
+     "decimal": 0.024667
+    },
+    "2": {
+     "exact": "7/250",
+     "decimal": 0.028
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "161/750",
+     "decimal": 0.214667
+    },
+    "2": {
+     "exact": "123/500",
+     "decimal": 0.246
+    }
+   }
+  },
+  {
+   "case": "apache/airflow",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 86,
+   "year": {
+    "exact": "109/1000",
+    "decimal": 0.109
+   },
+   "room": {
+    "1": {
+     "exact": "14/125",
+     "decimal": 0.112
+    },
+    "2": {
+     "exact": "103/1000",
+     "decimal": 0.103
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/10",
+     "decimal": 0.1
+    },
+    "2": {
+     "exact": "13/125",
+     "decimal": 0.104
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "23/125",
+     "decimal": 0.184
+    },
+    "2": {
+     "exact": "171/1000",
+     "decimal": 0.171
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [40,49,41],
+     "folder": [47,87,79],
+     "untouched": [74,77,84]
+    },
+    "2": {
+     "climbs": [82,87,85],
+     "folder": [117,145,177],
+     "untouched": [169,192,210]
+    }
+   },
+   "repeats": {
+    "1": [21,30,21],
+    "2": [58,63,59]
+   },
+   "beyond": {
+    "1": {
+     "exact": "14/125",
+     "decimal": 0.112
+    },
+    "2": {
+     "exact": "103/1000",
+     "decimal": 0.103
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "41/125",
+     "decimal": 0.328
+    },
+    "2": {
+     "exact": "71/200",
+     "decimal": 0.355
+    }
+   }
+  },
+  {
+   "case": "aquasecurity/trivy",
+   "group": "moving",
+   "arrivals": 556,
+   "rules": 13,
+   "year": {
+    "exact": "35/556",
+    "decimal": 0.06295
+   },
+   "room": {
+    "1": {
+     "exact": "35/417",
+     "decimal": 0.083933
+    },
+    "2": {
+     "exact": "23/278",
+     "decimal": 0.082734
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "11/278",
+     "decimal": 0.039568
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/139",
+     "decimal": 0.021583
+    },
+    "2": {
+     "exact": "10/139",
+     "decimal": 0.071942
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,1,1],
+     "folder": [2,1,1],
+     "untouched": [9,7,9]
+    },
+    "2": {
+     "climbs": [10,10,6],
+     "folder": [10,11,6],
+     "untouched": [61,63,57]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [6,6,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "4/417",
+     "decimal": 0.009592
+    },
+    "2": {
+     "exact": "1/278",
+     "decimal": 0.003597
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "93/139",
+     "decimal": 0.669065
+    },
+    "2": {
+     "exact": "95/139",
+     "decimal": 0.683453
+    }
+   }
+  },
+  {
+   "case": "argoproj/argo-cd",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 12,
+   "year": {
+    "exact": "41/2000",
+    "decimal": 0.0205
+   },
+   "room": {
+    "1": {
+     "exact": "41/1500",
+     "decimal": 0.027333
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "11/500",
+     "decimal": 0.022
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "31/1000",
+     "decimal": 0.031
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [18,17,17],
+     "folder": [12,13,15],
+     "untouched": [36,30,31]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [15,14,14]
+   },
+   "beyond": {
+    "1": {
+     "exact": "41/1500",
+     "decimal": 0.027333
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "281/1500",
+     "decimal": 0.187333
+    },
+    "2": {
+     "exact": "51/200",
+     "decimal": 0.255
+    }
+   }
+  },
+  {
+   "case": "astral-sh/ruff",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 15,
+   "year": {
+    "exact": "87/2000",
+    "decimal": 0.0435
+   },
+   "room": {
+    "1": {
+     "exact": "13/300",
+     "decimal": 0.043333
+    },
+    "2": {
+     "exact": "3/100",
+     "decimal": 0.03
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "17/500",
+     "decimal": 0.034
+    },
+    "2": {
+     "exact": "23/500",
+     "decimal": 0.046
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "7/100",
+     "decimal": 0.07
+    },
+    "2": {
+     "exact": "89/1000",
+     "decimal": 0.089
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [20,14,19],
+     "folder": [15,11,17],
+     "untouched": [80,65,94]
+    },
+    "2": {
+     "climbs": [50,33,45],
+     "folder": [38,28,39],
+     "untouched": [217,199,233]
+    }
+   },
+   "repeats": {
+    "1": [12,7,10],
+    "2": [30,15,25]
+   },
+   "beyond": {
+    "1": {
+     "exact": "49/1500",
+     "decimal": 0.032667
+    },
+    "2": {
+     "exact": "27/1000",
+     "decimal": 0.027
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "761/1500",
+     "decimal": 0.507333
+    },
+    "2": {
+     "exact": "541/1000",
+     "decimal": 0.541
+    }
+   }
+  },
+  {
+   "case": "bazelbuild/bazel",
+   "group": "never wrong",
+   "arrivals": 2000,
+   "rules": 40,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "better-auth/better-auth",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 1,
+   "year": {
+    "exact": "173/2000",
+    "decimal": 0.0865
+   },
+   "room": {
+    "1": {
+     "exact": "173/1500",
+     "decimal": 0.115333
+    },
+    "2": {
+     "exact": "111/1000",
+     "decimal": 0.111
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "31/500",
+     "decimal": 0.062
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "59/500",
+     "decimal": 0.118
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [61,35,53],
+     "folder": [43,41,35],
+     "untouched": [140,119,123]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [55,29,46]
+   },
+   "beyond": {
+    "1": {
+     "exact": "23/375",
+     "decimal": 0.061333
+    },
+    "2": {
+     "exact": "59/1000",
+     "decimal": 0.059
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "481/750",
+     "decimal": 0.641333
+    },
+    "2": {
+     "exact": "817/1000",
+     "decimal": 0.817
+    }
+   }
+  },
+  {
+   "case": "bitwarden/server",
+   "group": "moving",
+   "arrivals": 1852,
+   "rules": 73,
+   "year": {
+    "exact": "17/463",
+    "decimal": 0.036717
+   },
+   "room": {
+    "1": {
+     "exact": "67/1389",
+     "decimal": 0.048236
+    },
+    "2": {
+     "exact": "27/463",
+     "decimal": 0.058315
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/463",
+     "decimal": 0.00216
+    },
+    "2": {
+     "exact": "13/926",
+     "decimal": 0.014039
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "4/463",
+     "decimal": 0.008639
+    },
+    "2": {
+     "exact": "31/926",
+     "decimal": 0.033477
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,0,4],
+     "folder": [2,0,4],
+     "untouched": [1,0,4]
+    },
+    "2": {
+     "climbs": [16,12,17],
+     "folder": [17,12,16],
+     "untouched": [17,12,19]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [8,4,7]
+   },
+   "beyond": {
+    "1": {
+     "exact": "50/1389",
+     "decimal": 0.035997
+    },
+    "2": {
+     "exact": "20/463",
+     "decimal": 0.043197
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "53/1389",
+     "decimal": 0.038157
+    },
+    "2": {
+     "exact": "47/926",
+     "decimal": 0.050756
+    }
+   }
+  },
+  {
+   "case": "bytecodealliance/wasmtime",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 12,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [1,0,1],
+     "folder": [1,0,1],
+     "untouched": [1,0,1]
+    },
+    "2": {
+     "climbs": [1,1,1],
+     "folder": [1,1,1],
+     "untouched": [2,1,2]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/300",
+     "decimal": 0.003333
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   }
+  },
+  {
+   "case": "carbon-language/carbon-lang",
+   "group": "never wrong",
+   "arrivals": 1416,
+   "rules": 9,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "ceph/ceph",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 167,
+   "year": {
+    "exact": "37/2000",
+    "decimal": 0.0185
+   },
+   "room": {
+    "1": {
+     "exact": "37/1500",
+     "decimal": 0.024667
+    },
+    "2": {
+     "exact": "23/1000",
+     "decimal": 0.023
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "9/500",
+     "decimal": 0.018
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "3/100",
+     "decimal": 0.03
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [14,12,14],
+     "folder": [30,22,17],
+     "untouched": [11,14,9]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [11,9,11]
+   },
+   "beyond": {
+    "1": {
+     "exact": "37/1500",
+     "decimal": 0.024667
+    },
+    "2": {
+     "exact": "23/1000",
+     "decimal": 0.023
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/15",
+     "decimal": 0.066667
+    },
+    "2": {
+     "exact": "13/125",
+     "decimal": 0.104
+    }
+   }
+  },
+  {
+   "case": "cilium/cilium",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 468,
+   "year": {
+    "exact": "19/500",
+    "decimal": 0.038
+   },
+   "room": {
+    "1": {
+     "exact": "59/1500",
+     "decimal": 0.039333
+    },
+    "2": {
+     "exact": "1/20",
+     "decimal": 0.05
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "17/500",
+     "decimal": 0.034
+    },
+    "2": {
+     "exact": "9/250",
+     "decimal": 0.036
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "31/500",
+     "decimal": 0.062
+    },
+    "2": {
+     "exact": "57/1000",
+     "decimal": 0.057
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [16,16,13],
+     "folder": [62,55,57],
+     "untouched": [10,9,9]
+    },
+    "2": {
+     "climbs": [33,31,26],
+     "folder": [118,114,110],
+     "untouched": [24,21,19]
+    }
+   },
+   "repeats": {
+    "1": [8,7,6],
+    "2": [18,17,14]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/75",
+     "decimal": 0.013333
+    },
+    "2": {
+     "exact": "11/1000",
+     "decimal": 0.011
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "3/500",
+     "decimal": 0.006
+    }
+   }
+  },
+  {
+   "case": "cockroachdb/cockroach",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 505,
+   "year": {
+    "exact": "19/500",
+    "decimal": 0.038
+   },
+   "room": {
+    "1": {
+     "exact": "19/375",
+     "decimal": 0.050667
+    },
+    "2": {
+     "exact": "67/1000",
+     "decimal": 0.067
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/100",
+     "decimal": 0.01
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "17/1000",
+     "decimal": 0.017
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [12,5,8],
+     "folder": [5,5,7],
+     "untouched": [4,5,6]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [9,1,3]
+   },
+   "beyond": {
+    "1": {
+     "exact": "19/1500",
+     "decimal": 0.012667
+    },
+    "2": {
+     "exact": "17/1000",
+     "decimal": 0.017
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-7/1500",
+     "decimal": -0.004667
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   }
+  },
+  {
+   "case": "coder/coder",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 15,
+   "year": {
+    "exact": "73/2000",
+    "decimal": 0.0365
+   },
+   "room": {
+    "1": {
+     "exact": "73/1500",
+     "decimal": 0.048667
+    },
+    "2": {
+     "exact": "7/100",
+     "decimal": 0.07
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [3,3,3],
+     "folder": [3,3,3],
+     "untouched": [3,3,3]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [2,1,2]
+   },
+   "beyond": {
+    "1": {
+     "exact": "49/1500",
+     "decimal": 0.032667
+    },
+    "2": {
+     "exact": "23/500",
+     "decimal": 0.046
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/20",
+     "decimal": 0.05
+    },
+    "2": {
+     "exact": "3/40",
+     "decimal": 0.075
+    }
+   }
+  },
+  {
+   "case": "comet-ml/opik",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 9,
+   "year": {
+    "exact": "1/250",
+    "decimal": 0.004
+   },
+   "room": {
+    "1": {
+     "exact": "7/1500",
+     "decimal": 0.004667
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/125",
+     "decimal": 0.008
+    },
+    "2": {
+     "exact": "1/250",
+     "decimal": 0.004
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,2,2],
+     "folder": [2,2,3],
+     "untouched": [5,4,4]
+    },
+    "2": {
+     "climbs": [2,2,3],
+     "folder": [2,2,4],
+     "untouched": [6,6,6]
+    }
+   },
+   "repeats": {
+    "1": [1,1,1],
+    "2": [1,1,2]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "37/1500",
+     "decimal": 0.024667
+    },
+    "2": {
+     "exact": "17/500",
+     "decimal": 0.034
+    }
+   }
+  },
+  {
+   "case": "cube-js/cube",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 18,
+   "year": {
+    "exact": "3/200",
+    "decimal": 0.015
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/50",
+     "decimal": 0.06
+    },
+    "2": {
+     "exact": "3/100",
+     "decimal": 0.03
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "31/500",
+     "decimal": 0.062
+    },
+    "2": {
+     "exact": "31/1000",
+     "decimal": 0.031
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [15,13,16],
+     "folder": [15,13,16],
+     "untouched": [48,39,44]
+    },
+    "2": {
+     "climbs": [15,13,16],
+     "folder": [15,13,16],
+     "untouched": [166,129,145]
+    }
+   },
+   "repeats": {
+    "1": [14,12,15],
+    "2": [14,12,15]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "491/750",
+     "decimal": 0.654667
+    },
+    "2": {
+     "exact": "193/250",
+     "decimal": 0.772
+    }
+   }
+  },
+  {
+   "case": "cvat-ai/cvat",
+   "group": "never wrong",
+   "arrivals": 996,
+   "rules": 33,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "deepspeedai/DeepSpeed",
+   "group": "quiet",
+   "arrivals": 860,
+   "rules": 44,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "discourse/discourse",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 3,
+   "year": {
+    "exact": "17/2000",
+    "decimal": 0.0085
+   },
+   "room": {
+    "1": {
+     "exact": "17/1500",
+     "decimal": 0.011333
+    },
+    "2": {
+     "exact": "17/1000",
+     "decimal": 0.017
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [1,1,2],
+     "folder": [1,1,2],
+     "untouched": [1,1,3]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,1]
+   },
+   "beyond": {
+    "1": {
+     "exact": "7/750",
+     "decimal": 0.009333
+    },
+    "2": {
+     "exact": "7/500",
+     "decimal": 0.014
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "11/1500",
+     "decimal": 0.007333
+    },
+    "2": {
+     "exact": "11/1000",
+     "decimal": 0.011
+    }
+   }
+  },
+  {
+   "case": "dotnet/aspnetcore",
+   "group": "moving",
+   "arrivals": 1925,
+   "rules": 34,
+   "year": {
+    "exact": "128/1925",
+    "decimal": 0.066494
+   },
+   "room": {
+    "1": {
+     "exact": "55/722",
+     "decimal": 0.076177
+    },
+    "2": {
+     "exact": "80/963",
+     "decimal": 0.083074
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "18/481",
+     "decimal": 0.037422
+    },
+    "2": {
+     "exact": "45/962",
+     "decimal": 0.046778
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "22/481",
+     "decimal": 0.045738
+    },
+    "2": {
+     "exact": "28/481",
+     "decimal": 0.058212
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [13,12,11],
+     "folder": [15,15,13],
+     "untouched": [24,25,24]
+    },
+    "2": {
+     "climbs": [32,26,27],
+     "folder": [35,31,35],
+     "untouched": [61,61,70]
+    }
+   },
+   "repeats": {
+    "1": [11,9,9],
+    "2": [27,19,22]
+   },
+   "beyond": {
+    "1": {
+     "exact": "97/1444",
+     "decimal": 0.067175
+    },
+    "2": {
+     "exact": "20/321",
+     "decimal": 0.062305
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "125/1444",
+     "decimal": 0.086565
+    },
+    "2": {
+     "exact": "82/963",
+     "decimal": 0.085151
+    }
+   }
+  },
+  {
+   "case": "envoyproxy/envoy",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 312,
+   "year": {
+    "exact": "19/1000",
+    "decimal": 0.019
+   },
+   "room": {
+    "1": {
+     "exact": "1/50",
+     "decimal": 0.02
+    },
+    "2": {
+     "exact": "21/1000",
+     "decimal": 0.021
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "3/200",
+     "decimal": 0.015
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "27/500",
+     "decimal": 0.054
+    },
+    "2": {
+     "exact": "7/125",
+     "decimal": 0.056
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [14,13,11],
+     "folder": [14,13,9],
+     "untouched": [25,25,21]
+    },
+    "2": {
+     "climbs": [28,28,27],
+     "folder": [27,28,25],
+     "untouched": [53,54,51]
+    }
+   },
+   "repeats": {
+    "1": [6,5,2],
+    "2": [10,8,8]
+   },
+   "beyond": {
+    "1": {
+     "exact": "13/750",
+     "decimal": 0.017333
+    },
+    "2": {
+     "exact": "1/50",
+     "decimal": 0.02
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "77/750",
+     "decimal": 0.102667
+    },
+    "2": {
+     "exact": "1/8",
+     "decimal": 0.125
+    }
+   }
+  },
+  {
+   "case": "ethereum/go-ethereum",
+   "group": "quiet",
+   "arrivals": 1020,
+   "rules": 30,
+   "year": {
+    "exact": "1/510",
+    "decimal": 0.001961
+   },
+   "room": {
+    "1": {
+     "exact": "2/765",
+     "decimal": 0.002614
+    },
+    "2": {
+     "exact": "1/255",
+     "decimal": 0.003922
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/255",
+     "decimal": 0.003922
+    },
+    "2": {
+     "exact": "1/510",
+     "decimal": 0.001961
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [1,1,1],
+     "folder": [1,1,1],
+     "untouched": [1,2,2]
+    },
+    "2": {
+     "climbs": [1,1,1],
+     "folder": [1,1,1],
+     "untouched": [1,3,2]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "2/765",
+     "decimal": 0.002614
+    },
+    "2": {
+     "exact": "1/255",
+     "decimal": 0.003922
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "38/765",
+     "decimal": 0.049673
+    },
+    "2": {
+     "exact": "37/510",
+     "decimal": 0.072549
+    }
+   }
+  },
+  {
+   "case": "firecrawl/firecrawl",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 49,
+   "year": {
+    "exact": "1/250",
+    "decimal": 0.004
+   },
+   "room": {
+    "1": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "2": {
+     "exact": "1/200",
+     "decimal": 0.005
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/250",
+     "decimal": 0.004
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "1/125",
+     "decimal": 0.008
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [1,3,4],
+     "folder": [1,3,3],
+     "untouched": [4,3,4]
+    },
+    "2": {
+     "climbs": [2,6,6],
+     "folder": [2,4,5],
+     "untouched": [6,6,9]
+    }
+   },
+   "repeats": {
+    "1": [0,1,2],
+    "2": [1,4,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/300",
+     "decimal": 0.003333
+    },
+    "2": {
+     "exact": "1/250",
+     "decimal": 0.004
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "3/125",
+     "decimal": 0.024
+    },
+    "2": {
+     "exact": "33/1000",
+     "decimal": 0.033
+    }
+   }
+  },
+  {
+   "case": "flutter/flutter",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 19,
+   "year": {
+    "exact": "21/1000",
+    "decimal": 0.021
+   },
+   "room": {
+    "1": {
+     "exact": "7/250",
+     "decimal": 0.028
+    },
+    "2": {
+     "exact": "9/250",
+     "decimal": 0.036
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/125",
+     "decimal": 0.008
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "3/125",
+     "decimal": 0.024
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [1,1,2],
+     "folder": [1,1,2],
+     "untouched": [1,1,2]
+    },
+    "2": {
+     "climbs": [11,10,12],
+     "folder": [11,9,11],
+     "untouched": [16,11,19]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [5,5,6]
+   },
+   "beyond": {
+    "1": {
+     "exact": "9/500",
+     "decimal": 0.018
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/50",
+     "decimal": 0.02
+    },
+    "2": {
+     "exact": "9/500",
+     "decimal": 0.018
+    }
+   }
+  },
+  {
+   "case": "frappe/erpnext",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 15,
+   "year": {
+    "exact": "9/1000",
+    "decimal": 0.009
+   },
+   "room": {
+    "1": {
+     "exact": "1/100",
+     "decimal": 0.01
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/200",
+     "decimal": 0.005
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "13/1000",
+     "decimal": 0.013
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [4,5,5],
+     "folder": [4,5,5],
+     "untouched": [7,10,10]
+    },
+    "2": {
+     "climbs": [11,7,9],
+     "folder": [11,7,10],
+     "untouched": [30,29,34]
+    }
+   },
+   "repeats": {
+    "1": [1,2,2],
+    "2": [6,3,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/100",
+     "decimal": 0.01
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "107/1500",
+     "decimal": 0.071333
+    },
+    "2": {
+     "exact": "39/500",
+     "decimal": 0.078
+    }
+   }
+  },
+  {
+   "case": "freeCodeCamp/freeCodeCamp",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 15,
+   "year": {
+    "exact": "89/200",
+    "decimal": 0.445
+   },
+   "room": {
+    "1": {
+     "exact": "653/1500",
+     "decimal": 0.435333
+    },
+    "2": {
+     "exact": "451/1000",
+     "decimal": 0.451
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "233/500",
+     "decimal": 0.466
+    },
+    "2": {
+     "exact": "431/1000",
+     "decimal": 0.431
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "239/500",
+     "decimal": 0.478
+    },
+    "2": {
+     "exact": "11/25",
+     "decimal": 0.44
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [122,119,124],
+     "folder": [72,36,50],
+     "untouched": [197,203,191]
+    },
+    "2": {
+     "climbs": [215,217,223],
+     "folder": [106,58,74],
+     "untouched": [432,434,413]
+    }
+   },
+   "repeats": {
+    "1": [120,117,122],
+    "2": [213,215,221]
+   },
+   "beyond": {
+    "1": {
+     "exact": "24/125",
+     "decimal": 0.192
+    },
+    "2": {
+     "exact": "129/500",
+     "decimal": 0.258
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "719/1500",
+     "decimal": 0.479333
+    },
+    "2": {
+     "exact": "109/250",
+     "decimal": 0.436
+    }
+   }
+  },
+  {
+   "case": "getsentry/sentry",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 535,
+   "year": {
+    "exact": "17/250",
+    "decimal": 0.068
+   },
+   "room": {
+    "1": {
+     "exact": "11/125",
+     "decimal": 0.088
+    },
+    "2": {
+     "exact": "9/100",
+     "decimal": 0.09
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "17/500",
+     "decimal": 0.034
+    },
+    "2": {
+     "exact": "6/125",
+     "decimal": 0.048
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "57/500",
+     "decimal": 0.114
+    },
+    "2": {
+     "exact": "81/500",
+     "decimal": 0.162
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [30,22,29],
+     "folder": [41,24,32],
+     "untouched": [31,29,32]
+    },
+    "2": {
+     "climbs": [88,66,87],
+     "folder": [98,70,88],
+     "untouched": [118,104,116]
+    }
+   },
+   "repeats": {
+    "1": [14,10,15],
+    "2": [59,39,58]
+   },
+   "beyond": {
+    "1": {
+     "exact": "11/125",
+     "decimal": 0.088
+    },
+    "2": {
+     "exact": "9/100",
+     "decimal": 0.09
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "239/1500",
+     "decimal": 0.159333
+    },
+    "2": {
+     "exact": "97/500",
+     "decimal": 0.194
+    }
+   }
+  },
+  {
+   "case": "ggml-org/llama.cpp",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 105,
+   "year": {
+    "exact": "31/1000",
+    "decimal": 0.031
+   },
+   "room": {
+    "1": {
+     "exact": "13/500",
+     "decimal": 0.026
+    },
+    "2": {
+     "exact": "3/250",
+     "decimal": 0.012
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "23/500",
+     "decimal": 0.046
+    },
+    "2": {
+     "exact": "1/20",
+     "decimal": 0.05
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "13/100",
+     "decimal": 0.13
+    },
+    "2": {
+     "exact": "27/250",
+     "decimal": 0.108
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [36,25,30],
+     "folder": [33,28,30],
+     "untouched": [82,73,68]
+    },
+    "2": {
+     "climbs": [58,44,48],
+     "folder": [61,51,51],
+     "untouched": [233,240,225]
+    }
+   },
+   "repeats": {
+    "1": [15,8,12],
+    "2": [33,20,27]
+   },
+   "beyond": {
+    "1": {
+     "exact": "13/500",
+     "decimal": 0.026
+    },
+    "2": {
+     "exact": "3/250",
+     "decimal": 0.012
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "31/50",
+     "decimal": 0.62
+    },
+    "2": {
+     "exact": "649/1000",
+     "decimal": 0.649
+    }
+   }
+  },
+  {
+   "case": "ghostty-org/ghostty",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 59,
+   "year": {
+    "exact": "3/1000",
+    "decimal": 0.003
+   },
+   "room": {
+    "1": {
+     "exact": "1/750",
+     "decimal": 0.001333
+    },
+    "2": {
+     "exact": "1/500",
+     "decimal": 0.002
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "11/1000",
+     "decimal": 0.011
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,6,2],
+     "folder": [0,5,2],
+     "untouched": [0,3,2]
+    },
+    "2": {
+     "climbs": [3,8,4],
+     "folder": [3,7,4],
+     "untouched": [3,5,4]
+    }
+   },
+   "repeats": {
+    "1": [0,2,0],
+    "2": [0,2,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "21/1000",
+     "decimal": 0.021
+    }
+   }
+  },
+  {
+   "case": "goauthentik/authentik",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 39,
+   "year": {
+    "exact": "13/2000",
+    "decimal": 0.0065
+   },
+   "room": {
+    "1": {
+     "exact": "7/750",
+     "decimal": 0.009333
+    },
+    "2": {
+     "exact": "3/250",
+     "decimal": 0.012
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "-1/500",
+     "decimal": -0.002
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "3/250",
+     "decimal": 0.012
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,2,4],
+     "folder": [3,3,5],
+     "untouched": [9,7,10]
+    },
+    "2": {
+     "climbs": [7,5,8],
+     "folder": [10,7,11],
+     "untouched": [27,17,28]
+    }
+   },
+   "repeats": {
+    "1": [1,0,1],
+    "2": [3,1,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "17/250",
+     "decimal": 0.068
+    },
+    "2": {
+     "exact": "2/25",
+     "decimal": 0.08
+    }
+   }
+  },
+  {
+   "case": "godotengine/godot",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 192,
+   "year": {
+    "exact": "7/500",
+    "decimal": 0.014
+   },
+   "room": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "13/1000",
+     "decimal": 0.013
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "7/500",
+     "decimal": 0.014
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "19/250",
+     "decimal": 0.076
+    },
+    "2": {
+     "exact": "33/500",
+     "decimal": 0.066
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [19,20,22],
+     "folder": [19,20,22],
+     "untouched": [51,54,56]
+    },
+    "2": {
+     "climbs": [36,38,36],
+     "folder": [34,39,36],
+     "untouched": [155,146,168]
+    }
+   },
+   "repeats": {
+    "1": [6,6,6],
+    "2": [14,13,12]
+   },
+   "beyond": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "13/1000",
+     "decimal": 0.013
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "257/750",
+     "decimal": 0.342667
+    },
+    "2": {
+     "exact": "17/50",
+     "decimal": 0.34
+    }
+   }
+  },
+  {
+   "case": "google-gemini/gemini-cli",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 10,
+   "year": {
+    "exact": "19/2000",
+    "decimal": 0.0095
+   },
+   "room": {
+    "1": {
+     "exact": "19/1500",
+     "decimal": 0.012667
+    },
+    "2": {
+     "exact": "17/1000",
+     "decimal": 0.017
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "7/500",
+     "decimal": 0.014
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [21,2,9],
+     "folder": [8,2,9],
+     "untouched": [3,2,4]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [18,1,6]
+   },
+   "beyond": {
+    "1": {
+     "exact": "19/1500",
+     "decimal": 0.012667
+    },
+    "2": {
+     "exact": "17/1000",
+     "decimal": 0.017
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "11/300",
+     "decimal": 0.036667
+    },
+    "2": {
+     "exact": "59/1000",
+     "decimal": 0.059
+    }
+   }
+  },
+  {
+   "case": "google/comprehensive-rust",
+   "group": "never wrong",
+   "arrivals": 284,
+   "rules": 33,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "googleapis/mcp-toolbox",
+   "group": "moving",
+   "arrivals": 1347,
+   "rules": 11,
+   "year": {
+    "exact": "29/449",
+    "decimal": 0.064588
+   },
+   "room": {
+    "1": {
+     "exact": "23/337",
+     "decimal": 0.068249
+    },
+    "2": {
+     "exact": "49/674",
+     "decimal": 0.0727
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "5/336",
+     "decimal": 0.014881
+    },
+    "2": {
+     "exact": "25/673",
+     "decimal": 0.037147
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/21",
+     "decimal": 0.047619
+    },
+    "2": {
+     "exact": "46/673",
+     "decimal": 0.068351
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [23,11,10],
+     "folder": [23,11,10],
+     "untouched": [84,97,85]
+    },
+    "2": {
+     "climbs": [37,26,24],
+     "folder": [37,27,27],
+     "untouched": [257,273,257]
+    }
+   },
+   "repeats": {
+    "1": [17,4,3],
+    "2": [27,14,12]
+   },
+   "beyond": {
+    "1": {
+     "exact": "23/337",
+     "decimal": 0.068249
+    },
+    "2": {
+     "exact": "49/674",
+     "decimal": 0.0727
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "302/337",
+     "decimal": 0.896142
+    },
+    "2": {
+     "exact": "599/674",
+     "decimal": 0.888724
+    }
+   }
+  },
+  {
+   "case": "gradle/gradle",
+   "group": "quiet",
+   "arrivals": 1881,
+   "rules": 113,
+   "year": {
+    "exact": "10/1881",
+    "decimal": 0.005316
+   },
+   "room": {
+    "1": {
+     "exact": "9/1411",
+     "decimal": 0.006378
+    },
+    "2": {
+     "exact": "6/941",
+     "decimal": 0.006376
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/235",
+     "decimal": 0.004255
+    },
+    "2": {
+     "exact": "1/188",
+     "decimal": 0.005319
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/94",
+     "decimal": 0.010638
+    },
+    "2": {
+     "exact": "7/470",
+     "decimal": 0.014894
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,2,4],
+     "folder": [3,2,4],
+     "untouched": [3,3,5]
+    },
+    "2": {
+     "climbs": [7,6,11],
+     "folder": [6,8,10],
+     "untouched": [6,10,11]
+    }
+   },
+   "repeats": {
+    "1": [1,0,1],
+    "2": [2,2,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "2/1411",
+     "decimal": 0.001417
+    },
+    "2": {
+     "exact": "-1/941",
+     "decimal": -0.001063
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "31/1411",
+     "decimal": 0.02197
+    },
+    "2": {
+     "exact": "30/941",
+     "decimal": 0.031881
+    }
+   }
+  },
+  {
+   "case": "gravitational/teleport",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 17,
+   "year": {
+    "exact": "1/400",
+    "decimal": 0.0025
+   },
+   "room": {
+    "1": {
+     "exact": "1/300",
+     "decimal": 0.003333
+    },
+    "2": {
+     "exact": "1/200",
+     "decimal": 0.005
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/250",
+     "decimal": 0.004
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [1,1,1],
+     "folder": [1,1,1],
+     "untouched": [2,4,3]
+    },
+    "2": {
+     "climbs": [2,2,2],
+     "folder": [2,2,2],
+     "untouched": [7,8,8]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/300",
+     "decimal": 0.003333
+    },
+    "2": {
+     "exact": "1/200",
+     "decimal": 0.005
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "23/1500",
+     "decimal": 0.015333
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   }
+  },
+  {
+   "case": "hashicorp/terraform",
+   "group": "never wrong",
+   "arrivals": 996,
+   "rules": 11,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "hoppscotch/hoppscotch",
+   "group": "never wrong",
+   "arrivals": 242,
+   "rules": 14,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "invoke-ai/InvokeAI",
+   "group": "moving",
+   "arrivals": 1060,
+   "rules": 18,
+   "year": {
+    "exact": "113/530",
+    "decimal": 0.213208
+   },
+   "room": {
+    "1": {
+     "exact": "61/265",
+     "decimal": 0.230189
+    },
+    "2": {
+     "exact": "117/530",
+     "decimal": 0.220755
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "51/265",
+     "decimal": 0.192453
+    },
+    "2": {
+     "exact": "127/530",
+     "decimal": 0.239623
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "63/265",
+     "decimal": 0.237736
+    },
+    "2": {
+     "exact": "74/265",
+     "decimal": 0.279245
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [34,27,27],
+     "folder": [47,36,39],
+     "untouched": [115,108,100]
+    },
+    "2": {
+     "climbs": [78,69,68],
+     "folder": [92,72,72],
+     "untouched": [210,197,184]
+    }
+   },
+   "repeats": {
+    "1": [30,22,23],
+    "2": [74,64,64]
+   },
+   "beyond": {
+    "1": {
+     "exact": "61/265",
+     "decimal": 0.230189
+    },
+    "2": {
+     "exact": "117/530",
+     "decimal": 0.220755
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "137/265",
+     "decimal": 0.516981
+    },
+    "2": {
+     "exact": "61/106",
+     "decimal": 0.575472
+    }
+   }
+  },
+  {
+   "case": "istio/istio",
+   "group": "quiet",
+   "arrivals": 1441,
+   "rules": 68,
+   "year": {
+    "exact": "13/1441",
+    "decimal": 0.009022
+   },
+   "room": {
+    "1": {
+     "exact": "13/1081",
+     "decimal": 0.012026
+    },
+    "2": {
+     "exact": "13/721",
+     "decimal": 0.018031
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "13/1081",
+     "decimal": 0.012026
+    },
+    "2": {
+     "exact": "13/721",
+     "decimal": 0.018031
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "18/1081",
+     "decimal": 0.016651
+    },
+    "2": {
+     "exact": "18/721",
+     "decimal": 0.024965
+    }
+   }
+  },
+  {
+   "case": "juspay/hyperswitch",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 170,
+   "year": {
+    "exact": "47/2000",
+    "decimal": 0.0235
+   },
+   "room": {
+    "1": {
+     "exact": "47/1500",
+     "decimal": 0.031333
+    },
+    "2": {
+     "exact": "47/1000",
+     "decimal": 0.047
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [3,3,1],
+     "folder": [3,3,1],
+     "untouched": [4,5,3]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "4/375",
+     "decimal": 0.010667
+    },
+    "2": {
+     "exact": "13/1000",
+     "decimal": 0.013
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/125",
+     "decimal": 0.008
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   }
+  },
+  {
+   "case": "keycloak/keycloak",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 18,
+   "year": {
+    "exact": "23/2000",
+    "decimal": 0.0115
+   },
+   "room": {
+    "1": {
+     "exact": "23/1500",
+     "decimal": 0.015333
+    },
+    "2": {
+     "exact": "17/1000",
+     "decimal": 0.017
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [2,5,3],
+     "folder": [2,5,3],
+     "untouched": [2,5,3]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [1,4,2]
+   },
+   "beyond": {
+    "1": {
+     "exact": "7/1500",
+     "decimal": 0.004667
+    },
+    "2": {
+     "exact": "1/500",
+     "decimal": 0.002
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/30",
+     "decimal": 0.033333
+    },
+    "2": {
+     "exact": "1/20",
+     "decimal": 0.05
+    }
+   }
+  },
+  {
+   "case": "llvm/llvm-project",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 117,
+   "year": {
+    "exact": "59/2000",
+    "decimal": 0.0295
+   },
+   "room": {
+    "1": {
+     "exact": "19/500",
+     "decimal": 0.038
+    },
+    "2": {
+     "exact": "17/500",
+     "decimal": 0.034
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/40",
+     "decimal": 0.025
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "9/250",
+     "decimal": 0.036
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,1,1],
+     "folder": [4,2,1],
+     "untouched": [3,2,1]
+    },
+    "2": {
+     "climbs": [21,12,24],
+     "folder": [20,16,21],
+     "untouched": [19,17,20]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [12,7,15]
+   },
+   "beyond": {
+    "1": {
+     "exact": "13/375",
+     "decimal": 0.034667
+    },
+    "2": {
+     "exact": "31/1000",
+     "decimal": 0.031
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "13/375",
+     "decimal": 0.034667
+    },
+    "2": {
+     "exact": "53/1000",
+     "decimal": 0.053
+    }
+   }
+  },
+  {
+   "case": "mattermost/mattermost",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 11,
+   "year": {
+    "exact": "23/500",
+    "decimal": 0.046
+   },
+   "room": {
+    "1": {
+     "exact": "3/50",
+     "decimal": 0.06
+    },
+    "2": {
+     "exact": "19/500",
+     "decimal": 0.038
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "2": {
+     "exact": "13/250",
+     "decimal": 0.052
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "27/500",
+     "decimal": 0.054
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,2,2],
+     "folder": [2,2,2],
+     "untouched": [2,2,2]
+    },
+    "2": {
+     "climbs": [36,23,5],
+     "folder": [8,7,5],
+     "untouched": [12,11,8]
+    }
+   },
+   "repeats": {
+    "1": [1,1,1],
+    "2": [34,21,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "13/1000",
+     "decimal": 0.013
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-43/1500",
+     "decimal": -0.028667
+    },
+    "2": {
+     "exact": "-1/250",
+     "decimal": -0.004
+    }
+   }
+  },
+  {
+   "case": "metabase/metabase",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 17,
+   "year": {
+    "exact": "11/250",
+    "decimal": 0.044
+   },
+   "room": {
+    "1": {
+     "exact": "77/1500",
+     "decimal": 0.051333
+    },
+    "2": {
+     "exact": "29/500",
+     "decimal": 0.058
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "27/1000",
+     "decimal": 0.027
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/125",
+     "decimal": 0.024
+    },
+    "2": {
+     "exact": "47/1000",
+     "decimal": 0.047
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [5,6,7],
+     "folder": [6,6,9],
+     "untouched": [8,13,15]
+    },
+    "2": {
+     "climbs": [20,21,20],
+     "folder": [22,21,29],
+     "untouched": [33,35,32]
+    }
+   },
+   "repeats": {
+    "1": [1,1,4],
+    "2": [14,13,14]
+   },
+   "beyond": {
+    "1": {
+     "exact": "4/125",
+     "decimal": 0.032
+    },
+    "2": {
+     "exact": "9/250",
+     "decimal": 0.036
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "17/300",
+     "decimal": 0.056667
+    },
+    "2": {
+     "exact": "13/200",
+     "decimal": 0.065
+    }
+   }
+  },
+  {
+   "case": "modular/modular",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 17,
+   "year": {
+    "exact": "14/125",
+    "decimal": 0.112
+   },
+   "room": {
+    "1": {
+     "exact": "37/250",
+     "decimal": 0.148
+    },
+    "2": {
+     "exact": "219/1000",
+     "decimal": 0.219
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "1/200",
+     "decimal": 0.005
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "2": {
+     "exact": "3/500",
+     "decimal": 0.006
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,2,0],
+     "folder": [3,2,0],
+     "untouched": [1,2,0]
+    },
+    "2": {
+     "climbs": [5,5,4],
+     "folder": [10,10,7],
+     "untouched": [12,10,9]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [3,3,2]
+   },
+   "beyond": {
+    "1": {
+     "exact": "37/250",
+     "decimal": 0.148
+    },
+    "2": {
+     "exact": "219/1000",
+     "decimal": 0.219
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "233/750",
+     "decimal": 0.310667
+    },
+    "2": {
+     "exact": "56/125",
+     "decimal": 0.448
+    }
+   }
+  },
+  {
+   "case": "nautechsystems/nautilus_trader",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 33,
+   "year": {
+    "exact": "1/2000",
+    "decimal": 0.0005
+   },
+   "room": {
+    "1": {
+     "exact": "1/1500",
+     "decimal": 0.000667
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [1,1,2],
+     "folder": [1,1,2],
+     "untouched": [2,2,2]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/1500",
+     "decimal": 0.000667
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "2/375",
+     "decimal": 0.005333
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   }
+  },
+  {
+   "case": "netdata/netdata",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 41,
+   "year": {
+    "exact": "3/250",
+    "decimal": 0.012
+   },
+   "room": {
+    "1": {
+     "exact": "2/125",
+     "decimal": 0.016
+    },
+    "2": {
+     "exact": "21/1000",
+     "decimal": 0.021
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/250",
+     "decimal": 0.004
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [3,2,4],
+     "folder": [3,4,4],
+     "untouched": [6,4,7]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [2,1,3]
+   },
+   "beyond": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "37/750",
+     "decimal": 0.049333
+    },
+    "2": {
+     "exact": "13/200",
+     "decimal": 0.065
+    }
+   }
+  },
+  {
+   "case": "nextcloud/server",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 79,
+   "year": {
+    "exact": "37/2000",
+    "decimal": 0.0185
+   },
+   "room": {
+    "1": {
+     "exact": "37/1500",
+     "decimal": 0.024667
+    },
+    "2": {
+     "exact": "37/1000",
+     "decimal": 0.037
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,1,1],
+     "folder": [0,1,1],
+     "untouched": [0,1,1]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "37/1500",
+     "decimal": 0.024667
+    },
+    "2": {
+     "exact": "37/1000",
+     "decimal": 0.037
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "9/500",
+     "decimal": 0.018
+    },
+    "2": {
+     "exact": "27/1000",
+     "decimal": 0.027
+    }
+   }
+  },
+  {
+   "case": "nodejs/node",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 154,
+   "year": {
+    "exact": "29/250",
+    "decimal": 0.116
+   },
+   "room": {
+    "1": {
+     "exact": "19/125",
+     "decimal": 0.152
+    },
+    "2": {
+     "exact": "99/1000",
+     "decimal": 0.099
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/125",
+     "decimal": 0.008
+    },
+    "2": {
+     "exact": "133/1000",
+     "decimal": 0.133
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "11/500",
+     "decimal": 0.022
+    },
+    "2": {
+     "exact": "19/125",
+     "decimal": 0.152
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [5,4,9],
+     "folder": [5,4,8],
+     "untouched": [4,4,5]
+    },
+    "2": {
+     "climbs": [70,85,88],
+     "folder": [24,28,26],
+     "untouched": [22,28,24]
+    }
+   },
+   "repeats": {
+    "1": [2,1,6],
+    "2": [67,82,85]
+   },
+   "beyond": {
+    "1": {
+     "exact": "8/375",
+     "decimal": 0.021333
+    },
+    "2": {
+     "exact": "7/500",
+     "decimal": 0.014
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-12/125",
+     "decimal": -0.096
+    },
+    "2": {
+     "exact": "-47/1000",
+     "decimal": -0.047
+    }
+   }
+  },
+  {
+   "case": "open-metadata/OpenMetadata",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 7,
+   "year": {
+    "exact": "109/1000",
+    "decimal": 0.109
+   },
+   "room": {
+    "1": {
+     "exact": "109/750",
+     "decimal": 0.145333
+    },
+    "2": {
+     "exact": "37/250",
+     "decimal": 0.148
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "67/1000",
+     "decimal": 0.067
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "81/1000",
+     "decimal": 0.081
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [25,39,41],
+     "folder": [26,40,43],
+     "untouched": [49,57,58]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [22,35,38]
+   },
+   "beyond": {
+    "1": {
+     "exact": "49/375",
+     "decimal": 0.130667
+    },
+    "2": {
+     "exact": "129/1000",
+     "decimal": 0.129
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "89/1500",
+     "decimal": 0.059333
+    },
+    "2": {
+     "exact": "7/125",
+     "decimal": 0.056
+    }
+   }
+  },
+  {
+   "case": "organicmaps/organicmaps",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 53,
+   "year": {
+    "exact": "9/500",
+    "decimal": 0.018
+   },
+   "room": {
+    "1": {
+     "exact": "7/300",
+     "decimal": 0.023333
+    },
+    "2": {
+     "exact": "3/100",
+     "decimal": 0.03
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "3/500",
+     "decimal": 0.006
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,3,3],
+     "folder": [3,3,3],
+     "untouched": [3,4,4]
+    },
+    "2": {
+     "climbs": [9,7,8],
+     "folder": [9,7,8],
+     "untouched": [46,45,41]
+    }
+   },
+   "repeats": {
+    "1": [1,1,1],
+    "2": [5,3,4]
+   },
+   "beyond": {
+    "1": {
+     "exact": "7/300",
+     "decimal": 0.023333
+    },
+    "2": {
+     "exact": "2/125",
+     "decimal": 0.016
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "34/375",
+     "decimal": 0.090667
+    },
+    "2": {
+     "exact": "73/1000",
+     "decimal": 0.073
+    }
+   }
+  },
+  {
+   "case": "oxc-project/oxc",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 18,
+   "year": {
+    "exact": "9/200",
+    "decimal": 0.045
+   },
+   "room": {
+    "1": {
+     "exact": "22/375",
+     "decimal": 0.058667
+    },
+    "2": {
+     "exact": "27/500",
+     "decimal": 0.054
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "7/200",
+     "decimal": 0.035
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/100",
+     "decimal": 0.01
+    },
+    "2": {
+     "exact": "73/1000",
+     "decimal": 0.073
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,2,2],
+     "folder": [2,2,2],
+     "untouched": [4,2,3]
+    },
+    "2": {
+     "climbs": [35,34,44],
+     "folder": [37,37,44],
+     "untouched": [52,52,62]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [29,28,38]
+   },
+   "beyond": {
+    "1": {
+     "exact": "22/375",
+     "decimal": 0.058667
+    },
+    "2": {
+     "exact": "27/500",
+     "decimal": 0.054
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "221/750",
+     "decimal": 0.294667
+    },
+    "2": {
+     "exact": "409/1000",
+     "decimal": 0.409
+    }
+   }
+  },
+  {
+   "case": "php/php-src",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 67,
+   "year": {
+    "exact": "1/200",
+    "decimal": 0.005
+   },
+   "room": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/125",
+     "decimal": 0.008
+    },
+    "2": {
+     "exact": "3/125",
+     "decimal": 0.024
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,1,1],
+     "folder": [3,1,1],
+     "untouched": [3,1,2]
+    },
+    "2": {
+     "climbs": [12,12,11],
+     "folder": [12,12,12],
+     "untouched": [29,29,36]
+    }
+   },
+   "repeats": {
+    "1": [1,0,0],
+    "2": [8,8,7]
+   },
+   "beyond": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "17/125",
+     "decimal": 0.136
+    },
+    "2": {
+     "exact": "33/200",
+     "decimal": 0.165
+    }
+   }
+  },
+  {
+   "case": "prometheus/prometheus",
+   "group": "moving",
+   "arrivals": 1444,
+   "rules": 12,
+   "year": {
+    "exact": "67/1444",
+    "decimal": 0.046399
+   },
+   "room": {
+    "1": {
+     "exact": "9/361",
+     "decimal": 0.024931
+    },
+    "2": {
+     "exact": "6/361",
+     "decimal": 0.01662
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "36/361",
+     "decimal": 0.099723
+    },
+    "2": {
+     "exact": "23/361",
+     "decimal": 0.063712
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "58/361",
+     "decimal": 0.160665
+    },
+    "2": {
+     "exact": "2/19",
+     "decimal": 0.105263
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [33,26,28],
+     "folder": [30,26,27],
+     "untouched": [136,124,129]
+    },
+    "2": {
+     "climbs": [47,34,44],
+     "folder": [47,40,39],
+     "untouched": [325,308,311]
+    }
+   },
+   "repeats": {
+    "1": [19,15,17],
+    "2": [28,17,25]
+   },
+   "beyond": {
+    "1": {
+     "exact": "22/1083",
+     "decimal": 0.020314
+    },
+    "2": {
+     "exact": "1/722",
+     "decimal": 0.001385
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1040/1083",
+     "decimal": 0.960295
+    },
+    "2": {
+     "exact": "352/361",
+     "decimal": 0.975069
+    }
+   }
+  },
+  {
+   "case": "promptfoo/promptfoo",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 41,
+   "year": {
+    "exact": "13/125",
+    "decimal": 0.104
+   },
+   "room": {
+    "1": {
+     "exact": "89/750",
+     "decimal": 0.118667
+    },
+    "2": {
+     "exact": "13/200",
+     "decimal": 0.065
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "37/500",
+     "decimal": 0.074
+    },
+    "2": {
+     "exact": "143/1000",
+     "decimal": 0.143
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "4/25",
+     "decimal": 0.16
+    },
+    "2": {
+     "exact": "221/1000",
+     "decimal": 0.221
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [48,42,42],
+     "folder": [49,47,44],
+     "untouched": [80,76,83]
+    },
+    "2": {
+     "climbs": [123,115,120],
+     "folder": [139,117,137],
+     "untouched": [251,279,274]
+    }
+   },
+   "repeats": {
+    "1": [35,29,28],
+    "2": [106,97,100]
+   },
+   "beyond": {
+    "1": {
+     "exact": "89/750",
+     "decimal": 0.118667
+    },
+    "2": {
+     "exact": "13/200",
+     "decimal": 0.065
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "233/375",
+     "decimal": 0.621333
+    },
+    "2": {
+     "exact": "709/1000",
+     "decimal": 0.709
+    }
+   }
+  },
+  {
+   "case": "python/cpython",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 351,
+   "year": {
+    "exact": "311/2000",
+    "decimal": 0.1555
+   },
+   "room": {
+    "1": {
+     "exact": "49/300",
+     "decimal": 0.163333
+    },
+    "2": {
+     "exact": "163/1000",
+     "decimal": 0.163
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "33/250",
+     "decimal": 0.132
+    },
+    "2": {
+     "exact": "1/8",
+     "decimal": 0.125
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "23/125",
+     "decimal": 0.184
+    },
+    "2": {
+     "exact": "7/40",
+     "decimal": 0.175
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [35,47,47],
+     "folder": [30,44,35],
+     "untouched": [26,29,29]
+    },
+    "2": {
+     "climbs": [82,104,93],
+     "folder": [106,100,100],
+     "untouched": [52,53,57]
+    }
+   },
+   "repeats": {
+    "1": [20,29,27],
+    "2": [50,69,63]
+   },
+   "beyond": {
+    "1": {
+     "exact": "13/750",
+     "decimal": 0.017333
+    },
+    "2": {
+     "exact": "21/1000",
+     "decimal": 0.021
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-49/500",
+     "decimal": -0.098
+    },
+    "2": {
+     "exact": "-23/250",
+     "decimal": -0.092
+    }
+   }
+  },
+  {
+   "case": "reactos/reactos",
+   "group": "never wrong",
+   "arrivals": 2000,
+   "rules": 182,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "scalar/scalar",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 39,
+   "year": {
+    "exact": "111/500",
+    "decimal": 0.222
+   },
+   "room": {
+    "1": {
+     "exact": "73/250",
+     "decimal": 0.292
+    },
+    "2": {
+     "exact": "347/1000",
+     "decimal": 0.347
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "97/1000",
+     "decimal": 0.097
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "9/500",
+     "decimal": 0.018
+    },
+    "2": {
+     "exact": "67/500",
+     "decimal": 0.134
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [5,5,3],
+     "folder": [5,5,3],
+     "untouched": [7,8,8]
+    },
+    "2": {
+     "climbs": [72,70,63],
+     "folder": [69,75,58],
+     "untouched": [112,114,107]
+    }
+   },
+   "repeats": {
+    "1": [4,4,2],
+    "2": [62,59,53]
+   },
+   "beyond": {
+    "1": {
+     "exact": "173/750",
+     "decimal": 0.230667
+    },
+    "2": {
+     "exact": "33/125",
+     "decimal": 0.264
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "89/250",
+     "decimal": 0.356
+    },
+    "2": {
+     "exact": "233/500",
+     "decimal": 0.466
+    }
+   }
+  },
+  {
+   "case": "servo/servo",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 22,
+   "year": {
+    "exact": "3/2000",
+    "decimal": 0.0015
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "7/500",
+     "decimal": 0.014
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [6,2,2],
+     "folder": [3,2,2],
+     "untouched": [8,8,7]
+    },
+    "2": {
+     "climbs": [7,3,2],
+     "folder": [3,3,2],
+     "untouched": [10,13,12]
+    }
+   },
+   "repeats": {
+    "1": [3,1,1],
+    "2": [4,2,1]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "11/1500",
+     "decimal": 0.007333
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   }
+  },
+  {
+   "case": "sgl-project/sglang",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 53,
+   "year": {
+    "exact": "313/2000",
+    "decimal": 0.1565
+   },
+   "room": {
+    "1": {
+     "exact": "19/100",
+     "decimal": 0.19
+    },
+    "2": {
+     "exact": "199/1000",
+     "decimal": 0.199
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "7/125",
+     "decimal": 0.056
+    },
+    "2": {
+     "exact": "57/500",
+     "decimal": 0.114
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "33/250",
+     "decimal": 0.132
+    },
+    "2": {
+     "exact": "211/1000",
+     "decimal": 0.211
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [36,35,36],
+     "folder": [35,31,31],
+     "untouched": [74,60,61]
+    },
+    "2": {
+     "climbs": [111,109,111],
+     "folder": [93,91,97],
+     "untouched": [196,194,179]
+    }
+   },
+   "repeats": {
+    "1": [15,11,13],
+    "2": [65,57,61]
+   },
+   "beyond": {
+    "1": {
+     "exact": "69/500",
+     "decimal": 0.138
+    },
+    "2": {
+     "exact": "151/1000",
+     "decimal": 0.151
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "23/100",
+     "decimal": 0.23
+    },
+    "2": {
+     "exact": "241/1000",
+     "decimal": 0.241
+    }
+   }
+  },
+  {
+   "case": "storybookjs/storybook",
+   "group": "never wrong",
+   "arrivals": 310,
+   "rules": 1,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "streamlit/streamlit",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 6,
+   "year": {
+    "exact": "1/500",
+    "decimal": 0.002
+   },
+   "room": {
+    "1": {
+     "exact": "1/375",
+     "decimal": 0.002667
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "1/250",
+     "decimal": 0.004
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [2,2,1],
+     "folder": [2,2,1],
+     "untouched": [2,2,1]
+    },
+    "2": {
+     "climbs": [5,5,5],
+     "folder": [11,10,13],
+     "untouched": [7,4,6]
+    }
+   },
+   "repeats": {
+    "1": [1,1,0],
+    "2": [3,3,3]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "23/1500",
+     "decimal": 0.015333
+    },
+    "2": {
+     "exact": "11/500",
+     "decimal": 0.022
+    }
+   }
+  },
+  {
+   "case": "supabase/supabase",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 16,
+   "year": {
+    "exact": "69/2000",
+    "decimal": 0.0345
+   },
+   "room": {
+    "1": {
+     "exact": "23/500",
+     "decimal": 0.046
+    },
+    "2": {
+     "exact": "11/250",
+     "decimal": 0.044
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "2": {
+     "exact": "27/1000",
+     "decimal": 0.027
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/50",
+     "decimal": 0.02
+    },
+    "2": {
+     "exact": "41/1000",
+     "decimal": 0.041
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [4,2,2],
+     "folder": [4,3,2],
+     "untouched": [5,3,2]
+    },
+    "2": {
+     "climbs": [18,12,16],
+     "folder": [18,13,16],
+     "untouched": [29,21,26]
+    }
+   },
+   "repeats": {
+    "1": [1,0,1],
+    "2": [13,7,12]
+   },
+   "beyond": {
+    "1": {
+     "exact": "1/25",
+     "decimal": 0.04
+    },
+    "2": {
+     "exact": "11/250",
+     "decimal": 0.044
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "68/375",
+     "decimal": 0.181333
+    },
+    "2": {
+     "exact": "253/1000",
+     "decimal": 0.253
+    }
+   }
+  },
+  {
+   "case": "surrealdb/surrealdb",
+   "group": "moving",
+   "arrivals": 1724,
+   "rules": 22,
+   "year": {
+    "exact": "47/1724",
+    "decimal": 0.027262
+   },
+   "room": {
+    "1": {
+     "exact": "46/1293",
+     "decimal": 0.035576
+    },
+    "2": {
+     "exact": "16/431",
+     "decimal": 0.037123
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "5/431",
+     "decimal": 0.011601
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "7/431",
+     "decimal": 0.016241
+    },
+    "2": {
+     "exact": "11/431",
+     "decimal": 0.025522
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,3,2],
+     "folder": [3,5,2],
+     "untouched": [33,27,17]
+    },
+    "2": {
+     "climbs": [9,9,10],
+     "folder": [50,32,46],
+     "untouched": [47,41,36]
+    }
+   },
+   "repeats": {
+    "1": [1,1,0],
+    "2": [6,6,7]
+   },
+   "beyond": {
+    "1": {
+     "exact": "13/431",
+     "decimal": 0.030162
+    },
+    "2": {
+     "exact": "14/431",
+     "decimal": 0.032483
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "4/431",
+     "decimal": 0.009281
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "swiftlang/swift",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 273,
+   "year": {
+    "exact": "67/1000",
+    "decimal": 0.067
+   },
+   "room": {
+    "1": {
+     "exact": "13/250",
+     "decimal": 0.052
+    },
+    "2": {
+     "exact": "-49/1000",
+     "decimal": -0.049
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "49/500",
+     "decimal": 0.098
+    },
+    "2": {
+     "exact": "169/1000",
+     "decimal": 0.169
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "14/125",
+     "decimal": 0.112
+    },
+    "2": {
+     "exact": "61/200",
+     "decimal": 0.305
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [23,25,35],
+     "folder": [22,24,34],
+     "untouched": [32,31,41]
+    },
+    "2": {
+     "climbs": [140,156,155],
+     "folder": [94,103,102],
+     "untouched": [102,110,106]
+    }
+   },
+   "repeats": {
+    "1": [21,22,32],
+    "2": [119,131,130]
+   },
+   "beyond": {
+    "1": {
+     "exact": "-17/500",
+     "decimal": -0.034
+    },
+    "2": {
+     "exact": "-9/125",
+     "decimal": -0.072
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "-7/300",
+     "decimal": -0.023333
+    },
+    "2": {
+     "exact": "67/1000",
+     "decimal": 0.067
+    }
+   }
+  },
+  {
+   "case": "symfony/symfony",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 41,
+   "year": {
+    "exact": "3/2000",
+    "decimal": 0.0015
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/250",
+     "decimal": 0.012
+    },
+    "2": {
+     "exact": "3/500",
+     "decimal": 0.006
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [4,4,3],
+     "folder": [6,10,3],
+     "untouched": [13,11,8]
+    },
+    "2": {
+     "climbs": [4,4,3],
+     "folder": [6,10,3],
+     "untouched": [16,14,12]
+    }
+   },
+   "repeats": {
+    "1": [3,3,2],
+    "2": [3,3,2]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "13/500",
+     "decimal": 0.026
+    },
+    "2": {
+     "exact": "33/1000",
+     "decimal": 0.033
+    }
+   }
+  },
+  {
+   "case": "temporalio/temporal",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 1,
+   "year": {
+    "exact": "117/2000",
+    "decimal": 0.0585
+   },
+   "room": {
+    "1": {
+     "exact": "107/1500",
+     "decimal": 0.071333
+    },
+    "2": {
+     "exact": "77/1000",
+     "decimal": 0.077
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "23/500",
+     "decimal": 0.046
+    },
+    "2": {
+     "exact": "6/125",
+     "decimal": 0.048
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "53/500",
+     "decimal": 0.106
+    },
+    "2": {
+     "exact": "93/1000",
+     "decimal": 0.093
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [25,20,26],
+     "folder": [26,22,28],
+     "untouched": [51,56,60]
+    },
+    "2": {
+     "climbs": [48,49,41],
+     "folder": [58,45,49],
+     "untouched": [284,297,325]
+    }
+   },
+   "repeats": {
+    "1": [17,13,18],
+    "2": [40,40,33]
+   },
+   "beyond": {
+    "1": {
+     "exact": "101/1500",
+     "decimal": 0.067333
+    },
+    "2": {
+     "exact": "3/50",
+     "decimal": 0.06
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "677/750",
+     "decimal": 0.902667
+    },
+    "2": {
+     "exact": "223/250",
+     "decimal": 0.892
+    }
+   }
+  },
+  {
+   "case": "termux/termux-packages",
+   "group": "quiet",
+   "arrivals": 2000,
+   "rules": 126,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "2": {
+     "exact": "3/1000",
+     "decimal": 0.003
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,2,3],
+     "folder": [3,2,3],
+     "untouched": [4,2,5]
+    },
+    "2": {
+     "climbs": [3,2,3],
+     "folder": [3,2,3],
+     "untouched": [7,7,9]
+    }
+   },
+   "repeats": {
+    "1": [1,0,1],
+    "2": [1,0,1]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "1/100",
+     "decimal": 0.01
+    },
+    "2": {
+     "exact": "9/1000",
+     "decimal": 0.009
+    }
+   }
+  },
+  {
+   "case": "tikv/tikv",
+   "group": "never wrong",
+   "arrivals": 228,
+   "rules": 21,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "tldr-pages/tldr",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 46,
+   "year": {
+    "exact": "9/500",
+    "decimal": 0.018
+   },
+   "room": {
+    "1": {
+     "exact": "7/300",
+     "decimal": 0.023333
+    },
+    "2": {
+     "exact": "7/250",
+     "decimal": 0.028
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "2": {
+     "exact": "3/250",
+     "decimal": 0.012
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/50",
+     "decimal": 0.02
+    },
+    "2": {
+     "exact": "7/250",
+     "decimal": 0.028
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [6,4,4],
+     "folder": [8,6,5],
+     "untouched": [35,37,31]
+    },
+    "2": {
+     "climbs": [19,15,13],
+     "folder": [17,15,17],
+     "untouched": [82,74,77]
+    }
+   },
+   "repeats": {
+    "1": [2,0,0],
+    "2": [10,8,5]
+   },
+   "beyond": {
+    "1": {
+     "exact": "7/300",
+     "decimal": 0.023333
+    },
+    "2": {
+     "exact": "7/250",
+     "decimal": 0.028
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "21/125",
+     "decimal": 0.168
+    },
+    "2": {
+     "exact": "187/1000",
+     "decimal": 0.187
+    }
+   }
+  },
+  {
+   "case": "triton-lang/triton",
+   "group": "never wrong",
+   "arrivals": 2000,
+   "rules": 27,
+   "year": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "room": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   }
+  },
+  {
+   "case": "vercel/vercel",
+   "group": "moving",
+   "arrivals": 1636,
+   "rules": 20,
+   "year": {
+    "exact": "26/409",
+    "decimal": 0.06357
+   },
+   "room": {
+    "1": {
+     "exact": "77/1227",
+     "decimal": 0.062755
+    },
+    "2": {
+     "exact": "35/818",
+     "decimal": 0.042787
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "26/409",
+     "decimal": 0.06357
+    },
+    "2": {
+     "exact": "69/818",
+     "decimal": 0.084352
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "54/409",
+     "decimal": 0.132029
+    },
+    "2": {
+     "exact": "115/818",
+     "decimal": 0.140587
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [29,26,32],
+     "folder": [27,28,34],
+     "untouched": [52,60,55]
+    },
+    "2": {
+     "climbs": [59,61,55],
+     "folder": [50,59,53],
+     "untouched": [158,171,153]
+    }
+   },
+   "repeats": {
+    "1": [20,18,23],
+    "2": [46,48,42]
+   },
+   "beyond": {
+    "1": {
+     "exact": "77/1227",
+     "decimal": 0.062755
+    },
+    "2": {
+     "exact": "35/818",
+     "decimal": 0.042787
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "521/1227",
+     "decimal": 0.424613
+    },
+    "2": {
+     "exact": "367/818",
+     "decimal": 0.448655
+    }
+   }
+  },
+  {
+   "case": "verl-project/verl",
+   "group": "moving",
+   "arrivals": 1608,
+   "rules": 25,
+   "year": {
+    "exact": "41/1608",
+    "decimal": 0.025498
+   },
+   "room": {
+    "1": {
+     "exact": "19/603",
+     "decimal": 0.031509
+    },
+    "2": {
+     "exact": "7/268",
+     "decimal": 0.026119
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "1/134",
+     "decimal": 0.007463
+    },
+    "2": {
+     "exact": "5/201",
+     "decimal": 0.024876
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "1/67",
+     "decimal": 0.014925
+    },
+    "2": {
+     "exact": "3/67",
+     "decimal": 0.044776
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,4,3],
+     "folder": [3,4,3],
+     "untouched": [5,8,6]
+    },
+    "2": {
+     "climbs": [20,22,20],
+     "folder": [21,22,20],
+     "untouched": [55,57,61]
+    }
+   },
+   "repeats": {
+    "1": [2,3,2],
+    "2": [13,14,12]
+   },
+   "beyond": {
+    "1": {
+     "exact": "4/201",
+     "decimal": 0.0199
+    },
+    "2": {
+     "exact": "7/804",
+     "decimal": 0.008706
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "13/67",
+     "decimal": 0.19403
+    },
+    "2": {
+     "exact": "40/201",
+     "decimal": 0.199005
+    }
+   }
+  },
+  {
+   "case": "vitessio/vitess",
+   "group": "moving",
+   "arrivals": 1113,
+   "rules": 94,
+   "year": {
+    "exact": "16/371",
+    "decimal": 0.043127
+   },
+   "room": {
+    "1": {
+     "exact": "48/835",
+     "decimal": 0.057485
+    },
+    "2": {
+     "exact": "48/557",
+     "decimal": 0.086176
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [0,0,0]
+   },
+   "beyond": {
+    "1": {
+     "exact": "48/835",
+     "decimal": 0.057485
+    },
+    "2": {
+     "exact": "48/557",
+     "decimal": 0.086176
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "253/835",
+     "decimal": 0.302994
+    },
+    "2": {
+     "exact": "253/557",
+     "decimal": 0.454219
+    }
+   }
+  },
+  {
+   "case": "vllm-project/vllm",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 118,
+   "year": {
+    "exact": "19/125",
+    "decimal": 0.152
+   },
+   "room": {
+    "1": {
+     "exact": "19/100",
+     "decimal": 0.19
+    },
+    "2": {
+     "exact": "193/1000",
+     "decimal": 0.193
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "9/500",
+     "decimal": 0.018
+    },
+    "2": {
+     "exact": "11/100",
+     "decimal": 0.11
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "11/100",
+     "decimal": 0.11
+    },
+    "2": {
+     "exact": "233/1000",
+     "decimal": 0.233
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [24,23,37],
+     "folder": [25,26,32],
+     "untouched": [46,52,52]
+    },
+    "2": {
+     "climbs": [129,108,118],
+     "folder": [140,140,106],
+     "untouched": [189,201,204]
+    }
+   },
+   "repeats": {
+    "1": [8,6,16],
+    "2": [80,59,70]
+   },
+   "beyond": {
+    "1": {
+     "exact": "19/100",
+     "decimal": 0.19
+    },
+    "2": {
+     "exact": "193/1000",
+     "decimal": 0.193
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "97/300",
+     "decimal": 0.323333
+    },
+    "2": {
+     "exact": "361/1000",
+     "decimal": 0.361
+    }
+   }
+  },
+  {
+   "case": "xbmc/xbmc",
+   "group": "moving",
+   "arrivals": 2000,
+   "rules": 41,
+   "year": {
+    "exact": "9/400",
+    "decimal": 0.0225
+   },
+   "room": {
+    "1": {
+     "exact": "3/100",
+     "decimal": 0.03
+    },
+    "2": {
+     "exact": "19/500",
+     "decimal": 0.038
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "7/1000",
+     "decimal": 0.007
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "33/1000",
+     "decimal": 0.033
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [0,0,0],
+     "folder": [0,0,0],
+     "untouched": [0,0,0]
+    },
+    "2": {
+     "climbs": [21,15,11],
+     "folder": [21,15,11],
+     "untouched": [41,28,28]
+    }
+   },
+   "repeats": {
+    "1": [0,0,0],
+    "2": [7,5,2]
+   },
+   "beyond": {
+    "1": {
+     "exact": "3/100",
+     "decimal": 0.03
+    },
+    "2": {
+     "exact": "19/500",
+     "decimal": 0.038
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "159/500",
+     "decimal": 0.318
+    },
+    "2": {
+     "exact": "439/1000",
+     "decimal": 0.439
+    }
+   }
+  },
+  {
+   "case": "yeasy/docker_practice",
+   "group": "moving",
+   "arrivals": 435,
+   "rules": 39,
+   "year": {
+    "exact": "2/435",
+    "decimal": 0.004598
+   },
+   "room": {
+    "1": {
+     "exact": "2/327",
+     "decimal": 0.006116
+    },
+    "2": {
+     "exact": "1/109",
+     "decimal": 0.009174
+    }
+   },
+   "so_far": {
+    "1": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "2": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "erred": {
+    "1": {
+     "exact": "2/27",
+     "decimal": 0.074074
+    },
+    "2": {
+     "exact": "10/217",
+     "decimal": 0.046083
+    }
+   },
+   "heard": {
+    "1": {
+     "climbs": [3,4,4],
+     "folder": [3,4,4],
+     "untouched": [5,9,8]
+    },
+    "2": {
+     "climbs": [5,4,4],
+     "folder": [5,4,4],
+     "untouched": [15,18,20]
+    }
+   },
+   "repeats": {
+    "1": [2,3,3],
+    "2": [4,3,3]
+   },
+   "beyond": {
+    "1": {
+     "exact": "2/327",
+     "decimal": 0.006116
+    },
+    "2": {
+     "exact": "1/109",
+     "decimal": 0.009174
+    }
+   },
+   "gain": {
+    "1": {
+     "exact": "13/109",
+     "decimal": 0.119266
+    },
+    "2": {
+     "exact": "21/218",
+     "decimal": 0.09633
+    }
+   }
+  }
+ ],
+ "development": {
+  "expectation": [
+   {
+    "clause": "E1",
+    "what": "what is heard orders the lists",
+    "order": {
+     "exact": "13/16",
+     "decimal": 0.8125
+    },
+    "holds": true
+   },
+   {
+    "clause": "E2",
+    "what": "at least half of the lists flagged wide have room (the bet)",
+    "flagged": 12,
+    "with_room": 7,
+    "right": {
+     "exact": "7/12",
+     "decimal": 0.583333
+    },
+    "without_a_flag": {
+     "exact": "5/17",
+     "decimal": 0.294118
+    },
+    "holds": true
+   },
+   {
+    "clause": "E3",
+    "what": "the wide flag finds at least half of the lists with room",
+    "with_room": 10,
+    "found": {
+     "exact": "7/10",
+     "decimal": 0.7
+    },
+    "holds": true
+   },
+   {
+    "clause": "E4",
+    "what": "of the lists it leaves, at most a fifth have room",
+    "left": 22,
+    "with_room": 3,
+    "share": {
+     "exact": "3/22",
+     "decimal": 0.136364
+    },
+    "holds": true
+   },
+   {
+    "clause": "E5",
+    "what": "the narrow flag is right three times in four",
+    "flagged": 4,
+    "with_room": 4,
+    "right": {
+     "exact": "1",
+     "decimal": 1.0
+    },
+    "found": {
+     "exact": "2/5",
+     "decimal": 0.4
+    },
+    "holds": true
+   },
+   {
+    "clause": "E6",
+    "what": "the truth of that quarter orders them little better",
+    "order": {
+     "exact": "139/160",
+     "decimal": 0.86875
+    },
+    "more_than_notices": {
+     "exact": "9/160",
+     "decimal": 0.05625
+    },
+    "holds": true
+   },
+   {
+    "clause": "E7",
+    "what": "by half the year the repeats order them better",
+    "first_quarter": {
+     "exact": "403/480",
+     "decimal": 0.839583
+    },
+    "half": {
+     "exact": "19/21",
+     "decimal": 0.904762
+    },
+    "holds": true
+   },
+   {
+    "clause": "E8",
+    "what": "how long the list was at the start does not order them",
+    "order": {
+     "exact": "47/96",
+     "decimal": 0.489583
+    },
+    "holds": true
+   },
+   {
+    "clause": "E9",
+    "what": "the lists flagged wide hold at least half of all the room",
+    "of_the_room": {
+     "exact": "877/1565",
+     "decimal": 0.560383
+    },
+    "of_the_arrivals": {
+     "exact": "16791/38359",
+     "decimal": 0.437733
+    },
+    "holds": true
+   }
+  ],
+  "readings": {
+   "order": {
+    "after 1 of 4": {
+     "climbs' notices": {
+      "exact": "13/16",
+      "decimal": 0.8125
+     },
+     "climbs' repeats": {
+      "exact": "403/480",
+      "decimal": 0.839583
+     },
+     "the folder's notices": {
+      "exact": "191/240",
+      "decimal": 0.795833
+     },
+     "the untouched list's notices": {
+      "exact": "191/240",
+      "decimal": 0.795833
+     },
+     "with the truth, what climbs got wrong": {
+      "exact": "193/240",
+      "decimal": 0.804167
+     },
+     "with the truth, the room so far": {
+      "exact": "139/160",
+      "decimal": 0.86875
+     },
+     "how many rules at the start": {
+      "exact": "47/96",
+      "decimal": 0.489583
+     }
+    },
+    "after 2 of 4": {
+     "climbs' notices": {
+      "exact": "451/546",
+      "decimal": 0.826007
+     },
+     "climbs' repeats": {
+      "exact": "19/21",
+      "decimal": 0.904762
+     },
+     "the folder's notices": {
+      "exact": "467/546",
+      "decimal": 0.855311
+     },
+     "the untouched list's notices": {
+      "exact": "461/546",
+      "decimal": 0.844322
+     },
+     "with the truth, what climbs got wrong": {
+      "exact": "226/273",
+      "decimal": 0.827839
+     },
+     "with the truth, the room so far": {
+      "exact": "505/546",
+      "decimal": 0.924908
+     },
+     "how many rules at the start": {
+      "exact": "41/91",
+      "decimal": 0.450549
+     }
+    }
+   },
+   "order_among_the_moving": {
+    "after 1 of 4": {
+     "climbs' notices": {
+      "exact": "169/240",
+      "decimal": 0.704167
+     },
+     "climbs' repeats": {
+      "exact": "37/48",
+      "decimal": 0.770833
+     },
+     "the folder's notices": {
+      "exact": "161/240",
+      "decimal": 0.670833
+     },
+     "the untouched list's notices": {
+      "exact": "161/240",
+      "decimal": 0.670833
+     },
+     "with the truth, what climbs got wrong": {
+      "exact": "7/10",
+      "decimal": 0.7
+     },
+     "with the truth, the room so far": {
+      "exact": "5/6",
+      "decimal": 0.833333
+     },
+     "how many rules at the start": {
+      "exact": "1/4",
+      "decimal": 0.25
+     }
+    },
+    "after 2 of 4": {
+     "climbs' notices": {
+      "exact": "11/16",
+      "decimal": 0.6875
+     },
+     "climbs' repeats": {
+      "exact": "103/120",
+      "decimal": 0.858333
+     },
+     "the folder's notices": {
+      "exact": "181/240",
+      "decimal": 0.754167
+     },
+     "the untouched list's notices": {
+      "exact": "29/40",
+      "decimal": 0.725
+     },
+     "with the truth, what climbs got wrong": {
+      "exact": "83/120",
+      "decimal": 0.691667
+     },
+     "with the truth, the room so far": {
+      "exact": "7/8",
+      "decimal": 0.875
+     },
+     "how many rules at the start": {
+      "exact": "13/60",
+      "decimal": 0.216667
+     }
+    }
+   },
+   "flags": {
+    "after 1 of 4": {
+     "wide": {
+      "lists": 34,
+      "with_room": 10,
+      "flagged": 12,
+      "flagged_with_room": 7,
+      "left_with_room": 3,
+      "right": {
+       "exact": "7/12",
+       "decimal": 0.583333
+      },
+      "found": {
+       "exact": "7/10",
+       "decimal": 0.7
+      },
+      "wrongly_left": {
+       "exact": "3/22",
+       "decimal": 0.136364
+      },
+      "room_flagged": {
+       "exact": "71/1000",
+       "decimal": 0.071
+      },
+      "room_left": {
+       "exact": "23/1500",
+       "decimal": 0.015333
+      },
+      "of_the_room": {
+       "exact": "877/1565",
+       "decimal": 0.560383
+      },
+      "of_the_arrivals": {
+       "exact": "16791/38359",
+       "decimal": 0.437733
+      }
+     },
+     "narrow": {
+      "lists": 34,
+      "with_room": 10,
+      "flagged": 4,
+      "flagged_with_room": 4,
+      "left_with_room": 6,
+      "right": {
+       "exact": "1",
+       "decimal": 1.0
+      },
+      "found": {
+       "exact": "2/5",
+       "decimal": 0.4
+      },
+      "wrongly_left": {
+       "exact": "1/5",
+       "decimal": 0.2
+      },
+      "room_flagged": {
+       "exact": "71/750",
+       "decimal": 0.094667
+      },
+      "room_left": {
+       "exact": "11017/519000",
+       "decimal": 0.021227
+      },
+      "of_the_room": {
+       "exact": "421/1565",
+       "decimal": 0.26901
+      },
+      "of_the_arrivals": {
+       "exact": "4791/38359",
+       "decimal": 0.124899
+      }
+     }
+    },
+    "after 2 of 4": {
+     "wide": {
+      "lists": 34,
+      "with_room": 13,
+      "flagged": 15,
+      "flagged_with_room": 9,
+      "left_with_room": 4,
+      "right": {
+       "exact": "3/5",
+       "decimal": 0.6
+      },
+      "found": {
+       "exact": "9/13",
+       "decimal": 0.692308
+      },
+      "wrongly_left": {
+       "exact": "4/19",
+       "decimal": 0.210526
+      },
+      "room_flagged": {
+       "exact": "13/194",
+       "decimal": 0.06701
+      },
+      "room_left": {
+       "exact": "3/259",
+       "decimal": 0.011583
+      },
+      "of_the_room": {
+       "exact": "401/578",
+       "decimal": 0.693772
+      },
+      "of_the_arrivals": {
+       "exact": "3493/6393",
+       "decimal": 0.546379
+      }
+     },
+     "narrow": {
+      "lists": 34,
+      "with_room": 13,
+      "flagged": 7,
+      "flagged_with_room": 6,
+      "left_with_room": 7,
+      "right": {
+       "exact": "6/7",
+       "decimal": 0.857143
+      },
+      "found": {
+       "exact": "6/13",
+       "decimal": 0.461538
+      },
+      "wrongly_left": {
+       "exact": "7/27",
+       "decimal": 0.259259
+      },
+      "room_flagged": {
+       "exact": "81/1000",
+       "decimal": 0.081
+      },
+      "room_left": {
+       "exact": "13/1000",
+       "decimal": 0.013
+      },
+      "of_the_room": {
+       "exact": "117/289",
+       "decimal": 0.404844
+      },
+      "of_the_arrivals": {
+       "exact": "1493/6393",
+       "decimal": 0.233537
+      }
+     }
+    }
+   },
+   "flags_among_the_moving": {
+    "after 1 of 4": {
+     "wide": {
+      "lists": 22,
+      "with_room": 10,
+      "flagged": 12,
+      "flagged_with_room": 7,
+      "left_with_room": 3,
+      "right": {
+       "exact": "7/12",
+       "decimal": 0.583333
+      },
+      "found": {
+       "exact": "7/10",
+       "decimal": 0.7
+      },
+      "wrongly_left": {
+       "exact": "3/10",
+       "decimal": 0.3
+      },
+      "room_flagged": {
+       "exact": "71/1000",
+       "decimal": 0.071
+      },
+      "room_left": {
+       "exact": "53411/1457148",
+       "decimal": 0.036654
+      },
+      "of_the_room": {
+       "exact": "877/1454",
+       "decimal": 0.603164
+      },
+      "of_the_arrivals": {
+       "exact": "16791/27305",
+       "decimal": 0.614942
+      }
+     },
+     "narrow": {
+      "lists": 22,
+      "with_room": 10,
+      "flagged": 4,
+      "flagged_with_room": 4,
+      "left_with_room": 6,
+      "right": {
+       "exact": "1",
+       "decimal": 1.0
+      },
+      "found": {
+       "exact": "2/5",
+       "decimal": 0.4
+      },
+      "wrongly_left": {
+       "exact": "1/3",
+       "decimal": 0.333333
+      },
+      "room_flagged": {
+       "exact": "71/750",
+       "decimal": 0.094667
+      },
+      "room_left": {
+       "exact": "284/8715",
+       "decimal": 0.032587
+      },
+      "of_the_room": {
+       "exact": "421/1454",
+       "decimal": 0.289546
+      },
+      "of_the_arrivals": {
+       "exact": "4791/27305",
+       "decimal": 0.175462
+      }
+     }
+    },
+    "after 2 of 4": {
+     "wide": {
+      "lists": 22,
+      "with_room": 12,
+      "flagged": 15,
+      "flagged_with_room": 9,
+      "left_with_room": 3,
+      "right": {
+       "exact": "3/5",
+       "decimal": 0.6
+      },
+      "found": {
+       "exact": "3/4",
+       "decimal": 0.75
+      },
+      "wrongly_left": {
+       "exact": "3/7",
+       "decimal": 0.428571
+      },
+      "room_flagged": {
+       "exact": "13/194",
+       "decimal": 0.06701
+      },
+      "room_left": {
+       "exact": "20/577",
+       "decimal": 0.034662
+      },
+      "of_the_room": {
+       "exact": "802/1051",
+       "decimal": 0.763083
+      },
+      "of_the_arrivals": {
+       "exact": "3493/4551",
+       "decimal": 0.767524
+      }
+     },
+     "narrow": {
+      "lists": 22,
+      "with_room": 12,
+      "flagged": 7,
+      "flagged_with_room": 6,
+      "left_with_room": 6,
+      "right": {
+       "exact": "6/7",
+       "decimal": 0.857143
+      },
+      "found": {
+       "exact": "1/2",
+       "decimal": 0.5
+      },
+      "wrongly_left": {
+       "exact": "2/5",
+       "decimal": 0.4
+      },
+      "room_flagged": {
+       "exact": "81/1000",
+       "decimal": 0.081
+      },
+      "room_left": {
+       "exact": "20/577",
+       "decimal": 0.034662
+      },
+      "of_the_room": {
+       "exact": "468/1051",
+       "decimal": 0.44529
+      },
+      "of_the_arrivals": {
+       "exact": "1493/4551",
+       "decimal": 0.32806
+      }
+     }
+    }
+   },
+   "by_draw": {
+    "wide": [
+     {
+      "flagged": 12,
+      "flagged_with_room": 7,
+      "right": {
+       "exact": "7/12",
+       "decimal": 0.583333
+      },
+      "found": {
+       "exact": "7/10",
+       "decimal": 0.7
+      }
+     },
+     {
+      "flagged": 11,
+      "flagged_with_room": 6,
+      "right": {
+       "exact": "6/11",
+       "decimal": 0.545455
+      },
+      "found": {
+       "exact": "3/5",
+       "decimal": 0.6
+      }
+     },
+     {
+      "flagged": 13,
+      "flagged_with_room": 7,
+      "right": {
+       "exact": "7/13",
+       "decimal": 0.538462
+      },
+      "found": {
+       "exact": "7/10",
+       "decimal": 0.7
+      }
+     }
+    ],
+    "narrow": [
+     {
+      "flagged": 4,
+      "flagged_with_room": 4,
+      "right": {
+       "exact": "1",
+       "decimal": 1.0
+      },
+      "found": {
+       "exact": "2/5",
+       "decimal": 0.4
+      }
+     },
+     {
+      "flagged": 5,
+      "flagged_with_room": 4,
+      "right": {
+       "exact": "4/5",
+       "decimal": 0.8
+      },
+      "found": {
+       "exact": "2/5",
+       "decimal": 0.4
+      }
+     },
+     {
+      "flagged": 6,
+      "flagged_with_room": 5,
+      "right": {
+       "exact": "5/6",
+       "decimal": 0.833333
+      },
+      "found": {
+       "exact": "1/2",
+       "decimal": 0.5
+      }
+     }
+    ]
+   },
+   "against_the_best_free_arm": {
+    "after 1 of 4": {
+     "lists_with_it": 9,
+     "of_those_with_room_over_climbs": 9,
+     "with_room_and_climbs_below_the_untouched": 0,
+     "order_of_climbs_notices": {
+      "exact": "37/45",
+      "decimal": 0.822222
+     },
+     "wide": {
+      "flagged": 12,
+      "flagged_with_it": 7,
+      "left_with_it": 2,
+      "flagged_median": {
+       "exact": "187/3000",
+       "decimal": 0.062333
+      },
+      "left_median": {
+       "exact": "5059/706596",
+       "decimal": 0.00716
+      }
+     },
+     "narrow": {
+      "flagged": 4,
+      "flagged_with_it": 4,
+      "left_with_it": 5,
+      "flagged_median": {
+       "exact": "21/250",
+       "decimal": 0.084
+      },
+      "left_median": {
+       "exact": "16661/1749000",
+       "decimal": 0.009526
+      }
+     }
+    },
+    "after 2 of 4": {
+     "lists_with_it": 10,
+     "of_those_with_room_over_climbs": 10,
+     "with_room_and_climbs_below_the_untouched": 1,
+     "order_of_climbs_notices": {
+      "exact": "431/480",
+      "decimal": 0.897917
+     },
+     "wide": {
+      "flagged": 15,
+      "flagged_with_it": 9,
+      "left_with_it": 1,
+      "flagged_median": {
+       "exact": "59/1000",
+       "decimal": 0.059
+      },
+      "left_median": {
+       "exact": "1/500",
+       "decimal": 0.002
+      }
+     },
+     "narrow": {
+      "flagged": 7,
+      "flagged_with_it": 6,
+      "left_with_it": 4,
+      "flagged_median": {
+       "exact": "13/194",
+       "decimal": 0.06701
+      },
+      "left_median": {
+       "exact": "1/200",
+       "decimal": 0.005
+      }
+     }
+    }
+   },
+   "groups_flagged": {
+    "wide": {
+     "moving": 12,
+     "quiet": 0,
+     "never wrong": 0
+    },
+    "narrow": {
+     "moving": 4,
+     "quiet": 0,
+     "never wrong": 0
+    }
+   }
+  },
+  "by_list": [
+   {
+    "case": "GoogleCloudPlatform/generative-ai",
+    "group": "quiet",
+    "arrivals": 436,
+    "rules": 67,
+    "year": {
+     "exact": "-1/218",
+     "decimal": -0.004587
+    },
+    "room": {
+     "1": {
+      "exact": "-2/327",
+      "decimal": -0.006116
+     },
+     "2": {
+      "exact": "-1/109",
+      "decimal": -0.009174
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "-2/327",
+      "decimal": -0.006116
+     },
+     "2": {
+      "exact": "-1/109",
+      "decimal": -0.009174
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "2/327",
+      "decimal": 0.006116
+     },
+     "2": {
+      "exact": "1/109",
+      "decimal": 0.009174
+     }
+    }
+   },
+   {
+    "case": "GoogleCloudPlatform/generative-ai@2025",
+    "group": "never wrong",
+    "arrivals": 764,
+    "rules": 75,
+    "year": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "room": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "TryGhost/Ghost",
+    "group": "quiet",
+    "arrivals": 2000,
+    "rules": 2,
+    "year": {
+     "exact": "7/200",
+     "decimal": 0.035
+    },
+    "room": {
+     "1": {
+      "exact": "21/500",
+      "decimal": 0.042
+     },
+     "2": {
+      "exact": "63/1000",
+      "decimal": 0.063
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "7/500",
+      "decimal": 0.014
+     },
+     "2": {
+      "exact": "7/1000",
+      "decimal": 0.007
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "9/500",
+      "decimal": 0.018
+     },
+     "2": {
+      "exact": "1/100",
+      "decimal": 0.01
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [5,3,8],
+      "folder": [6,3,8],
+      "untouched": [7,3,9]
+     },
+     "2": {
+      "climbs": [6,4,9],
+      "folder": [7,4,9],
+      "untouched": [13,7,16]
+     }
+    },
+    "repeats": {
+     "1": [4,2,7],
+     "2": [4,3,7]
+    },
+    "beyond": {
+     "1": {
+      "exact": "1/750",
+      "decimal": 0.001333
+     },
+     "2": {
+      "exact": "1/500",
+      "decimal": 0.002
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "-1/150",
+      "decimal": -0.006667
+     },
+     "2": {
+      "exact": "-1/50",
+      "decimal": -0.02
+     }
+    }
+   },
+   {
+    "case": "TryGhost/Ghost@2023",
+    "group": "quiet",
+    "arrivals": 2000,
+    "rules": 2,
+    "year": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "room": {
+     "1": {
+      "exact": "11/1500",
+      "decimal": 0.007333
+     },
+     "2": {
+      "exact": "1/125",
+      "decimal": 0.008
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "1/500",
+      "decimal": 0.002
+     },
+     "2": {
+      "exact": "1/250",
+      "decimal": 0.004
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "3/500",
+      "decimal": 0.006
+     },
+     "2": {
+      "exact": "3/500",
+      "decimal": 0.006
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [1,2,1],
+      "folder": [1,2,1],
+      "untouched": [1,2,2]
+     },
+     "2": {
+      "climbs": [1,3,3],
+      "folder": [1,3,3],
+      "untouched": [1,4,6]
+     }
+    },
+    "repeats": {
+     "1": [0,1,0],
+     "2": [0,2,2]
+    },
+    "beyond": {
+     "1": {
+      "exact": "1/1500",
+      "decimal": 0.000667
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "1/1500",
+      "decimal": 0.000667
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "backstage/backstage",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 82,
+    "year": {
+     "exact": "71/2000",
+     "decimal": 0.0355
+    },
+    "room": {
+     "1": {
+      "exact": "1/30",
+      "decimal": 0.033333
+     },
+     "2": {
+      "exact": "29/1000",
+      "decimal": 0.029
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "4/125",
+      "decimal": 0.032
+     },
+     "2": {
+      "exact": "41/1000",
+      "decimal": 0.041
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "7/100",
+      "decimal": 0.07
+     },
+     "2": {
+      "exact": "8/125",
+      "decimal": 0.064
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [17,14,19],
+      "folder": [18,15,19],
+      "untouched": [37,34,34]
+     },
+     "2": {
+      "climbs": [35,29,36],
+      "folder": [43,37,42],
+      "untouched": [102,97,98]
+     }
+    },
+    "repeats": {
+     "1": [12,6,13],
+     "2": [28,21,27]
+    },
+    "beyond": {
+     "1": {
+      "exact": "1/30",
+      "decimal": 0.033333
+     },
+     "2": {
+      "exact": "29/1000",
+      "decimal": 0.029
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "64/375",
+      "decimal": 0.170667
+     },
+     "2": {
+      "exact": "4/25",
+      "decimal": 0.16
+     }
+    }
+   },
+   {
+    "case": "backstage/backstage@2023",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 75,
+    "year": {
+     "exact": "71/1000",
+     "decimal": 0.071
+    },
+    "room": {
+     "1": {
+      "exact": "9/125",
+      "decimal": 0.072
+     },
+     "2": {
+      "exact": "91/1000",
+      "decimal": 0.091
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "17/250",
+      "decimal": 0.068
+     },
+     "2": {
+      "exact": "81/1000",
+      "decimal": 0.081
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "71/500",
+      "decimal": 0.142
+     },
+     "2": {
+      "exact": "157/1000",
+      "decimal": 0.157
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [46,35,34],
+      "folder": [77,89,88],
+      "untouched": [151,183,174]
+     },
+     "2": {
+      "climbs": [74,72,60],
+      "folder": [185,185,191],
+      "untouched": [413,420,423]
+     }
+    },
+    "repeats": {
+     "1": [32,23,22],
+     "2": [53,54,42]
+    },
+    "beyond": {
+     "1": {
+      "exact": "9/125",
+      "decimal": 0.072
+     },
+     "2": {
+      "exact": "91/1000",
+      "decimal": 0.091
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "1291/1500",
+      "decimal": 0.860667
+     },
+     "2": {
+      "exact": "423/500",
+      "decimal": 0.846
+     }
+    }
+   },
+   {
+    "case": "backstage/backstage@2024",
+    "group": "quiet",
+    "arrivals": 2000,
+    "rules": 82,
+    "year": {
+     "exact": "21/2000",
+     "decimal": 0.0105
+    },
+    "room": {
+     "1": {
+      "exact": "17/1500",
+      "decimal": 0.011333
+     },
+     "2": {
+      "exact": "7/500",
+      "decimal": 0.014
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "1/250",
+      "decimal": 0.004
+     },
+     "2": {
+      "exact": "7/1000",
+      "decimal": 0.007
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "2/125",
+      "decimal": 0.016
+     },
+     "2": {
+      "exact": "7/500",
+      "decimal": 0.014
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [4,5,4],
+      "folder": [5,5,4],
+      "untouched": [6,6,5]
+     },
+     "2": {
+      "climbs": [5,9,8],
+      "folder": [8,12,9],
+      "untouched": [14,13,13]
+     }
+    },
+    "repeats": {
+     "1": [3,3,3],
+     "2": [4,6,7]
+    },
+    "beyond": {
+     "1": {
+      "exact": "17/1500",
+      "decimal": 0.011333
+     },
+     "2": {
+      "exact": "7/500",
+      "decimal": 0.014
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "8/375",
+      "decimal": 0.021333
+     },
+     "2": {
+      "exact": "13/500",
+      "decimal": 0.026
+     }
+    }
+   },
+   {
+    "case": "backstage/backstage@2025",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 49,
+    "year": {
+     "exact": "93/2000",
+     "decimal": 0.0465
+    },
+    "room": {
+     "1": {
+      "exact": "31/500",
+      "decimal": 0.062
+     },
+     "2": {
+      "exact": "37/500",
+      "decimal": 0.074
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "17/1000",
+      "decimal": 0.017
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "23/500",
+      "decimal": 0.046
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [23,24,22],
+      "folder": [22,24,23],
+      "untouched": [32,30,34]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [13,14,12]
+    },
+    "beyond": {
+     "1": {
+      "exact": "22/375",
+      "decimal": 0.058667
+     },
+     "2": {
+      "exact": "67/1000",
+      "decimal": 0.067
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "253/1500",
+      "decimal": 0.168667
+     },
+     "2": {
+      "exact": "237/1000",
+      "decimal": 0.237
+     }
+    }
+   },
+   {
+    "case": "discordjs/discord.js@2024",
+    "group": "never wrong",
+    "arrivals": 358,
+    "rules": 23,
+    "year": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "room": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "discordjs/discord.js@2025",
+    "group": "moving",
+    "arrivals": 403,
+    "rules": 23,
+    "year": {
+     "exact": "8/403",
+     "decimal": 0.019851
+    },
+    "room": {
+     "1": {
+      "exact": "8/303",
+      "decimal": 0.026403
+     },
+     "2": {
+      "exact": "3/101",
+      "decimal": 0.029703
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "2/201",
+      "decimal": 0.00995
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "7/201",
+      "decimal": 0.034826
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [3,4,2],
+      "folder": [3,4,2],
+      "untouched": [4,4,3]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,1,1]
+    },
+    "beyond": {
+     "1": {
+      "exact": "2/303",
+      "decimal": 0.006601
+     },
+     "2": {
+      "exact": "1/202",
+      "decimal": 0.00495
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "5/303",
+      "decimal": 0.016502
+     },
+     "2": {
+      "exact": "2/101",
+      "decimal": 0.019802
+     }
+    }
+   },
+   {
+    "case": "espressif/arduino-esp32",
+    "group": "quiet",
+    "arrivals": 566,
+    "rules": 50,
+    "year": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "room": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "flipperdevices/flipperzero-firmware@2023",
+    "group": "moving",
+    "arrivals": 520,
+    "rules": 50,
+    "year": {
+     "exact": "1/52",
+     "decimal": 0.019231
+    },
+    "room": {
+     "1": {
+      "exact": "1/39",
+      "decimal": 0.025641
+     },
+     "2": {
+      "exact": "3/260",
+      "decimal": 0.011538
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "3/130",
+      "decimal": 0.023077
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "3/65",
+      "decimal": 0.046154
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [2,4,2],
+      "folder": [2,4,2],
+      "untouched": [10,14,6]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,2,1]
+    },
+    "beyond": {
+     "1": {
+      "exact": "1/39",
+      "decimal": 0.025641
+     },
+     "2": {
+      "exact": "3/260",
+      "decimal": 0.011538
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "7/65",
+      "decimal": 0.107692
+     },
+     "2": {
+      "exact": "7/65",
+      "decimal": 0.107692
+     }
+    }
+   },
+   {
+    "case": "flipperdevices/flipperzero-firmware@2024",
+    "group": "moving",
+    "arrivals": 387,
+    "rules": 49,
+    "year": {
+     "exact": "49/387",
+     "decimal": 0.126615
+    },
+    "room": {
+     "1": {
+      "exact": "29/291",
+      "decimal": 0.099656
+     },
+     "2": {
+      "exact": "13/194",
+      "decimal": 0.06701
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "5/24",
+      "decimal": 0.208333
+     },
+     "2": {
+      "exact": "36/193",
+      "decimal": 0.186528
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "5/12",
+      "decimal": 0.416667
+     },
+     "2": {
+      "exact": "71/193",
+      "decimal": 0.367876
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [22,17,18],
+      "folder": [23,19,21],
+      "untouched": [32,26,34]
+     },
+     "2": {
+      "climbs": [32,30,31],
+      "folder": [36,38,40],
+      "untouched": [71,66,68]
+     }
+    },
+    "repeats": {
+     "1": [18,13,14],
+     "2": [28,25,26]
+    },
+    "beyond": {
+     "1": {
+      "exact": "29/291",
+      "decimal": 0.099656
+     },
+     "2": {
+      "exact": "13/194",
+      "decimal": 0.06701
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "208/291",
+      "decimal": 0.714777
+     },
+     "2": {
+      "exact": "74/97",
+      "decimal": 0.762887
+     }
+    }
+   },
+   {
+    "case": "forem/forem@2023",
+    "group": "moving",
+    "arrivals": 836,
+    "rules": 33,
+    "year": {
+     "exact": "13/418",
+     "decimal": 0.0311
+    },
+    "room": {
+     "1": {
+      "exact": "26/627",
+      "decimal": 0.041467
+     },
+     "2": {
+      "exact": "1/19",
+      "decimal": 0.052632
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "5/418",
+      "decimal": 0.011962
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "15/418",
+      "decimal": 0.035885
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [9,11,7],
+      "folder": [47,35,35],
+      "untouched": [32,43,36]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [7,9,5]
+    },
+    "beyond": {
+     "1": {
+      "exact": "26/627",
+      "decimal": 0.041467
+     },
+     "2": {
+      "exact": "15/418",
+      "decimal": 0.035885
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "71/209",
+      "decimal": 0.339713
+     },
+     "2": {
+      "exact": "155/418",
+      "decimal": 0.370813
+     }
+    }
+   },
+   {
+    "case": "forem/forem@2024",
+    "group": "never wrong",
+    "arrivals": 490,
+    "rules": 19,
+    "year": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "room": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "forem/forem@2025",
+    "group": "never wrong",
+    "arrivals": 567,
+    "rules": 19,
+    "year": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "room": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "grafana/grafana",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 1180,
+    "year": {
+     "exact": "123/2000",
+     "decimal": 0.0615
+    },
+    "room": {
+     "1": {
+      "exact": "7/100",
+      "decimal": 0.07
+     },
+     "2": {
+      "exact": "39/500",
+      "decimal": 0.078
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "17/500",
+      "decimal": 0.034
+     },
+     "2": {
+      "exact": "21/500",
+      "decimal": 0.042
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "12/125",
+      "decimal": 0.096
+     },
+     "2": {
+      "exact": "71/500",
+      "decimal": 0.142
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [19,21,26],
+      "folder": [23,26,28],
+      "untouched": [28,33,33]
+     },
+     "2": {
+      "climbs": [70,58,69],
+      "folder": [108,95,81],
+      "untouched": [92,81,93]
+     }
+    },
+    "repeats": {
+     "1": [5,7,14],
+     "2": [44,34,44]
+    },
+    "beyond": {
+     "1": {
+      "exact": "97/1500",
+      "decimal": 0.064667
+     },
+     "2": {
+      "exact": "63/1000",
+      "decimal": 0.063
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "1/6",
+      "decimal": 0.166667
+     },
+     "2": {
+      "exact": "9/40",
+      "decimal": 0.225
+     }
+    }
+   },
+   {
+    "case": "grafana/grafana@2023",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 272,
+    "year": {
+     "exact": "3/40",
+     "decimal": 0.075
+    },
+    "room": {
+     "1": {
+      "exact": "12/125",
+      "decimal": 0.096
+     },
+     "2": {
+      "exact": "81/1000",
+      "decimal": 0.081
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "3/250",
+      "decimal": 0.012
+     },
+     "2": {
+      "exact": "69/1000",
+      "decimal": 0.069
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "47/250",
+      "decimal": 0.188
+     },
+     "2": {
+      "exact": "273/1000",
+      "decimal": 0.273
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [47,49,46],
+      "folder": [66,64,63],
+      "untouched": [81,78,79]
+     },
+     "2": {
+      "climbs": [146,150,138],
+      "folder": [226,241,229],
+      "untouched": [233,241,223]
+     }
+    },
+    "repeats": {
+     "1": [24,28,20],
+     "2": [106,108,96]
+    },
+    "beyond": {
+     "1": {
+      "exact": "12/125",
+      "decimal": 0.096
+     },
+     "2": {
+      "exact": "81/1000",
+      "decimal": 0.081
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "189/500",
+      "decimal": 0.378
+     },
+     "2": {
+      "exact": "227/500",
+      "decimal": 0.454
+     }
+    }
+   },
+   {
+    "case": "grafana/grafana@2024",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 597,
+    "year": {
+     "exact": "71/2000",
+     "decimal": 0.0355
+    },
+    "room": {
+     "1": {
+      "exact": "67/1500",
+      "decimal": 0.044667
+     },
+     "2": {
+      "exact": "57/1000",
+      "decimal": 0.057
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "1/125",
+      "decimal": 0.008
+     },
+     "2": {
+      "exact": "7/500",
+      "decimal": 0.014
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "13/250",
+      "decimal": 0.052
+     },
+     "2": {
+      "exact": "8/125",
+      "decimal": 0.064
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [12,12,15],
+      "folder": [10,14,17],
+      "untouched": [15,15,16]
+     },
+     "2": {
+      "climbs": [34,29,38],
+      "folder": [48,55,56],
+      "untouched": [41,46,53]
+     }
+    },
+    "repeats": {
+     "1": [5,5,7],
+     "2": [21,12,21]
+    },
+    "beyond": {
+     "1": {
+      "exact": "67/1500",
+      "decimal": 0.044667
+     },
+     "2": {
+      "exact": "57/1000",
+      "decimal": 0.057
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "259/1500",
+      "decimal": 0.172667
+     },
+     "2": {
+      "exact": "227/1000",
+      "decimal": 0.227
+     }
+    }
+   },
+   {
+    "case": "grafana/grafana@2025",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 698,
+    "year": {
+     "exact": "29/2000",
+     "decimal": 0.0145
+    },
+    "room": {
+     "1": {
+      "exact": "29/1500",
+      "decimal": 0.019333
+     },
+     "2": {
+      "exact": "1/50",
+      "decimal": 0.02
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "1/250",
+      "decimal": 0.004
+     },
+     "2": {
+      "exact": "3/250",
+      "decimal": 0.012
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "17/500",
+      "decimal": 0.034
+     },
+     "2": {
+      "exact": "57/1000",
+      "decimal": 0.057
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [12,7,11],
+      "folder": [15,11,12],
+      "untouched": [17,14,13]
+     },
+     "2": {
+      "climbs": [36,32,35],
+      "folder": [46,43,42],
+      "untouched": [60,62,58]
+     }
+    },
+    "repeats": {
+     "1": [3,1,5],
+     "2": [18,13,18]
+    },
+    "beyond": {
+     "1": {
+      "exact": "29/1500",
+      "decimal": 0.019333
+     },
+     "2": {
+      "exact": "1/50",
+      "decimal": 0.02
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "56/375",
+      "decimal": 0.149333
+     },
+     "2": {
+      "exact": "89/500",
+      "decimal": 0.178
+     }
+    }
+   },
+   {
+    "case": "home-assistant/core",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 1907,
+    "year": {
+     "exact": "1/1000",
+     "decimal": 0.001
+    },
+    "room": {
+     "1": {
+      "exact": "1/750",
+      "decimal": 0.001333
+     },
+     "2": {
+      "exact": "1/1000",
+      "decimal": 0.001
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "1/1000",
+      "decimal": 0.001
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "51/500",
+      "decimal": 0.102
+     },
+     "2": {
+      "exact": "131/1000",
+      "decimal": 0.131
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [23,26,26],
+      "folder": [23,26,26],
+      "untouched": [29,29,28]
+     },
+     "2": {
+      "climbs": [68,71,69],
+      "folder": [68,71,69],
+      "untouched": [87,88,83]
+     }
+    },
+    "repeats": {
+     "1": [3,7,5],
+     "2": [15,21,15]
+    },
+    "beyond": {
+     "1": {
+      "exact": "1/750",
+      "decimal": 0.001333
+     },
+     "2": {
+      "exact": "1/1000",
+      "decimal": 0.001
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "77/1500",
+      "decimal": 0.051333
+     },
+     "2": {
+      "exact": "11/200",
+      "decimal": 0.055
+     }
+    }
+   },
+   {
+    "case": "home-assistant/core@2023",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 1357,
+    "year": {
+     "exact": "1/500",
+     "decimal": 0.002
+    },
+    "room": {
+     "1": {
+      "exact": "1/375",
+      "decimal": 0.002667
+     },
+     "2": {
+      "exact": "1/250",
+      "decimal": 0.004
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "11/125",
+      "decimal": 0.088
+     },
+     "2": {
+      "exact": "101/1000",
+      "decimal": 0.101
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [19,30,18],
+      "folder": [19,19,18],
+      "untouched": [28,24,25]
+     },
+     "2": {
+      "climbs": [56,74,48],
+      "folder": [56,53,48],
+      "untouched": [82,73,67]
+     }
+    },
+    "repeats": {
+     "1": [4,13,4],
+     "2": [19,38,15]
+    },
+    "beyond": {
+     "1": {
+      "exact": "1/500",
+      "decimal": 0.002
+     },
+     "2": {
+      "exact": "3/1000",
+      "decimal": 0.003
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "43/500",
+      "decimal": 0.086
+     },
+     "2": {
+      "exact": "12/125",
+      "decimal": 0.096
+     }
+    }
+   },
+   {
+    "case": "home-assistant/core@2024",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 1548,
+    "year": {
+     "exact": "19/1000",
+     "decimal": 0.019
+    },
+    "room": {
+     "1": {
+      "exact": "19/750",
+      "decimal": 0.025333
+     },
+     "2": {
+      "exact": "7/200",
+      "decimal": 0.035
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "3/1000",
+      "decimal": 0.003
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "27/500",
+      "decimal": 0.054
+     },
+     "2": {
+      "exact": "83/1000",
+      "decimal": 0.083
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [17,18,16],
+      "folder": [18,19,17],
+      "untouched": [23,20,18]
+     },
+     "2": {
+      "climbs": [35,41,47],
+      "folder": [36,41,51],
+      "untouched": [57,56,62]
+     }
+    },
+    "repeats": {
+     "1": [2,3,2],
+     "2": [10,9,15]
+    },
+    "beyond": {
+     "1": {
+      "exact": "31/1500",
+      "decimal": 0.020667
+     },
+     "2": {
+      "exact": "3/100",
+      "decimal": 0.03
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "73/750",
+      "decimal": 0.097333
+     },
+     "2": {
+      "exact": "113/1000",
+      "decimal": 0.113
+     }
+    }
+   },
+   {
+    "case": "home-assistant/core@2025",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 1756,
+    "year": {
+     "exact": "3/500",
+     "decimal": 0.006
+    },
+    "room": {
+     "1": {
+      "exact": "3/500",
+      "decimal": 0.006
+     },
+     "2": {
+      "exact": "1/125",
+      "decimal": 0.008
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "3/500",
+      "decimal": 0.006
+     },
+     "2": {
+      "exact": "3/500",
+      "decimal": 0.006
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "31/500",
+      "decimal": 0.062
+     },
+     "2": {
+      "exact": "33/500",
+      "decimal": 0.066
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [20,17,15],
+      "folder": [18,16,16],
+      "untouched": [30,28,21]
+     },
+     "2": {
+      "climbs": [41,32,30],
+      "folder": [39,30,31],
+      "untouched": [72,66,52]
+     }
+    },
+    "repeats": {
+     "1": [7,5,6],
+     "2": [12,11,8]
+    },
+    "beyond": {
+     "1": {
+      "exact": "7/1500",
+      "decimal": 0.004667
+     },
+     "2": {
+      "exact": "1/200",
+      "decimal": 0.005
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "83/750",
+      "decimal": 0.110667
+     },
+     "2": {
+      "exact": "119/1000",
+      "decimal": 0.119
+     }
+    }
+   },
+   {
+    "case": "microsoft/vscode",
+    "group": "quiet",
+    "arrivals": 2000,
+    "rules": 12,
+    "year": {
+     "exact": "13/2000",
+     "decimal": 0.0065
+    },
+    "room": {
+     "1": {
+      "exact": "13/1500",
+      "decimal": 0.008667
+     },
+     "2": {
+      "exact": "13/1000",
+      "decimal": 0.013
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "-1/1500",
+      "decimal": -0.000667
+     },
+     "2": {
+      "exact": "-1/1000",
+      "decimal": -0.001
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "-7/750",
+      "decimal": -0.009333
+     },
+     "2": {
+      "exact": "-7/500",
+      "decimal": -0.014
+     }
+    }
+   },
+   {
+    "case": "microsoft/vscode@2025",
+    "group": "quiet",
+    "arrivals": 2000,
+    "rules": 1,
+    "year": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "room": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "1/1000",
+      "decimal": 0.001
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [1,1,1],
+      "folder": [1,1,1],
+      "untouched": [1,1,1]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "-1/1500",
+      "decimal": -0.000667
+     },
+     "2": {
+      "exact": "-1/1000",
+      "decimal": -0.001
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    }
+   },
+   {
+    "case": "prestodb/presto",
+    "group": "moving",
+    "arrivals": 1153,
+    "rules": 113,
+    "year": {
+     "exact": "20/1153",
+     "decimal": 0.017346
+    },
+    "room": {
+     "1": {
+      "exact": "4/173",
+      "decimal": 0.023121
+     },
+     "2": {
+      "exact": "20/577",
+      "decimal": 0.034662
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "4/173",
+      "decimal": 0.023121
+     },
+     "2": {
+      "exact": "20/577",
+      "decimal": 0.034662
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "153/865",
+      "decimal": 0.176879
+     },
+     "2": {
+      "exact": "153/577",
+      "decimal": 0.265165
+     }
+    }
+   },
+   {
+    "case": "prestodb/presto@2023",
+    "group": "quiet",
+    "arrivals": 1554,
+    "rules": 5,
+    "year": {
+     "exact": "3/518",
+     "decimal": 0.005792
+    },
+    "room": {
+     "1": {
+      "exact": "9/1166",
+      "decimal": 0.007719
+     },
+     "2": {
+      "exact": "3/259",
+      "decimal": 0.011583
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "2": {
+      "exact": "0",
+      "decimal": 0.0
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     },
+     "2": {
+      "climbs": [0,0,0],
+      "folder": [0,0,0],
+      "untouched": [0,0,0]
+     }
+    },
+    "repeats": {
+     "1": [0,0,0],
+     "2": [0,0,0]
+    },
+    "beyond": {
+     "1": {
+      "exact": "9/1166",
+      "decimal": 0.007719
+     },
+     "2": {
+      "exact": "3/259",
+      "decimal": 0.011583
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "1/106",
+      "decimal": 0.009434
+     },
+     "2": {
+      "exact": "11/777",
+      "decimal": 0.014157
+     }
+    }
+   },
+   {
+    "case": "prestodb/presto@2024",
+    "group": "moving",
+    "arrivals": 1556,
+    "rules": 7,
+    "year": {
+     "exact": "87/778",
+     "decimal": 0.111825
+    },
+    "room": {
+     "1": {
+      "exact": "173/1167",
+      "decimal": 0.148243
+     },
+     "2": {
+      "exact": "46/389",
+      "decimal": 0.118252
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "1/389",
+      "decimal": 0.002571
+     },
+     "2": {
+      "exact": "41/389",
+      "decimal": 0.105398
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "3/389",
+      "decimal": 0.007712
+     },
+     "2": {
+      "exact": "50/389",
+      "decimal": 0.128535
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [2,2,2],
+      "folder": [2,2,2],
+      "untouched": [2,2,2]
+     },
+     "2": {
+      "climbs": [56,50,56],
+      "folder": [55,66,65],
+      "untouched": [68,73,74]
+     }
+    },
+    "repeats": {
+     "1": [1,1,1],
+     "2": [48,42,47]
+    },
+    "beyond": {
+     "1": {
+      "exact": "173/1167",
+      "decimal": 0.148243
+     },
+     "2": {
+      "exact": "46/389",
+      "decimal": 0.118252
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "179/1167",
+      "decimal": 0.153385
+     },
+     "2": {
+      "exact": "73/389",
+      "decimal": 0.187661
+     }
+    }
+   },
+   {
+    "case": "prestodb/presto@2025",
+    "group": "moving",
+    "arrivals": 1549,
+    "rules": 103,
+    "year": {
+     "exact": "39/1549",
+     "decimal": 0.025178
+    },
+    "room": {
+     "1": {
+      "exact": "37/1162",
+      "decimal": 0.031842
+     },
+     "2": {
+      "exact": "23/775",
+      "decimal": 0.029677
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "2/129",
+      "decimal": 0.015504
+     },
+     "2": {
+      "exact": "8/387",
+      "decimal": 0.020672
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "1/43",
+      "decimal": 0.023256
+     },
+     "2": {
+      "exact": "14/387",
+      "decimal": 0.036176
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [4,6,3],
+      "folder": [3,3,3],
+      "untouched": [4,6,4]
+     },
+     "2": {
+      "climbs": [13,17,15],
+      "folder": [9,7,11],
+      "untouched": [21,18,25]
+     }
+    },
+    "repeats": {
+     "1": [1,3,1],
+     "2": [8,12,10]
+    },
+    "beyond": {
+     "1": {
+      "exact": "23/1162",
+      "decimal": 0.019793
+     },
+     "2": {
+      "exact": "3/155",
+      "decimal": 0.019355
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "113/581",
+      "decimal": 0.194492
+     },
+     "2": {
+      "exact": "213/775",
+      "decimal": 0.274839
+     }
+    }
+   },
+   {
+    "case": "ray-project/ray",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 55,
+    "year": {
+     "exact": "31/400",
+     "decimal": 0.0775
+    },
+    "room": {
+     "1": {
+      "exact": "34/375",
+      "decimal": 0.090667
+     },
+     "2": {
+      "exact": "3/25",
+      "decimal": 0.12
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "19/500",
+      "decimal": 0.038
+     },
+     "2": {
+      "exact": "39/1000",
+      "decimal": 0.039
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "8/125",
+      "decimal": 0.064
+     },
+     "2": {
+      "exact": "8/125",
+      "decimal": 0.064
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [16,17,17],
+      "folder": [20,23,21],
+      "untouched": [15,12,13]
+     },
+     "2": {
+      "climbs": [30,29,30],
+      "folder": [44,39,32],
+      "untouched": [34,29,31]
+     }
+    },
+    "repeats": {
+     "1": [9,9,12],
+     "2": [20,18,21]
+    },
+    "beyond": {
+     "1": {
+      "exact": "119/1500",
+      "decimal": 0.079333
+     },
+     "2": {
+      "exact": "111/1000",
+      "decimal": 0.111
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "16/375",
+      "decimal": 0.042667
+     },
+     "2": {
+      "exact": "53/1000",
+      "decimal": 0.053
+     }
+    }
+   },
+   {
+    "case": "ray-project/ray@2023",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 43,
+    "year": {
+     "exact": "189/2000",
+     "decimal": 0.0945
+    },
+    "room": {
+     "1": {
+      "exact": "7/75",
+      "decimal": 0.093333
+     },
+     "2": {
+      "exact": "21/250",
+      "decimal": 0.084
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "39/500",
+      "decimal": 0.078
+     },
+     "2": {
+      "exact": "11/100",
+      "decimal": 0.11
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "11/100",
+      "decimal": 0.11
+     },
+     "2": {
+      "exact": "73/500",
+      "decimal": 0.146
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [22,24,26],
+      "folder": [7,6,7],
+      "untouched": [11,12,12]
+     },
+     "2": {
+      "climbs": [62,63,57],
+      "folder": [25,29,31],
+      "untouched": [72,69,75]
+     }
+    },
+    "repeats": {
+     "1": [16,18,21],
+     "2": [46,47,42]
+    },
+    "beyond": {
+     "1": {
+      "exact": "3/50",
+      "decimal": 0.06
+     },
+     "2": {
+      "exact": "59/1000",
+      "decimal": 0.059
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "37/250",
+      "decimal": 0.148
+     },
+     "2": {
+      "exact": "183/1000",
+      "decimal": 0.183
+     }
+    }
+   },
+   {
+    "case": "ray-project/ray@2024",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 43,
+    "year": {
+     "exact": "121/2000",
+     "decimal": 0.0605
+    },
+    "room": {
+     "1": {
+      "exact": "28/375",
+      "decimal": 0.074667
+     },
+     "2": {
+      "exact": "89/1000",
+      "decimal": 0.089
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "11/500",
+      "decimal": 0.022
+     },
+     "2": {
+      "exact": "7/200",
+      "decimal": 0.035
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "1/20",
+      "decimal": 0.05
+     },
+     "2": {
+      "exact": "13/200",
+      "decimal": 0.065
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [13,9,13],
+      "folder": [13,9,13],
+      "untouched": [34,41,39]
+     },
+     "2": {
+      "climbs": [35,30,31],
+      "folder": [35,30,31],
+      "untouched": [123,138,131]
+     }
+    },
+    "repeats": {
+     "1": [8,5,7],
+     "2": [26,20,21]
+    },
+    "beyond": {
+     "1": {
+      "exact": "28/375",
+      "decimal": 0.074667
+     },
+     "2": {
+      "exact": "89/1000",
+      "decimal": 0.089
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "77/300",
+      "decimal": 0.256667
+     },
+     "2": {
+      "exact": "47/200",
+      "decimal": 0.235
+     }
+    }
+   },
+   {
+    "case": "ray-project/ray@2025",
+    "group": "moving",
+    "arrivals": 2000,
+    "rules": 45,
+    "year": {
+     "exact": "29/500",
+     "decimal": 0.058
+    },
+    "room": {
+     "1": {
+      "exact": "19/250",
+      "decimal": 0.076
+     },
+     "2": {
+      "exact": "101/1000",
+      "decimal": 0.101
+     }
+    },
+    "so_far": {
+     "1": {
+      "exact": "3/500",
+      "decimal": 0.006
+     },
+     "2": {
+      "exact": "1/50",
+      "decimal": 0.02
+     }
+    },
+    "erred": {
+     "1": {
+      "exact": "2/125",
+      "decimal": 0.016
+     },
+     "2": {
+      "exact": "9/250",
+      "decimal": 0.036
+     }
+    },
+    "heard": {
+     "1": {
+      "climbs": [6,6,5],
+      "folder": [11,10,12],
+      "untouched": [14,12,16]
+     },
+     "2": {
+      "climbs": [17,17,22],
+      "folder": [28,26,31],
+      "untouched": [49,54,60]
+     }
+    },
+    "repeats": {
+     "1": [2,2,1],
+     "2": [7,7,12]
+    },
+    "beyond": {
+     "1": {
+      "exact": "61/1500",
+      "decimal": 0.040667
+     },
+     "2": {
+      "exact": "19/500",
+      "decimal": 0.038
+     }
+    },
+    "gain": {
+     "1": {
+      "exact": "19/60",
+      "decimal": 0.316667
+     },
+     "2": {
+      "exact": "413/1000",
+      "decimal": 0.413
+     }
+    }
+   }
+  ]
+ }
+}
