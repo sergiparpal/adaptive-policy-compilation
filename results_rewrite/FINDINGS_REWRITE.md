@@ -2,7 +2,19 @@
 
 Record opened on December 30, 2026, under
 [`PLAN_REWRITE.md`](../PLAN_REWRITE.md). Sergi signed §0 on 2026-12-30, before
-any figure of its rows existed, in a commit of its own: `ef34d2d`.
+any figure of its rows existed, in a commit of its own: `ef34d2d` on the branch
+of #395, which is `c2cfcb4` on `main`.
+- **The plan, its package, the signature, the sample, the smoke run, the three
+  passes, the stage, this record, the indexes and the banner that closes the
+  plan** reached `main` in #395, merged by rebase on 2026-12-30 at Sergi's word.
+  GitHub's auto-merge merged it on the first green `ci-complete`, while the
+  other run, on the same head, was still going. That run ended green too.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same
+  subject, the same tree and the same `git patch-id --stable`: the package's
+  `e6d88b7` is `2c546ac`, the signature's `ef34d2d` is `c2cfcb4`, the last
+  pass's `bb3c1e7` is `919d56d`, and the stage's `5dbf59f` is `af46fb9`. Every
+  record's `_env` names a commit of the branch, as it was when the record was
+  written.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry
 CET, an hour ahead.
@@ -10,7 +22,10 @@ CET, an hour ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit
 it was written from: `bb3c1e7`, the last pass's.
 - **Its code digest is `dee969a1267edc11`, and `code_dirty` is false.** The
-  sample, the smoke run and the three passes have the same digest.
+  sample, the smoke run and the three passes have the same digest. Rebuilt from
+  git's trees, it is the same at the package's commit, the signature's, the last
+  pass's, the stage's and #395's last, `8b0b048`: no line of code changed
+  between the package and the stage.
 - **`git_dirty` is true in every record, for files that are not the
   repository's.** Empty placeholder files sat untracked in the repository's
   root, named `.bashrc`, `.gitconfig`, `.claude/` and the like. No module reads
@@ -121,8 +136,9 @@ the one it missed.
 ## What was run
 
 **Stage A**, `PYTHONHASHSEED=0 python3 -m rewrite.sample`, on 2026-12-30 from
-`ef34d2d`, written at 09:18. It built the 48 messages and wrote their digests
-and §1's counts to [`sample.json`](sample.json). It scored nothing.
+`ef34d2d`, `c2cfcb4` on `main`, written at 09:18. It built the 48 messages and
+wrote their digests and §1's counts to [`sample.json`](sample.json). It scored
+nothing.
 
 **Stage B**, at Sergi's *"Lánzalas tú"*, by the agent, detached from its
 harness.
@@ -157,14 +173,15 @@ harness.
   endpoint's listed rates of that day, $0.09 a million read and $0.18 written.
 
 **Stage C**, `PYTHONHASHSEED=0 python3 -m rewrite.score`, on 2026-12-30 from
-`bb3c1e7`, at Sergi's *"Lánzala"*, detached from the agent's harness.
+`bb3c1e7`, `919d56d` on `main`, at Sergi's *"Lánzala"*, detached from the
+agent's harness.
 - **It ran from 11:39 to 11:43**, through one launch, 46.1 seconds of it the
   scoring.
 - **It held every ask to its digest** in the sample, read each answer as §3
   says, and decided every list on a fresh rung 2 engine too, which decided them
   alike.
-- **The record** is [`score.json`](score.json), committed alone as `5dbf59f`.
-  Zero API calls.
+- **The record** is [`score.json`](score.json), committed alone as `5dbf59f`,
+  `af46fb9` on `main`. Zero API calls.
 - **A recount** from the record's runs, written apart from the scorer, gives the
   same five counts. `checked`'s twenty-four runs came back as `PLAN_GROWN.md`
   published them, integer for integer.
