@@ -85,6 +85,7 @@ up in four places at once.
 | **GL** · at a reported error, a model repairs a list a loop has grown | `PLAN_MODEL_DRIFT.md`'s model with its log, with reasoning on, pinned to DeepInfra and given no manual, asked at every tenth notice to write the changes a list needs, and able to put one rule in the place of several, on the last bases of twelve paid runs of this project's loops, each put in an order that keeps every decision its base made, and beside each on a copy of the hidden policy with six damages drawn to be as wrong, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the draws its loop did not grow under, beside `PLAN_DRIFT.md`'s two checked edits, read by the exact share of arrivals before the ask made after the last one, to see whether what a model adds on lists a program damaged carries to lists a loop has grown — closed 2026-12-29 | [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md) |
 | **RW** · a list a loop has grown, repaired or written again | `PLAN_GROWN.md`'s twelve lists, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the same draws, each repaired notice by notice by `PLAN_DRIFT.md`'s checked edit, which never forgets, beside three lists written whole at the end: the loops' own model's, with reasoning on, pinned to DeepInfra and given no manual, from the untouched list and all its notices, and again from the repaired list, asked three times a run with the run's own log picking the answer, and `PLAN_STUDENTS.md`'s decision tree fitted to what the repaired list decides at the 2,000 arrivals, read by the exact share of arrivals, to see whether a grown list is better repaired or written again, and whether a model has to be the one to write it — closed 2026-12-30 | [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md) |
 | **RE** · rule lists people keep, read for how their rules meet | the `CODEOWNERS` files of 149 public repositories with 16,000 stars or more, one an organisation, where the last pattern that matches a path decides who reviews it, and the filter tables of 35 firewalls somebody published, where the first rule that matches a packet decides, each read as a first-match list with no model and no call: how many pairs of rules meet and disagree, how many of those containment does not settle, whether counting conditions keeps their order, over the rules and over the files each repository has, whether one order of the actions settles them, and whether an exception stands above its default, to see whether the shape that defeats specificity in the hidden policy is found in lists its author did not write — closed 2026-12-30 | [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md) |
+| **OW** · ownership lists whose policy moved for a year, and what follows them at no cost | the 149 `CODEOWNERS` files of `PLAN_REAL_LISTS.md` as they stood a year before, and every change to their repositories since, one file of each played in order, with the right owner named at half of the arrivals the list gets wrong: the old list untouched, one that writes each file down, one that writes its folder, `PLAN_EDIT.md`'s edit carried to paths, the same with `PLAN_DRIFT.md`'s log and window, a folder that climbs as far as its own silence lets it, and a reference told the whole region of the line in force, with no model and no call, to see whether what the edits learned on policies a program drew carries to lists people changed, and how much a free rule leaves for a model — closed 2026-12-30 | [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1905,6 +1906,32 @@ is each list as numbers, and every row reproduces from that.
 ```bash
 python3 -m real_lists.score --dry-run          # RE-g1..RE-g4, blocking; writes nothing
 PYTHONHASHSEED=0 python3 -m real_lists.score   # RE-a to RE-h, and RE-i
+```
+
+**[`PLAN_REAL_DRIFT.md`](PLAN_REAL_DRIFT.md) closed on 2026-12-30**: ownership lists
+whose policy moved for a year, and what follows them at no cost. Sergi signed §0 on
+2026-12-30, before any arm but the untouched list had run on a held-out list.
+- **What it asked.** The edits with no model had met policies a program drew and
+  damaged. This plan played, on the 149 `CODEOWNERS` files of `PLAN_REAL_LISTS.md`,
+  what people changed in a year.
+- **What it scored.** On how many lists the checked edit, and a folder that climbs, end
+  above the untouched list, and on how many quiet ones they do not end below it; what
+  each is worth over the file's own folder; and what a proposer that never errs would
+  still add.
+- **Why.** Whether a paid loop on such a list has anything to earn is a question that
+  costs nothing to ask first.
+
+Its record is
+[`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md).
+Its gate reads that plan and no other, and counts its signature line. **Everything in it
+is free**, and takes some seven minutes on eight processes. **The histories are not in the
+repository**: they are other people's, and the dry run and the stage need them on disk.
+`python3 -m real_drift.fetch` takes them again by their commits. Every row reproduces
+without them, from the committed runs.
+
+```bash
+python3 -m real_drift.score --dry-run          # OW-g1..OW-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m real_drift.score   # OW-a to OW-h, and OW-i
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
