@@ -98,7 +98,7 @@ its loop did not grow under: twenty-four runs an arm.
 | **RW-e** | **The program's list pays with the rarest queues.** | by traffic, of the 12 lists, those where `tree` recalls less than `checked` of `ONCALL_ESCALATION` and `SECURITY_INCIDENT`, taken together | **≥ 10 of 12** | **≤ 9** |
 | **RW-f** | *Reported, not adjudicated.* **What reading the rows needs.** | §9's readings: every run under every arm, all three answers and the pick, each kind of loop apart, the space and the arrivals, each rare queue, the lists' lengths, what a rewriting puts right and breaks, what serving the untouched list cost, and the calls | — | — |
 
-**Signed by Sergi: ________________ (date: __________)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-30)**
 
 **A verdict is labelled *thin*** when one list would turn it: 10 or 9 of 12. The
 label changes no verdict.
