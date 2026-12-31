@@ -1,5 +1,21 @@
 # PLAN_REAL_MODEL — ownership lists that are moving, and what a model adds to the free rules
 
+> **[CLOSED 2026-12-31] Executed in full, with §0 signed.** Sergi signed §0 on
+> 2026-12-31, before any call was made and before any arm had run past the first quarter of
+> its lists, and §8's amendment the same day, before anyone had read an outcome. The smoke
+> run, the session and the stage ran that same day, launched by the agent at Sergi's word,
+> and the six rows were read from them.
+> - **`OM-f` holds.**
+> - **`OM-a`, `OM-b`, `OM-c`, `OM-d` and `OM-e` are refuted.** `OM-b`'s refutation was the
+>   drafter's bet.
+> - `OM-g` is reported. No verdict is thin.
+>
+> **The figures are owned by
+> [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md)**,
+> and no result is to be read off this file. §0's figures are of the spent lists, §1 priced
+> the session at more than it cost, and the status below is what it said before the
+> signature.
+
 **Status: drafted by Claude on 2026-12-30 and corrected on 2026-12-31, unsigned.** Sergi
 asked for the draft, and then for its package with §2's choices as they stand. The package
 is `real_model/`, and its checks pass. What writing it corrected here is listed at the end
