@@ -1,0 +1,1467 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-31T09:53:12Z",
+  "python": "3.12.3",
+  "openai": "2.53.0",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "6281fa8cc9a56535b3189183b2da0efcb45361a4",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "b81c189010e84615"
+ },
+ "plan": "PLAN_REAL_MODEL.md",
+ "stage": "B",
+ "session": "smoke",
+ "model": "deepseek/deepseek-v4-flash",
+ "provider": {
+  "order": [
+   "deepinfra/fp8"
+  ],
+  "allow_fallbacks": false
+ },
+ "settings": {
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_tokens": 32000
+ },
+ "notices": 12,
+ "asks": 2,
+ "all": 60,
+ "since": 2,
+ "window": 500,
+ "started_at": "2026-12-31T09:38:10+00:00",
+ "ended_at": "2026-12-31T09:53:12+00:00",
+ "texts": "48b7f008254b5aeb78288312bc6edfbdb77523a3f0b0ff0402d4dff5fc2bdb74",
+ "gates": {
+  "OM-g1": {
+   "passes": true,
+   "what": "the suite is green, and the lists are the ones \u00a71 counted"
+  },
+  "OM-g2": {
+   "passes": true,
+   "what": "the texts are \u00a713's, and the model's path sees no list in force"
+  },
+  "OM-g3": {
+   "passes": true,
+   "what": "the runs do what \u00a73 says, and \u00a70's table comes back"
+  },
+  "OM-g4": {
+   "passes": true,
+   "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_MODEL.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment."
+  }
+ },
+ "runs": [
+  {
+   "case": "airbytehq/airbyte",
+   "draw": 0,
+   "right": "fffffffffffffffffffffffffffffffee169efcb5e73f778ea8670c8ff1b7fdea6db7903a1358cca5dd35d6e78dfbf8107083e67695d6fffb652b11e9fe9bbcf1bcd1cffc",
+   "reached": 548,
+   "rules": 220,
+   "moved": 88,
+   "steps": [
+    {
+     "arrival": 501,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": true,
+     "free": 12728,
+     "tries": [
+      {
+       "files": 6853,
+       "righted": 1,
+       "turned": 110,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 5,
+       "righted": 1,
+       "turned": 0,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 507,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12730,
+     "tries": [
+      {
+       "files": 6855,
+       "righted": 1,
+       "turned": 111,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 517,
+       "righted": 1,
+       "turned": 104,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 512,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12718,
+     "tries": [
+      {
+       "files": 6843,
+       "righted": 1,
+       "turned": 110,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 2812,
+       "righted": 1,
+       "turned": 106,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 514,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12713,
+     "tries": [
+      {
+       "files": 515,
+       "righted": 1,
+       "turned": 104,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 6838,
+       "righted": 1,
+       "turned": 110,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 522,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12701,
+     "tries": [
+      {
+       "files": 6826,
+       "righted": 1,
+       "turned": 109,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 6826,
+       "righted": 1,
+       "turned": 109,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 523,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12696,
+     "tries": [
+      {
+       "files": 6821,
+       "righted": 1,
+       "turned": 107,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 6821,
+       "righted": 1,
+       "turned": 107,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 529,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12688,
+     "tries": [
+      {
+       "files": 6813,
+       "righted": 1,
+       "turned": 108,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 512,
+       "righted": 1,
+       "turned": 102,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 530,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": true,
+     "free": 12676,
+     "tries": [
+      {
+       "files": 6801,
+       "righted": 1,
+       "turned": 108,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 5,
+       "righted": 1,
+       "turned": 0,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 534,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12671,
+     "tries": [
+      {
+       "files": 6796,
+       "righted": 1,
+       "turned": 105,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 6796,
+       "righted": 1,
+       "turned": 105,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 535,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12666,
+     "tries": [
+      {
+       "files": 509,
+       "righted": 1,
+       "turned": 99,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 6791,
+       "righted": 1,
+       "turned": 105,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    },
+    {
+     "arrival": 546,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 12661,
+     "tries": [
+      {
+       "files": 5,
+       "righted": 1,
+       "turned": 0,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 547,
+     "calls": [
+      "read",
+      "read"
+     ],
+     "taken": false,
+     "free": 12656,
+     "tries": [
+      {
+       "files": 6781,
+       "righted": 1,
+       "turned": 101,
+       "since": 0,
+       "taken": false
+      },
+      {
+       "files": 507,
+       "righted": 1,
+       "turned": 95,
+       "since": 0,
+       "taken": false
+      }
+     ]
+    }
+   ],
+   "ended": {
+    "taken": 3,
+    "moved": 9
+   },
+   "calls": [
+    {
+     "arrival": 501,
+     "call": 0,
+     "asked": "dd731dcdc5b91675",
+     "said": "b7edfc4aeba2efd597c4d13ff703297d3bb935d79b45fc921abb8950e07dbb0f",
+     "failed": false,
+     "reasoned": 20279,
+     "retries": [],
+     "seconds": 24.36,
+     "kept_at": "2026-12-31T09:38:36+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709889-jhk21LVhVxWSqGbQUYCT",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3962,
+       "completion_tokens": 4566,
+       "reasoning_tokens": 4507,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 501,
+     "call": 1,
+     "asked": "d84f7bda4f2e1b16",
+     "said": "ae0eec2de612b32921bc00f4d8666d7e0314df09d4ea2cd996831401b46cdcb4",
+     "failed": false,
+     "reasoned": 46839,
+     "retries": [],
+     "seconds": 47.51,
+     "kept_at": "2026-12-31T09:39:23+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709912-kGuemFL3uZYy79rlU1uh",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4085,
+       "completion_tokens": 11390,
+       "reasoning_tokens": 10699,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 507,
+     "call": 0,
+     "asked": "d8f3a97a92e5c7c1",
+     "said": "af729dfe46750943ca5ee63ec9fcf02e3e7d2c99f300837bb36c3192445fa79e",
+     "failed": false,
+     "reasoned": 38303,
+     "retries": [],
+     "seconds": 36.05,
+     "kept_at": "2026-12-31T09:39:59+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709960-qzMKYlAeJReqgaiia7z5",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3961,
+       "completion_tokens": 8551,
+       "reasoning_tokens": 8482,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 507,
+     "call": 1,
+     "asked": "b04b4182d33ded8d",
+     "said": "5e8e32df8e65e2b17325ff0323c76203e7348eeb880ebd25af64457766ca01bb",
+     "failed": false,
+     "reasoned": 31504,
+     "retries": [],
+     "seconds": 34.9,
+     "kept_at": "2026-12-31T09:40:34+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709996-0tUcCslYE8umABRvnj3h",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4094,
+       "completion_tokens": 6859,
+       "reasoning_tokens": 6796,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 512,
+     "call": 0,
+     "asked": "d213cc36b64416c3",
+     "said": "1a4332b27b32c3d86c755175e754e94f999e8bd79b2649a5f879bea7c59747d8",
+     "failed": false,
+     "reasoned": 32721,
+     "retries": [],
+     "seconds": 30.45,
+     "kept_at": "2026-12-31T09:41:05+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710031-OmJRVt9ZcmEKmRuEgtS6",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3967,
+       "completion_tokens": 7198,
+       "reasoning_tokens": 7131,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 512,
+     "call": 1,
+     "asked": "dc494d29c8a54b21",
+     "said": "416495372d2b8fcf70733984f2f761f99d4e433d957315c23fdcc44191ce6b37",
+     "failed": false,
+     "reasoned": 50132,
+     "retries": [],
+     "seconds": 48.14,
+     "kept_at": "2026-12-31T09:41:53+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710061-q75cCTlDYkLG9MgDCLv6",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4096,
+       "completion_tokens": 11386,
+       "reasoning_tokens": 11324,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 514,
+     "call": 0,
+     "asked": "4e8ffc3e90b6ad19",
+     "said": "66f7fb6c208835a948b4c92fa1791e331a732e8d444d2b286748d9f453e03810",
+     "failed": false,
+     "reasoned": 31497,
+     "retries": [],
+     "seconds": 34.91,
+     "kept_at": "2026-12-31T09:42:28+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710109-X4NuK6AiwLKSFVJUrVws",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3960,
+       "completion_tokens": 6950,
+       "reasoning_tokens": 6883,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 514,
+     "call": 1,
+     "asked": "6b8052b724be2d46",
+     "said": "cea7d597a19983f2fa16895991afc4435e5012e73023eaf86503df39e1f92cc9",
+     "failed": false,
+     "reasoned": 50393,
+     "retries": [],
+     "seconds": 57.08,
+     "kept_at": "2026-12-31T09:43:25+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710144-gi41ru9uTZJMCxXKQtWI",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4089,
+       "completion_tokens": 11291,
+       "reasoning_tokens": 11209,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 522,
+     "call": 0,
+     "asked": "4ae206b4213b2294",
+     "said": "c3f7722a1c64a80706461eb40d3bbd3c737f29819ba93b5eaa8ea2ca1949a1ec",
+     "failed": false,
+     "reasoned": 44329,
+     "retries": [],
+     "seconds": 41.74,
+     "kept_at": "2026-12-31T09:44:07+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710201-xKrdiehROIi1zdrdsYoq",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3967,
+       "completion_tokens": 9987,
+       "reasoning_tokens": 9930,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 522,
+     "call": 1,
+     "asked": "5da40d5f1665d541",
+     "said": "240ed15eeb5a14704ce1d3659e9ddebeb0015a39b18ea32bda1e600a6aad9006",
+     "failed": false,
+     "reasoned": 40926,
+     "retries": [],
+     "seconds": 37.23,
+     "kept_at": "2026-12-31T09:44:44+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710243-pGoALtK6nRUCcC5yhKmJ",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4086,
+       "completion_tokens": 9165,
+       "reasoning_tokens": 9102,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 523,
+     "call": 0,
+     "asked": "27b1da2c6d2b6cf0",
+     "said": "1e54b6ce151ac75017a8f07bc202149d5fd34ac3ffb64710a3f2a1bf35589b5e",
+     "failed": false,
+     "reasoned": 25476,
+     "retries": [],
+     "seconds": 26.66,
+     "kept_at": "2026-12-31T09:45:11+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710280-ABmy6Mun6apiIwHk6VWf",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3962,
+       "completion_tokens": 5635,
+       "reasoning_tokens": 5569,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 523,
+     "call": 1,
+     "asked": "fb06875e7ab2c6d9",
+     "said": "c38174f4fc12626cd45fc187927a68e60f52ae4abc54b18a80c2551c4713ae1b",
+     "failed": false,
+     "reasoned": 42238,
+     "retries": [],
+     "seconds": 46.42,
+     "kept_at": "2026-12-31T09:45:57+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710307-GBho5y9IiicJ8jtaegcO",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4090,
+       "completion_tokens": 9536,
+       "reasoning_tokens": 9427,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 529,
+     "call": 0,
+     "asked": "dde16bd41545ea54",
+     "said": "dbbcece727734d0bc6ab44f344e65c25f6d456d84430e232c1643c64129c2130",
+     "failed": false,
+     "reasoned": 29784,
+     "retries": [],
+     "seconds": 30.25,
+     "kept_at": "2026-12-31T09:46:27+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710353-YfaCzwyyJnIH6EHQTfmO",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3959,
+       "completion_tokens": 6656,
+       "reasoning_tokens": 6602,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 529,
+     "call": 1,
+     "asked": "f08e9bccc208bb9d",
+     "said": "26dd3988ce29b2aac2bb1483dc933ff7d41b8bce24d292640684c3f9734a3cf1",
+     "failed": false,
+     "reasoned": 42070,
+     "retries": [],
+     "seconds": 40.03,
+     "kept_at": "2026-12-31T09:47:07+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710384-eI98DL35GXH2wDbdH3Sv",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4075,
+       "completion_tokens": 9482,
+       "reasoning_tokens": 9430,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 530,
+     "call": 0,
+     "asked": "6fa3f7814569771d",
+     "said": "06c8e722b470c0ef6b31b7a018c8f40398063a2761acb95713cb91afb86cd0f4",
+     "failed": false,
+     "reasoned": 46014,
+     "retries": [],
+     "seconds": 40.17,
+     "kept_at": "2026-12-31T09:47:47+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710424-d8kQCqjNwJzp1JinMnaM",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3952,
+       "completion_tokens": 10365,
+       "reasoning_tokens": 10301,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 530,
+     "call": 1,
+     "asked": "ec43c5350f4be2b6",
+     "said": "223dfff2af1a0998aed467cdf7fe727e9d336b45309107695ea355607225cd9b",
+     "failed": false,
+     "reasoned": 45363,
+     "retries": [],
+     "seconds": 50.51,
+     "kept_at": "2026-12-31T09:48:38+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710464-5daRZijrb4Od4U954joB",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4078,
+       "completion_tokens": 10869,
+       "reasoning_tokens": 10222,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 534,
+     "call": 0,
+     "asked": "7feaaa45e7ce488d",
+     "said": "18a9236857a4c9ad27ac0f918aae953d87dd169d51eaa2008d6e76816480757b",
+     "failed": false,
+     "reasoned": 19545,
+     "retries": [],
+     "seconds": 19.86,
+     "kept_at": "2026-12-31T09:48:58+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710514-4afXXYLdDP8ZOJUMPjhb",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3963,
+       "completion_tokens": 4316,
+       "reasoning_tokens": 4254,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 534,
+     "call": 1,
+     "asked": "9c8bb506e2d3fde0",
+     "said": "2331146c37e467a3d530dd85e5f0a6cac81b175976a10ea73a71da886fee77f8",
+     "failed": false,
+     "reasoned": 30049,
+     "retries": [],
+     "seconds": 32.05,
+     "kept_at": "2026-12-31T09:49:30+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710534-n5uobMHALDKqp5YqFO9G",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4087,
+       "completion_tokens": 6748,
+       "reasoning_tokens": 6687,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 535,
+     "call": 0,
+     "asked": "fd8cff8c23351206",
+     "said": "00c430d87ffe27088e5c50f9fc22d163a4efadb5c1c9ffe905c7e0ae801940e2",
+     "failed": false,
+     "reasoned": 50572,
+     "retries": [],
+     "seconds": 55.33,
+     "kept_at": "2026-12-31T09:50:25+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710566-JNxr7CZ9aBoggp1X6UxV",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3956,
+       "completion_tokens": 11362,
+       "reasoning_tokens": 11299,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 535,
+     "call": 1,
+     "asked": "051e7724ef640dd1",
+     "said": "b1647235c01692814a1fd84742b339f1e0080d193fed450eb2690ef66e4d8b0d",
+     "failed": false,
+     "reasoned": 40007,
+     "retries": [],
+     "seconds": 41.58,
+     "kept_at": "2026-12-31T09:51:07+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710622-Rn5QTmZWkJUgNCi6Btxb",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4081,
+       "completion_tokens": 9291,
+       "reasoning_tokens": 9223,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 546,
+     "call": 0,
+     "asked": "c826884ed189b7a3",
+     "said": "f52b5ffdcf2389fd6d63373eefd8be6c23be1859e7b996adc9bff0956011a8b3",
+     "failed": false,
+     "reasoned": 36760,
+     "retries": [],
+     "seconds": 41.6,
+     "kept_at": "2026-12-31T09:51:48+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710663-AGDeMFVggLzsDmsM6acZ",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3956,
+       "completion_tokens": 8125,
+       "reasoning_tokens": 8081,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 547,
+     "call": 0,
+     "asked": "4362c919919b711c",
+     "said": "28425d4865059c4572ed865ee9d3b5d6b7667cc90e90267ac1cc5c8430dece7b",
+     "failed": false,
+     "reasoned": 31072,
+     "retries": [],
+     "seconds": 34.99,
+     "kept_at": "2026-12-31T09:52:23+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710705-J4MtgTcah0dZKFPA3igE",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3963,
+       "completion_tokens": 6867,
+       "reasoning_tokens": 6808,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 547,
+     "call": 1,
+     "asked": "55768797ac7be3b4",
+     "said": "837f91f8362bf4b304b42f907109e2ae3d7fdc72358177a98d54ed4d7cbb0771",
+     "failed": false,
+     "reasoned": 46988,
+     "retries": [],
+     "seconds": 48.07,
+     "kept_at": "2026-12-31T09:53:12+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710740-VS9YLS3jlzILVSMcMuBL",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4084,
+       "completion_tokens": 10625,
+       "reasoning_tokens": 10564,
+       "error": null
+      }
+     ]
+    }
+   ],
+   "resumed": false,
+   "served": 0,
+   "asked": 23,
+   "seconds": 901.1
+  },
+  {
+   "case": "apache/airflow",
+   "draw": 0,
+   "right": "3ffffffffffef7bdb3fafdbfe7efdf7feddffef6f7f23ffdfffff9fffdffffff6fefffbdec2eefefd9e6bc3df7ecf7f6feffaffefffbfa7ebfbcd4c35fe7b5fbf95ffffcfffb7cde4effff36ffe",
+   "reached": 618,
+   "rules": 146,
+   "moved": 40,
+   "steps": [
+    {
+     "arrival": 507,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 10792,
+     "tries": [
+      {
+       "files": 6,
+       "righted": 1,
+       "turned": 9,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 518,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 295,
+     "tries": [
+      {
+       "files": 1,
+       "righted": 1,
+       "turned": -3,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 520,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 11628,
+     "tries": [
+      {
+       "files": 6,
+       "righted": 1,
+       "turned": 1,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 541,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 294,
+     "tries": [
+      {
+       "files": 7,
+       "righted": 1,
+       "turned": -3,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 568,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 1366,
+     "tries": [
+      {
+       "files": 27,
+       "righted": 1,
+       "turned": 1,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 574,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 11347,
+     "tries": [
+      {
+       "files": 20,
+       "righted": 1,
+       "turned": 1,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 576,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 11371,
+     "tries": [
+      {
+       "files": 1,
+       "righted": 1,
+       "turned": 0,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 577,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 5433,
+     "tries": [
+      {
+       "files": 1,
+       "righted": 1,
+       "turned": 1,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 581,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 11286,
+     "tries": [
+      {
+       "files": 1,
+       "righted": 1,
+       "turned": 0,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 598,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 11418,
+     "tries": [
+      {
+       "files": 93,
+       "righted": 1,
+       "turned": 4,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 605,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 7447,
+     "tries": [
+      {
+       "files": 77,
+       "righted": 1,
+       "turned": 6,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    },
+    {
+     "arrival": 617,
+     "calls": [
+      "read"
+     ],
+     "taken": true,
+     "free": 11854,
+     "tries": [
+      {
+       "files": 208,
+       "righted": 1,
+       "turned": 2,
+       "since": 0,
+       "taken": true
+      }
+     ]
+    }
+   ],
+   "ended": {
+    "taken": 12
+   },
+   "calls": [
+    {
+     "arrival": 507,
+     "call": 0,
+     "asked": "a8ff28db3e728864",
+     "said": "8a44b09260972bd9005d2eb119f3fe84455da72fd8de64a0dad965575895d66d",
+     "failed": false,
+     "reasoned": 34196,
+     "retries": [],
+     "seconds": 42.26,
+     "kept_at": "2026-12-31T09:38:54+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709889-t9lI38RwqsfkYNPRzQK5",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 5696,
+       "completion_tokens": 8247,
+       "reasoning_tokens": 8208,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 518,
+     "call": 0,
+     "asked": "12c5366e40781878",
+     "said": "1abddeff4edc16511344b3bc1e6a8551a17c26a54b152e5c6c4f3436838dc0f5",
+     "failed": false,
+     "reasoned": 51203,
+     "retries": [],
+     "seconds": 51.53,
+     "kept_at": "2026-12-31T09:39:45+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709930-FPtlNM6dVdJrsiOWHD78",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4670,
+       "completion_tokens": 11998,
+       "reasoning_tokens": 11874,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 520,
+     "call": 0,
+     "asked": "cb4fa62d9d853e49",
+     "said": "b7d29b2dd54137d89c7da5b0ea1a5385af9624d0809f6cd2480218a3e6dbfcfe",
+     "failed": false,
+     "reasoned": 14618,
+     "retries": [],
+     "seconds": 14.92,
+     "kept_at": "2026-12-31T09:40:00+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709982-lhY3qZoizJ4QrFrAB77z",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 5567,
+       "completion_tokens": 3520,
+       "reasoning_tokens": 3458,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 541,
+     "call": 0,
+     "asked": "fab34b2485778a5f",
+     "said": "9a0ed1129c4244931184df793cba20cd52e0e998e128e4e9c123ea3be171a981",
+     "failed": false,
+     "reasoned": 70515,
+     "retries": [],
+     "seconds": 78.95,
+     "kept_at": "2026-12-31T09:41:19+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798709997-eZhap5tv5db5McbCBxvH",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4642,
+       "completion_tokens": 16287,
+       "reasoning_tokens": 16238,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 568,
+     "call": 0,
+     "asked": "27b29916e1433b54",
+     "said": "2c03f70dea6e2b8ca93e0b8cc71e6bf41d165d9657cf375c60ebcf6d4d9f3f70",
+     "failed": false,
+     "reasoned": 21710,
+     "retries": [],
+     "seconds": 29.04,
+     "kept_at": "2026-12-31T09:41:48+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710076-W1u0k4dPx7BtUtC3l0vb",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4323,
+       "completion_tokens": 5225,
+       "reasoning_tokens": 5157,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 574,
+     "call": 0,
+     "asked": "49210582208e04e2",
+     "said": "c26809092fa17c70c9caaf6564d3731465a05c59aede8a8975892625257a9740",
+     "failed": false,
+     "reasoned": 8317,
+     "retries": [],
+     "seconds": 10.43,
+     "kept_at": "2026-12-31T09:41:59+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710105-cMDi3XSsB9nmhw4C04Jj",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 5744,
+       "completion_tokens": 2050,
+       "reasoning_tokens": 1997,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 576,
+     "call": 0,
+     "asked": "06d52e52bcdeaa14",
+     "said": "5e2f52217e5b3ae63e4b4de6334ba6203551b9363debd192e6ca3febc1feee02",
+     "failed": false,
+     "reasoned": 28853,
+     "retries": [],
+     "seconds": 34.92,
+     "kept_at": "2026-12-31T09:42:34+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710115-gpAf5jCbylMFblKTudt7",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 6719,
+       "completion_tokens": 6822,
+       "reasoning_tokens": 6753,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 577,
+     "call": 0,
+     "asked": "89b22331931855b4",
+     "said": "3812066e7c365f3958968c49a7aaad437ad2bd284acd27444898559beaf42ca8",
+     "failed": false,
+     "reasoned": 14812,
+     "retries": [],
+     "seconds": 18.52,
+     "kept_at": "2026-12-31T09:42:52+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710150-9FeethZBt15iLpuuW1zq",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 5184,
+       "completion_tokens": 3522,
+       "reasoning_tokens": 3466,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 581,
+     "call": 0,
+     "asked": "1965b6a6e493e97f",
+     "said": "d9de2b57c0cb86b8c40ec9eee70c9934ccc6b70cf9921d4c75c5b3c9b0feca14",
+     "failed": false,
+     "reasoned": 34093,
+     "retries": [],
+     "seconds": 41.09,
+     "kept_at": "2026-12-31T09:43:33+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710168-3L9HawQnbtxo5Edrbvdi",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 6169,
+       "completion_tokens": 8258,
+       "reasoning_tokens": 8198,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 598,
+     "call": 0,
+     "asked": "448e3a8d209b9d48",
+     "said": "39a11d874a9964bf965a5c90b4b8d3e2bd2c991f864cc44d252cfd36424b46d5",
+     "failed": false,
+     "reasoned": 9172,
+     "retries": [],
+     "seconds": 12.69,
+     "kept_at": "2026-12-31T09:43:46+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710210-ZypQXApDQfXaFsQfBsXq",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4686,
+       "completion_tokens": 2285,
+       "reasoning_tokens": 2206,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 605,
+     "call": 0,
+     "asked": "2cac27c5e764e57f",
+     "said": "e82c19869fe0fc32abcca7cff844e6afe81733e70db81763f18f160c68834331",
+     "failed": false,
+     "reasoned": 28676,
+     "retries": [],
+     "seconds": 27.91,
+     "kept_at": "2026-12-31T09:44:14+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710222-BxLF2SgeEFRL1D14utZh",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 6122,
+       "completion_tokens": 7082,
+       "reasoning_tokens": 7022,
+       "error": null
+      }
+     ]
+    },
+    {
+     "arrival": 617,
+     "call": 0,
+     "asked": "8b260017e3b80ad8",
+     "said": "c37a8d7f1bc004bc40a97207242b4f7f8636605f1a6ccc06f4c7237d639ce762",
+     "failed": false,
+     "reasoned": 23689,
+     "retries": [],
+     "seconds": 27.71,
+     "kept_at": "2026-12-31T09:44:42+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798710250-xIJiM5m7GyIJfI5bMcRA",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 5463,
+       "completion_tokens": 5559,
+       "reasoning_tokens": 5501,
+       "error": null
+      }
+     ]
+    }
+   ],
+   "resumed": false,
+   "served": 0,
+   "asked": 12,
+   "seconds": 391.2
+  }
+ ]
+}
