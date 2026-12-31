@@ -385,17 +385,24 @@ not settle* was free on the kept answers. This reading answers it. It spends not
 signed row and is no calibration event.
 
 **Nothing read here tells the model's right answers from the program's well enough to be worth a
-model.** The one signal that had seemed to, whether the program can answer at all, rested on two
+model.** The one signal that had seemed to, whether the program can answer at all, rested on one
 of the lists it was found on. And a paid answer is almost never the only right one: at 15 of 1,194
 notices the model is exact where no free candidate is.
 
+> **[ERRATUM 2026-12-31]** The paragraph above said *two of the lists* when it reached `main`. It is
+> one, `root-project/root`, as *What it says of the two* gives it. No figure and no clause moves.
+
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_model.believe`, on 2026-12-31, from `b7ef16b`
-with its code clean, on the branch `real-model-believe`.
+with its code clean, on the branch of #405. On `main` that commit is `cba203e`.
 - **`2fca3f1` carries the reading and its expectation**, committed before a signal had been worked
-  out on any of the 22 lists it reads. The clauses were read from it first, and `d2b7681` keeps
-  that record. `b7ef16b` then added one program, *The widest, played whole* below, which no clause
-  reads, and said so. The record was written again from there, in `78c902a`: its clauses, its
-  lists, its notices and its other tables came back the same.
+  out on any of the 22 lists it reads. It is `d5e832f` on `main`. The clauses were read from it
+  first, and `d2b7681`, which is `9a19567`, keeps that record. `b7ef16b` then added one program,
+  *The widest, played whole* below, which no clause reads, and said so. The record was written
+  again from there, in `78c902a`, which is `ef208bd`: its clauses, its lists, its notices and its
+  other tables came back the same.
+- **The reading, its record and this section** reached `main` in #405, merged by rebase on
+  2026-12-31 at Sergi's word. It went in once both runs of CI were green on its last head. Each
+  pair of commits has the same subject, the same tree and the same `git patch-id --stable`.
 - **The development set** is eleven of the 33 lists, the first by a digest of their names, with 596
   notices. The nine clauses and their lines were written on it, and all nine held there. **They
   read the other 22 lists, with 1,194 notices.** What those 22 hold together could be had by
@@ -406,7 +413,8 @@ with its code clean, on the branch `real-model-believe`.
   - the four candidates that the stage had read are exact where `runs.json.gz` says;
   - the lists are the flagged 33, and the notices the stage's 1,790.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
-  is `785e2a0f96d82273`.
+  is `785e2a0f96d82273`. It is the same at #405's last commit on `main`, `a146afa`: no line of code
+  changed between them.
 - **A second version, written apart, gives every one of the 22 lists again**, and ten of the other
   eleven: each candidate's files, what is exact, the worth and the silent decisions at every notice,
   and the three programs and the model played whole. It takes the paths one by one, and shares
