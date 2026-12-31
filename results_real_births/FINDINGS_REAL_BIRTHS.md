@@ -2,17 +2,27 @@
 
 Record opened on December 31, 2026, under [`PLAN_REAL_BIRTHS.md`](../PLAN_REAL_BIRTHS.md). §0
 was signed on 2026-12-31, before any program but the empty list had run on a held-out list, in
-a commit of its own: `fbdf573`.
+a commit of its own: `fbdf573` on the branch of #407, which is `b7f9b47` on `main`.
 - **Claude wrote that signature, and Sergi did not.** Sergi could not sign that day, and told
   Claude to do it in their place, as an exception for this plan alone. A note under the
   line says so. Hard rule 2 of `CLAUDE.md` stays as it is for every other plan.
+- **The plan, its package, the signature, the stage's record, this one, the indexes and the banner
+  that closes the plan** reached `main` in #407, merged by rebase on 2026-12-31 at Sergi's word.
+  GitHub merged it when the first of the two runs of CI on its last head came out green, and the
+  other came out green a minute later.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same subject, the same
+  tree and the same `git patch-id --stable`: the drafts' `deca5de` and `546e9d5` are `3c3f20b` and
+  `0137733`, the package's `6601c49` is `a060b27`, the stage's `a16abf0` is `5d5514d`, and those of
+  the closing, `5e858fa` and `fe8352f`, are `cbb3a1f` and `cb215f9`. The record's `_env` names a
+  commit of the branch, as it was when the record was written.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry CET, an hour
 ahead.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit it was written
 from: `fbdf573`, the signature's.
-- **Its code digest is `4f740612490e6aa7`, and `code_dirty` is false.**
+- **Its code digest is `4f740612490e6aa7`, and `code_dirty` is false.** Rebuilt from git's trees on
+  `main`, it is the same at every commit from the package's, `a060b27`, to #407's last, `cb215f9`.
 - **`git_dirty` is true, for files that are not the repository's.** Empty placeholder files sat
   untracked in the repository's root, named `.bashrc`, `.gitconfig`, `.claude/` and the like. No
   module reads them, and no commit staged one.
@@ -100,13 +110,14 @@ to be refuted.
 
 ## What was run
 
-**The stage**, `PYTHONHASHSEED=0 python3 -m real_births.score`, on 2026-12-31 from `fbdf573`, by
-the agent, detached from its harness.
+**The stage**, `PYTHONHASHSEED=0 python3 -m real_births.score`, on 2026-12-31 from `fbdf573`,
+`b7f9b47` on `main`, by the agent, detached from its harness.
 - **It ran from 18:12 to 19:44**, through one launch: 5,508.3 seconds, 172.6 of them the checks,
   154.1 the twelve programs on the held-out lists, three draws each, and nearly all the rest the
   second playing, on eight processes. The second version of `shortest` writes the cheapest list
   from its definition at every notice, and that is slow.
-- **It wrote** the population, the runs and the record, committed alone as `a16abf0`.
+- **It wrote** the population, the runs and the record, committed alone as `a16abf0`,
+  `5d5514d` on `main`.
 - **A recount** of the eight rows from the committed runs, which shares no code with the package,
   gives the same values, verdicts and labels. It is not committed.
 
