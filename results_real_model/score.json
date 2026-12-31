@@ -1,0 +1,649 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-31T12:50:53Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "b9bb2b081627823a9a1f1b3c34bb901e69769836",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "e94b959e905d521c",
+  "draw": 0,
+  "coverage": 0.5,
+  "window": 500,
+  "all": 60,
+  "since": 2,
+  "notices": 150
+ },
+ "plan": "PLAN_REAL_MODEL.md",
+ "gate": {
+  "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_MODEL.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+  "source": "PLAN_REAL_MODEL.md",
+  "found": 2,
+  "unsigned": 0,
+  "passes": true
+ },
+ "what": "ownership lists whose first quarter drew many notices: whether a model that says which files go with each one adds to the free rules",
+ "provenance": "PRE-REGISTERED: \u00a70 signed before any arm had run past the first quarter of one of these lists",
+ "surface": "the arrivals after a list's first quarter, one file of each change, decided as they come, in one draw of the channel",
+ "gates": {
+  "OM-g1": {
+   "passes": true,
+   "what": "the suite is green, and the lists are the ones \u00a71 counted"
+  },
+  "OM-g2": {
+   "passes": true,
+   "what": "the texts are \u00a713's, and the model's path sees no list in force"
+  },
+  "OM-g3": {
+   "passes": true,
+   "what": "the runs do what \u00a73 says, and \u00a70's table comes back"
+  },
+  "OM-g4": {
+   "passes": true,
+   "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_MODEL.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment."
+  }
+ },
+ "arithmetic": {
+  "(1, '')": ["0.64 (0.94)","+0.018 (0.95)","0.64 (0.89)","1.00 (1.00)"],
+  "(0.75, 'own')": ["0.57 (0.80)","+0.011 (0.70)","0.56 (0.73)","1.00 (1.00)"],
+  "(0.75, 'near')": ["0.43 (0.20)","+0.005 (0.26)","0.43 (0.26)","0.87 (0.35)"],
+  "(0.5, 'own')": ["0.45 (0.29)","+0.008 (0.35)","0.50 (0.52)","0.99 (1.00)"],
+  "(0.5, 'near')": ["0.33 (0.02)","+0.004 (0.02)","0.33 (0.02)","0.83 (0.15)"],
+  "(0.25, 'own')": ["0.31 (0.01)","+0.003 (0.02)","0.39 (0.10)","0.92 (0.72)"],
+  "(0, 'near')": ["0.03 (0.00)","-0.025 (0.00)","-0.05 (0.00)","0.47 (0.00)"]
+ },
+ "runs_sha256": "c1deae2d60c37e74b998bf0105669fcf5228e1c4ec34df181710642e8585b693",
+ "session_sha256": "520366971a6263ef6c20b66205637345d57651814da4f833c4bc46a9cf47370c",
+ "rows": {
+  "OM-a": {
+   "statistic": "of the flagged lists, those where model is above untouched and above every free arm",
+   "value": {
+    "exact": "10/33",
+    "decimal": 0.30303,
+    "of": 33
+   },
+   "holds_at": ">=",
+   "line": {
+    "exact": "1/2",
+    "decimal": 0.5
+   },
+   "holds": false,
+   "thin": false
+  },
+  "OM-b": {
+   "statistic": "the median over the flagged lists of model less line",
+   "value": {
+    "exact": "0",
+    "decimal": 0.0,
+    "of": 33
+   },
+   "holds_at": ">=",
+   "line": {
+    "exact": "1/100",
+    "decimal": 0.01
+   },
+   "holds": false,
+   "thin": false
+  },
+  "OM-c": {
+   "statistic": "arrivals decided right, summed over the flagged lists: model less climbs, over reference less climbs",
+   "value": {
+    "exact": "1323/3778",
+    "decimal": 0.350185,
+    "of": 33
+   },
+   "holds_at": ">=",
+   "line": {
+    "exact": "1/2",
+    "decimal": 0.5
+   },
+   "holds": false,
+   "thin": false
+  },
+  "OM-d": {
+   "statistic": "of the flagged lists, those where model is not below climbs",
+   "value": {
+    "exact": "8/11",
+    "decimal": 0.727273,
+    "of": 33
+   },
+   "holds_at": ">=",
+   "line": {
+    "exact": "9/10",
+    "decimal": 0.9
+   },
+   "holds": false,
+   "thin": false
+  },
+  "OM-e": {
+   "statistic": "the share of notices whose first answer is exact, less the same share for the line that had decided: the median over the flagged lists with five notices or more",
+   "value": {
+    "exact": "7/142",
+    "decimal": 0.049296,
+    "of": 33
+   },
+   "holds_at": ">=",
+   "line": {
+    "exact": "1/10",
+    "decimal": 0.1
+   },
+   "holds": false,
+   "thin": false
+  },
+  "OM-f": {
+   "statistic": "of the flagged lists, those where reference less climbs is 1/20 or more",
+   "value": {
+    "exact": "2/3",
+    "decimal": 0.666667,
+    "of": 33
+   },
+   "holds_at": ">=",
+   "line": {
+    "exact": "1/2",
+    "decimal": 0.5
+   },
+   "holds": true,
+   "thin": false
+  },
+  "OM-g": {
+   "adjudicates": false,
+   "what": "the readings below"
+  }
+ },
+ "by_list": {
+  "columns": ["case","arrivals","after the first quarter","notices in it","asked","untouched","table","folder","told","checked","climbs","line","model","reference","own folder","never errs","OM-e"],
+  "lists": [
+   ["ag2ai/faststream",473,355,3,29,115,186,292,207,201,313,303,310,341,294,337,0.068966],
+   ["apecloud/kubeblocks",378,284,19,14,61,135,255,247,212,256,238,254,278,255,266,0.071429],
+   ["armbian/build",2000,1500,65,150,140,394,892,779,587,811,994,859,1236,803,969,0.06],
+   ["awslabs/mcp",1036,777,15,62,322,398,607,508,449,514,649,654,686,607,675,-0.080645],
+   ["brave/brave-core",2000,1500,21,45,1166,1240,1121,1370,1334,1300,1437,1384,1472,1228,1356,0.155556],
+   ["camunda/camunda",2000,1500,55,59,1115,1219,1328,1321,1296,1345,1342,1370,1433,1311,1388,0.050847],
+   ["cloudflare/workerd",2000,1500,13,9,1338,1498,1381,1398,1498,1464,1433,1489,1500,1433,1494,0.333333],
+   ["DataDog/datadog-agent",2000,1500,27,142,1032,1075,1055,1134,1157,1153,1143,1181,1256,1076,1205,0.049296],
+   ["element-hq/element-web",2000,1500,31,34,1024,1421,1184,1326,1462,1420,1406,1440,1480,1408,1461,0.264706],
+   ["firebase/firebase-js-sdk",282,212,4,11,171,174,186,183,179,183,190,188,205,185,195,0.0],
+   ["flashinfer-ai/flashinfer",2000,1500,167,150,0,101,914,277,363,584,943,883,1328,877,772,-0.04],
+   ["fleetdm/fleet",2000,1500,20,32,1364,1420,1387,1396,1432,1413,1430,1437,1465,1401,1442,0.09375],
+   ["freebsd/freebsd-src",2000,1500,15,33,1350,1367,1454,1246,1448,1427,1457,1435,1472,1450,1462,0.484848],
+   ["kubevela/kubevela",371,279,3,48,0,27,130,108,72,107,223,165,230,143,223,-0.520833],
+   ["kvcache-ai/Mooncake",2000,1500,17,65,453,761,1263,1157,992,1275,1332,1373,1438,1264,1416,0.015385],
+   ["LearningCircuit/local-deep-research",2000,1500,51,20,719,915,1416,1321,1304,1426,1457,1453,1479,1426,1452,0.2],
+   ["loft-sh/vcluster",488,366,4,55,183,236,228,217,241,273,266,266,305,260,295,-0.072727],
+   ["mdn/content",2000,1500,68,74,1154,1155,1166,1219,1207,1163,1216,1329,1493,1178,1324,-0.621622],
+   ["MetaMask/metamask-extension",2000,1500,21,79,1171,1223,1256,1279,1327,1316,1292,1341,1420,1331,1391,0.21519],
+   ["modelcontextprotocol/modelcontextprotocol",725,544,5,15,252,374,512,472,446,513,512,515,531,512,525,0.133333],
+   ["open-edge-platform/anomalib",392,294,4,17,192,250,245,268,250,250,248,258,278,256,276,0.0],
+   ["open-quantum-safe/liboqs",220,165,2,20,19,54,127,132,87,128,138,122,145,128,141,-0.2],
+   ["paradedb/paradedb",2000,1500,64,29,169,710,1461,1257,1047,1443,1469,1440,1495,1441,1458,-0.413793],
+   ["paradigmxyz/reth",2000,1500,32,35,821,1107,1361,1333,1279,1403,1431,1432,1461,1376,1445,0.0],
+   ["pytorch/torchtitan",2000,1500,27,91,811,970,1387,1143,1059,1324,1358,1299,1471,1379,1393,0.043956],
+   ["raycast/extensions",2000,1500,48,150,847,970,1025,754,983,1036,1052,1049,1065,1031,1064,0.3],
+   ["RevenueCat/purchases-ios",1802,1352,13,60,281,739,1243,1228,916,1233,1242,1216,1305,1248,1285,0.15],
+   ["RLinf/RLinf",732,549,7,14,333,365,513,516,427,510,525,525,538,513,535,0.0],
+   ["root-project/root",2000,1500,13,105,748,916,1229,1281,1180,1300,1398,1285,1438,1267,1428,-0.657143],
+   ["SchemaStore/schemastore",1625,1219,44,15,1109,1194,861,913,1195,997,1182,1189,1198,1182,1187,0.533333],
+   ["unitycatalog/unitycatalog",851,639,27,76,0,172,480,399,263,426,552,484,590,486,569,-0.131579],
+   ["wasm-micro-runtime/wasm-micro-runtime",278,209,8,7,0,82,190,204,204,207,207,192,207,193,207,0.0],
+   ["ydb-platform/ydb",2000,1500,17,45,1214,1243,1240,1262,1359,1382,1384,1401,1434,1369,1413,0.377778]
+  ]
+ },
+ "readings": {
+  "arms": {
+   "untouched": {
+    "decided_right": 0.540667,
+    "by_quarter": [0.816,0.617486,0.534,0.498],
+    "the_year": 0.581967
+   },
+   "table": {
+    "decided_right": 0.646667,
+    "by_quarter": [0.848,0.734807,0.639344,0.680328],
+    "the_year": 0.69877
+   },
+   "folder": {
+    "decided_right": 0.833333,
+    "by_quarter": [0.906,0.863388,0.854,0.836],
+    "the_year": 0.8555
+   },
+   "told": {
+    "decided_right": 0.841333,
+    "by_quarter": [0.898,0.828729,0.856,0.836],
+    "the_year": 0.849206
+   },
+   "checked": {
+    "decided_right": 0.786667,
+    "by_quarter": [0.872,0.805085,0.78453,0.84],
+    "the_year": 0.797814
+   },
+   "climbs": {
+    "decided_right": 0.877333,
+    "by_quarter": [0.908,0.87,0.88,0.898],
+    "the_year": 0.8805
+   },
+   "line": {
+    "decided_right": 0.896226,
+    "by_quarter": [0.908,0.914,0.916,0.924731],
+    "the_year": 0.904255
+   },
+   "model": {
+    "decided_right": 0.894366,
+    "by_quarter": [0.908,0.914,0.912,0.914286],
+    "the_year": 0.896406
+   },
+   "reference": {
+    "decided_right": 0.965237,
+    "by_quarter": [0.968,0.964,0.966851,0.973392],
+    "the_year": 0.961945
+   },
+   "own folder": {
+    "decided_right": 0.874,
+    "by_quarter": [0.908,0.901408,0.884058,0.892],
+    "the_year": 0.877551
+   },
+   "never errs": {
+    "decided_right": 0.938776,
+    "by_quarter": [0.908,0.926,0.955801,0.960089],
+    "the_year": 0.9235
+   }
+  },
+  "the_model_beside_each": {
+   "each": {
+    "untouched": {
+     "above": 33,
+     "level": 0,
+     "below": 0,
+     "median": 0.349727,
+     "least": 0.048667,
+     "most": 0.91866
+    },
+    "table": {
+     "above": 31,
+     "level": 0,
+     "below": 2,
+     "median": 0.219333,
+     "least": -0.006,
+     "most": 0.526316
+    },
+    "folder": {
+     "above": 25,
+     "level": 0,
+     "below": 8,
+     "median": 0.033333,
+     "least": -0.058667,
+     "most": 0.269073
+    },
+    "told": {
+     "above": 29,
+     "level": 0,
+     "below": 4,
+     "median": 0.073333,
+     "least": -0.060606,
+     "most": 0.404
+    },
+    "checked": {
+     "above": 28,
+     "level": 0,
+     "below": 5,
+     "median": 0.081333,
+     "least": -0.057416,
+     "most": 0.346667
+    },
+    "climbs": {
+     "above": 24,
+     "level": 0,
+     "below": 9,
+     "median": 0.016667,
+     "least": -0.07177,
+     "most": 0.207885
+    },
+    "line": {
+     "above": 16,
+     "level": 2,
+     "below": 15,
+     "median": 0.0,
+     "least": -0.207885,
+     "most": 0.075333
+    },
+    "reference": {
+     "above": 0,
+     "level": 0,
+     "below": 33,
+     "median": -0.052667,
+     "least": -0.296667,
+     "most": -0.007333
+    },
+    "own folder": {
+     "above": 25,
+     "level": 0,
+     "below": 8,
+     "median": 0.016393,
+     "least": -0.053333,
+     "most": 0.104
+    },
+    "never errs": {
+     "above": 5,
+     "level": 0,
+     "below": 28,
+     "median": -0.018382,
+     "least": -0.207885,
+     "most": 0.074
+    }
+   },
+   "the_best_free_arm": {
+    "line": 17,
+    "climbs": 6,
+    "checked": 5,
+    "told": 2,
+    "folder": 2,
+    "table": 1
+   },
+   "less_the_best_free_arm": -0.008451
+  },
+  "rows_without_the_arrivals_nobody_owns": {
+   "OM-a": {
+    "exact": "10/33",
+    "decimal": 0.30303,
+    "of": 33
+   },
+   "OM-b": {
+    "exact": "0",
+    "decimal": 0.0,
+    "of": 33
+   },
+   "OM-c": {
+    "exact": "611/1648",
+    "decimal": 0.370752,
+    "of": 33
+   },
+   "OM-d": {
+    "exact": "25/33",
+    "decimal": 0.757576,
+    "of": 33
+   },
+   "OM-e": {
+    "exact": "1/63",
+    "decimal": 0.015873,
+    "of": 33
+   },
+   "OM-f": {
+    "exact": "2/3",
+    "decimal": 0.666667,
+    "of": 33
+   }
+  },
+  "rows_without_the_short_lists": {
+   "OM-a": {
+    "exact": "10/27",
+    "decimal": 0.37037,
+    "of": 27
+   },
+   "OM-b": {
+    "exact": "1/1500",
+    "decimal": 0.000667,
+    "of": 27
+   },
+   "OM-c": {
+    "exact": "1275/3566",
+    "decimal": 0.357543,
+    "of": 27
+   },
+   "OM-d": {
+    "exact": "7/9",
+    "decimal": 0.777778,
+    "of": 27
+   },
+   "OM-e": {
+    "exact": "3/50",
+    "decimal": 0.06,
+    "of": 27
+   },
+   "OM-f": {
+    "exact": "17/27",
+    "decimal": 0.62963,
+    "of": 27
+   }
+  },
+  "rows_where_the_reference_has_room": {
+   "OM-a": {
+    "exact": "3/11",
+    "decimal": 0.272727,
+    "of": 22
+   },
+   "OM-b": {
+    "exact": "0",
+    "decimal": 0.0,
+    "of": 22
+   },
+   "OM-c": {
+    "exact": "1174/3323",
+    "decimal": 0.353295,
+    "of": 22
+   },
+   "OM-d": {
+    "exact": "15/22",
+    "decimal": 0.681818,
+    "of": 22
+   },
+   "OM-e": {
+    "exact": "1/130",
+    "decimal": 0.007692,
+    "of": 22
+   },
+   "OM-f": {
+    "exact": "1",
+    "decimal": 1.0,
+    "of": 22
+   }
+  },
+  "answers": {
+   "notices": 1790,
+   "nobody_owns_the_file": 166,
+   "exact": {
+    "model": 0.336872,
+    "line": 0.344693,
+    "own folder": 0.173743,
+    "climbs' move": 0.276536
+   },
+   "what_was_right": {
+    "the file alone": {
+     "notices": 272,
+     "of_all": 0.151955,
+     "model": 0.430147,
+     "line": 0.125,
+     "own folder": 0.080882,
+     "climbs' move": 0.400735
+    },
+    "its own folder": {
+     "notices": 289,
+     "of_all": 0.161453,
+     "model": 0.84083,
+     "line": 0.50519,
+     "own folder": 1.0,
+     "climbs' move": 0.754325
+    },
+    "the line that had decided it": {
+     "notices": 437,
+     "of_all": 0.244134,
+     "model": 0.352403,
+     "line": 1.0,
+     "own folder": 0.0,
+     "climbs' move": 0.21968
+    },
+    "another folder above it": {
+     "notices": 310,
+     "of_all": 0.173184,
+     "model": 0.251613,
+     "line": 0.0,
+     "own folder": 0.0,
+     "climbs' move": 0.232258
+    },
+    "none of them": {
+     "notices": 482,
+     "of_all": 0.269274,
+     "model": 0.022822,
+     "line": 0.0,
+     "own folder": 0.0,
+     "climbs' move": 0.0
+    }
+   },
+   "no_answer_to_weigh": 0,
+   "wrong_answers": {
+    "too narrow": 887,
+    "too wide": 224,
+    "both": 75,
+    "not the first": 1
+   },
+   "files_too_many": 11.0,
+   "files_too_few": 180.0,
+   "later_arrivals_wrong_by": {
+    "an answer that was too wide": 436,
+    "an answer that was too narrow": 1672,
+    "a notice whose answers were refused or unreadable": 0,
+    "climbs' move, elsewhere": 697,
+    "a change that nobody had named": 1721
+   }
+  },
+  "the_check": {
+   "first_answers": 1790,
+   "refused": 20,
+   "refused_by": {
+    "all": 15,
+    "since": 5
+   },
+   "refused_and_exact": 4,
+   "second_answers": 20,
+   "of_them_taken": 20,
+   "of_them_exact": 1,
+   "taken_and_exact": 600,
+   "taken": 1790,
+   "climbs_move_after_an_ask": 0,
+   "climbs_move_past_the_last_ask": 656,
+   "runs_that_reached_the_last_ask": 3
+  },
+  "programs_in_its_place": {
+   "line": {
+    "OM-a": {
+     "exact": "17/33",
+     "decimal": 0.515152
+    },
+    "OM-b": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "OM-c": {
+     "exact": "777/1889",
+     "decimal": 0.411329
+    },
+    "OM-d": {
+     "exact": "23/33",
+     "decimal": 0.69697
+    }
+   },
+   "own folder": {
+    "OM-a": {
+     "exact": "2/33",
+     "decimal": 0.060606
+    },
+    "OM-b": {
+     "exact": "-31/1500",
+     "decimal": -0.020667
+    },
+    "OM-c": {
+     "exact": "208/1889",
+     "decimal": 0.110111
+    },
+    "OM-d": {
+     "exact": "5/11",
+     "decimal": 0.454545
+    }
+   },
+   "never errs": {
+    "OM-a": {
+     "exact": "23/33",
+     "decimal": 0.69697
+    },
+    "OM-b": {
+     "exact": "7/300",
+     "decimal": 0.023333
+    },
+    "OM-c": {
+     "exact": "1077/1889",
+     "decimal": 0.570143
+    },
+    "OM-d": {
+     "exact": "1",
+     "decimal": 1.0
+    }
+   }
+  },
+  "the_flag": {
+   "draw 0": {
+    "flagged": {
+     "lists": 33,
+     "with_room": 22,
+     "median": 0.077465
+    },
+    "not flagged": {
+     "lists": 103,
+     "with_room": 23,
+     "median": 0.012667
+    }
+   },
+   "draw 1": {
+    "flagged": {
+     "lists": 31,
+     "with_room": 21,
+     "median": 0.069333
+    },
+    "not flagged": {
+     "lists": 105,
+     "with_room": 25,
+     "median": 0.011962
+    }
+   },
+   "draw 2": {
+    "flagged": {
+     "lists": 31,
+     "with_room": 20,
+     "median": 0.074667
+    },
+    "not flagged": {
+     "lists": 105,
+     "with_room": 26,
+     "median": 0.007391
+    }
+   }
+  },
+  "bill": {
+   "calls": 1812,
+   "attempts": 1822,
+   "refused_for_the_rate": 0,
+   "failed_calls": 0,
+   "not_ended_stop": 0,
+   "came_of_them": {
+    "read": 1810,
+    "unread": 2
+   },
+   "tokens_read": 9592547,
+   "tokens_written": 10586267,
+   "written_a_call": 5267.0,
+   "dollars_by_the_plans_rates": 2.9045,
+   "seconds_a_call": 23.8,
+   "seconds_in_all": 47540,
+   "first_and_last_answer": ["2026-12-31T09:59:06+00:00","2026-12-31T12:39:56+00:00"]
+  }
+ },
+ "played_twice": {
+  "lists": 32,
+  "runs": 64,
+  "part": [],
+  "left_out_for_their_size": ["raycast/extensions"]
+ },
+ "seconds": {
+  "checks": 258.9,
+  "all": 485.2,
+  "workers": 8
+ }
+}
