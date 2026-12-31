@@ -43,6 +43,12 @@ behind the check of the closed arms: the program where it can answer, and elsewh
 widest, or `climbs`' move. **The model cannot be played so**: its answers exist only at the
 notices of its own run, and a list that had taken others would have met others.
 
+**Added the same day, once the clauses had been read, and in none of them**: the widest
+played whole, at every notice. On the 22 lists it had been exact more often than the model
+and than the line, where the program can answer and where it cannot, and no clause asked.
+Nothing was changed in it. It stands beside `line`, `climbs`, the model and the best of the
+free arms, which is chosen after the fact.
+
 --------------------------------------------------------------------------
 THE GATES
 --------------------------------------------------------------------------
@@ -159,6 +165,7 @@ MODEL, LINE, WIDEST, OWN, MOVE, FILE = "model", "line", "widest", "own folder", 
 FREE = (LINE, WIDEST, OWN, MOVE, FILE)
 WEIGHED = (MODEL, LINE, WIDEST)        # whose worth is read over the arrivals that follow
 PAIR, PAIR_MOVE = "line, or the widest", "line, or the move"
+ALONE = "the widest, at every notice"
 CLOSED = (plan.UNTOUCHED, *plan.FREE, plan.MODEL_ARM, plan.REFERENCE)
 MANY = 10                              # silent decisions that the program's answer would turn
 
@@ -237,7 +244,12 @@ def the_widest(arm: loop.Taken, step: loop.Step) -> str:
     return gates.written(folder) if folder else "/" + arm.field.paths[step.n.k]
 
 
+def everywhere(arm: loop.Taken, step: loop.Step) -> loop.Answers:
+    yield [the_widest(arm, step)]
+
+
 PAIRS = {PAIR: pair(the_widest), PAIR_MOVE: pair(lambda arm, step: None)}
+ADDED = {ALONE: everywhere}            # once the clauses had been read
 
 
 # ---------------------------------------------------------------------------
@@ -340,7 +352,7 @@ def one(job: tuple[str, dict[str, Any], dict[str, Any]]) -> Done:
     def later(right: str) -> int:
         return format(int(right, 16), f"0{n}b")[quarter:].count("1")
     right = {name: later(stage["right"][name]) for name in CLOSED}
-    for name, who in PAIRS.items():
+    for name, who in (PAIRS | ADDED).items():
         right[name] = later(channel.agreed(loop.play(field, channel, who).gave))
     names = {MODEL: "exact", LINE: "line_exact", OWN: "folder_exact", MOVE: "move_exact"}
     return Done(List(case, n - quarter, asked, right), {
@@ -460,6 +472,23 @@ def group(some: Sequence[Asked]) -> dict[str, Any]:
     return {"notices": len(some), "exact": {who: exact(some, who) for who in (MODEL, *FREE)}}
 
 
+def beside(lists: Sequence[List], arm: str, other: str) -> dict[str, Any]:
+    return {"median": over(lists, arm, other),
+            "above": sum(x.right[arm] > x.right[other] for x in lists),
+            "below": sum(x.right[arm] < x.right[other] for x in lists),
+            "arrivals": sum(x.right[arm] - x.right[other] for x in lists)}
+
+
+def added(lists: Sequence[List]) -> dict[str, Any]:
+    """The widest played whole, beside the model. The first record, written before it was
+    added, has none."""
+    return {arm: {"over_line": beside(lists, arm, plan.LINE),
+                  "over_climbs": beside(lists, arm, plan.CLIMBS),
+                  "above_every_free_arm": sum(
+                      x.right[arm] > max(x.right[a] for a in plan.FREE) for x in lists)}
+            for arm in (ALONE, plan.MODEL_ARM)}
+
+
 def tables(lists: Sequence[List]) -> dict[str, Any]:
     some = every(lists)
     can, cannot = [a for a in some if a.can], [a for a in some if not a.can]
@@ -483,13 +512,10 @@ def tables(lists: Sequence[List]) -> dict[str, Any]:
                   "widest_over_model_where_it_cannot": worth(cannot, WIDEST, MODEL),
                   "line_over_model_where_it_cannot": worth(cannot, LINE, MODEL),
                   "widest_over_program_where_it_can": worth(can, WIDEST, LINE)},
-        "played_whole_over_line": {arm: {
-            "median": over(lists, arm, plan.LINE),
-            "above": sum(x.right[arm] > x.right[plan.LINE] for x in lists),
-            "below": sum(x.right[arm] < x.right[plan.LINE] for x in lists),
-            "arrivals": sum(x.right[arm] - x.right[plan.LINE] for x in lists)} for arm in arms},
+        "played_whole_over_line": {arm: beside(lists, arm, plan.LINE) for arm in arms},
         "played_whole_over_climbs": {arm: over(lists, arm, plan.CLIMBS)
                                      for arm in (*PAIRS, plan.LINE, plan.MODEL_ARM)},
+        **({"the_widest_at_every_notice": added(lists)} if ALONE in lists[0].right else {}),
         "by_list": {x.case: {
             "notices": len(x.asked), "can": sum(a.can for a in x.asked),
             "program_and_model_where_it_can_and_they_differ": [
