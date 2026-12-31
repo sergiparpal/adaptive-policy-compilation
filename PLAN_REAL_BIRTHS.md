@@ -1,5 +1,36 @@
 # PLAN_REAL_BIRTHS — ownership lists that start from nothing, and what a free program writes
 
+> **[CLOSED 2026-12-31] Executed in full, with §0 signed.** The signature line was filled in on
+> 2026-12-31, before any program but the empty list had run on a held-out list. **Claude wrote it
+> at Sergi's word**, as an exception for this plan alone, and the note under the line says so.
+> The stage ran that same day, launched by the agent, and the eight rows were read from it.
+> - **`BI-a`, `BI-b`, `BI-c`, `BI-e`, `BI-f`, `BI-g` and `BI-h` hold.**
+> - **`BI-d` is refuted.**
+> - `BI-i` is reported. No verdict is thin.
+>
+> **The bet is lost.** It was `BI-g`'s refutation. §0 expected `BI-g` and `BI-h` to be refuted, and
+> the other six verdicts are the ones it expected.
+>
+> **The figures are owned by
+> [`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md)**, and
+> no result is to be read off this file. §0's figures are of births that closed plans had spent, and
+> §1's of the untouched ones, and stand as what the drafter had seen. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, the first two outcomes apply.**
+> - **`BI-a` and `BI-b` hold**, so `line` is the free control of any loop on such a list, from the
+>   first arrival on.
+> - **`BI-e` and `BI-f` hold**, so on the typical list a first list buys time, and not a better
+>   policy. The findings say where it buys more.
+> - **`BI-g` holds**, so the typical list does leave room over `line`. Over the best free program of
+>   each list it leaves less than the line, so a paid plan should set its bar at every one of them.
+>
+> **The reserve stands.** The 83 repositories whose list was born since 2025-12-30 were not fetched
+> or read.
+>
+> **The text below is the plan as it was signed**, its first paragraph included, which still calls it
+> unsigned.
+
 **Status: drafted by Claude on 2026-12-31 and corrected that day, unsigned.** Sergi asked
 for the draft, and then for its package with §2's choices as they stand. The package is
 `real_births/`, and its checks pass. What writing it corrected here is listed at the end of
