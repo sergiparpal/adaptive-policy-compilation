@@ -1,11 +1,12 @@
 # PLAN_REAL_BIRTHS — ownership lists that start from nothing, and what a free program writes
 
-**Status: drafted by Claude on 2026-12-31, unsigned.** Sergi asked for the draft that
-day. The package does not exist yet: §2.8 says why, and §2 gathers what is Sergi's to
-settle first. Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign
-it. **Nothing is scored and no record is written until Sergi has signed §0**, before any
-figure its rows name exists, in a commit of its own, staged by name. Nothing here costs a
-call, and §9 says why the gate binds anyway.
+**Status: drafted by Claude on 2026-12-31 and corrected that day, unsigned.** Sergi asked
+for the draft, and then for its package with §2's choices as they stand. The package is
+`real_births/`, and its checks pass. What writing it corrected here is listed at the end of
+§0. Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **Nothing
+is scored and no record is written until Sergi has signed §0**, before any figure its rows
+name exists, in a commit of its own, staged by name. Nothing here costs a call, and §9 says
+why the gate binds anyway.
 
 **This plan exists because the tree's free programs have always been given a list.**
 
@@ -85,6 +86,8 @@ report.
 
 The first seven that do something from nothing, `table` to `shortest`, are **the free
 programs**. `line` is `PLAN_REAL_MODEL.md`'s, from the first arrival on. `shortest` is new.
+**A twelfth, `asks`, serves one reading of `BI-i` and no row**: it is `line`, and it also asks
+wherever none of its rules holds the file (§3).
 
 | id | claim | statistic, with its denominator | band | refuted by |
 |---|---|---|---|---|
@@ -177,6 +180,7 @@ is of 2026-12-31, but for the closed records.
   | `reference` | 0.9668 | 0.8958 | 0.9398 | 0.9829 | 29 | 0 | 16 | 16 |
   | `born` | 0.9025 | 0.6159 | 0.9680 | 0.9080 | 20 | 6 | 0 | 8 |
   | `given` | 0.9630 | 0.9431 | 0.9680 | 0.9720 | 28 | 1 | 24 | 41 |
+  | `asks` | 0.9220 | 0.8040 | 0.8678 | 0.9464 | 28 | 1 | 45 | 45 |
 
   Their own lists had 8 rules at the birth and 31 at the end, medians too.
 - **With the 25 small ones in, everything shrinks.** Over the 54, `line` ends above
@@ -188,6 +192,11 @@ is of 2026-12-31, but for the closed records.
   one that also asks wherever no rule holds the file. The one kept did best of those that ask
   only when somebody complains. The one that asks at an impasse too heard some ten times the
   notices, and decided no more of the arrivals right.
+- **`asks` was played with the package**, once the rows and the lines were in this file. **It
+  hardly ever has anything to ask.** The first notice usually gives the whole tree to one
+  owner, so that some rule holds every file from then on. On 23 of the 29 lists it asked
+  once in the median draw, and on the other six between 26 and 1,073 times. It decided more
+  than `line` on 11 and less on 5, and the median of the difference is 0.0000.
 - **`line` was not touched.** It was played last, once `shortest` had been set beside the
   other programs, and it came out level with it. **So the rows were moved to `line`**, and
   `shortest` was left the row that asks whether it adds anything. `widest`, the other free
@@ -241,6 +250,19 @@ owns. The last reads §1's count and no program.
 - **The drafter's record argues against comfort.** On `STATUS.md`'s scoreboard, 122 of 312
   adjudicated rows were refuted.
 
+**What writing the package corrected in this draft**, on 2026-12-31, with no line, row or
+choice of §2 moved.
+- **§2.6's reason was another program's.** It said that a program that asks at every impasse
+  asks some ten times as often for nothing. That was a variant of `shortest`. `line` asks about
+  once.
+- **What §3 had left open**: `asks`, which had no definition, and that a file takes a rule on
+  a tie as a folder does.
+- **§7's second versions do more**: `shortest` is written again at every notice, and not at
+  every fifth, and `asks` is played twice too. The rehearsal's runs have a digest.
+- **§8**: the stage plays the 176 lists that pass the first two floors, and not every one with 200
+  arrivals. `BI-i` also gives the rows on the lists that no closed plan had read.
+- **§0's two tables and §1's counts came back as they were.** `asks` is the one new line.
+
 ---
 
 ## 1. What is being bought, and what is already paid for
@@ -280,8 +302,9 @@ corrected once after they were counted (§0).
 - **They were born in** 2017 (25), 2018 (16), 2019 (23), 2020 (23), 2021 (21), 2022 (19),
   2023 (24), 2024 (10), 2025 (3).
 - **To hold, `BI-a` needs 148 of the 164 lists**, and `BI-h` 55.
-- **It is quick.** The 54 rehearsed births took about a minute, with every program and three
-  draws. No program has been timed on a held-out list.
+- **It is quick.** The 54 rehearsed births take about a minute on eight processes, with every
+  program, three draws and one of them played twice. No program has been timed on a held-out
+  list.
 - **The reserve.** By the same steps down to the organisation, 83 repositories had their list
   born since 2025-12-30 and read by no plan, sized as of 2026-12-30. They were counted from
   GitHub's answers, and nothing of them has been fetched.
@@ -328,11 +351,13 @@ asked to review, so that is what it says.
 
 ### 2.6 It hears complaints, and does not ask — the drafter recommends it
 
-- **The project's loops ask at every impasse.** Here that is every file no rule holds, and on
-  many lists it is most files, for good: nobody owns them. In the rehearsal such a program
-  asked some ten times as often for nothing (§0).
+- **The project's loops ask at every impasse.** Here that is every file no rule holds. A
+  program that leaves nobody's files without a rule, as `shortest` does, would ask about them
+  for good. In the rehearsal it asked some ten times as often for nothing (§0).
+- **For `line` it changes little.** Its first notice usually leaves no file without a rule, so
+  it asks about once, and it decided no more right on the median list (§0).
 - **So the channel is the closed plans'**, and their figures and these can be read together.
-  `BI-i` gives `line` with that trigger too.
+  `BI-i` gives `line` with that trigger, as `asks`.
 
 ### 2.7 `line` is the program the rows read — the drafter recommends it
 
@@ -343,10 +368,9 @@ asked to review, so that is what it says.
 
 ### 2.8 The package before the signature — the drafter recommends it
 
-It is written once Sergi has settled these choices, and `--dry-run` has to pass before he
-signs. Until then `shortest`, the cut at the birth and the fetching exist as the drafter's
-scripts, outside the repository. The other programs are `real_drift/`'s and `real_model/`'s,
-called as they are.
+**It is written, and `--dry-run` passes.** Sergi asked for it with these choices as they stand.
+`shortest`, the cut at the birth and the fetching are its own. The other programs are
+`real_drift/`'s and `real_model/`'s, called as they are.
 
 ### 2.9 What the repository keeps — the drafter recommends it
 
@@ -411,10 +435,16 @@ its cost: 2 for each folder it names, 2.5 for each file, and the weight of every
 the program writes the cheapest list there is
 ```
 
-- **Ties.** From the root down, a folder takes a rule of its own if the list costs the same
-  with it as without. Of two owners that cost the same, the first by name.
+- **Ties.** From the root down, a folder or a file takes a rule of its own if the list costs
+  the same with it as without. Of two owners that cost the same, the first by name, and nobody
+  before any.
 - **It keeps nothing of its old list.** Between notices the list does not change.
 - The root counts as a folder. A name counts as a folder if an entry lies beneath it.
+
+**`asks`** is `line`, with one thing more. At an arrival whose file no rule of its list holds, it
+is told whose the file is, whatever the draw says. If that is somebody, it does what `line` does
+at a notice. If it is nobody, its answer was right: it writes nothing, and remembers a silent
+decision.
 
 **The share decided right** counts, over a list's arrivals, those the program's list decides
 as the list in force does, each before its own notice is heard. A quarter is the arrivals from
@@ -501,7 +531,8 @@ more than 2,000 changes, its arrivals are spread over it all.
 
 **6.9 — A clone cut by date is cut short**, at merges that brought in an older commit. So the
 branch was first followed whole, without its files, and the clone with files was checked
-against it: its commits have to be the branch's, one by one. **Where the first list was there
+against it: its commits have to be the branch's, one by one. `real_births/fetch.py` does the same,
+and four of the 190, taken again with it, came back with the same digests. **Where the first list was there
 from the clone's first commit, that had to be the repository's own first commit**, or it was
 asked for again with more depth.
 
@@ -524,19 +555,21 @@ exists**.
   | the 54 rehearsed births, cut at the birth | `f492d5bb1c4071e312817f1c923f2aada5d0ca75c469edec55bd98e5688093fb` |
 
   Each is of the compact JSON of `real_drift/material.py`'s rows, by repository.
-- **BI-g2 — The programs do what §3 says.** A second version of `shortest`, plain, written from
-  §3's definition of a cheapest list and sharing no code with the first, writes the same list
-  at every fifth notice of draw 0 of the rehearsed births. A second version of `line` decides
-  every arrival of theirs alike in draw 0, from nothing and from the first list.
-  `real_drift/`'s own second version does the same for the closed programs, on the births of
-  fewer than 1,000 changes. On made-up lists where the answer is known, each program gives it.
-- **BI-g3 — The rehearsal comes back.** The package gives §0's two tables from the 29.
+- **BI-g2 — The programs do what §3 says.** `real_births/plain.py` is a second version of `line`,
+  `given`, `asks` and `shortest`, written from §3 and sharing no code with the first. It decides
+  every arrival alike in draw 0 of the 54 rehearsed births, and ends with as many rules. For
+  `shortest` it writes the cheapest list from its definition at every notice. `real_drift/`'s
+  own second version does the same for the closed programs, on the births of fewer than 1,000
+  changes. On made-up lists where the answer is known, each program gives it, in both versions.
+- **BI-g3 — The rehearsal comes back.** The package gives §0's two tables and what is said
+  under the first. Its 1,944 runs, 12 programs and three draws on each of the 54 births,
+  have the digest `85c85d4b048a193abb943778f13fa00dbc5fca6eb9f66825f0627071f7cbd0e3`. It is of
+  one row a run: the repository, the draw, the program, how many arrivals, and the first twelve
+  digits of the digest of which it decided right.
 - **BI-g4 — The signature**, §9.
 
-**Both have already been written twice** by the drafter. The two versions of `shortest` wrote
-the same list in each of some 570 comparisons on the 54 births. Those of `line` decided every
-arrival alike in draw 0 of all 54, from both starts, once §3 said what happens to a name that
-is a file and then a folder. Until then they had parted on one list.
+**They pass.** The two versions of `line` had parted on one list while the plan was drafted, until
+§3 said what happens to a name that is a file and then a folder. Since then nothing has parted.
 
 ---
 
@@ -547,11 +580,12 @@ is a file and then a folder. Until then they had parted on one list.
 owns every figure.
 
 **What it does.** `BI-g1` to `BI-g4` run first, and all block. Then it plays the eleven programs
-on every held-out list with 200 arrivals, three draws each, and adjudicates `BI-a` to `BI-h` on
-the 164, each with its value, its denominator and its label.
+and `asks` on every held-out list with 200 arrivals and 1,000 bytes, which are 176, three draws
+each, and adjudicates `BI-a` to `BI-h` on the 164, each with its value, its denominator and its
+label.
 
-**Played twice.** The second versions play `line`, `given` and `shortest` again on draw 0 of
-every held-out list. **It blocks nothing.** The record names each list and program where the
+**Played twice.** The second versions play `line`, `given`, `shortest` and `asks` again on draw 0
+of each of the 176. **It blocks nothing.** The record names each list and program where the
 two part, which would be an erratum under §5's rule C.
 
 **What the record keeps.** For every run, which arrivals it decided right, how many notices it
@@ -562,7 +596,8 @@ beside them. The rehearsal's runs are kept too, so that §0's figures have an ow
 
 - **Every program**, over all the arrivals, by quarter, and where somebody owns the file.
 - **The rows with the small lists in**, those with fewer than four owners.
-- **The rows on the lists whose organisation no plan had met**, and by the year of the birth.
+- **The rows on the lists that no closed plan had read**, on those whose organisation none had
+  met, and by the year of the birth.
 - **The rows for the other free programs**: `BI-a`, `BI-b` and `BI-g` read for each, and the
   room above the best of the seven on each list, which is chosen after the fact.
 - **`born` beside `line`**: whether a program that starts from nothing decides more than what
@@ -570,10 +605,11 @@ beside them. The rehearsal's runs are kept too, so that §0's figures have an ow
 - **How much harm** each program does where it ends below, and at which arrivals.
 - **When the room is there**: `reference` less `line` by quarter, for the lists `BI-h` counts and
   for the rest.
-- **What asking at an impasse adds**: `line` told also of every file no rule holds, with how
-  many times it asks.
+- **What asking at an impasse adds**: `asks` beside `line`, with how many times it asks.
 - **How long each list ends**, beside the one people had by then, and how much of the
   repository's files the two decide alike.
+- **What came of the notices** each program heard.
+- **The same of the rehearsal's births**, which no row reads.
 
 ---
 
@@ -598,7 +634,7 @@ tests:**
   its three draws and its seeds.
 - **`line`'s numbers**: 60 and 2, `real_model/plan.py`'s.
 - **`shortest`'s**: 2 a folder, 2.5 a file, 1 a silence, 3 a notice, and 500 arrivals.
-- **The digests** of §7 and §1's counts.
+- **The digests** of §7, §1's counts and §0's two tables.
 - **The arithmetic's draws**: 2,000 times, the five closest births, and the seeds
   `PLAN_REAL_BIRTHS/arithmetic/{row}/{way}`.
 
@@ -610,7 +646,7 @@ real_births/plan.py        the gate and the constants of this section
 real_births/fetch.py       a list's first year, by commit
 real_births/material.py    the histories, the cut at the birth, their digests and counts
 real_births/shortest.py    the cheapest list, kept up to date along each path
-real_births/play.py        the eleven programs, over real_drift/ and real_model/
+real_births/play.py        the eleven programs and asks, over real_drift/ and real_model/
 real_births/plain.py       shortest and line from §3, sharing no code with the rest
 real_births/rows.py        every figure, from the committed runs alone
 real_births/gates.py       BI-g1 to BI-g4
