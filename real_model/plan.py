@@ -35,7 +35,7 @@ SESSION_PATH = OUT / "session.json"
 SESSIONS = {"smoke": SMOKE_PATH, "session": SESSION_PATH}
 RUNS_PATH = OUT / "runs.json.gz"
 SCORE_PATH = OUT / "score.json"
-MIN_SIGNATURES = 1                 # §0's line; an amendment would add one
+MIN_SIGNATURES = 2                 # §0's line, and that of §8's amendment of 2026-12-31
 
 # Other people's lists, paths and names, and the answers that quote them: outside git (§2.7).
 KEPT = Path(os.environ.get("REAL_MODEL_KEPT", "scratch/real-model-2026-12"))
@@ -77,6 +77,7 @@ PROVIDER = MD.PROVIDER             # DeepInfra's fp8 endpoint, no fallbacks
 PROVIDER_NAME = MD.PROVIDER_NAME
 MAX_TOKENS = MD.MAX_TOKENS         # 32,000
 RATE_LIMITED = MD.RATE_LIMITED
+NO_CREDIT = "Error code: 402"     # what a call refused for lack of credit says (§8's amendment)
 CALL_RETRY_WAIT = PL.CALL_RETRY_WAIT   # seconds before a failed call's two retries
 PRICE_READ, PRICE_WRITTEN = MD.PRICE_READ, MD.PRICE_WRITTEN    # dollars a million tokens
 AT_A_TIME = 8                      # runs side by side; each is strictly in order

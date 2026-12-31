@@ -203,9 +203,10 @@ class TestTheGate(InAFolder):
 
     def test_it_reads_this_plan_and_counts_every_line(self):
         self.assertEqual(plan.PLAN, Path("PLAN_REAL_MODEL.md"))
-        self.assertEqual(plan.gate_signature()["found"], plan.MIN_SIGNATURES)
+        self.assertEqual((plan.gate_signature()["found"], plan.MIN_SIGNATURES), (2, 2))
         name = "**Signed by Sergi: Sergi Parpal (date: 2026-12-31)**"
-        self.assertTrue(self.signed(name)["passes"])
+        self.assertTrue(self.signed(name, name)["passes"])
+        self.assertFalse(self.signed(name)["passes"])          # §8's amendment needs its own
         self.assertFalse(self.signed()["passes"])
         self.assertFalse(plan.gate_signature(self.out / "none.md")["passes"])
         for blank in ("**Signed by Sergi: ______ (date: ______)**", "**Signed by Sergi:  (date: )**",
@@ -625,14 +626,17 @@ LIMITED = {"generation_id": None, "provider": None, "finish_reason": None,
            "error": plan.RATE_LIMITED}
 
 
+NO_CREDIT = f"APIStatusError: {plan.NO_CREDIT} - {{'error': 'no credit'}} (retries: call)"
+
+
 class Paid:
     """In the model's place, whoever the caller. It names the file's folder, or says what
     `says` holds for the place of a call among those it gets."""
 
     extra = {"keys": [], "reasoning": "because of /a/", "retries": [], "served_by": "DeepInfra"}
 
-    def __init__(self, says=None, fail_at=(), outage_at=None, limited_at=(), **attempt):
-        self.lock, self.n, self.says = threading.Lock(), 0, says or {}
+    def __init__(self, says=None, fail_at=(), outage_at=None, limited_at=(), why="down", **attempt):
+        self.lock, self.n, self.says, self.why = threading.Lock(), 0, says or {}, why
         self.fail_at, self.outage_at, self.limited_at = set(fail_at), outage_at, set(limited_at)
         self.attempt = attempt
 
@@ -646,7 +650,7 @@ class Paid:
         if n == self.outage_at:
             raise erun.Outage("the network")
         if n in self.fail_at or self.fail_at == {0}:
-            raise ProposalFailed("down", None, 3, [attempt])
+            raise ProposalFailed(self.why, None, 3, [attempt])
         path = messages[1]["content"].partition("\n")[0].partition(": ")[2]
         named = path[:path.rindex("/") + 1] if path.count("/") > 1 else path
         return rl_protocol.Answer(None, {"said": self.says.get(n, said(named))}, None, "stop",
@@ -692,6 +696,54 @@ class TestARun(InAFolder):
         with self.assertRaisesRegex(erun.Outage, "5 calls in a row"):
             run.one_run(job, model)
         self.assertEqual((model.n, run.kept_rows(job.answers)), (5, []))
+
+    def test_a_call_refused_for_lack_of_credit_stops_the_run_and_is_not_kept(self):
+        job, model = self.job(), Paid(fail_at=(3,), why=NO_CREDIT)
+        with self.assertRaisesRegex(erun.Outage, "lack of credit"):
+            run.one_run(job, model)
+        self.assertEqual((model.n, len(run.kept_rows(job.answers))), (3, 2))
+        again = Paid()
+        got = run.one_run(job, again)
+        self.assertEqual((got["served"], got["asked"]), (2, again.n))
+        self.assertFalse(any(c["failed"] for c in got["calls"]))
+
+    def refused_among_others(self, job: run.Job) -> list[str]:
+        """The run as the first launch left it: two calls refused for lack of credit, kept as
+        failed among the answers. The lines of its file."""
+        run.one_run(job, Paid(fail_at=(3, 5)))
+        job.answers.write_text(job.answers.read_text().replace(
+            '"failure": "down"', f'"failure": {json.dumps(NO_CREDIT)}'))
+        return job.answers.read_text().splitlines()
+
+    def test_a_run_goes_back_to_its_first_call_refused_for_lack_of_credit(self):
+        job, whole = self.job(), self.job(kept=self.out / "whole")
+        kept = self.refused_among_others(job)
+        paid = run.spent()
+        self.assertEqual(run.set_aside(job), len(kept) - 3)
+        self.assertEqual(job.answers.read_text().splitlines(), kept[:3])
+        self.assertEqual(run.apart(job).read_text().splitlines(), kept[:1] + kept[3:])
+        self.assertEqual((run.set_aside(job), run.spent()), (0, paid))   # once, and still counted
+        got, fresh = run.one_run(job, Paid()), run.one_run(whole, Paid())
+        self.assertEqual((got["served"], got["steps"], got["right"], got["moved"]),
+                         (2, fresh["steps"], fresh["right"], fresh["moved"]))
+        self.assertEqual(run.set_aside(job), 0)
+
+    def test_any_other_failure_among_answers_stays_where_it_is(self):
+        job = self.job()
+        run.one_run(job, Paid(fail_at=(3,)))
+        before = job.answers.read_text()
+        self.assertEqual((run.set_aside(job), job.answers.read_text()), (0, before))
+        self.assertFalse(run.apart(job).exists())
+
+    def test_answers_are_not_set_aside_over_others(self):
+        job = self.job()
+        self.refused_among_others(job)
+        run.apart(job).parent.mkdir(parents=True)
+        run.apart(job).write_text("others\n")
+        before = job.answers.read_text()
+        with self.assertRaisesRegex(SystemExit, "REFUSED"):
+            run.set_aside(job)
+        self.assertEqual((job.answers.read_text(), run.apart(job).read_text()), (before, "others\n"))
 
     def test_answers_kept_under_another_request_are_refused(self):
         job = self.job()
@@ -847,6 +899,23 @@ class TestThePaidCommand(InAFolder):
         self.assertEqual(self.asked, [True, True])             # the suite goes with each
         self.assertIn("session.json", self.refused("--session"))        # not written over
         self.assertEqual(run.next_step(), "python3 -m real_model.score")
+
+    def test_the_session_sets_aside_what_lack_of_credit_spoiled_and_its_record_says_so(self):
+        self.population()
+        self.quiet(run.main, ["--smoke"])
+        jobs = run.jobs_of("session")
+        run.one_run(jobs[0], Paid(fail_at=(2,)))
+        text = jobs[0].answers.read_text()
+        jobs[0].answers.write_text(text.replace('"failure": "down"',
+                                                f'"failure": {json.dumps(NO_CREDIT)}'))
+        n = len(run.kept_rows(jobs[0].answers)) - 1
+        code, out = self.quiet(run.main, ["--session"])
+        self.assertEqual(code, 0, out)
+        self.assertIn(f"{n} kept rows of 1 runs set aside", out)
+        rec = json.loads(plan.SESSION_PATH.read_text())
+        self.assertEqual([(x["case"], len(x["calls"])) for x in rec["set_aside"]], [(jobs[0].case, n)])
+        self.assertNotRegex(json.dumps(rec["set_aside"]), r"/a/|/b/|patterns|because")
+        self.assertFalse(any(c["failed"] for r in rec["runs"] for c in r["calls"]))
 
     def test_what_comes_before_a_key_is_asked_for(self):
         self.key.side_effect = AssertionError("asked for the key")
