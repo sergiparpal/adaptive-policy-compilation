@@ -3809,6 +3809,7 @@ The first command is blocking and writes nothing:
     python3 -m real_model.run --dry-run                            # OM-g1..OM-g4; must pass first
     PYTHONHASHSEED=0 python3 -m real_model.sample                  # Stage A, free
     PYTHONHASHSEED=0 python3 -m real_model.score                   # Stage C, free, from the session
+    PYTHONHASHSEED=0 python3 -m real_model.believe                 # POST-RUN: which of the two to believe at a notice, the model or the program
     PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --smoke    # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --session  # then the session
 
@@ -3843,6 +3844,15 @@ lists an estimate rests on.
 **A stage that replays answers kept outside git runs on one machine.** This one publishes which
 arrivals each arm decided right, so that the rows can be counted anywhere. A plan whose answers
 cannot be published should say in §0 what of its record can still be checked without them.
+
+**Read POST-RUN, nothing free that was read tells well the model's right answers from the
+program's.** Whether the program can answer at all had seemed to, on the lists the clauses were
+written on, and hardly did on the others: one list had carried it. **And the model is almost
+never alone in being right.** Where the program is silent a free folder is right more often, so
+asking the model only there is not worth a plan. **Being exact is not being worth more**: that
+folder is right at more notices than the program, and played whole it earns less. A plan that
+reads answers one at a time should say in §0 that they do not stand for the arm. **And read a
+signal without each of its lists before writing a clause on it.**
 
 **Its runs were launched by the agent, at Sergi's word.** A supervisor ran the session, eight
 runs at a time, resumed it once the account had credit again, committed its record alone through
