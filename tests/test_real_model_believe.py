@@ -49,7 +49,7 @@ def asked(model: bool = False, line: bool = False, widest: bool = False, *, can:
 
 
 def a_list_of(*some: B.Asked, case: str = "x", pair: int = 0) -> B.List:
-    right = dict.fromkeys((*B.CLOSED, *B.PAIRS), 50)
+    right = dict.fromkeys((*B.CLOSED, *B.PAIRS, *B.ADDED), 50)
     return B.List(case, 100, list(some), right | {B.PAIR: 50 + pair})
 
 
@@ -147,6 +147,20 @@ class TestTheCandidates(unittest.TestCase):
                          {B.PAIR: [["/a/b/c.md"]], B.PAIR_MOVE: []})
         self.assertEqual(self.played("* @r\n/b/ @s", plan.ALL + 1),
                          {B.PAIR: [["/a/"]], B.PAIR_MOVE: []})
+
+    def test_the_widest_at_every_notice(self):
+        """Where the line could have answered too. No clause reads it."""
+        arm = an_arm("* @r\n/a/b/ @s\n", "a/b/c.md", "a/a/c.md")
+        for j, path, want in ((0, "a/b/c.md", "/a/b/"), (1, "a/a/c.md", "/a/a/")):
+            step = step_of(arm, a_notice(arm, j, path, "@new"))
+            self.assertEqual(list(B.everywhere(arm, step)), [[want]])
+        some = [a_list_of(case="up"), a_list_of(case="down")]
+        for x, n in zip(some, (53, 48)):
+            x.right[B.ALONE] = n
+        got = B.tables(some)["the_widest_at_every_notice"][B.ALONE]
+        self.assertEqual(got["over_line"], {"median": F(1, 200), "above": 1, "below": 1,
+                                            "arrivals": 1})
+        self.assertEqual(got["above_every_free_arm"], 1)
 
 
 class TestARunFromItsKeptAnswers(unittest.TestCase):
