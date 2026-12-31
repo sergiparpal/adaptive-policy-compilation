@@ -1,0 +1,1513 @@
+{
+ "_env": {
+  "recorded_at": "2026-12-31T09:30:25Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "5f15e7059e5b38c29f00a5b6f63be20405c1578c",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "b81c189010e84615",
+  "draw": 0
+ },
+ "plan": "PLAN_REAL_MODEL.md",
+ "stage": "A",
+ "gate": {
+  "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_MODEL.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+  "source": "PLAN_REAL_MODEL.md",
+  "found": 1,
+  "unsigned": 0,
+  "passes": true
+ },
+ "what": "the lists of the plan and what fixes each: python3 -m real_model.sample --fetch takes a history again by its commits. The lists, the paths and the owners are other people's and are not kept here",
+ "digests": {
+  "histories": [145,"1a7bab21465bdc41040245e0724b4287660f3dc302ce5bc4b2e259c3fe725815"],
+  "flagged": [33,"3c200d5d51c2e30defc8029688bb4f44327f0ab7ded7d8bc6cfcd6079cbc141d"]
+ },
+ "counts": {
+  "lists": {
+   "histories": 145,
+   "short": 8,
+   "no line at the start": 1,
+   "startable": 136,
+   "flagged": 33
+  },
+  "flagged": {
+   "arrivals": [725.0,2000.0,2000.0],
+   "lines": [15.0,42.0,84.0],
+   "files": [1351.0,3087.0,13496.0],
+   "full": 19
+  },
+  "startable": {
+   "arrivals": [730.25,1580.0,2000.0],
+   "lines": [13.0,30.0,65.25],
+   "files": [1914.0,4430.5,12896.75]
+  },
+  "first quarter": {
+   "notices": [8.0,19.0,32.0],
+   "said wrong": [0.068,0.108,0.217]
+  },
+  "said": {
+   "arrivals after it": 35744,
+   "by draw": [33,31,31],
+   "in every draw": 27,
+   "longest": [2495,731],
+   "of the short": [220,392],
+   "their quarter": [55,98]
+  }
+ },
+ "columns_of_history": ["repository","first commit","last commit","changes","sha256 of the changes and their files","of the lists","of the first files","of the last files"],
+ "lists": [
+  {
+   "case": "AcademySoftwareFoundation/openvdb",
+   "folder": "held3",
+   "history": ["AcademySoftwareFoundation/openvdb","f18950db05615abd9639f637d7efbe4b7f98a72e","d59cb0cbb4cc48a363d21892ed2ff0f216bdc4af",147,"8df7b27a81a152016c47b0b5fef4ab1e8c595500d4305b9132f369827be9f30d","bd7926140159086a5beb42d7c6aa42f831ed36688e718694f78b1f6b83e7f711","abe6aa5ee1939828ec60f309af06bd7c3271c086a2898a36fb28d9082b819f9a","00e6a0fb5b96b45b4a854232e25dec15a9e209e527ec846318999910c6563c08"],
+   "arrivals": 147,
+   "lines": 24,
+   "files": 1505,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "ag2ai/faststream",
+   "folder": "held",
+   "history": ["ag2ai/faststream","069c9e52fbc8452ce0a709ab14f7199e4293882b","096f78048d603dd27d99733bfa882460890721b5",473,"2d807b3075c0c08ff077466236b2a89846dfff783289d473e2093ca832f17ea1","12c63efb238c8b8c26828cdbfe407d56cf140478e8995208513421858f32688b","ef91c9f8dc35b8f4de6b58a32d8603311908ab9f92dc84faef70aa6e98cee932","3b57515d4657a81b2e355e7efc75deebf4d4a05118c4af413e2c3fe4abfd140d"],
+   "arrivals": 473,
+   "lines": 11,
+   "files": 1843,
+   "notices": [3,2,1],
+   "flagged": [true,false,false]
+  },
+  {
+   "case": "ai-dynamo/dynamo",
+   "folder": "held",
+   "history": ["ai-dynamo/dynamo","d7c27e68eea25f1d6b0a89d3dede4700526a2771","ce73d42d9e73436fc699a52b398dd118d45acd05",6742,"a37af5fb9b7ca3127d5545c8b105d6efe5634f17919a5c512f6ef5b7dfb7a977","d07f263c74ccbe008c15fcf271d7951e5a53de6730a7e5a5d4b40593f49a89fc","6946fbb85fe8727e90e4ae83cad5efe957dbe692e3dffe887d00b1cda3ef8b05","a5b43305968a5fca6400355fa5094e4fa9af666a4485e6bfd60453a6e6fddc77"],
+   "arrivals": 2000,
+   "lines": 22,
+   "files": 1943,
+   "notices": [2,6,5],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "AnySoftKeyboard/AnySoftKeyboard",
+   "folder": "held3",
+   "history": ["AnySoftKeyboard/AnySoftKeyboard","17ae0df7992d2bd6db972adbb1f9070e48a7abae","97d9e0e2f38d57286a1c1406aaf8961c88050e47",225,"3a8b4c3cae89fd95a82f511e8904e191301a94480506019e5601b23b26305c53","b81378fcd40e27cee4e64b8b0576db53857f181738ea7fe3f22d49c802e79a36","ef6e8d2b35355fbeacccf5bcdbb20d5939669f64d06311a0363cbee69b34fec3","0e219e5f7af84ad2896ced9bb4d6f0d474b1e03978502d7a42cf02cd662bfd05"],
+   "arrivals": 224,
+   "lines": 21,
+   "files": 5999,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "apecloud/kubeblocks",
+   "folder": "held3",
+   "history": ["apecloud/kubeblocks","0fa7766fa9a887e7173a80e7d48d112f6c63260c","4f595513d1741ec986a3ee7d5692271be1397546",378,"1cd08a6a6ff01454c1a0a27d4713055c8bbb57035b52fc16cbd2f1e21957c8a6","b7d82f0ca470e9d070bc5223c9a0bccab5d7b61bfff396655cb0c7f30a8523fa","6b4c71c5849d663bde96c7a626eec275a5683e3384832d9dee9d600eb1183ce7","1128c90e65f48d8a166eecceed8e9c7c3f9de70570b7d67344b93264ce330024"],
+   "arrivals": 378,
+   "lines": 30,
+   "files": 1863,
+   "notices": [19,13,10],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "aptos-labs/aptos-core",
+   "folder": "held",
+   "history": ["aptos-labs/aptos-core","3318621d291ad056de10fc1088836cd92c0ec82d","86a81c0205c5b788ec3030d2ad8971d98fdcd138",1763,"fea92a982959a463319f557117ae2999f7d1cc2d947f6365b6129eb09d9d31c1","1a5056fb6e2b242c1d66d8023e63211895408d73915da46050e771906a5bb0ca","7d94f40f53f661fa21ce5af5de2b47dd7320136ec130fc05687fdd4c0b28b442","5a594452e9887c8a99b8f0b542d6c580a0ae802bd1fed61b14627f8e8a209764"],
+   "arrivals": 1763,
+   "lines": 53,
+   "files": 16585,
+   "notices": [3,0,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "armbian/build",
+   "folder": "held",
+   "history": ["armbian/build","d2f6c47f6d8bd39691923fa093cf765ec12a56db","5df4dfb900a267ee651c7ba551d2c40cd57c01ea",5128,"ac9363889fba0de228ba3bbc59cd07a216b4f3ed806ff4c0a70eaa4e31bb205e","2195a3992660c450bd8ebe9260a46daf0065460648356277e900af6ff394b6ef","bc25af3ae211b62cbad03e508037961b67bd4d4797cdf6e06d24cf65fe206f0d","6ad78548a9eb50365a776447fa0a13ab3f57683f356cd1c615d63ddb387ab7d8"],
+   "arrivals": 2000,
+   "lines": 348,
+   "files": 8581,
+   "notices": [65,65,59],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "asterinas/asterinas",
+   "folder": "held",
+   "history": ["asterinas/asterinas","c91d383c91a5dccb057fa7f315657ed73ff8e0e6","96bc37b5f7c6ce5941df94b50d7cd896e6cc79d4",1803,"f92dc18b80340968d011ea3ff0c0ff3f2d0712499830ab92bc4342f24b9e6c9d","4711ff895603af20a8d06406983ff72886cae44a95ade0c15455c62290b95e20","b7722c1b9cbc9ac5f0ffbd5f462a667adb7023a43794a7bda28e0a65019892a5","ef51f3cf0fc4ad91e52d127874ef7bb220d4cbc630107f628ccca54f04ee3392"],
+   "arrivals": 1803,
+   "lines": 35,
+   "files": 2032,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "astropy/astropy",
+   "folder": "held",
+   "history": ["astropy/astropy","6156e3ad24f6c3ed34fac4ea9bfeaf3e2b0134c8","424b0093652dc2f028cf1b7fa17e96b7430e1181",746,"fda1873ab83aaa66696f7d7c6cbe0b7faa8de8efe0778ed83a20829719174ed4","8c9b3fac7f620943af8684e7f3c176be9afbd8241edf7db59f30912ccbed46fc","42f6f7b280162e36828659b827921ff5331a3ba228db5ff5ef80a841e62a60e2","c69d15889579557547801728be6426588d53d552c39a8906da3f7cd522df3ffd"],
+   "arrivals": 745,
+   "lines": 30,
+   "files": 1899,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "Automattic/wp-calypso",
+   "folder": "held",
+   "history": ["Automattic/wp-calypso","61732051938dffd700d2c253bac5ec5dcb4bb975","0c21da196ea50cc9d7813288e0fd5c44477565d2",8767,"fc0810bc0442c4b5ac5c9ad973fd612fd798ed92c0a17a55ed05da8bcb0b2d16","0242daf09108b776184f629b6522b680d8a6807cdddf2650105e5da8ee3b9ac3","f05f6df8e03414fad91ccc6c58e36bf9b2ca03698bf4a89e65d90c10899faa84","e59dd62fb56bbac92182dbb47541a6e792095d94bffa1ddf08f9476b2f7cdf0b"],
+   "arrivals": 2000,
+   "lines": 102,
+   "files": 20674,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "aws-amplify/amplify-js",
+   "folder": "held",
+   "history": ["aws-amplify/amplify-js","adcef057ab10a529675e636b0e669c6d2856027c","182c4c59aca62a471c17ccd38fea60e2e96b388e",184,"4aab2fb9e2fe66d2fab0724eb3865b4b6af8290938c72f95809a582feb4c700e","60d9851ecc9814d4eba4f27b090e960dc028cc799da7042d9331240a6dbc0f20","d680359807d624e4edcf8bd0cf6220699dc9bbcd582acb72fb2df10a5f6a0c2a","4e2434e36f2103881a3ca516352767da17d85e120cec6461d8e8ac02ec7c2a76"],
+   "arrivals": 184,
+   "lines": 35,
+   "files": 7999,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "awslabs/mcp",
+   "folder": "held",
+   "history": ["awslabs/mcp","3948480d059257a83330ccf46034635586d9e720","fc501f60204cf8d34a156ce11fb45df83bd6e22f",1037,"87e53266255f761d5b5d1932d00e6ff58d1ac49f3f63b58561b55ab736f9ef64","0addfce80afb8711d3ff27091ed2365e1edee3aacd8c048fd3ad217606ad7fcd","354309db5f1d0b0eea396120102a3d07e9606acb4284f2782ed5e9223eb3797e","d5057004fe9cdd599ddb3f348f4b348945b6737235224fd89ba2eb7563ccf8d2"],
+   "arrivals": 1036,
+   "lines": 81,
+   "files": 3087,
+   "notices": [15,12,16],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "Azure/Azure-Sentinel",
+   "folder": "held",
+   "history": ["Azure/Azure-Sentinel","81e4cea72f59ba94951d1fe8b36c35e5ef16ba83","a86bab0198479f4ea457a38154fa1c4b8fcc49d0",1929,"5746e3ccf9be6e4c0a55bacb36466ba48d8618b47f87383a63d6c9aa3371bc9f","f033d74193a6314804543cd4d2d725cf4566d125231bdf94df0be098a7627df5","c4a8984a93825ae516a106bd05736c633a2871f79fe89d70ae0b86b9bd18e21f","75f5ff2d83e2b13289a757c3a7868dee6f883172caa7c3e14b44748e1a1c36ab"],
+   "arrivals": 1927,
+   "lines": 12,
+   "files": 30277,
+   "notices": [2,2,1],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "ballerina-platform/ballerina-lang",
+   "folder": "held3",
+   "history": ["ballerina-platform/ballerina-lang","47cd26853ae60c330e83582d78a795588b2c7534","37c3771a56104ecc4de1fa180afdf8081495b28a",37,"ed19493801c8c0c94bac6eb0eacf026bb2a404a93972485220e7ce3ef3c83793","e07acb3789abfff410798852172824a162b3bbd038491c566884cffa7c9e2e02","2aa42901bfd9224128374b97d8f74eddd486df120aa6f34520cbd603ca980f76","a1a06bb7166a5bb3906d4841db65c2edd4f91a592e0dc482eef9b2654ec0e2ed"],
+   "arrivals": 36,
+   "lines": 36,
+   "files": 24139,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "biopython/biopython",
+   "folder": "held",
+   "history": ["biopython/biopython","07a09d0e1a1da75cfce4d348965bbea7a8d0a679","71bf1fe54ebf86d2d3f283e706024f1c09d6c558",234,"4187c00baee2fb5c184ba733150c16a68815cee47a595e74c26dc5417d9a00d9","4e431457e7d504f36cde2cc2d7acd3ed18393979a257ddb14e245e9ca98dbea4","293349db2c7af52910bf22114c0c7bf33b5c63876ca37b8808fed96cdbc7c44a","f3323ecd2ffa5fd7a8b49020302f9935229c073b2342d311e2bf459b92c62e85"],
+   "arrivals": 234,
+   "lines": 38,
+   "files": 2416,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "bisq-network/bisq",
+   "folder": "held",
+   "history": ["bisq-network/bisq","59908094ae1bc7ffc78e8a5e056931aa6fff8ccd","ea43a5f2aafa168868885887a945d5cfcbabde3d",399,"b9139fd4e244fc925531335db2295b95d49517b698bf3ba483f58f130ef548b9","8789ef26a31099c73ad6c505ba729230068a7c7485f5b7615e29e4fbd10617dc","8c375fb28f499c2db3097005d29e35dc541161dd07800b1e62bd8c49e718bd9a","6c2c77cc4295ad58c2d586c88aa437ff89d4a102a8f1a7581c8d90fb52fc2da2"],
+   "arrivals": 399,
+   "lines": 9,
+   "files": 3759,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "bnb-chain/bsc",
+   "folder": "held3",
+   "history": ["bnb-chain/bsc","1efeee0421003c6e9a28c56dd40b55bf482cf26c","51bc0a1158d93e30c02113d188dab676c4dd1c7f",20,"41ffd7305401f2730c3c9b8206d7bdfa171973810d51870dbde480ec2162e9cc","a59ac5edec510e2e360cfd2b67c31aa77e37aaf9b55443ae43b2f51538a46c5f","6ccce91924582f066f766fe8c93e904699069196c6d893f69a02001fea2c0ac3","dd6515a14dcd89ce5903b90f1814ddfd874ac194d48fa29533bc507c07c4d7e6"],
+   "arrivals": 20,
+   "lines": 30,
+   "files": 2648,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "botpress/botpress",
+   "folder": "held",
+   "history": ["botpress/botpress","ce1db795bd016abce631b838a890fdc97fe568fd","5eebca145b6d270c45921bc8376f6943d86e9329",589,"b44793ca0ba1f882359a14ce4cbdcf469e3023e97c48e804cb558dc569d7d8e8","2200b6bf6c5986c7b207092b994a91112df8f1cfc1f615dc7b0b95280ad1d228","097e73cb4dd9733984b0bea2c44f6b5dcc175ced91c47384248bd049c3feba96","89f957a20ea7586e4c490a51f9a9a78a2841fbbfaddafe2d6e42fabaecc56b36"],
+   "arrivals": 589,
+   "lines": 25,
+   "files": 2787,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "brave/brave-core",
+   "folder": "held3",
+   "history": ["brave/brave-core","f488080ec72426da47f8730585c7523f674d31b5","62a3f66b73909538299002e867c491dce356b7b8",9587,"f021e7e4c1ab98f34c548893d62fee5875089da151bbf8a9b9b10bc77e974c61","1921608cb018e19cb74a4dccabb8210a1107af2da5dd57b37c35fd5f34c853ca","b82cfa78c1f0fa2e88dfe0874a9fe6fb2b79e35c07ecf122cec8603669461ae3","e56463c87e06e51c9ec0db6d6c247e65f9a222fe28838287cec49e8b3b274475"],
+   "arrivals": 2000,
+   "lines": 161,
+   "files": 61449,
+   "notices": [21,27,20],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "camunda/camunda",
+   "folder": "held3",
+   "history": ["camunda/camunda","3a5521b6c689cfcab5e0baadc5b93da918bf228b","f1f2ff779e51a184aa3032ed8fa89f7e2e0152a8",11251,"9bb6b7f853d787499a29b96ade8338ced3071a60e5b7807921e8464372dce7c9","924c3653f3a9d21f8b0df2d46f7b17f0da39170eb9497a00cbf3b312e46305fa","bb5197cd2a3102b0494e192c480654c77fdb0fe0a9fcd7220cd14e5d5129a969","bb218f0c16e7946ceb253bba85446ae0e1b5c3fa080ceb51c159e2cc263b60ee"],
+   "arrivals": 2000,
+   "lines": 87,
+   "files": 18928,
+   "notices": [55,51,44],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "carbon-design-system/carbon",
+   "folder": "held",
+   "history": ["carbon-design-system/carbon","5cb4420e9864208efea36b484d5ecac6fe5c6a53","c3747832faad3bfa8219b961ad6643e87718668d",1619,"6d292236968f0fd9f382de7057176da99496c5747f19df458c578dc6742276ee","44818aa1ac233e151ef99a040cf94be8514c87ea43c5e2dc69d43e2767ca18f9","513b2ac20aa5780e17fd66d3edc02a40d5466754c82f7002b7d215a059c07972","6eaa2b754bccefed28640cf520dd1a5f56371eb7b60a2b0a20ed04827ea4b8f2"],
+   "arrivals": 1615,
+   "lines": 7,
+   "files": 13908,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "ClassIsland/ClassIsland",
+   "folder": "held3",
+   "history": ["ClassIsland/ClassIsland","3be7a75a73a79b78f6f27241fc97687677753e08","235914a2fac1733cc2a169457c7bad4edb2ca2f6",305,"e0943835b819f59ef8847c9f2b67e070fbfda8164a9c7f1191ab9fbf023c5095","9c3d0fd62566fb876bcfe67f30f21f372adfab8a87c95dfc6b2008337fc8a6df","d2d6fd2e6607c13e0eabf50c05fdf78bf0582b76fd8e53aac16effe31f64c688","d9fe6d6a594d9ff8afe77542f34d9bd1281a70aa724478238324e2faf23f217a"],
+   "arrivals": 305,
+   "lines": 24,
+   "files": 1453,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "cloud-hypervisor/cloud-hypervisor",
+   "folder": "held",
+   "history": ["cloud-hypervisor/cloud-hypervisor","db205150f96ce98102b71434cc3a9ff05fd3873d","35871e42ba324395eac9585d02182f7075616bcb",4637,"6a20df2940a04a51b057e89cb6df5a5779b3ff3f1d8a1a96e35c06f38c2d4e8d","d266363675c9443bb59e4add0d1c803584b99532ad8397a42145b327fa2f3abe","4b500713a4e6bf81185d9322b5831fbe1231faf8be698227565dcd0053da450e","df8a03306dc3e17c01a6b8a598d9691d10c64c1c5cf006057fab23966debfba1"],
+   "arrivals": 2000,
+   "lines": 1,
+   "files": 394,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "cloudflare/workerd",
+   "folder": "held",
+   "history": ["cloudflare/workerd","04fb23cdc0a356ecc8e07195127ef934be75765b","33db745f9b9c8c8588521e76fc589ac1b79c62ae",3039,"52a438ea0407e657bf82bf2a8de6ae20ebac1443b43b40151425fd6c5a5d824b","2a9faae6e7ed9dfacb24b08443dd6a6e257373e17c2f2addcf50602230a99a65","d20b65ddd13171e259d2c6e66048f3090db9adb451c50d6e54e792b3536889ce","7b5819e814e82ac74fe75a06d9085f562770a1cad98f0abe5b94784ae656d5fb"],
+   "arrivals": 2000,
+   "lines": 13,
+   "files": 2262,
+   "notices": [13,13,16],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "collectd/collectd",
+   "folder": "held3",
+   "history": ["collectd/collectd","107b975dfa49d814e5ef3434249efff20f1cebd5","7d4facf631dc8b0abf9e00bb11650ce4ecd69037",177,"5d5b4eb962b4c966a40a3935fc27680ef981ae3503d244305f7836ec87cab9a5","b2cfdd4755bc0de7ec378505da2440e6ffce30a439c3638af0c6b8f6b5457f15","8e76a45b717c8413c97deb0e816141d13c0f7b5dc2708268562e4a278e958fa0","a16ed2f971607b6f81f4175f322185d22bb404bd7e287a45ad2f9659cf2dd984"],
+   "arrivals": 177,
+   "lines": 23,
+   "files": 551,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "corda/corda",
+   "folder": "held3",
+   "history": ["corda/corda","a39858402bc6017588ff7ad9a0a5323108b4fc3d","71159aa9cddaf04a2f0debc66b2caab2f48fcb3d",101,"42f0c725d10e8fdee1bdc04a1c6be07de998febeb7a507e53e8c8271422af6df","c735a2d9a82d8d2e20c7517dcb5d796e58df1247321a42a61c4a7d15069d626a","c853047f3958f3b5a4ed8938b18801aade9e58c728dde58bb60e7ff3d6ecc3fb","fd98cdff5ce4842518eec52e8a2e9fd5b4535c0eab73585a2534bf67778316c3"],
+   "arrivals": 83,
+   "lines": 21,
+   "files": 3077,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "coredns/coredns",
+   "folder": "held",
+   "history": ["coredns/coredns","7b38eb8625c5c1b3d17b0f79bf07ad8f852aaa41","693c880d5ae9b846d6cc1e721e3cd166dfebf2bb",815,"006615e29f9e57433c5e13a5220f8f0a08728b4c6a10d76b0013f721858f743f","43a47b292f5dc89fc07a1934fa6a19d2f97f55ddab18bbeb2f2cec9a0cfad9ad","a9a2270a3279f28b41fc9eaae11ea3dcf5002bdb1c225b4c40e99f4a429c9293","dc5211044db85d1dc74d37c8a91bce3e5fb2b1d4cbc88bc1a9cd0202205c88be"],
+   "arrivals": 810,
+   "lines": 53,
+   "files": 910,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "crossplane/crossplane",
+   "folder": "held",
+   "history": ["crossplane/crossplane","5529683bc3b1274e24e234103765fd833c87e663","fd778146fd633635a18c5fe3a441d805d7d9fb7c",409,"7eae012a813bf679779845b022c88ccc0858e1be9852f4ab4f6b719c1e5409b2","1c4b8aadcbe79e543d7c65d7915f3ac3f44fb0744537b881e474d91ba36762e6","5671e0488a51b3475e3116ed2f28c15c6e74ce606653ad19de45c7559109df8b","7a3dbe00fdda1a9245b2952d58ee88b29d9994d921cb46a8c92cf2962ed40301"],
+   "arrivals": 408,
+   "lines": 25,
+   "files": 969,
+   "notices": [1,1,1],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "databendlabs/databend",
+   "folder": "held",
+   "history": ["databendlabs/databend","119f87d24d4ae2a333e58ebb0d75da1b694b2a09","4e1030688ea1dbefd181ccdea60e5b5896ce973d",1618,"efda973717684d215fa3fe159526f06e6e38b33ede413cf542badf7b90c552d2","1ff36f2b75df25111868d02f56e820d692292bf380b2dd5b13b6fafc0822dde8","916d9c415db45019205768bdc3f1872b3ffadd65064ac5f5d4837bb90b97b5ed","39e0155dab8a8084fa2564c9b1f73727f17eac16e0f8886f5fc89835441be02a"],
+   "arrivals": 1618,
+   "lines": 31,
+   "files": 6196,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "folder": "held3",
+   "history": ["DataDog/datadog-agent","9a1645c51415fc01a70995eac512b6b13526ffa2","0c58d14c04b8040ab93f212f3559e805624c6f40",11790,"46fb04aa6a926b8de179c2c911408919af2794a7dd96042559af0a6ca315c885","028b129bc2807a4f092ea667cb6df665211e0920664c3954b365e4abb1d9079f","ffd1fc5768784c8e9c47e8ae789ee1644e1b0aec4f00435657b5f540cc65e936","54d26636faf05e2cbc3a7bf1502a179202eb6c0e22aff9438c3ae89a86c8b990"],
+   "arrivals": 2000,
+   "lines": 731,
+   "files": 18516,
+   "notices": [27,28,30],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "datahub-project/datahub",
+   "folder": "held",
+   "history": ["datahub-project/datahub","3368d12626c91f0f6a5a170bb9fc73b27ce2372c","64e87b8e77a293890253214fe5da642718ecf0e4",4506,"d81cf2f6527584ab195c537d40bfe4ec7697aae10aef86181dbd401b1b6dda01","d3856b7afd9fc7cfefcac0d84d933ccd7b55f38c2505e9b3b4c7e07132450c58","a1212d56783eb84337c4462968c0d3de00382e26b96bd4f981dae83d18a25819","fc19bde1289195c35e2aadb1c8be2220994018382b969b4ab7286bd295248259"],
+   "arrivals": 2000,
+   "lines": 1,
+   "files": 14207,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "dbt-labs/dbt",
+   "folder": "held",
+   "history": ["dbt-labs/dbt","2d273d6566446ab58192a3091954a2ae7d83c3e1","b0c589603a98a6966d301aa50fc751b074e0938a",5021,"9914feed4e46d41d23940383cbf4de00c819924457f1c985c4e14a1993029c77","4fbb297632f4611d18d7dec688be20ff16d9b67b04fc4868457350f0299b469d","965d47a3c25fb9717b88480bd2db09737f028646dfa3bf97d97a488bf21ba551","4328a234411921756619b7d11fd61c959de334d091d6d579a2689ed75186bbdc"],
+   "arrivals": 2000,
+   "lines": 2,
+   "files": 954,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "dlang/dmd",
+   "folder": "held3",
+   "history": ["dlang/dmd","013c0a919ca2827e6001ac95f8c7638b0687bce6","85417c069614ee24a37685128ee48489588eee92",1696,"bd48ff2183e3bc0c257027ea3005c9765a7ee82ca953914edf8e58765496c2e3","1e5eb1c1fea34a07a30f14fe7272998d694068baca654e8ec71b3c24fb4a0b88","1aeef39c034bc07f317aea17bcb8423d88253041818adaef9f782d539ef2d9d9","b9253cf7671a2aeacc8827a79c257d28e5ce32206fff603865b583beaf2074ce"],
+   "arrivals": 1696,
+   "lines": 27,
+   "files": 6148,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "docker-library/official-images",
+   "folder": "held",
+   "history": ["docker-library/official-images","7639958973645c460df3bb64d2795059cbf7dc20","152a44453657025a070df2acba07270993950254",2400,"467be5fa41498c9a8e7be5a94c6511084a51e9952abf89cd32f64d96b10bf489","6b67ec66e8aae3e83e230877b75650a0fabf4584143e4882db68d06d5f5c27a7","e70944e5138f0c1c521bcd701490b2812fb957dbb1ee0ed02354f9d5ce28cfa0","d710c616e95c16a2048cbff7f3b0e2bf13e87d0883cf6107bafb067307fcfbc8"],
+   "arrivals": 2000,
+   "lines": 22,
+   "files": 417,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "docker/docs",
+   "folder": "held3",
+   "history": ["docker/docs","a5ff08f961f1bd1b4b78cf12611a24cb9ef25ed2","5103ce13ce3cd0bf242f0bc278d2fe2f50e21e60",1808,"0645696b452c1942a421b3b8919593fda4e1b7b5d4ecf766bc1713a1db576eeb","7994985ed77bf47877e0c56f3983fcd3ab9197d23ef21aefb54ad54d5f002c9e","d149002382c075f3ea54f6d93b40fe78c6fcddd3fc22f3d79ab33a7e5ec13aba","0ee68b52358a2194cc3f71a1eb89b49ef65f08fab509c78f68b417468cf67a81"],
+   "arrivals": 1804,
+   "lines": 20,
+   "files": 2700,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "eclipse-openj9/openj9",
+   "folder": "held3",
+   "history": ["eclipse-openj9/openj9","c2afa1a839184952c50ac60d567fff673e81b758","aaa3afc80201600335733b265640c4bef3447841",931,"df1dc924464781eb5ba8f078b50ea8b000d103b7d7d5a23ef395c572a5e5ca8b","ccb968dcb934292c8f8ff40c930ad49a963c3bec1fd4a428bf099eca1840fa4c","28945abdb31a0c35696e8847500578bbfc7298cc6919ca0a833133ad8069d134","493b75750ee2ff538b017ad64cfe0928aa9f1b308f3c4f4491bc455c512e45f3"],
+   "arrivals": 931,
+   "lines": 4,
+   "files": 10331,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "EhPanda-Team/EhPanda",
+   "folder": "held3",
+   "history": ["EhPanda-Team/EhPanda","8b49885a619e5326149823ffcd93a3e9c942f868","95aa506abf37d048341615443277b3adde6f3584",3110,"80f249b94861ee04c35ae358ce206189c4b60fbac8cea5822606f30f49d3c542","71f6bd1769785120f246139ef749c89e51e26462a483fca2b5ad252b0b2696fa","4754383ba4b4c7fe1ec0364b22f87b0f3252cec3269fc5c3a6d1d3916b989f2e","0c5aaaa81f2d460d8690b65fc503f1beebf512c567ea56175bab941ac56555f1"],
+   "arrivals": 2000,
+   "lines": 1,
+   "files": 362,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "element-hq/element-web",
+   "folder": "held",
+   "history": ["element-hq/element-web","8e6045a687d8a2c74844c50398cd92fd241ef1a2","483f34012c0506e551b944bea85fb8b6656fe015",2639,"d06c5a7096572fc5c6b03da7d1dc49923799a7a25d83fcc919ead7fb1ab3d1a5","bb95a952e01be182f378caa72cb24f7c026ff946aeaf2778a5e07bcc01ed6478","4efdcf14450d8cfcc1b032ae4bcfc1602b55137049deee48eb4015ce5df2da59","3f28810f5e66055443defb5248872cd41a848234f27e2da117a0acb363344c57"],
+   "arrivals": 2000,
+   "lines": 25,
+   "files": 3741,
+   "notices": [31,28,26],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "ElementsProject/lightning",
+   "folder": "held3",
+   "history": ["ElementsProject/lightning","8f09f0c154fa1161e3eba4e9e9e8b56faa63fd33","c5502d48dddc7859119ce9146ac5fd74bfbbc81c",1879,"b5dd143d2759cbb837732e43e9a7d3227ae85c8f3fa403b4e14162ee3102667d","1c66562c711d47ffe94a62aae9c406ba6b0b96f431ef3120fc8054b7854aea37","fc1b70369da9321a5200756c436fd070403fba6394390a873dd9c9aa7cf62149","0c893e7b7495ac4feda377f32bef8c1a9734a07935edde3c9827dad3a29fa9cd"],
+   "arrivals": 1879,
+   "lines": 9,
+   "files": 30758,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "esphome/esphome",
+   "folder": "held",
+   "history": ["esphome/esphome","20e43398fa8849fddf1050948ae7852d4c4429f5","aa418283d578358424c1de9336e3f329eb9b0998",8721,"d570311c8acb1c39dde2cec1594f71fb4013add01ab6e8fb9305855dac162419","4f3fba6101c7e979094a7a29ad3f1b57696be04cdd05955730c6dd3f18523363","fc339d2cacb8b4ded58ed9eb2f14b0d13f67fdd35fedcf0878d9a6a3f45b46b3","b76b60c097a675e16d7bd002d1b209f3f79d975ffefacb64f511fd81e89dc6bf"],
+   "arrivals": 2000,
+   "lines": 568,
+   "files": 6945,
+   "notices": [5,5,4],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "evcc-io/evcc",
+   "folder": "held",
+   "history": ["evcc-io/evcc","7713792d2bc14b674d3bd6f8019f07a138685b8c","ad4a1f1a306d8c566657f4c97a058a2cd09c4ec9",3246,"a37f29609fbab4ae1070712066009b0fb7a0d274b296d85a0f9ac3dfee77a8ee","575e586aa2cc8660031e354766c8cb48da5fdfc652d0aa497b3624f20c0338e7","ed47ed14fa73927de45d67d8f83a7e475be8069dafd060a312236e1dde26aefe","e336b6682f6f710d6aad3f4b35d718ecc7ec468c6a7c1d6c0d61e612f25eb7da"],
+   "arrivals": 2000,
+   "lines": 228,
+   "files": 2127,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "Eventual-Inc/Daft",
+   "folder": "held",
+   "history": ["Eventual-Inc/Daft","f8cdd5865a35a0fea07192c6047447d30260bb9c","865feff8cc479360afa5deed1645cd1338c07e29",953,"c9104b568137fef54c3d78a0248ba7c511eea9b7bd872e66d3066a35f34d4133","a3471b30fda73691a5814e09d250d539060290f71b512054768d2a2eefc49771","1aec9221eb80a2814a4de1556631b37b25a473c23f921670f54348c2c8758a87","9682adf433701c0bfbc376fe92fdcc3c80d5338c7ec01e6ee6d90b88f0d77112"],
+   "arrivals": 952,
+   "lines": 5,
+   "files": 2741,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "facebookincubator/MetaPython",
+   "folder": "held3",
+   "history": ["facebookincubator/MetaPython","9722d8493fdae4e04f8dbb7220830c46b423aa45","e32959df577a64a44f6c9fef1b7061fb516b9cfc",233,"9929b3b14ed8a8b76d81eaa64ba1e38db3318b053600a57d59b9ae79966978c1","42913d5a7cb2937e234db669b330036ca28ed8601e55f29d98b0c508ea33cd1e","76d2fff9051bfe730c009444d2d9045965e534f45851895ea816b888d25d57df","04214cf347382f8662a16b418c6d26652198b80cb3c714657217f9dd74a7c741"],
+   "arrivals": 233,
+   "lines": 228,
+   "files": 5297,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "feast-dev/feast",
+   "folder": "held",
+   "history": ["feast-dev/feast","75b562805ccfc6af20bd14d555a64fe974b405a6","c18722a4fad72c6bd96523f089de2e0cbd6885db",900,"4580630a2cbafe1ef83a4e94915f6174f8a4d6221a6dbf3c1ce74f6bc2900249","448e4d550538ec3463c80669f3c9241001f76abcf54b4ea8590d07bea001add2","e17f1697ccbd5eb30a0a9b2ded3d3c33a9a3a93b3b3cbb30c9d5d5dd247b2631","437187ed473a5a4bcacd71383956ad713362a4ffb7832d0964d188ba3c1e0946"],
+   "arrivals": 899,
+   "lines": 18,
+   "files": 2535,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "folder": "held",
+   "history": ["firebase/firebase-js-sdk","e4aadfe85bf05884e3a74ed1bf170b20d1c2db29","e1836b11e640215524f569b3bece650842c29178",282,"652cb5401345cc4b3a5b28d0e48871189f5a213bad01ecdacf69e8c467cff5f2","9f008d1be458a345d8ddd01445e52dcd5662100dcc0a2f328d4dc5adee126bd3","c22d75321245705e0f7a5cff4bbc4689ec32c64cb49d6efadfd9ad8640bb1632","29d0682f96b941eb460fabc4eee9b8b0012b982372b53df3996c245ff818d795"],
+   "arrivals": 282,
+   "lines": 42,
+   "files": 2934,
+   "notices": [4,3,2],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "folder": "held",
+   "history": ["flashinfer-ai/flashinfer","835a0151c2d203ccb935662d94920cc4e539e2a5","9ac1f6d69c7b0a7c42613b23dbc0b003e430c999",5059,"9e53dd86c3156d401c7e18e24d26e14757238513b6c75ce97cf6171894d9f7e1","bbc53f2150869d370d7a6b02b41c9be65bf904984916673529f59273ab59a163","14eef0d26923b1b241da96f5eec2af570bb520c38775395c744349e25188de11","2bf9e911d8f4355cbf95921c40cf5dfebe37914c46549c16e1b7af789a71cecd"],
+   "arrivals": 2000,
+   "lines": 43,
+   "files": 993,
+   "notices": [167,160,175],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "fleetdm/fleet",
+   "folder": "held",
+   "history": ["fleetdm/fleet","8e4e89f4e943d9a8685f4362a1b68755dfd03ddd","d96f61a76d5ecb51bf5c43d9deeb9217922a2522",11425,"cf6fbb19f780b5e3f1a8108f0c189c7b2951de24cca75a39cc20f326ee69ecd5","3c5eefd0f9f1d17473623364060ea556817e8ea8a3502447c17a81bc02750a33","8e354219ee450b56b4441ad88df34895f4c65448be015e504903496ab84a235f","c067d6b0403b8907ad333fa5fe7d9dc2b382fa80971372b2c5f265846b6a730c"],
+   "arrivals": 2000,
+   "lines": 60,
+   "files": 11592,
+   "notices": [20,16,17],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "fluent/fluent-bit",
+   "folder": "held",
+   "history": ["fluent/fluent-bit","cc4d8efa22d9613ed9e767a0721e7bae418ebf28","e7117a6d3b8dbec1bc51e73d56793377e80e5fc1",3236,"2b33d164120ba02c663afecda8b39ad980385e764fbe51d96d3a6be65fd93528","b30607b6ea75661924ed84d5eaa9dca3ae936377f2cb09e8fa2c3a5843fbd31a","2e34d8eb85560b00515af009e7da5d4b5f24d7a034f7940d5a710fafb21fce06","6e996aa84ac2428be9d1c9ad6d698892fa699ac921d4ff7e54ccc2132b2ceb77"],
+   "arrivals": 2000,
+   "lines": 51,
+   "files": 11330,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "flwrlabs/flower",
+   "folder": "held",
+   "history": ["flwrlabs/flower","c4afc19f1a5ae746d797b228951289185f995ee0","8f59ff6883fa11c814099b4b4e162d280a5dca99",1737,"4f3eefa790848511b46d647547bba7a260067e5d2df91babf4c77ae79f190838","96c4273ccdf5867f032e1fda4462bf85d43472de75c116bc1be9cf68b872a6df","7bbbec2f754642486723e043680d5f1391e76e50285cc5e28d425dff5af3e1a7","fb0e53994bb9c6c9aa7c74d3e4c926ed1e363195bcd8d7815e5fa226c4fd6fb5"],
+   "arrivals": 1737,
+   "lines": 25,
+   "files": 2800,
+   "notices": [5,7,8],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "freebsd/freebsd-src",
+   "folder": "held",
+   "history": ["freebsd/freebsd-src","efcb109940ca607130af4498e1e33b54c58ba43c","bba9d3f068e86324c2cfe80842f70a5da128b179",10664,"c610e2bda003570f754339d40d8d8575153c174e07d45cfad996cd2ac94abddc","794c2673c7b9a2166336ab8bf608cd1536ca4ea1e14b2a7c4530a7dcf154062d","f3879685fe01a3c7f916bdc601357137b7fa56eb001e8c675ad2d1ab977c8250","a106cfa1365ae1a7125141ac2b8e3a3bd1ee2e5b832808481f29ab14ed40ea9f"],
+   "arrivals": 2000,
+   "lines": 86,
+   "files": 110384,
+   "notices": [15,15,13],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "fwupd/fwupd",
+   "folder": "held3",
+   "history": ["fwupd/fwupd","d5a67abcf0de6c1c3f887d799fe71ad06bdc0db3","a2a03720908b2ff1a32050fefe2d7215916cdd58",4050,"047208fa155475b29118b327aae8213cac103697a5510955d66a01ec64a56284","a2778c81039466777a9f577f6c817952594a560e83b15f0029cf155e4e2c5a3d","816eaa5c03b4cd14b32ea99720f58e920c4c9abe9999a89122e72a19a11c9433","5bb92115403de139e04fe3539847de4dfa7ba59f333aa0069005748d177e0ba6"],
+   "arrivals": 2000,
+   "lines": 74,
+   "files": 4194,
+   "notices": [1,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "ghc/ghc",
+   "folder": "held3",
+   "history": ["ghc/ghc","8a317b6f6d007b7cb5f2d661849383042892b3d8","2cf1a6b4b5e67d2e8aa4b484fab71e4528b170be",1467,"31bb2e45e7f94904c444fd1cd5622fc64a3552cc6a7ac6b5ec1afbede6dbff3f","d97b1584793c4a5068e08a1aeb096c0f7895fa28e47f43a8e60c3222cbb1e07f","f249edd56291e8d14d12852f596d52acabaec1ea6869da5202d4d2eecd74516b","8d20024644a627261b424465470cf0e05c83a295042b7224c267d40523e0a39f"],
+   "arrivals": 1465,
+   "lines": 72,
+   "files": 25774,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "HariSekhon/DevOps-Bash-tools",
+   "folder": "held",
+   "history": ["HariSekhon/DevOps-Bash-tools","13b7ce156cfcb8607aa1b3df9900b10ee63a2a91","890f77ec9d3322258cc5f7d8ab6468f31b968f47",2430,"2619b65373461f665eee4f53f2578971d87a0ba2beff2842828ee78bba2368d7","aa78e940b20383165b0ce9b5fef48644739cb7c27ddd568fcd34fbba07e10a67","c46ffa08a6dcc0d031bac5bfa1ea6a83c9e447238a94d4ef084841c07c1ccdf3","6b0d26de766fb7652bcf9661e7b749e80e31fafcb9b37a89d64082f02ed09ea7"],
+   "arrivals": 2000,
+   "lines": 0,
+   "files": 1856,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "IntersectMBO/cardano-node",
+   "folder": "held3",
+   "history": ["IntersectMBO/cardano-node","bc0ab6045118d397477d3278515f4ba1635c52bf","3d11801b2dbec354dfcd66943981f553a6b0093b",254,"4f48838865d2b4a59394bf7726268238a9edc25310966635602d03d954f42c56","4ba3f738629d9422f04290218a877cb508e37001e62208923d992c0f3275e8eb","15eaf6be7531dce2ed946f14fc11aa041a2c3a112d83fe7d26566e5e9ab1b8d4","d61eb063ce4a1970128731825124757029df06467e906166c5ee81a76535c32d"],
+   "arrivals": 254,
+   "lines": 15,
+   "files": 1113,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "iree-org/iree",
+   "folder": "held3",
+   "history": ["iree-org/iree","55a03696c9c651d53d783fad6bdc2a6ed5863136","07c56e2c0c88bc93d6a7b182413cd7cb2501d98b",1627,"ba548b4fdfae78350125c19c34259fb082abfc2763f8ee2604b37ea1e47af6a2","fd99b5cf09d450cf2513d1b2d42a891b6dfed45270b4692909ade3caf3c46e98","6724e150b077e8a9ed83d7452c488f7c9ff8ff05b9f6ff12f91a3d837256fb82","2db8a88663433e67e6abe5860bbf459e92f801d993ee5bdbddaca67676604024"],
+   "arrivals": 1626,
+   "lines": 59,
+   "files": 5737,
+   "notices": [1,1,1],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "JetBrains/koog",
+   "folder": "held3",
+   "history": ["JetBrains/koog","62f81c5701fd66be2a2a6c07f1eb2dce9d6d0b40","61d14d597001e1abfb4ca20a99022f384b64cfc8",460,"21aa6fad18788ad415a4e93466033af6f1b13068cf9bdd002b186af1cddc5c93","e054230a6a581d82a21aecd0b82e117f780cf7da30847cacf8053e6d309ed813","0df1cb7dd58f2dfd15e97c7745e3529180ca3a4f089febc884cfd9e0c0a29e28","38685f50086f95e959edba754d48d2173e62869ba142746cd6aa221cc68cf25a"],
+   "arrivals": 459,
+   "lines": 9,
+   "files": 1673,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "joomla/joomla-cms",
+   "folder": "held",
+   "history": ["joomla/joomla-cms","7df8fafb5d10ae654c8aa28ead2c25a4ebcadb99","394c836acc89ccc70b47d1beaa9eeb7e8e0b96da",375,"59fb3ef91d1ffbedc79affb10b32174153421db79d00444dfe29f0d91aa8f8c5","8c841ded5fffd0f52396e2088c459f760671702740b322711df5f1670d181d08","80a5e88375312e9cf4a78dd4c111853dcf04f3d1e3a20f02df516659b2baa445","b49fc48f129b1e6bd6aad2cc579302fd656b597f19a90d1ad90cfda7fffa5b7e"],
+   "arrivals": 374,
+   "lines": 42,
+   "files": 5640,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "kata-containers/kata-containers",
+   "folder": "held",
+   "history": ["kata-containers/kata-containers","9463dd970e6d3a37d49fae51ac174d0b30cdd7d6","aedf389ea08820efa8826602108e95a744a3f534",1356,"2686bc8a20c8336d3c3c73ccdba05de83cb1604dc0b666f40dd1ee7846bfbdd6","1978d6e9320013cf3f53ec682cac986598e87675d3d8ab033be0e5caa1bddbff","25f47e4cb0078c5082cebe4631c2652e87c60ec03801c28f51714103e215a5a1","3dd3ffc737351d2259b1a00b1fb51bade59b1bdf6b0eb741877fe3b020676b41"],
+   "arrivals": 1356,
+   "lines": 45,
+   "files": 8049,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "kubevela/kubevela",
+   "folder": "held",
+   "history": ["kubevela/kubevela","e2935da549f8f294558cf4fcdc16cf2af11702e6","d3e52d8f1658c55e0aa693af7b8481d598b8c065",371,"498339493068a0b0256e435880c51387888c51c5267109cde64d7003e78ecb79","5a5b2b4cd621b2b01da8105c644b5f9cda4190b5c2aed27994b5a11ca8a604cf","12a8a4fca8d918e49d6a011fded5bb5a5c4327c91c52ac5054b4375a6c635a06","2c9258432b56ee75cd6bd778db35d6b5eef2d146731e9d70e9e2e7a461585e97"],
+   "arrivals": 371,
+   "lines": 15,
+   "files": 1919,
+   "notices": [3,2,1],
+   "flagged": [true,false,false]
+  },
+  {
+   "case": "kungfu-systems/kungfu",
+   "folder": "held3",
+   "history": ["kungfu-systems/kungfu","a20748de6117b627d8ad9e41551f53fe7fa9f5f2","a025fe8fd3063175a263c481b42b0b34f63fa91c",4103,"e1e1d2c2792f68d4a40332f257c055b8d5523b416a8dec63cc521a679e391df4","53ff7001a6128d4e55d51a466abbd42585a9a6d5b2dce3fda00725d7cb1c1102","3f2768f18f6cd2265a600cd95e74787d01a080557dc0e70fb2449424edcde161","f413e7bf89b59a8f6e371d523bd685a6761bde48e147c58eb950992e00d11026"],
+   "arrivals": 2000,
+   "lines": 1,
+   "files": 2578,
+   "notices": [1,3,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "folder": "held",
+   "history": ["kvcache-ai/Mooncake","e0ddd91629c67cd7e37708eba9bbc474c2029cc9","7691d26ab90de4dcbf76aaf59299861ed767f421",2599,"b3c8f56cd19252bdab8ddfb16736019fd86ae09d08770142e672c36f57fcda28","1e4f53ee83fba605f4425b5cea92fdbcd3f6afa4228a72bee9f9b46996213b3f","7fb61e328b93c8118a3a8581198a20fcd7cdef9e9ffcb492b91e34094f2a26ee","d36b11883def33b75d0b4cdeb06791c66dff356f735f8bc45b73a1a8ef2f2fe4"],
+   "arrivals": 2000,
+   "lines": 9,
+   "files": 703,
+   "notices": [17,16,16],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "kyverno/kyverno",
+   "folder": "held",
+   "history": ["kyverno/kyverno","d6df52dfb7eb4f95851a801e881c6adaa4b0254c","befc72ef5f3898ce98ff426071f6c8789a03d965",1509,"b83f7a6c2d691f8fc4c6001ad9f8864234158cf927cac25f05bf6e87cc6deaea","11f7513430fc25a9d9e9c19e0e0826d019ddce1ddf5e51dc67e059505c63d243","11cde4e730672b15fff4a231fa39298cac733bfb7eb9a60a956fb599a0454550","1287893bf5f60a4397171fb0126d453b2d18a71feefef52ff9f4faace05df231"],
+   "arrivals": 1505,
+   "lines": 24,
+   "files": 8665,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "lammps/lammps",
+   "folder": "held3",
+   "history": ["lammps/lammps","50e46bea6def2a62ff0306b1b062aa477eaf6829","5cf3a5fda1a389d8aa91bad5f6abd753a84c89e1",335,"ced434c3c973d6723d906e236145214a966fe03cf349396803bd9a63626ee5a1","d07dd09c6696393f25de0d01e0b5c0b6f0122acc49fd3a16c63f577f5e0f60dc","a18297e5de65efdddd81c05d528482723bda463bcb2fffed0d7e972e75b3644d","96c4a094ab685c0ec22b22528d3a41893af8e1db3e574592621b15818afcbc24"],
+   "arrivals": 335,
+   "lines": 154,
+   "files": 13133,
+   "notices": [2,1,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "leanprover/lean4",
+   "folder": "held",
+   "history": ["leanprover/lean4","17581a2628cea3d8d52e6b8b5c8f8f5c75bf9b91","4335b3c124c767355e57f7eb577b2458797d4e34",3658,"f1f82f82235f6dfb4b6a1db9c9098f8baa64d26944b5d6946d28bb846379499d","e111a7ffa97341d17405fb687affc03760287ba0572529406093a082b5a67ea2","6342c792ca6a2ae84a47dc0f7d7d260466c00bead070307bdaf65a4c7237bffa","c2d95cd33b9b7bbbacf72af3a5bd40f5112e49f96f7feffc5a1758361e5945a8"],
+   "arrivals": 2000,
+   "lines": 48,
+   "files": 10877,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "LearningCircuit/local-deep-research",
+   "folder": "held",
+   "history": ["LearningCircuit/local-deep-research","18d05b145be06161dd93938cd1eeb2831957359d","b4cb84005b684c43c56e2c3760771b87f193ef9f",5551,"25895531cefcf2c3e23cba7670016f4b0baa264ee8d3685f21b92074634f5392","fd20037ed327ca10e5a13b36213539b4dbf2dbb47a82b271255170368b41ca20","65ebcb6ddce3c93c6fe241d0816b9ed6cb04132545c3a2f57f6df120002482dd","7aa60a61f0b4d7c447f8d121c4b341cd7d9db3e80a0d167f2b57c0e783d75db2"],
+   "arrivals": 2000,
+   "lines": 84,
+   "files": 1351,
+   "notices": [51,81,59],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "LiberNT/LiberNT",
+   "folder": "held3",
+   "history": ["LiberNT/LiberNT","0fca13d10881356f71147a2f5fc6484e7ca14b57","c43211b444de3b39dc814981bfd83169a7c1e900",25404,"41156a8a58bcc61d5c9d3031bddb9aa0d54f8277f8c3d714e8dc67270a18beab","4b239b5e1143cee40a5e64338cae39c4f688809040bbfebb55936b99e8fabc8d","2bacebc2907b367bb32cbad26b637d551132ff44865cf52939e7f0a7d6290170","1808575d537263e42e54529a52cfa20b3ae448c5fb3318b5745eb00daac66410"],
+   "arrivals": 2000,
+   "lines": 182,
+   "files": 28421,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "folder": "held",
+   "history": ["loft-sh/vcluster","ddb6bc527349aa64124249ded03ff1dcef08ba85","29335cbed22ec964fd873ee8d1d21455a260b2dc",490,"6d90205656ce0787e27e4872eb94aef7b8d21136c531a420d37f755b8ae4c497","851e599a5c6e7bf3dae1cbda05d6a6d23dc041486b07a9d369c9bf0b9a1497e0","a84844b990818b7e0628a4b1a668802ac49a23e45e90b99f3301da76ea472b22","5c1259dab69661d64e34ea8a830e6fc4e558482d667415607ac5223521d781e4"],
+   "arrivals": 488,
+   "lines": 39,
+   "files": 13496,
+   "notices": [4,5,4],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "loopbackio/loopback-next",
+   "folder": "held",
+   "history": ["loopbackio/loopback-next","b297dd1694a98b7cc17dfbca2107eec08e74116a","1bc790d84354e0d9e500b926cf0898d5dde895f3",512,"fa34db7a98af37506d8c68b57d185febfd9162693167ddc11aa3605ecec32a92","67248859c7c7c3917be3ebccd2159e5ac179fd0178201c23bf4c3ad48236691f","ae886b360832d2e39a1d0950f6b363561ea4332add8056c06f68ae01c487485a","b8bb26d1865920a47866b8464058af0f8c15b7fa4a10395a215e14f3136f254b"],
+   "arrivals": 512,
+   "lines": 105,
+   "files": 2971,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "lowRISC/opentitan",
+   "folder": "held3",
+   "history": ["lowRISC/opentitan","9049f0c30590af9936316bda936756a0ec4a746f","eb73e476b80f2bc5d7f0062a038449aa06d6f8dd",4865,"9c39cbb7e696d16b105fdf6a9f3d69b255da4b051778f015cb16c5e124626b18","ea6a840cec006b090ee6c65f2a001d2b34171c0dc403657541bb4397bc2d3f0e","672b143462f7a8bb1ed13954522976f372ef4998efd66a924cc86111e2e6b6e8","c26361ae43b616ca9f401416d3620f9e2a95c131610f86c586cca226a567d480"],
+   "arrivals": 2000,
+   "lines": 25,
+   "files": 13154,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "LycheeOrg/Lychee",
+   "folder": "held3",
+   "history": ["LycheeOrg/Lychee","58ee6bc46f6010a2626adfdb1189aadb248898f9","be0179dd78120d2d19a75075fbc5b5155cc6e2dd",1010,"84b01e6b6b1f26ad8bb2785f7f3635cc1d1d4dcbb3d1920ff8b42f6ce0a578a6","d7932b5576e9b317f58f7ff16d2db078de75bc7251aeb32c081be55dd49d7e95","b0c0ff8669080592f31ab5360918b9ea988e62f829ff3c45b9dfc350a1511a62","2b56749cf68cde3d7b95fc79ca53e6c9e8f6519ce911e5bbabc6ca68702a5197"],
+   "arrivals": 1008,
+   "lines": 1,
+   "files": 2881,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "MaterializeInc/materialize",
+   "folder": "held",
+   "history": ["MaterializeInc/materialize","289d474b687eb5240e52d1d817886ccf02e9c7e8","90955ebb3efef404984efb3ad911b1c1cdf920d7",5501,"299435e8638774c81663f141232f99485f8019f5eaeaf186db9c2bbb84703aeb","48f2cf1ae875bff18d69ae765eb7e84a0560b27d661a588b2f42c2251f5264b9","f08d486ab6724d02eafc3c703bd5fb9ed92dc3a355b0359f8bfc0092a212202d","b3356bff137707a76da290621170764e7da7bde9f2a603cda11bce7409c2a1ef"],
+   "arrivals": 2000,
+   "lines": 118,
+   "files": 7138,
+   "notices": [4,3,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "mdn/content",
+   "folder": "held",
+   "history": ["mdn/content","21ed9a1338b207e8a39064583c19d9f720235235","7dedd04d31588c45a0b4bf296122ee7cea947592",2661,"430bb6ad040d77589debb6f56761cd7000ad223917cefc14fbd870df166d5a77","9a57749e2ea6da68f85ab008566a590c78aee4cbc3254683b56b30ac0d7046aa","9d92c27a92f28523e4c633471c72356e433adc7fd7299e99803c58aa3b178778","3e5cdf8213923307d9ca71cb48b59f508f2f83675e7d7097b8fdf9648ed607c4"],
+   "arrivals": 2000,
+   "lines": 27,
+   "files": 15774,
+   "notices": [68,52,62],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "folder": "held",
+   "history": ["MetaMask/metamask-extension","2a887cd3d272de7a9c47ffeccecc7e1825b01c60","ff6f1fdd765dff42975b9e877aac3b201332fd0c",5050,"fcc159dda66206fc32a65ce5ad0c69f6e2cadef03cfc7ead0b15ce6cedcd771e","47b171797672184dd89eccb7304ada704dfad83aa0d69a610457fcf8b5c0f582","2058a46651b7f9d16fc5d909a9d49d86151226f8b5603af4ccfa5f254e59497e","27e7279f12a55913f6c5475e8081ee517c2a8aee6b2fa6c2f9f19ff69fe9f667"],
+   "arrivals": 2000,
+   "lines": 105,
+   "files": 8161,
+   "notices": [21,16,7],
+   "flagged": [true,true,false]
+  },
+  {
+   "case": "MicrosoftDocs/azure-docs",
+   "folder": "held",
+   "history": ["MicrosoftDocs/azure-docs","f25e65d2bc78a92a19899e887258dae729bda108","f4c988d2725f09f3d34b657dbbaf77d4bea380cd",5982,"2308fa87ce2e6383a997b2e3862964559aa3a362f497027251649e1aacbdf1be","ebf46862f95772acb6d0f4e577e26b86c221eebd46178b04a5df0f01cdbbb673","bbe850eec6f5c5a55fb570afca1f2c30a77fba10012fe91f9c0fc11e9ce73775","6137ac8b7a19b38990bede8119584fb71a388d65298060527c8a375320a8c333"],
+   "arrivals": 2000,
+   "lines": 35,
+   "files": 55644,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "mindspore-ai/mindspore",
+   "folder": "held3",
+   "history": ["mindspore-ai/mindspore","9e25f34976f54efbaf1d75becc7688738fc37f5d","c8210a9c440469f103f4103524db8bb3d44f5fc0",1181,"f081e0807843ac112a13cf574ca8c8df3d2de218ce542ffef9955fe2707dc4c8","a39145307274db5a4ac79c7f6d921f8883e69a41a895030def5bc8604c5e2058","6be8f581da2abd83bdaa6931536df264890d776873f0150f550c8b588bffd1a8","90af0faef73578518912cfca394ad1719356c24d24197a9f6ae802aa2353eed3"],
+   "arrivals": 1180,
+   "lines": 273,
+   "files": 30408,
+   "notices": [4,4,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "mne-tools/mne-python",
+   "folder": "held3",
+   "history": ["mne-tools/mne-python","16c75424d5493ae2369685627b3196f445d1b665","e15aa6dd13a8fc555146954fb90cbf1df5d33b53",807,"5995e0674024ddaf6f321708736ea15fee51a1eff21988380a55b48df920a67f","953dee5b7fe91c463a88c17915fe03a9af277ef61259492709dd94579fde4a88","d3f3328c6f5ead15bcf015cdf0a8f788ed1d7d3b3b987134c49c60679f87043a","3958c7a04deeaceeec7e161a78214aa205ceb189a71de2fcb30fcd2a39b94918"],
+   "arrivals": 806,
+   "lines": 55,
+   "files": 8810,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "modelcontextprotocol/modelcontextprotocol",
+   "folder": "held",
+   "history": ["modelcontextprotocol/modelcontextprotocol","1c3a7e120e2e10c9dcec3ada89e552aab1a52879","b01915d4bbce59b39f65a36a89282f40e72921a4",726,"b2bf8ce858c5371df6a91bc506960be363ddad1f590590159c2602314ca6d5c5","886580f302cdcebae1dde97aacd7545c492086efded8c1b9c840002290a298a4","2ba968cb35cd0743a4f89fdfefb09619a1f4fb7eef507b64e01ac9e89537b44a","68f050a8d4e246abfee0929ec4dadb620194e3e53659baf9c1fd0d10debd6c51"],
+   "arrivals": 725,
+   "lines": 5,
+   "files": 289,
+   "notices": [5,8,7],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "mozilla-mobile/firefox-ios",
+   "folder": "held",
+   "history": ["mozilla-mobile/firefox-ios","6e830169a0b924c37ec17cf36797e3e2cb851ebd","6032bace383ed07a6082f6e92e0797b169ec726d",2876,"34cdb79996af29b4bb66bef9a5f752cfc86f6136383ba162132199f936ac153f","143c0bef5da8633a9d85bdf74eda9d82986afdc41fa64023d2f6367a4c8b8422","359e1352c4dcb80a2966c1dd168d3cf2da0101b9681673956e277a8dc38709b6","c3e4fc7ef71f9cc3b1c8817f853950d6660b6d0d6ec4a2bcab847405338e4299"],
+   "arrivals": 2000,
+   "lines": 18,
+   "files": 12480,
+   "notices": [5,6,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "mullvad/mullvadvpn-app",
+   "folder": "held",
+   "history": ["mullvad/mullvadvpn-app","bbf19a5308820e5fbae959305beed0c80459639b","885e8e9f0647beadc730b49ee315c19d8977c7ca",1746,"9b90e1d496c33bc2a9ed21690121f428597ff7b5c060878003d0d318a87df901","e7a5647f453973922d90c61c3b41bbc29fbfa67f9d00e9532e68d9b16a677c5f","ab4154d2ae8f06d370b68bbabf1d260930e98c3b99116627befeb5b84fbca1c6","fe4961c2e9f5fa98dc71dacc172883090cd3de05d92b909dbca43e2095b1cf00"],
+   "arrivals": 1746,
+   "lines": 17,
+   "files": 5388,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "MystenLabs/sui",
+   "folder": "held",
+   "history": ["MystenLabs/sui","3942fc1e57f05b4c45adf7514f7b32db71e407ac","c298b7b15ce1a49465257856ab1143fe7a92aa6e",2776,"21ae4343eb4681b66266e157a842ce84a8692422e97568a29915338f80cdfc10","412b16a7834ad4e914948bf5546a37036cfc7145eea430cc9bf9986184b9c5b1","f3e6ba3c5f18c9ef77707f14ff8e8285a273bca2e0761ea7fa978e6016386387","1fccad9a64087932e4686194d1997cab97678167add868b6c207a6671995a9eb"],
+   "arrivals": 2000,
+   "lines": 25,
+   "files": 17366,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "NG-ZORRO/ng-zorro-antd",
+   "folder": "held",
+   "history": ["NG-ZORRO/ng-zorro-antd","36f4344800478cf2c087f332a9e2706c84fb0add","cfed8578edf5a49eee9a2e983749940f513e2485",254,"cb402954403c81c8458471948acb4c57134feec41d06724a49f41dbffdd068d6","4d8b6fb2df30776c02324e243ae8144e64ed79508c5630802f8235ee991474e6","c3e4be791faea402cdfb44c7087ef0f3351d1090c7e42a5b02248bdc200724c5","61773b691a5ab6b1cad35fdd7fbee8af33c0216580e8c9868b9bd5c4e35754b0"],
+   "arrivals": 254,
+   "lines": 95,
+   "files": 3498,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "NoFxAiOS/nofx",
+   "folder": "held",
+   "history": ["NoFxAiOS/nofx","ad04994d7553f3cc5ef65deeb377c0bc71529bee","2edc4b55c48ca2903e99e54aef4ae7e341b2d120",350,"b39fc985a29d05197676c11180114f6f733727c5ca08b2afdd0edbd8e71edcf3","8bf734bd29d2aecd8b8fdd86615e406f60e4ad5ef192813229813532e7d8f78f","df17a1223a74dcb2668c4c5f0bc4f3eb14fa8ad5911999e9f574e609169aeec4","cf5d75bea14dd43fbfb4f939e413dcaf41d900076f7a756c119652b17c9ac3dd"],
+   "arrivals": 350,
+   "lines": 45,
+   "files": 437,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "numba/numba",
+   "folder": "held",
+   "history": ["numba/numba","3c6f2c69b9a423a99948c11764d4645ec584d025","89d7314aa5ba1598b404d801870bfd3cd86830a8",259,"411b0dfa975604a5c87047eb9b7e26bfed467ee8d1807ccac298e576cf157762","099074ece86e6217a5b81adffba5f6c2d08faf973ed43e4f85b90a8d21bb0067","73c2029564937a07049e2827856e9e98e1382280a7d3b85a6fa69b3f00edc961","a1e6ba26b017fc9fe058c132f04e1fcf62c2c6453bb84320a5ed50bc4374c31c"],
+   "arrivals": 259,
+   "lines": 6,
+   "files": 1011,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "o3de/o3de",
+   "folder": "held",
+   "history": ["o3de/o3de","ffb18070f431fff5466a691ea088bde2ae875d2c","45f87d417b32832ccf0ba6a4475c65190fcb51c9",519,"fef3c73feb8cce5985e7a4a60f2e9be3e8b09973ecbdb1147307fee82b03cdcc","ae8000232f367fe49a6842dfeb9cc652b44116b2b086ca2f4239c689031a3e83","d38690a36dcbb7bd7b625989581406e3fac2d6be43209ef3cf9ebce6d32f1718","3af0d65316e01f170903ee657d2df122632f2ec4a81736a6f75b49c870af7e43"],
+   "arrivals": 515,
+   "lines": 102,
+   "files": 29984,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "OISF/suricata",
+   "folder": "held",
+   "history": ["OISF/suricata","f17254ab8fc789f64c47a6645598621b27293c91","1699232e2e7565f30823dbc2964ce0639dc382a1",1790,"25b3ff0742bc7494476dad47463a7c1b120086330e233b0d159cd306d45d7fcf","6b8bb140eae3a797c079c3407ef6ffaa19faa8172251c17746fea265abcdd234","eecfc2c7a31adc057980efd50b7b2c0101d559bf65551802a6dd5aea07b4d9c1","5256f0e030a185656a7c593d4654457b9d7c18c20160b36671876898fbbc128b"],
+   "arrivals": 1790,
+   "lines": 16,
+   "files": 2320,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "folder": "held",
+   "history": ["open-edge-platform/anomalib","7844d019ccb3cb4a7353a8293870531aec7a3dac","8cd7efd5ce2b3d7941aea6583cf6fc6be8aa9664",393,"a7d24a472e4b8452f5f04563b01ebcb0ed59c2bf60ca6be7a3071f2202b53c01","ba93ac74d7767b93d4043bf10b9bcfc452fb4517b8e7b4b4ff27d443fc28630d","ab4cba3637a12ff4465d12672a918658d1c903ba4af1d9e4179a21818354757c","250e0922f77cc1940909b31a2dd7dd4b29b94831dd3967306472b6e1235b8ad3"],
+   "arrivals": 392,
+   "lines": 45,
+   "files": 961,
+   "notices": [4,6,3],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "folder": "held3",
+   "history": ["open-quantum-safe/liboqs","04d9b6dc5ca3548e20adaf36dfc8c04e27cdf8f2","8ab1d28d4f537608be9d348d9eda98b172d88019",220,"a8412dd5a4e06338671bfa2877220958aa012057596ad2021fe44e5eaa214d9d","8d850467b4de586d2df3d68422513faf549c43d1375c52d1e1d96d6bc1a3949a","f8ca3348fadb0cec805fb49ac6b16c5802b5a237c17ffe1d4e8e6e32d58b4077","65e60800f56024811d208ad4b3c0e52cd4bccdd737cf9936e1bb85b939f04780"],
+   "arrivals": 220,
+   "lines": 22,
+   "files": 7057,
+   "notices": [2,3,2],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "open-telemetry/opentelemetry-collector",
+   "folder": "held",
+   "history": ["open-telemetry/opentelemetry-collector","fc890e9833924587186d00fee0533593415d10ac","f02144fe4c48417712f37d5659caa0ba657c249e",1212,"2604d1e9ead605650663ec7618f479dfed2446983e0e69696feb00dde79fa607","e82ce504132fd3d5004a7b680ebb64f00719ecc25707125d388de42e7c180f24","cafeec7c56a7c7ee4024fb5168443d2ce8ed0aabed43b76b980663a306bd6ec6","bce5e40d96fa61208284139522de3c66f385a94b43079528babb1bf5e0bdf2dc"],
+   "arrivals": 1210,
+   "lines": 54,
+   "files": 2399,
+   "notices": [2,2,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "openbao/openbao",
+   "folder": "held",
+   "history": ["openbao/openbao","586d4f87736fb8e2ba693001f6c3813d0dcd593d","b6d8bc369890376f67df9913dbc6ed79ec583257",1398,"170a174f16ab959d1678d01ccc5d7e7ab93e7003b6c68b52db2d2734556dc8c5","1e3b6ba6e18aeca039d5a2c816c55b54371cc7ba9b123350f39e5d85e485fe03","ea7ebc14aeee5918eafa9fea1a203dae918f5d6bad3eef5e7527a076f47ef6f5","7f07238e7401e6f0100055f5e0ac945528aff6df54223c9d93a013f53914ac4b"],
+   "arrivals": 1396,
+   "lines": 32,
+   "files": 5127,
+   "notices": [1,2,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "openedx/openedx-platform",
+   "folder": "held",
+   "history": ["openedx/openedx-platform","b94ccde7b42e50d7bddb37f53b9c3267ad2e4c6a","1756ec7dfd28b6d54e5414335cb2053a3b09010b",1114,"28de3938970a6b92fe978b36b7586c6d99b2825ea7df6e656e33c76ddcdfe7f5","acb78dcb736611dbbe14b596f1b9f1e4e5e83ca85fa89950116df152f526b339","f38aa419e61866b2ca6a2b132880c254f3fe26fc39b418179f1663df8935f58f","dadbecac575a678d015c599407c8ba20a535c1282e88b4a0a3e52c1df0e745b5"],
+   "arrivals": 1114,
+   "lines": 42,
+   "files": 9194,
+   "notices": [1,1,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "opensearch-project/OpenSearch",
+   "folder": "held",
+   "history": ["opensearch-project/OpenSearch","438a48210d576c51b878250784527fa89653f415","02a625d69d9f52602669ecd5df374f0fccfb5ba2",1549,"416ff5d379e26bf56efe1f34c55c8f7ebbad9fe61d683e958787ef414fae00fe","6ef471bac258804ad49d717c2888439db862576fbfe5b327dcd21fb56ee596d1","040254f3d89dfe462dfa3be9661b5cc1a974403e356058609e42c1d9910e3609","f50795b91111c98594cc00aaaae9ed7920a1f87d2ffb0d34bda57873425d1543"],
+   "arrivals": 1543,
+   "lines": 16,
+   "files": 14695,
+   "notices": [6,11,6],
+   "flagged": [false,true,false]
+  },
+  {
+   "case": "openvinotoolkit/openvino",
+   "folder": "held",
+   "history": ["openvinotoolkit/openvino","a5cad9aefaad3a150722479825d2c40b44bb8f49","7ade8a28cba2f85f5a69a6c16e75848a32e40b97",3833,"4866f349d57bdea86911fa1f478d54d710b732a73a5c9f165cda76fecc30a047","6c5dd29055f9ad3aa0658f967229f65233fb67d076071f548de6aa5266063c39","debddf72d0da14e487a4aa48bfe6f91bf906074e9572c4b5c9c8162a67d84c6a","08d3b3015130dfed4fe68a250c957a3261eab89ad87044aa70f4eab475a201fd"],
+   "arrivals": 2000,
+   "lines": 91,
+   "files": 16298,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "OpenXiangShan/XiangShan",
+   "folder": "held",
+   "history": ["OpenXiangShan/XiangShan","a88e40dfb6d27c9312c2d35967f5d2fff55b0b6d","dc58ccbade46646b064515f3c9f204545c5c1d6f",1143,"72221e50cf57073db74a84eabcbb2d037c7115d737f9b3fae249ab18e3c945aa","ce676f338922700168ca2fa8ef80364cb88d69824dbc300e5f23f57a062fc7c0","549a092de8d40fca3c88df3075955c43d63af695566b855225c35e96d09fbf22","188399cf879da3c737b4b51478bb2b82a4a82930f362c25934c7c8dfce7f0432"],
+   "arrivals": 1143,
+   "lines": 42,
+   "files": 625,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "oppia/oppia",
+   "folder": "held",
+   "history": ["oppia/oppia","1c04360467ab3935d199f02010e3bfce9a4ce819","0678196550c6d05688233fd8d4a36a0a806e6779",802,"c9d447b28ca9ab26e7ec06692198320acffd07f8ed372ebe49926a546de5171a","5b66562cf59a35ad2528a978fe79c001643bf257cb7e151edbc361e0ec93216f","61c53f3984aa26d3dbb5d0b92cc23102e12fcb25213d0d309f9d6cf0f460b0f3","e676916f2f54f9fe06685a84153c59f80b91beff31f40fc85a9b342a08da5cd9"],
+   "arrivals": 802,
+   "lines": 609,
+   "files": 6380,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "paradedb/paradedb",
+   "folder": "held",
+   "history": ["paradedb/paradedb","e03ef8769b4796dcb51ddfed8ad58e6203e92526","1f83a976c3c43e38c4fd0dc3a03ac95afe5a8752",2005,"45c1718372083a5045fa2f07dc8dea55f085917e45c1919d00edde33468f2f8b","b8246af6699eb94c15ce158b6c2a7b1ec2385caa2279f7e559bdb297fc33f78d","089b033c0bd51e0b380e5941e034fe25076c07e35f8f368447e25b39a5e23cee","2d3db5523b59b764cfc94385fb12b3a18b93af6d5c3d45bbfc8941d972a0b560"],
+   "arrivals": 2000,
+   "lines": 9,
+   "files": 1068,
+   "notices": [64,59,55],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "folder": "held",
+   "history": ["paradigmxyz/reth","0f585f892ec5d17d55856370ab13e58c0729f851","04bbe381acdc8a4babfb4412d652cd5796d350b5",3807,"9d49267f2e014de30f837a7a645e60b3e2efdae224fba56481807084f9f2a4da","bf39cb0fe29f17b7547daab35459d94c2519ec0e2f6ba613c8d99ce1f1f3dd1c","e688319b4f57db01e167af07c8e0f04dd9fa7d638599becf07eb95182135aebc","edfb7ac3d48ab15695bbd5d97ac9468b82481f4aed515acb5eef8d3ea99aaf83"],
+   "arrivals": 2000,
+   "lines": 45,
+   "files": 2026,
+   "notices": [32,27,35],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "posit-dev/positron",
+   "folder": "held3",
+   "history": ["posit-dev/positron","e0fd201cbf56075acbeb8a0937c6462daf67c498","cdf87b284e50c90e65f7c40efa6b08ea93da9e4b",3052,"0b98e98da3d9e4ec64b85b7d2181c83d8b4946eff7521adf154232f4a4091268","e71f7551e8ad28be4f72079cd19bfb15972a58da712b26dde1e90638e2acb8a5","c309fb299fd1b1b950791cdb17dce355c01722b8a66b9456b80ac766fa89b2d2","17df5721435eccde6dd838f356f18ce0e549d328f6a671a2c72d014c316675ed"],
+   "arrivals": 2000,
+   "lines": 11,
+   "files": 12818,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "prometheus-community/helm-charts",
+   "folder": "held",
+   "history": ["prometheus-community/helm-charts","b598ac8ff097f61ee9b323d9a3b9f4eda35f862d","228ad0185ad79a12a63161bd0c96096166217020",1121,"3ae45149cc3819bfa3f9bb0c13a3083d36f781aacac681b1b194247d898d1b5e","b09699914059c3045809cc1caa02896b118e7b432e60eb102267850af400d471","9fa7458db1b3e8aba8586b487a73bd62f2d4f4c90c3eb6947d125d7eb1e82a8d","7ed908eff10b9c5a98625a78e28d13cd90a49a880994eed1482f10fb85db066b"],
+   "arrivals": 1121,
+   "lines": 47,
+   "files": 1046,
+   "notices": [1,1,3],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "pypi/warehouse",
+   "folder": "held3",
+   "history": ["pypi/warehouse","6eafa2365b6dd3e844f49da7a18ed365f11b86d1","7dc151045aed016c70239bed93aee5b565e17406",910,"19e1de9f07f345849c779884c8f6321bb158b3b8573e1ad328ca44aa541a5bd9","4d6f556c48d65efd99f1e5b4bf954b73e3cda8b620a50cd1a7e069cfe4a84546","8dead0eca3ee155dc594c58f37a50a2b30e23c3970765ad8c11a63ca9f9499c0","cb90655a7aa6a1c4b1044bda376d9322ff4c9bc0640b21f8a175365a28b85012"],
+   "arrivals": 910,
+   "lines": 1,
+   "files": 1857,
+   "notices": [3,2,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "folder": "held",
+   "history": ["pytorch/torchtitan","7e4ab85998576c68902603058adada28fb0ed226","c440e982a41d28f1fd1b5410715a17730180766d",2128,"d030371201874c69ce10d230bccabd94dcf243897de5e70e3a8a7cc7679ee1a0","5050819f69330e2e9d33eef6be6fb6f77e9b3d50293d057648e9bd642ad61c9d","af9b7fd4a7e1cfa720d63f096694942abeafac59cb2a89ac08ba361c96625add","18b3bb30e79e6be20d4795125c018b4dd9a186087241163a6c1ddd946a3bc3b7"],
+   "arrivals": 2000,
+   "lines": 3,
+   "files": 357,
+   "notices": [27,12,24],
+   "flagged": [true,false,true]
+  },
+  {
+   "case": "Qiskit/qiskit",
+   "folder": "held",
+   "history": ["Qiskit/qiskit","ae3d26a96e40d10504b8013eb7998725ef5c35f5","94bec1eb5ddf93ae029dc335f638cdf0bf2c2e63",1039,"e66394bc6840ca6f39daf627443b11640e5884527b2d6827620e19d1a3ce04d0","cfb017a42797fe7219c9109aa09bc2a61e0f59e6d95f58a185ab345a7783a3e1","a1c0dc96286d3c1ea4dc70b9a28e06f879226cfa0554c11448613f1698a62499","555a6dab359fc5353e46fe6417827bfe7ab24daa1f1342e5f650d9305e528e58"],
+   "arrivals": 1039,
+   "lines": 4,
+   "files": 3676,
+   "notices": [0,1,1],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "quantumlib/Cirq",
+   "folder": "held",
+   "history": ["quantumlib/Cirq","bd99397d4296d4ec1c20c1d8f63d228274f63a3e","c4962083ae3bf0a360de4c30ccbbd12499da8d21",497,"5db89ea428c5354f95f31a8237669c8c26fc8d5f764dedc0484183d533cb9b36","aea8638303557204dd05878de48b32c4d8fa3df5bb403de57d9897f471492e07","b7e08e9c9eec88b758c57e71f06ceba163c9ea9f8b11fa449d0f7d147f281c52","79e77227cabc6fc11cfc4c198e0608ace7c4f4907e55f5ed4c5f220f0afb8787"],
+   "arrivals": 497,
+   "lines": 14,
+   "files": 2162,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "raycast/extensions",
+   "folder": "held",
+   "history": ["raycast/extensions","b1983965ec25cefdbaa32d85c0e8873879061411","8f7ec57a2d499b462710acc00f82e5ef7e5803dd",9783,"e6e3b222b0d04df3502b751a8497f0c46be947fb2a36da072addd12ec161275c","9cd60a8c9701d576228d2637eef5a1cb8d8021e0c491f2187598456465231696","89a7a73b15b6b21eea1d83b7321e2aae54d024cefcf81db4a88b664de8a0dc42","3f810c7bf8e78825ce633e8213d47be8044d421ee002f728da1b2ca9aa6efbf6"],
+   "arrivals": 2000,
+   "lines": 2495,
+   "files": 70022,
+   "notices": [48,54,61],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "Rdatatable/data.table",
+   "folder": "held3",
+   "history": ["Rdatatable/data.table","3c06138a26c22c07eed98b8f48f824899be1c391","905c9dd86ae2a5694ad9e947cc03098ab5772818",210,"65b0ae07af7dbf70e6898dfec4875de50aa38de8be5462857870f5379a1a03fe","33060c261e5e1c985a2860aa3281245eaac3fdcf6f348c191bf299c29d28c8e7","05d8fc2635def99e1d54b68c1aeda8c0f1a6a8b4e0c4b551d3ca217427737bbb","b9959331a4e7c6f3dea2d6bb96503b1ab6997db776659853d339299e31d3ff15"],
+   "arrivals": 210,
+   "lines": 53,
+   "files": 454,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "redpanda-data/redpanda",
+   "folder": "held",
+   "history": ["redpanda-data/redpanda","130ffe50b6a35017baa95f49eae0ee53779d6275","d99448713fc75ac2d5f25021287cc00ffd8e5851",1306,"1b2a2c9477e69296e4c72bc186b4b6f8fb6eeec59f901bc033edd8116e7fa9d7","2e5a788a7c9ba2a2aca6ed83f417ab422f4d9bb6439b89476e30bea454150fd7","5accafed5d7b4f681264bd6fab764168f90ae737767f183f4ac1e43c6c870c24","da42065207c56993f7e456eeda3a67bf5f1481edc609f65a284dd8b2676f31aa"],
+   "arrivals": 1305,
+   "lines": 30,
+   "files": 6139,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "folder": "held3",
+   "history": ["RevenueCat/purchases-ios","b4858f5582a920122306d380331dfa42e911a669","39eec7965e8c024cbd95cbea25cc4faf8d94d898",1849,"c06bf3e36a9f099c65f680040d380fb61df770d2d3da385691ea6b39ad6b401d","8756ccce957fa3e1e0978b39f7fde8aee089e0f4a8fadc4891eda8928b489215","9bb04e965977f2c206d5b39f6de6c4651cd2edf88840db2e3ac43507fa07c59f","6549d0dd9ba2579a773b5a84798de863455273c1700fa1bec07471fc55cf2ba7"],
+   "arrivals": 1802,
+   "lines": 4,
+   "files": 3639,
+   "notices": [13,9,8],
+   "flagged": [true,false,false]
+  },
+  {
+   "case": "RIOT-OS/RIOT",
+   "folder": "held",
+   "history": ["RIOT-OS/RIOT","48bb9884c9354e76b2de15fe6af635d8098c8dce","b421e768be10ce8f4ae2a9a6abcfb78a88be5ede",1022,"13b23f26ee9a408f19d9fd088101529c9d2b68a8a43d050bceb502d290a4c1fb","5f77c09787ee4a3d0c23a78af99fea96a25263810156e85e3bac1cd02ef36058","615a6fcdb4b575957366d445d31bb730f7666deb17de9a3e04c0276dee23e0fe","fbae7225bc8893abeec588282e2a375616cb1823ea775e8be6ea2b6313be325a"],
+   "arrivals": 1022,
+   "lines": 126,
+   "files": 16376,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "RLinf/RLinf",
+   "folder": "held",
+   "history": ["RLinf/RLinf","6bcabbc0bde502cee3b2e46eddcb3482be2e92bf","8b01da94bbc1c8acf59c978791d86716fc2b1f0f",732,"48aaeb20b02c45ce961aebd9affc1c244c11fd67925c6886781114c67ebd6e3c","d77c3a9ab626c954193c74dd4936f95d06200fbcb567dafb99458403f6bf8d90","9bb65c0e9d3e40cbf2c97c97ffeaa3bcc55225835ef8eb32d250d4e0dd1d1581","155a52ec0a17c28e0f800534902e869590396f25cc88fc73551b36a003989bf8"],
+   "arrivals": 732,
+   "lines": 31,
+   "files": 771,
+   "notices": [7,7,8],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "rocq-prover/rocq",
+   "folder": "held",
+   "history": ["rocq-prover/rocq","fb0b015e44dcc7d26e3d265f92c2d69cb6d221bc","3e800caf0b3145ea62d022de123cf5a8ecde45dc",992,"dd7c39385153c32ddbdc61566444fc24eb6df71a4d7fe1819b63e1fa6c1d1300","726ce6b82fb553842d494ace1f1393c35d342aa24f84dae3fbc80b723d080a3a","4c6d56fcbea845d4335ca921a239debce1734bf15f3e505c5034e2a24332b3ba","631597495a205086c6e7303553baf0887c5955dfa543764492922fa1694e9449"],
+   "arrivals": 992,
+   "lines": 142,
+   "files": 5427,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "rolldown/rolldown",
+   "folder": "held",
+   "history": ["rolldown/rolldown","6399853eb3840a3d6755764e36c87a28d9957903","bd6ec3258737fd0e9c6060b7c89aa37dbad3485a",2986,"25c0ecb1d96399e32b348dfb997ff57fa37428eec5af674cc8ad3a0182e1b900","934bc4ff43f2d7d516b15816a4c9838a254a8a800eaac54a1d374a21314f1629","0911f8b7604f1019bec7cef27c260f873907b3d9621c285258a3155b644f7d57","af94d646d99b1ce1b733360a6d7bebc30dd8027b23d702adef397421436f0f0a"],
+   "arrivals": 2000,
+   "lines": 2,
+   "files": 10650,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "root-project/root",
+   "folder": "held3",
+   "history": ["root-project/root","57b3602c265962c1e5244b7d3d807386714606ed","5a24534344ecfc010308504c07caa97495aa58d6",5097,"eda0f79acb7a9a8e754cff12d8dacda838f01f35e8812d652286f61fe7a7bc24","274da92f47c733f1113239e5a9d0bf96aeacebb11af3b1c069c82cf41d4c3f96","e5f6e6b2e116ab7453c657354ed2105a09d50931d86f43dbe3f9aced5636259b","f6ad31d6e9dd24e5c840381c52ed2397dc1b2354513927a15e4abcf9bd82693e"],
+   "arrivals": 2000,
+   "lines": 66,
+   "files": 31082,
+   "notices": [13,8,14],
+   "flagged": [true,false,true]
+  },
+  {
+   "case": "RT-Thread/rt-thread",
+   "folder": "held",
+   "history": ["RT-Thread/rt-thread","d9c74834b096170f6eeb01811fc5a1e1929f8aab","1810f6584040e62743d5ae50703114063670b416",803,"ead8c5b14b733186ef39c9668868f67758cb0bc824ee623ae50fbc00ba696296","cce7ca61f9dd5931560edf0b90c0562111baf0270fdc82b81a4fc9fb8acc1740","784ac6cd12b3103b863133aceeebaba77252f8f867161f87b21929075e7cfa42","a554cafb35661921d551d5d6fe23bdda29b5518fe41affd04646c211b501f3a2"],
+   "arrivals": 803,
+   "lines": 29,
+   "files": 36953,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "SchemaStore/schemastore",
+   "folder": "held3",
+   "history": ["SchemaStore/schemastore","828db71f8ff38b0b9f9f778bed0b7c42224d36d8","0bee4ba3bc2d22a8e675baa3109c5213f128a87c",1628,"93f5b1ee3363979be6f48fb8f43b5a167637364f4ff0252fe15964aecf82855c","a31e43b8c3e21d4eb247be7c5f06522fabe084665274d0d9ebd0ef7de351f275","ee24e45a5f8cfb8ae22149e373f31cdad47ddda84d8b3e041fd38071e3c4ef64","8ccb9228331080a90becf71c1b6085150762eadf094236710c2f3a5bae7573e6"],
+   "arrivals": 1625,
+   "lines": 46,
+   "files": 3430,
+   "notices": [44,31,21],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "scipy/scipy",
+   "folder": "held",
+   "history": ["scipy/scipy","f5b22a4666fb72057565d820d2f157a9b4ad9efd","f0f982afa1acf5b77334ca63a2808adae334c2d6",1644,"726a0964da6f0a724c62f96e4a2429843756565ad6cb254668f1a04b657c5061","3ed7056a623abb208635596e7c9b92132d717ba423f48af76c2a28ee6cfd96a9","aec5c48b9969c84354dd3f2df34c1b772218089b328af1917820d58f32f04c64","93d091b247284dbf6e5f2fbc2f7d91d85325e7c065ef330c73a9896e9b0e39f5"],
+   "arrivals": 1643,
+   "lines": 46,
+   "files": 3007,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "smartcontractkit/chainlink",
+   "folder": "held",
+   "history": ["smartcontractkit/chainlink","67c0ab99aea414a468d7e5c707d727928096c500","4e8869e49af5d8b8b74c165d2d4c2bd4bef665b8",2022,"881b55d52491b9a0fb0bb2bc83b22f8f2cc6656bc2d3e135eedff608fb4c09c5","653142eb1f522afd7186f6e7c85ae67f4a6aa687da11b08cd283bc3e01a66450","da78315ee03820b8120ed5e8517c0aa4b839266bec28aec811d9c530c04bc87e","171b77d8da61a765fd717856d33e43dd72d04f143d7536162530279506e4519d"],
+   "arrivals": 1991,
+   "lines": 85,
+   "files": 5194,
+   "notices": [1,1,1],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "smogon/pokemon-showdown",
+   "folder": "held",
+   "history": ["smogon/pokemon-showdown","e54906fe2c6c8a593aa6db81ccfc92d3b81f288f","3d04c821e98f0eb57591433cd517e0a25963319e",940,"33cd4a9662f9ea2068db06ea53f41128bb622f598490201299a1f04930a4b450","630fe1ff7e440c6d8a730921e0c8173916c88e316677ac048e30deebedc42588","dc556df2aa456e9cdcf438896d61a398e839e8b6cd5d629986ed11a3fc1378ed","0209614c8d82935a7e7c8f513b5fa4b188391ee8478d55cfc79071b474552394"],
+   "arrivals": 939,
+   "lines": 33,
+   "files": 954,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "SonarSource/sonarqube",
+   "folder": "held",
+   "history": ["SonarSource/sonarqube","a8d7db755b79506c165de5c845c10ebbfb5f1c26","268bf1b28f88d945f1dd55a8ed70d84f71b87e21",1811,"a2f45c570c45fe914d1d74b0b1f88065fd08ab9a211c55d7c0942894c5d1a8e9","ded1ffe6705ac7d224d9b0eac52172d094ab18965be844697c6c95d76667e3c4","8e2af171a171b8d038bb718d6469b83eccd1faed375eb5bad1471e29bf6c0461","b23db4621fedf7388ae296e2a722d5ad680ebf6e0797bbb58ecd41588e108973"],
+   "arrivals": 1811,
+   "lines": 8,
+   "files": 9093,
+   "notices": [5,8,1],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "space-wizards/space-station-14",
+   "folder": "held3",
+   "history": ["space-wizards/space-station-14","d61ecd3d50d71d6e38e0642e94181a18215c59ac","a705b63b14f66956f548704dcce314d8b020093f",3243,"116003713040fbdf100fcde23d842d074488e8c228a5472b3e6b648fdce36609","f77fc4a2d9322891f3052fe394265966e0de5c21142dc07851d1977f4a9b8e1d","4adf9e31a6e4ff697464d4e9bb09c3ab86e019760c7b751f1a4c2f6ed1d4ca99","d4e3716156f88268386f824ec177000adbdfd629a299023124022cb43812e715"],
+   "arrivals": 2000,
+   "lines": 26,
+   "files": 41418,
+   "notices": [1,1,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "SpecterOps/BloodHound",
+   "folder": "held3",
+   "history": ["SpecterOps/BloodHound","607ee6543dec3c32d185114f3efb9892e5d59c16","6f53df4c4fb20452cd534b52f5bd996b2520bc79",1165,"6526de1172c15a0987d1d5ccc8b08b1b0d1e88212d3d438f0c9349b0f899914b","82d793fa9361969144b2c0d574bf91ed69b23138cf2efe89ea3d5da1828e3575","e481d505b9ccfcb6b8fa407a12cf4c6f238f55a2e604605dabe8cffa2487ea1e","0a9c55d8c62ee89749a8218d4184a91e98b98a2fafc5cfff0d5f5a8b3610d4cf"],
+   "arrivals": 1164,
+   "lines": 7,
+   "files": 4346,
+   "notices": [1,8,6],
+   "flagged": [false,true,false]
+  },
+  {
+   "case": "StarRocks/starrocks",
+   "folder": "held",
+   "history": ["StarRocks/starrocks","df7b521d156f80c61a00838735169482482ce11d","f7ea09be5f0faa0fb43f29a0ec1b2d53be847ded",6458,"725fc4c9e36b3362a93ea3c83dea36973eced1a3bdf565f1cd4252317890cdcf","0310336d954d4daba0107baf7059f4c0868f2800dd6d577484ec92f667726334","3c9f7f06fa767969af1a4d2f4575710a9015b735677082509e1e074ad0095197","ea8aec7bc0c2df12f65633b0a5eb97c563a91518ab7133a6e89d2f33328de26c"],
+   "arrivals": 2000,
+   "lines": 92,
+   "files": 18185,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "SynkraAI/aiox-core",
+   "folder": "held3",
+   "history": ["SynkraAI/aiox-core","ad3488d895eaa054607dc262be164731a981eb6a","4ef6530ff03b83aea953e4a426f95e012b8b70c5",402,"900fc55f659066ed77f260e148992cf49f58a4ad46f10f77f3b17b4ea247f1e3","dec40ebafc191c98562fbd1c5ccd39a85c3aa153a58196c7a1982a00796c421b","b00da3bb59779b9e284c027d13983569fdcb001ac8ebf006d15a6085bece333e","e9609e8c37ff582a374a498c50a513a585790e84d2dec97664ebef34afcb6cc6"],
+   "arrivals": 400,
+   "lines": 1,
+   "files": 1042,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "taikoxyz/taiko-mono",
+   "folder": "held3",
+   "history": ["taikoxyz/taiko-mono","d376382cc0f9697f6d27dc3325846bac9cd5e25c","c1f07d3a0c1c638aad52ca936ce857081436be29",794,"f4cd9ef6b7d87c3d6fe36fbe1ea7b27c8cf93679e2c3b6ec65ac7cb7126f91e8","df1120d4076d8207a6b6b886e7cca2685ce3e121edabb633952680d38ac26418","8007e19c1afb806108e79be71498ea66600feeaa0063b134793aebcab2650cd2","4197984933b6f7c212d9bdaa83d47b4f44d2f2b84c732f8ee029acf7ddd827e6"],
+   "arrivals": 790,
+   "lines": 15,
+   "files": 2574,
+   "notices": [1,0,2],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "Tencent-TDS/KuiklyUI",
+   "folder": "held3",
+   "history": ["Tencent-TDS/KuiklyUI","db4fe4b0e6d4e814ae1c8db157b3ceba215c7dd0","41d5ce730be99b577b1927df9acde35c51027216",613,"092713af3473021e2d8413c7568e56a942d11f65ebb8dcd2a906f806be36a750","59c0a320478a2304ac6b3fc7a3c6bd7d310bd87027f707e8275a4a0805039d0f","51627defa0d705523850b7f774e2ea42d1a3939f11fb4f0896d804eead768229","0eccbbbfb53d942b51f09f03a740cd6c1c402ad11c1fdb9f05f500e9db3ac6fd"],
+   "arrivals": 612,
+   "lines": 26,
+   "files": 3664,
+   "notices": [3,4,6],
+   "flagged": [false,true,true]
+  },
+  {
+   "case": "tony9402/baekjoon",
+   "folder": "held",
+   "history": ["tony9402/baekjoon","6e1cbe6b449007abbbd54a5e58fa9128b92a1d39","454a87d6968174af7200a803844ebd589c3e1276",367,"9b8087e3d149be9cab072ec378112f7e8e2a8d97e195fe27052e65942b39daff","cc8c399bef1673f2dc5eb446992e3a03c9874476204f0010584b9cf7fa9c547b","ba47a2a6a597688944bd0039391ba876e489ae26e716ae528e0d39e900a2cbec","ba47a2a6a597688944bd0039391ba876e489ae26e716ae528e0d39e900a2cbec"],
+   "arrivals": 367,
+   "lines": 41,
+   "files": 563,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "tui-cs/Terminal.Gui",
+   "folder": "held",
+   "history": ["tui-cs/Terminal.Gui","502714e3941002f9868341c3368c430d6541a807","4247282319b2cb2d7f3054e0bfbe8b2f04a9a1e2",394,"bbf21698a809a89900f249ace5d8f6a862d345853eb50bf2e88fbeeaff0a1ce1","6832ccfa8a9c52c6e55249daf23904787370ea3385cec61753cb428af865bcf0","69ae1ccf7374641a9e15dda59b1a7f75b33a201c7105199c9c09284519c945ec","4bebedf62b14a8979d16383f5f0a78e49c61c4e034bbd64674fcd5fc18ce6da7"],
+   "arrivals": 376,
+   "lines": 2,
+   "files": 1453,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "TykTechnologies/tyk",
+   "folder": "held",
+   "history": ["TykTechnologies/tyk","2908de9ce256402824b1e021771231be99f3dc20","0b2bb464218e1ac1b4d5e428d33a48b2ca5a728e",380,"e050fe81576f8952bb4c769dc61379c81a4130e945bee9e41a721d5c9edc2f5c","b9ddf1f7bebca18cd4d19295c8cad66671b6dd680daf390d314d4eed8c0a0d51","ae03138d4f641c58f8a35a3052db45bb531a64fe089cfa5913b366bf7103bdd0","c95f0baccddf099efd570abceab33d48f44baed51cf55550c26aecfbe5c8ee4d"],
+   "arrivals": 380,
+   "lines": 16,
+   "files": 1123,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "Unity-Technologies/Graphics",
+   "folder": "held3",
+   "history": ["Unity-Technologies/Graphics","410d55f850bbacb1a28bec9380c844b4cdce03b2","09e812d2cbd497aa507fe67c07319cd9e384388c",15,"875453e94f368f3af2cdddfa6e99df9ef7ef9546cc2c348e5ed46c62f75e82bd","ec0830f8f75ef7f8e89e3bfd6b8af6abc92c1dbdf350676c9fcea95b04e7af3b","b064a8573372b10b66583cb56fc347520b65c78c11feba95f462d93bd1952613","d9dfb8abab3213112d58e62b215fc10256bebb4c346b9802994c5a14d93b7098"],
+   "arrivals": 15,
+   "lines": 21,
+   "files": 51264,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "folder": "held3",
+   "history": ["unitycatalog/unitycatalog","e63ef96692f40f9ba392865d717ef44443ac6260","7b65c8a998535163602e29bb094658e884ff30f0",852,"a41c9473ff70d8af4c00d7db62e59b759c42b7edb6a91f65cde7cb49eb5d9d31","25dc8413775b18f555dedfdaf2c4780903b9a0081331e16764fc608455027287","9af975247ac680225460909a30fbace4208514f9306195650dab0276233b8ad7","07a545aa8a1f79c1bac01c5229efd7028ad3d2190d91cff4d23b2b5494585e2b"],
+   "arrivals": 851,
+   "lines": 20,
+   "files": 907,
+   "notices": [27,37,25],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "unoplatform/uno",
+   "folder": "held",
+   "history": ["unoplatform/uno","1d92e9c55fe620c2e79be1be399dfd4abc1aa0f9","b32e8deafd0b09af003652b1c6c6707dfa1d24e8",1731,"da33983f237385aa6439b509b7a8f065125b8fce8afb68b2a8964152e2040cc8","a4ff6212c5c6d5e2fc0a61ac74db091b6484f5c5fb987978ee6ca74c729a3c3e","b0224204b600f7a4cc762c44a03b125f96f8a0b9eb52da53144bc5ddf621df54","3bfd7b9a1bde8f3cf7a230ccf0eedcdf9ac012c4590ef8268cb689abbf5689c7"],
+   "arrivals": 1731,
+   "lines": 1,
+   "files": 22868,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "uswds/uswds",
+   "folder": "held",
+   "history": ["uswds/uswds","6d7ce2c3e289fd62a61cf33a6a37dfaffd68d032","5775d507a62a81bfa28015746bcdce17bd083f8a",177,"c993f0e8daf050079e353aab7c67299a1310d147cdab539ef13d41322f06d117","cc24dd1693806d739f26180e64ba46677fdab2b25a287f072a6d995ed40a5b79","af0e78ba265cb2dd7dfebc6f9a81afd60f1ded38311af857a610ae0596f23282","069276c1d95062e39a5c336a1160ace4b02b33e8eae1a2c828bca7a08fde36d1"],
+   "arrivals": 177,
+   "lines": 1,
+   "files": 1585,
+   "notices": [],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "uxlfoundation/oneDNN",
+   "folder": "held3",
+   "history": ["uxlfoundation/oneDNN","a73a748a8a609e426fe5d9d13efc3f2be6438c94","ff343c9b5ae692e7acae153328f74292cd8ecc4d",3808,"82113d8c907048ca2478d24b3cfeb4f63f12320d526778a8a524783aa231b537","1d45ed91343083f2d54b37ba7964b2ef8dbcb8f256b02b422332184bc9012414","ec80becdc4c96dab6cf3fd1d9414a10d4565a2e6a700e53c212444fcd1752d0a","2b09b6f6f57081a30e295524ca907767fa7498cb6d973f29caca9eaf025dafc3"],
+   "arrivals": 2000,
+   "lines": 31,
+   "files": 4644,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "velox-foundation/velox",
+   "folder": "held3",
+   "history": ["velox-foundation/velox","80638a89e169a985c64fddde39342fd551071e8f","962f315d68680b25b40effde8620a7c3c4be22c2",3600,"0e368b2badaf20e239056fba37d22d30c7679242894e6b8eaaa7654381b67557","6d7b787e71087e4eb2b7d41420b847b75a281094a39f67bcd29966530ea63bea","7eaf8b97396621136b9983f043ae63ff262d6b7ed4571c1a8f648b4ccaf0ae62","772c209e363f1cc51ecc31d49d24bdd28d71aa40e6ee8358bc9fbcdb06bb187b"],
+   "arrivals": 2000,
+   "lines": 13,
+   "files": 4515,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "wal-g/wal-g",
+   "folder": "held3",
+   "history": ["wal-g/wal-g","a714a5ee856de253268ca97e59df1ec6d5b09eae","6931bb112dac44298c592f9c48723c9a3c7fdec7",648,"e1f356c17b5c2c6d0891bd4aecb7eb5a7b4f64471d5b3c69fc845f411c6ffba2","c78072bb891ca8361b1dd03a844d9ff93b3c8c6af2afe51fa71fabef96b5b361","63cdfaea0b86792eb2fe115d16d33d469db65add4ff78fbccd09b3088c4bb1a8","0bd8e021c38f6e69a22db16c26c14ba284598d11718d940356095a1c5f56e4c4"],
+   "arrivals": 647,
+   "lines": 9,
+   "files": 1353,
+   "notices": [4,4,5],
+   "flagged": [false,false,true]
+  },
+  {
+   "case": "wandb/wandb",
+   "folder": "held",
+   "history": ["wandb/wandb","fcc3f1909fd1cc8f4037b94a94c9f75a1bcd26f9","af5122ce2edfcf714dd38fb16baac6e6010b2ab8",1546,"dac025c5dc634dd7ec6ee35452ce8a5c034e393e49566b77508986aa186b9efb","c58b32a457e6a94456aa9d241c01e6836a89dda1fed5497fa161d56838214df7","3d6b4015b2e2a06e94252f6606768361dfa22e8f1790936a3b0799220c9d087f","71f3759773a28f4a21e1c9899700353f1bd1591417002fd040faa71c1b70b248"],
+   "arrivals": 1545,
+   "lines": 47,
+   "files": 8652,
+   "notices": [2,3,3],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "wasm-micro-runtime/wasm-micro-runtime",
+   "folder": "held",
+   "history": ["wasm-micro-runtime/wasm-micro-runtime","b9159101cfa6a239655b8e4e04fe71c9092ae971","e2666d712d07d3a156f040659eb1751d7f3f0ba6",279,"79a222079e1a8cc0a70bbc6863d0bac7be2c20559bdbfcd460d98dc94593fe15","80e2e39dc273aa7e719e93f0a11820d59f806605fd7e771c550f325c9fca9dc9","a6eb93069b91e52c3d92a23098bd669cc22b258d0c300e185c80667d15ef1e07","ca3371776107e20eb22f7d1cd17e1c3c0957cfd7938fd0566c243382dd396dd2"],
+   "arrivals": 278,
+   "lines": 1,
+   "files": 1933,
+   "notices": [8,11,8],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "WasmEdge/WasmEdge",
+   "folder": "held",
+   "history": ["WasmEdge/WasmEdge","747b6eae1c356d69a695ce3a1d4990e89067a1e8","867504b95f215a9ebc237d2dceb3b9f277b32de3",1060,"04987f56a6bb0904ddce0a01438a9b2eac3759a73ae43e07c08779c8ecff6772","c42e1ef7a6a564bd11181ec3c2b9aa94e1bdc628ace29a8a21e7121bda36a2a7","c2c6812e67c31b8bd5314201af2bffd675056b9a89d1683b9c64ad6b021c0dff","2643f7ff2466aaeae4512f129b75bf7d7af1e34d24cc4ffce27c6208e8ddf6e2"],
+   "arrivals": 1060,
+   "lines": 95,
+   "files": 1181,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "web-infra-dev/rspack",
+   "folder": "held",
+   "history": ["web-infra-dev/rspack","5bf9eccfba711a72796668d90e313016c40d42b7","6db223ea022c68f74e80feda289f66dfb688d3ec",3992,"29908a2d87678ff0e80d5950e23e751b748f277da378e42b4f35b6e60b966abf","2002d4e3d1ff3c27145303a747ea95c999edf8f49d3f70368bd5507ea0e19f28","2fce5f48a85a816a4f3fd70ddde7956930b92a4fa2f434fd2c2b8d0e7eab3c28","6283919c1a5e8c161516dbe1cf51dad92909d77a764503130367630ad20cf50c"],
+   "arrivals": 2000,
+   "lines": 65,
+   "files": 18081,
+   "notices": [1,1,3],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "web-platform-tests/wpt",
+   "folder": "held",
+   "history": ["web-platform-tests/wpt","f0e9a32fae2e853611c269b3a8ef256ac663ff56","7044bdbb5896c941344bb8807916d4037c2c562e",9593,"dea911f4d2df79376ddeebe7e1f2c867cdc9b019f0299e8972ea8e2c16256a66","dcd28de2e42a9e7b3deefbde8e69f1c4a56015e0cb5927b38f1756bdbce560cd","a26359e896ff45314bca8ab8d505ed3fba6bd6b634fbf5945589d2d829849d09","33e678d0c9eff9ac3b30b9b537fbbb2d3b23523b9240e648953303a238ce7bd9"],
+   "arrivals": 2000,
+   "lines": 3753,
+   "files": 100675,
+   "notices": [7,6,9],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "webdriverio/webdriverio",
+   "folder": "held",
+   "history": ["webdriverio/webdriverio","47ca9fad1fc09ec012d49fbd12ba8ba11df51044","75e10c718b8dbdb93940c7ccd49c24085e859dfa",891,"6b73d90c841aa0e54589bbc57966de8264e1b89499f894c7135cdcc7d3aa5d69","d5f8865a1812e09dcf07d910823d7a2b3151bda131dd20af4df18dcc296fc6e4","18f0906d33144505c8e4b2e7e0cb39027e9c849452b4341f36646d15f65887ea","40d37a37326525b3d1ae1c44fa87e18342362c78162276c2d7d8fd6152b75d5b"],
+   "arrivals": 876,
+   "lines": 1,
+   "files": 2162,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "WebKit/WebKit",
+   "folder": "held",
+   "history": ["WebKit/WebKit","61117dc2de25c1caca02cb1ae82437a45df3f232","bb61bb9a50ae1cfe5103dec037cde56ff63f9f4a",26794,"92db1e313e61994068c8d756e2623085a5424f730e8927f8f86303a3c93ed572","6ecbd8296701da3d0fdee22a4d4b2aecd6756a0c66e6684aaeb8b4ac15eb5b71","614aec29cbdda16ad882fffceb2b9917ec1009860d844fe94c5db2018a94f0b5","561d7530bb559fdd08b9024d6b7c9764317f8a1d184bda3b3f3666b266b1684c"],
+   "arrivals": 2000,
+   "lines": 170,
+   "files": 454443,
+   "notices": [3,2,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "woocommerce/woocommerce",
+   "folder": "held",
+   "history": ["woocommerce/woocommerce","3d0fa914750a2b48c6051b3d7660dd1dab91c3c5","c26adb3460b05197d5e506c720eff9ed22c643cd",4897,"67fbf83be2b323c07657a4945519fb5d39344a8ded0ccb671c70a4cacba69156","da0d28208513e6a8665a7dec7403e514045672cfd5eb2924bb185c4ed93d8a29","ef32449e6ef949a4caac087a2e973e10800b01634c0814500f08022082ad443e","eb8961074e0be7f0a34d29f2085a4b9bab2b6916e7895e697d05f9009f0e631f"],
+   "arrivals": 2000,
+   "lines": 30,
+   "files": 13669,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "wordpress-mobile/WordPress-iOS",
+   "folder": "held3",
+   "history": ["wordpress-mobile/WordPress-iOS","4edf9d09f196c6dac72c1bc63573d151412190a0","0b6f376be4611fa60e3ab5b930cb75f1dd033a24",963,"08b0aa943e4601d3b58685fcf1ae74f5fb9895c026e9269ea48c90c5bfef63a5","12ec870a81200cdba0c9e15c35c7708a4258762500e5b10d12e05fecfae218a1","d9cc35664d2c98036663f0a0886c5294e66100179e6c720f2bf2b9c65bcc0d63","143f6732c94f083192c71125e9a8cf433e7bb1c552fc0806315e9b0aeed47d9b"],
+   "arrivals": 963,
+   "lines": 4,
+   "files": 7321,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "WordPress/gutenberg",
+   "folder": "held",
+   "history": ["WordPress/gutenberg","212c5450d7517ea23cf873290c2e2513205dddaa","3106c399bc43575a1b38b61b044b18149a13fb92",7561,"27d5697a6a4b13fcd7a112622b434d7595fbde5f52c46fb9804c9b00118ca25a","1fdc5303fb8a3e19f22f55d01843378eff9b427119ad32e8d6d9e9dc0dc4fd96","38151069c10b2b8c502d05aff77d3624754ef7ee2415a2f7b6f4ebe82fc587ee","3e94c00bc87b1b9a14631724c9bb1fa85e048a400f9e23e16215cb19e4ff31ce"],
+   "arrivals": 2000,
+   "lines": 113,
+   "files": 11273,
+   "notices": [4,5,4],
+   "flagged": [false,false,false]
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "folder": "held3",
+   "history": ["ydb-platform/ydb","5e0798a47ced12ac7035455899763cbdb3a9360e","40b0f93a0e4bfb35ffd837d4d1a3c95b617ca24c",13574,"9f8fdc46e5148f9a118cf0e77b3d727941d42d8bcf4654952f5a8f84c34ee5c3","bd215e4b74776af3573df658d99cfcf1e16045ec9666d578496c9acb1749f50d","d73f1b17223b4dcaa1b1d946160969b72baec5d65a364679502dd9d77aef593e","099a63afad56046e15d3f7732052505e491a14379adc7b1f7cffe6baff58b673"],
+   "arrivals": 2000,
+   "lines": 89,
+   "files": 135589,
+   "notices": [17,19,15],
+   "flagged": [true,true,true]
+  },
+  {
+   "case": "YosysHQ/yosys",
+   "folder": "held",
+   "history": ["YosysHQ/yosys","96549e551487fdad183e0581600155a96d0f4288","4d3a41fae3c5c466e6cae7867ed820c4ff1b976c",633,"0e9c9f2635d066a90e61de104ab3543a7a2a74a4815c528a369a1e116e27f4f1","70c3e1654043eca275ce0446fc8e663c2776ca4a5918d08c619e4a6c6638e943","239eaf7d73f12fa719d0e29aedadac24ab6d54070355ca2d7a31a087e57684a1","0b53cd30df295b23416b501eb52d63cc97972c0a38c00faf38e7864cb31d88f7"],
+   "arrivals": 633,
+   "lines": 25,
+   "files": 2921,
+   "notices": [0,0,0],
+   "flagged": [false,false,false]
+  }
+ ]
+}
