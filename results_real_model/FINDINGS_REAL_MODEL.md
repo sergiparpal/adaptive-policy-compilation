@@ -2,8 +2,17 @@
 
 Record opened on December 31, 2026, under [`PLAN_REAL_MODEL.md`](../PLAN_REAL_MODEL.md).
 Sergi signed §0 on 2026-12-31, before any call was made and before any arm had run past the
-first quarter of any of the plan's lists, in a commit of its own: `5f15e70`. §8's amendment
-was signed the same day, before anyone had read an outcome, also alone: `e3dc2cf`.
+first quarter of any of the plan's lists, in a commit of its own: `5f15e70` on the branch of
+#403, which is `5178e6b` on `main`. §8's amendment was signed the same day, before anyone had
+read an outcome, also alone: `e3dc2cf`, which is `79e4684` on `main`.
+- **The plan, its package, both signatures, the lists, the smoke run, the session, the stage,
+  this record, the indexes and the banner that closes the plan** reached `main` in #403, merged
+  by rebase on 2026-12-31 at Sergi's word, once both runs of CI were green on its last head.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same subject, the same
+  tree and the same `git patch-id --stable`: the package's `2df2614` is `f511d07`, the lists'
+  `6281fa8` is `a23ca0d`, the smoke run's `d44ce76` is `7f62a35`, the amendment's code, `75c9c58`,
+  is `757f0a9`, the session's `b9bb2b0` is `c39c264`, and the stage's `ad722d4` is `d08b865`. Each
+  record's `_env` names a commit of the branch, as it was when the record was written.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry CET, an hour
 ahead.
@@ -12,7 +21,9 @@ The stage's record, [`score.json`](score.json), names in its `_env` the commit i
 from: `b9bb2b0`, the session's.
 - **Its code digest is `e94b959e905d521c`, and `code_dirty` is false.** The session's record has
   the same digest. The lists' and the smoke run's have `b81c189010e84615`: the amendment changed
-  two modules between them and the rest, and says so.
+  two modules between them and the rest, and says so. Rebuilt from git's trees on `main`, the
+  earlier digest is the same at every commit from the package's to the amendment's text,
+  `10649fc`, and the later one from the amendment's code to #403's last, `4bf1851`.
 - **`git_dirty` is true, for files that are not the repository's.** Empty placeholder files sat
   untracked in the repository's root, named `.bashrc`, `.gitconfig`, `.claude/` and the like. No
   module reads them, and no commit staged one.
@@ -130,8 +141,8 @@ about 11:30, the first call was lost at about 11:33, and the session stopped at 
   0.0047, 0.3693, 23 of 30, 0.0600 and 19 of 30 (read after the verdicts).
 
 **The stage**, `PYTHONHASHSEED=0 python3 -m real_model.score`, on 2026-12-31 from `b9bb2b0`,
-detached from the agent's harness: 485.2 seconds, 258.9 of them the checks, on eight processes.
-It is committed alone as `ad722d4`.
+`c39c264` on `main`, detached from the agent's harness: 485.2 seconds, 258.9 of them the
+checks, on eight processes. It is committed alone as `ad722d4`, `d08b865` on `main`.
 - **`OM-g1`**: the suite is green, 5,807 tests, 5 skipped, and the 145 histories and their first
   quarters are §1's.
 - **`OM-g2`**: the texts are §13's. The 2,802 messages of the rehearsal hold no person's handle.
