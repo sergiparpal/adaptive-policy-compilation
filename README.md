@@ -87,6 +87,7 @@ up in four places at once.
 | **RE** · rule lists people keep, read for how their rules meet | the `CODEOWNERS` files of 149 public repositories with 16,000 stars or more, one an organisation, where the last pattern that matches a path decides who reviews it, and the filter tables of 35 firewalls somebody published, where the first rule that matches a packet decides, each read as a first-match list with no model and no call: how many pairs of rules meet and disagree, how many of those containment does not settle, whether counting conditions keeps their order, over the rules and over the files each repository has, whether one order of the actions settles them, and whether an exception stands above its default, to see whether the shape that defeats specificity in the hidden policy is found in lists its author did not write — closed 2026-12-30 | [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md) |
 | **OW** · ownership lists whose policy moved for a year, and what follows them at no cost | the 149 `CODEOWNERS` files of `PLAN_REAL_LISTS.md` as they stood a year before, and every change to their repositories since, one file of each played in order, with the right owner named at half of the arrivals the list gets wrong: the old list untouched, one that writes each file down, one that writes its folder, `PLAN_EDIT.md`'s edit carried to paths, the same with `PLAN_DRIFT.md`'s log and window, a folder that climbs as far as its own silence lets it, and a reference told the whole region of the line in force, with no model and no call, to see whether what the edits learned on policies a program drew carries to lists people changed, and how much a free rule leaves for a model — closed 2026-12-30 | [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md) |
 | **OM** · ownership lists that are moving, and what a model adds to the free rules | 145 repositories nobody here had read, of 3,000 to 15,999 stars, one an owner, and of them the 33 whose `CODEOWNERS` was wrong at one arrival in twenty or more in the first quarter of a year, as `PLAN_REAL_DRIFT.md`'s climbing folder was told of it: from the second quarter on, at every notice, `deepseek/deepseek-v4-flash` with reasoning on, pinned to DeepInfra, is shown the file, its new owner and what surrounds it, and says which other files go to that owner, behind a check that reads what the arm had decided in silence, beside a program in its place that hands over the whole line that had just failed, that plan's free arms and its reference, read over the arrivals after the first quarter, to see whether a model that reads names is worth paying for where a list is moving — closed 2026-12-31 | [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md) |
+| **BI** · ownership lists that start from nothing, and what a free program writes | 164 public repositories of 3,000 stars or more, one an organisation, and the first year after each wrote its `CODEOWNERS`, born from 2017 to 2025: every change to the main branch, one file of each played in order against the list in force that day, with the right owner named at half of the arrivals a program gets wrong, for seven programs with no model and no call that start with no list at all, among them `PLAN_REAL_MODEL.md`'s, which hands over the whole rule that had just failed, and one that writes the cheapest list again at every notice, beside the list as it was born, left alone and repaired, and a reference told the whole region of the line in force, to see how far rules written from what goes wrong come to decide what follows, what a first list is worth, and how much is left for a model — closed 2026-12-31 | [`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1967,6 +1968,32 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --smoke    # Stage B · spen
 PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --session  # then the session
 PYTHONHASHSEED=0 python3 -m real_model.score                   # Stage C · OM-a to OM-f, and OM-g
 PYTHONHASHSEED=0 python3 -m real_model.believe                 # POST-RUN · which of the two to believe at a notice, the model or the program · under a minute
+```
+
+**[`PLAN_REAL_BIRTHS.md`](PLAN_REAL_BIRTHS.md) closed on 2026-12-31**: ownership lists that
+start from nothing, and what a free program writes. §0 was signed on 2026-12-31, before any
+program had run on a held-out list. **The line is in Claude's hand, at Sergi's word**, as an
+exception for that plan alone.
+- **What it asked.** Over the first year of a repository's `CODEOWNERS`, how far a program that
+  starts with no list, costs nothing and hears of half of its wrong decisions gets.
+- **What it scored.** On how many lists it ends above no list at all; what it is worth over the
+  file's own folder; whether writing the whole list again adds to it; what the list people wrote
+  on the first day is worth at the start and at the end; and what a proposer that never errs
+  would still add.
+- **Why.** The project's question starts from an empty base, and its free programs had always
+  been given a list.
+
+Its record is
+[`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md).
+Its gate reads that plan and no other, and counts its signature line. **Everything in it is
+free.** The stage takes an hour and a half on eight processes, nearly all of it a second version
+of the programs. **The histories are not in the repository**: they are other people's, and the
+dry run and the stage need them on disk. `python3 -m real_births.fetch` takes them again by their
+commits. Every row reproduces without them, from the committed runs.
+
+```bash
+python3 -m real_births.score --dry-run          # BI-g1..BI-g3, blocking; writes nothing · two minutes
+PYTHONHASHSEED=0 python3 -m real_births.score   # BI-a to BI-h, and BI-i
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
