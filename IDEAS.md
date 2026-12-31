@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 30, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of December 31, 2026. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -258,6 +258,10 @@ whose policy moved for a year, and what follows them at no cost, closed the same
 up in `results_real_drift/`. The item it answers is struck in place, and two others carry
 a note. **One thing its record left free was read POST-RUN the same day**, whether the
 lists with room can be told in their first quarter, and that item is struck in place too.
+**A model on ownership lists that are moving, beside what costs nothing, closed on December
+31, 2026**: `PLAN_REAL_MODEL.md`, seven signed rows, one held, five refuted and one reported,
+written up in `results_real_model/`. The item it answers is struck in place, and three others
+carry a note.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -268,6 +272,17 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A model on the lists with room.** December 31, 2026, `PLAN_REAL_MODEL.md`, $2.93 billed.
+  It asked `deepseek/deepseek-v4-flash`, with reasoning on, which files change hands with the
+  one named, on 33 ownership lists nobody here had read, flagged as moving by their first
+  quarter.
+  - **It came out level with a program that reads nothing**, which hands over the whole line
+    that had just failed.
+  - **It names too few files**, and it cannot take over from the free rule without doing harm
+    on some lists.
+  - **The flag carried** to those lists.
+
+  What it leaves is in its own section below. `results_real_model/`.
 - **The free edits on lists nobody damaged for the purpose.** December 30, 2026,
   `PLAN_REAL_DRIFT.md`, zero calls. It took `PLAN_REAL_LISTS.md`'s 149 ownership files a
   year earlier and played what people changed, so nobody had to invent the damage.
@@ -1030,6 +1045,54 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REAL_MODEL.md` opens and does not resolve
+
+Closed December 31, 2026, at $2.93 billed. It put a model on 33 ownership lists that were
+moving, from their second quarter on, beside a program that costs nothing. The two came out
+level. What that leaves:
+
+- **Which of the two to believe at a notice.** The model and the program are right at different
+  notices, and at least one of them at a little over half. What tells them apart before the
+  truth is known, how many files each would move, whether they agree, how the folder looks, the
+  committed runs can say in part and the kept answers in full. Free, POST-RUN. If something
+  does, a program that asks the model only there needs new lists and a plan.
+- **Why it misses a line that changed hands.** Where the whole line had a new owner, the model
+  said so at a third of the notices, with the line in front of it. Its reasoning is kept, on
+  this machine only. A codebook over other people's paths can publish counts and no sentence.
+  Free, POST-RUN.
+- **A text that offers the line.** `PLAN_REAL_MODEL.md`'s text warns of what a wide answer takes
+  away, and three in four of the model's wrong answers were too narrow with nothing too wide.
+  Whether another text moves that is a question for one notice asked alone, which costs little,
+  before any run. The lists read here are spent for the runs. Calls, and a plan.
+- **A model that is right more often.** The protocol had room: a program that always gives the
+  right line met every line the model missed. Another model, at the same notices asked alone,
+  would say whether any is near that. Calls, and a plan.
+- **Several notices at once.** One notice shows one file of a change, and an owner who took
+  several folders shows as several. `PLAN_MODEL_EDIT.md` asked at every tenth. Calls, and a plan.
+- **What no notice had named yet.** It is the largest part of what the model's lists got wrong
+  later, and no proposer that waits for a notice can have it. Whether a list's own past says who
+  comes next was not looked at. Free, from the histories.
+- **The free move that turned up in the rehearsal.** `line` was the best free arm on half of these
+  lists. It has no row of its own, on lists that move or on quiet ones, where harm would show.
+  Free, on earlier years, and a plan.
+
+Lessons it leaves:
+
+- **Before paying for a model, look for the free move in its place.** The bar of the closed plan
+  was a folder, and the model clears it on most lists. The program found while rehearsing the
+  paid plan is what it does not clear.
+- **Run a program that never errs behind the same protocol.** It says whether a refutation is the
+  model's or the protocol's.
+- **Read the account's credit before a paid run**, and not only the key. The key was good and the
+  account ran dry in the middle of the session. And say in §0 what a call refused for lack of
+  credit is: as first written, the plan would have counted it as the model failing to answer.
+- **Price a session from more than two lists.** The smoke run's two overpriced it by more than
+  twice, because on one of them the check refused nearly everything.
+- **Guard the side the answers fall on.** The check was built for wide answers, and the model's
+  were narrow.
+
+---
+
 ## What `PLAN_REAL_DRIFT.md` opens and does not resolve
 
 Closed December 30, 2026, at zero calls. It took the 149 ownership files of
@@ -1037,14 +1100,15 @@ Closed December 30, 2026, at zero calls. It took the 149 ownership files of
 repositories, and set the edits that cost nothing beside a reference that never errs. What
 that leaves:
 
-- **A model on the lists with room.** Thirteen lists leave ten points or more above the
+- ~~**A model on the lists with room.** Thirteen lists leave ten points or more above the
   best plain rule, and 23 leave five. What a model would add is that it may know the
   repository, and the year's changes are newer than most of what it has read. The bar is
   the climbing folder and the plain one, on the same notices, and the prompt would carry
   other people's lists. Calls, and a plan.
   **[NOTE 2026-12-30]** The item below has since said how such a plan can choose its lists,
   and that its bar should be every free arm. The lists read here are spent for it. The
-  earlier years of the 149 are unread.
+  earlier years of the 149 are unread.~~ **Asked on December 31, 2026, by
+  `PLAN_REAL_MODEL.md`**, on other repositories. *No longer here*, above.
 - ~~**Whether those lists can be told beforehand.** They are known here by a whole year's
   failures. Whether the first quarter's say it, the committed runs can answer. Free,
   POST-RUN. A plan for the item above should wait for it.~~ **Read POST-RUN on 2026-12-30,
@@ -1057,6 +1121,8 @@ that leaves:
   climbing folder should give way to the plain one, or to nothing, would set the bar a model
   has to clear. Free, from the committed runs, POST-RUN; but a deployment hears the notices
   of one arm alone.
+  **[NOTE 2026-12-31]** There is one free arm more to choose from, `PLAN_REAL_MODEL.md`'s
+  `line`. It was the best on half of that plan's lists.
 - **A flag raised again each quarter.** Two moments were read, each alone. A list that starts
   to move in the second half is told by neither. Free, POST-RUN.
 - **A climbing folder that leaves nobody's files alone.** Most of its harm is a folder
@@ -1111,6 +1177,9 @@ actions does. What that leaves:
   over a year of real changes. On the typical list it is less than one arrival in twenty
   above a free rule (`OW-g` refuted). The lists that move most leave more, and the section
   *What `PLAN_REAL_DRIFT.md` opens* says how a plan could choose them.
+  **[NOTE 2026-12-31]** `PLAN_REAL_MODEL.md` chose them so, and a model that repaired such
+  lists came out level with a program that costs nothing. It repaired lists that people had
+  written. A loop that writes one has still not been run.
 - ~~**The free edits on lists nobody damaged for the purpose.** `PLAN_EDIT.md`,
   `PLAN_SELFCHECK.md` and `PLAN_DRIFT.md` ran on policies of one family. An
   ownership list damaged in known ways, with its files as traffic, is another
@@ -6676,6 +6745,8 @@ it is pre-registrable, because none of its figures exists:
   **[NOTE 2026-12-30]** The engine's half has since been asked, of two families of
   lists that people keep, in `PLAN_REAL_LISTS.md`. The loop's half has not.
   `PLAN_REAL_DRIFT.md` says what it would have to beat on one of the two.
+  **[NOTE 2026-12-31]** A model has since repaired ownership lists, in `PLAN_REAL_MODEL.md`.
+  The loop's half is still not asked: no model has written such a list from nothing.
   - ~~**The engine's half needs no LLM.** Step 0 under specificity, how often
     broad overrides sit above narrow rules, and ordering from labels all run on
     any first-match rule set. That would answer the clause §9.1 of

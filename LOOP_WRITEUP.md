@@ -683,6 +683,10 @@ The edits that cost nothing have since followed the ownership lists among them t
 year of what people changed
 ([`FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md)). No model was asked
 there either.
+**[NOTE 2026-12-31]** One has been asked since, on other ownership lists, to repair what
+people had written. It came out level with a program that reads nothing
+(`OM-b` refuted, [`FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md)). It
+wrote no list, so no loop has met one yet.
 
 **One model in the loop.** Every loop's rules were written by
 `deepseek/deepseek-v4-flash`. A second model answered three questions asked alone,

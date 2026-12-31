@@ -86,6 +86,7 @@ up in four places at once.
 | **RW** · a list a loop has grown, repaired or written again | `PLAN_GROWN.md`'s twelve lists, two runs a list under `PLAN_CHANNEL.md`'s channel at coverage 1/2 and the same draws, each repaired notice by notice by `PLAN_DRIFT.md`'s checked edit, which never forgets, beside three lists written whole at the end: the loops' own model's, with reasoning on, pinned to DeepInfra and given no manual, from the untouched list and all its notices, and again from the repaired list, asked three times a run with the run's own log picking the answer, and `PLAN_STUDENTS.md`'s decision tree fitted to what the repaired list decides at the 2,000 arrivals, read by the exact share of arrivals, to see whether a grown list is better repaired or written again, and whether a model has to be the one to write it — closed 2026-12-30 | [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md) |
 | **RE** · rule lists people keep, read for how their rules meet | the `CODEOWNERS` files of 149 public repositories with 16,000 stars or more, one an organisation, where the last pattern that matches a path decides who reviews it, and the filter tables of 35 firewalls somebody published, where the first rule that matches a packet decides, each read as a first-match list with no model and no call: how many pairs of rules meet and disagree, how many of those containment does not settle, whether counting conditions keeps their order, over the rules and over the files each repository has, whether one order of the actions settles them, and whether an exception stands above its default, to see whether the shape that defeats specificity in the hidden policy is found in lists its author did not write — closed 2026-12-30 | [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md) |
 | **OW** · ownership lists whose policy moved for a year, and what follows them at no cost | the 149 `CODEOWNERS` files of `PLAN_REAL_LISTS.md` as they stood a year before, and every change to their repositories since, one file of each played in order, with the right owner named at half of the arrivals the list gets wrong: the old list untouched, one that writes each file down, one that writes its folder, `PLAN_EDIT.md`'s edit carried to paths, the same with `PLAN_DRIFT.md`'s log and window, a folder that climbs as far as its own silence lets it, and a reference told the whole region of the line in force, with no model and no call, to see whether what the edits learned on policies a program drew carries to lists people changed, and how much a free rule leaves for a model — closed 2026-12-30 | [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md) |
+| **OM** · ownership lists that are moving, and what a model adds to the free rules | 145 repositories nobody here had read, of 3,000 to 15,999 stars, one an owner, and of them the 33 whose `CODEOWNERS` was wrong at one arrival in twenty or more in the first quarter of a year, as `PLAN_REAL_DRIFT.md`'s climbing folder was told of it: from the second quarter on, at every notice, `deepseek/deepseek-v4-flash` with reasoning on, pinned to DeepInfra, is shown the file, its new owner and what surrounds it, and says which other files go to that owner, behind a check that reads what the arm had decided in silence, beside a program in its place that hands over the whole line that had just failed, that plan's free arms and its reference, read over the arrivals after the first quarter, to see whether a model that reads names is worth paying for where a list is moving — closed 2026-12-31 | [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1935,6 +1936,36 @@ heard in their first quarter; it is free, takes seconds, and needs the histories
 python3 -m real_drift.score --dry-run          # OW-g1..OW-g4, blocking; writes nothing
 PYTHONHASHSEED=0 python3 -m real_drift.score   # OW-a to OW-h, and OW-i
 PYTHONHASHSEED=0 python3 -m real_drift.early   # POST-RUN · whether the lists with room can be told in their first quarter · seconds
+```
+
+**[`PLAN_REAL_MODEL.md`](PLAN_REAL_MODEL.md) closed on 2026-12-31**: ownership lists that
+are moving, and what a model adds to the free rules. Sergi signed §0 on 2026-12-31, before
+any call and before any arm had run past the first quarter of its lists, and §8's amendment
+the same day, before anyone had read an outcome.
+- **What it asked.** On the lists whose first quarter says that they are moving, a model was
+  asked at every notice which other files go to the owner just named.
+- **What it scored.** On how many lists the model ends above every free arm, and not below
+  the one it replaced; what it is worth over a program in its place, and how much it gets of
+  what a proposer that never errs would add; how often its first answer is exact; and whether
+  the flag that chose the lists carries to new ones.
+- **Why.** `PLAN_REAL_DRIFT.md` had left room above the free rules on some lists, and a model
+  can read names that no program here does.
+
+Its record is
+[`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md).
+Its gate reads that plan and no other, counts every signature line, and requires both.
+**Stage B spent**: its records are guarded, and a re-run neither overwrites them nor gives
+the same answers back. Stages A and C are free. **Neither the histories nor the answers are in
+the repository**: both hold other people's paths. `python3 -m real_model.sample --fetch` takes
+the histories again by their commits. The stage plays the runs again from the kept answers, so
+it runs only where they are. The rows can be counted from `runs.json.gz` anywhere.
+
+```bash
+python3 -m real_model.run --dry-run                            # OM-g1..OM-g4, blocking; writes nothing
+PYTHONHASHSEED=0 python3 -m real_model.sample                  # Stage A · the lists and their flags
+PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --smoke    # Stage B · spends
+PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --session  # then the session
+PYTHONHASHSEED=0 python3 -m real_model.score                   # Stage C · OM-a to OM-f, and OM-g
 ```
 
 What each of them should produce is in the record it belongs to; the corrected

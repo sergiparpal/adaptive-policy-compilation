@@ -127,6 +127,7 @@ THREADS = {
     "RW": ("results_rewrite/score.json", ("rows",)),
     "RE": ("results_real_lists/score.json", ("rows",)),
     "OW": ("results_real_drift/score.json", ("rows",)),
+    "OM": ("results_real_model/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -197,6 +198,7 @@ TABLES = {
     "results_rewrite/FINDINGS_REWRITE.md": ("RW",),
     "results_real_lists/FINDINGS_REAL_LISTS.md": ("RE",),
     "results_real_drift/FINDINGS_REAL_DRIFT.md": ("OW",),
+    "results_real_model/FINDINGS_REAL_MODEL.md": ("OM",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {

@@ -191,7 +191,7 @@ since 2026-12-05 `missing/run.py`, and since 2026-12-09 `reviewer/ask.py`, and
 since 2026-12-10 `family/ask.py`, and since 2026-12-11 `handed/run.py` and
 `handed/ask.py`, and since 2026-12-18 `model_edit/run.py`, and since 2026-12-28
 `model_drift/run.py`, and since 2026-12-29 `grown/run.py`, and since 2026-12-30
-`rewrite/ask.py`, all thirty-six below. It refuses to run while §0 of **the plan that governs the run** is
+`rewrite/ask.py`, and since 2026-12-31 `real_model/run.py`, all thirty-seven below. It refuses to run while §0 of **the plan that governs the run** is
 unsigned — `PLAN_PAIRWISE.md` for Stage D, `PLAN_PROPOSER_1600.md` for a
 `--sample` run — a gate that stops before the client is even constructed, with no
 flag that skips it, and `--dry-run` builds every question, runs every gate and
@@ -3771,6 +3771,83 @@ median. The lists read here are spent for such a plan.
 **Its stage was launched by the agent, at Sergi's word**, detached from the agent's
 harness. The signature was committed alone, and the stage ran from that commit.
 
+**`PLAN_REAL_MODEL.md` closed on 2026-12-31: ownership lists that are moving, and what a
+model adds to the free rules.** Seven signed rows: six adjudicated, one held and five refuted,
+and one reported. Sergi signed §0 on 2026-12-31, before any figure it governs existed, and
+§8's amendment the same day, before anyone had read an outcome.
+- **What it asked.** `PLAN_REAL_DRIFT.md` had left room above its free rules on the ownership
+  lists that move most, and its POST-RUN reading had said which those are after a quarter of
+  their arrivals. This plan took other repositories, kept the lists that reading flags, and put
+  a model in the free rule's place from their second quarter on. At every notice
+  `deepseek/deepseek-v4-flash`, with reasoning on, is shown the file, its new owner and what
+  surrounds it, and says which other files go to that owner.
+  - **`line` is the program in the model's place.** It hands over the whole line that had just
+    failed. Both pass one check, which reads what the arm had decided in silence.
+  - **The rows** read the arrivals after the first quarter: the model beside every free arm,
+    beside `line`, beside the rule it replaced and beside a reference that never errs, its first
+    answers beside `line`'s, and whether the flag carries.
+  - **The pin is DeepInfra's fp8 endpoint**, by the rule agreed on 2026-11-06, with no bridge.
+- **Where it is written up.** The record is `results_real_model/FINDINGS_REAL_MODEL.md`, and
+  `STATUS.md` indexes its figures.
+- **What spent.** Stages A and C are free. Stage B spent: its records are guarded, and a re-run
+  neither overwrites them nor gives the same answers back, so a paid session does not start
+  without Sergi asking for it.
+- **What is not in the repository.** The histories and the model's answers quote other people's
+  paths and stay in git-ignored folders on Sergi's machine. `python3 -m real_model.sample
+  --fetch` takes the histories again by their commits. The stage plays the runs again from the
+  kept answers, so it runs only where they are. **Never commit or print a list's text, a path of
+  its repository, an answer or an owner's name.**
+- **The gate.** Every writer in `real_model/` refuses while the plan carries a blank signature
+  line. The gate reads `PLAN_REAL_MODEL.md` and no other plan, counts every such line, and
+  requires both signatures.
+- **What it calls.** `real_drift/`, `real_lists/`, `corrections/`, `reasoned_loop/`,
+  `first_match/`, `authorship/`, `placement/`, `model_edit/`, `model_drift/`, `grown/`,
+  `erring/`, `reuse/` and `rung2/` are called by it, with their callees, and not edited.
+
+The first command is blocking and writes nothing:
+
+    python3 -m real_model.run --dry-run                            # OM-g1..OM-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m real_model.sample                  # Stage A, free
+    PYTHONHASHSEED=0 python3 -m real_model.score                   # Stage C, free, from the session
+    PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --smoke    # Stage B: spends — only if asked
+    PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --session  # then the session
+
+**On lists that are moving, a model that reads what changed hands is worth no more than a
+program that reads nothing** (`OM-b` refuted, the bet). It is seldom above every free arm
+(`OM-a` refuted), and it cannot take over from the free rule without doing harm (`OM-d`
+refuted). A plan that pays a model to repair a list should first look for the free move that
+would stand in its place, at the same notices and behind the same check. This one turned up in
+the rehearsal, and set the bar.
+
+**It names too few files, and seldom sees that a whole line changed hands** (`OM-e` refuted).
+Its text warned of what a wide answer takes away, and the check was built for wide answers. It
+refused almost nothing. A plan that guards one side should say in §0 what the other side costs.
+
+**Put a program that never errs behind the same protocol.** Here it met the lines the model
+missed, so the refutations are the answers' and not the protocol's.
+
+**The flag carries** (`OM-f` holds). A list's first quarter says whether there is something to
+earn, on repositories the reading had never met. That row repeats a POST-RUN clause, and the
+scoreboard says so.
+
+**Read the account's credit before a paid run, and not only the key.** The key was valid, and
+the account ran out in the middle of the session. OpenRouter's `/api/v1/credits` says what is
+left. Some calls were kept as the model's failures before the session stopped, and an amendment
+signed before any outcome was read sent those runs back to the first of them. A plan should say
+in §0 that a call refused for lack of credit is an outage, as this one now does.
+
+**A smoke run of two lists priced the session at more than twice its cost.** On one of them the
+check refused nearly every first answer, and in the session it refused almost none. Say how few
+lists an estimate rests on.
+
+**A stage that replays answers kept outside git runs on one machine.** This one publishes which
+arrivals each arm decided right, so that the rows can be counted anywhere. A plan whose answers
+cannot be published should say in §0 what of its record can still be checked without them.
+
+**Its runs were launched by the agent, at Sergi's word.** A supervisor ran the session, eight
+runs at a time, resumed it once the account had credit again, committed its record alone through
+the hook, and pushed nothing. Stage C ran detached from the agent's harness.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
@@ -3783,7 +3860,7 @@ and `reasoned_loop/protocol.py` ask through too, and `channel/run.py` through
 `corrections/run.py` through the same asker, without changing a request, and
 `corrections/ask.py` through a subclass of it that changes the budget alone,
 and `ranked/run.py` through the same asker and `ranked/ask.py` through that
-subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py`, `model_drift/run.py` and `grown/run.py` through that subclass, unchanged, and `rewrite/ask.py` through a subclass of it that changes the budget alone. Every paid writer but rung 1's stores each question's attempts as
+subclass, and `cause/ask.py`, `impasse/run.py`, `decided/ask.py`, `reported/run.py`, `default/ask.py`, `missing/run.py` and `reviewer/ask.py` through the same asker, each unchanged, and `family/ask.py` through the closed askers of first match, the compile and the reviewer, each with its model and pin replaced, and `handed/run.py` through `placement/protocol.py`'s asker and `handed/ask.py` through `corrections/ask.py`'s subclass of it, each unchanged, and `model_edit/run.py`, `model_drift/run.py` and `grown/run.py` through that subclass, unchanged, and `rewrite/ask.py` through a subclass of it that changes the budget alone, and `real_model/run.py` through one that keeps a refusal for lack of credit apart. Every paid writer but rung 1's stores each question's attempts as
 `call_attempts`: generation id, provider, model, both finish reasons and the
 tokens. A new paid writer does the same, and `tests/test_call_record.py` fails
 on a call site nobody classified. **OpenRouter does not document `provider` in
@@ -3884,7 +3961,8 @@ and, since 2026-09-29, `reuse/run.py`, since 2026-10-02, `fidelity/ask.py`, sinc
 `reviewer/ask.py`, and since 2026-12-10, `family/ask.py`, and since 2026-12-11,
 `handed/run.py` and `handed/ask.py`, and since 2026-12-18,
 `model_edit/run.py`, and since 2026-12-28, `model_drift/run.py`, and since
-2026-12-29, `grown/run.py`, and since 2026-12-30, `rewrite/ask.py`.
+2026-12-29, `grown/run.py`, and since 2026-12-30, `rewrite/ask.py`, and since
+2026-12-31, `real_model/run.py`.
 **The guard is not authorization**: the norm above still holds, and the flag is
 not typed without Sergi asking for it.
 
