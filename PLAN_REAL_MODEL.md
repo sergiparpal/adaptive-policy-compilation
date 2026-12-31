@@ -630,7 +630,7 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --session
 > **The gate now asks for two signatures**, §0's and this one. Until this line is filled in,
 > every writer of the plan refuses.
 
-**Signed by Sergi: ______ (date: ______)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-31)**
 
 ---
 
