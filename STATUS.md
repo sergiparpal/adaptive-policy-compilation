@@ -54,8 +54,9 @@ What is known, as of December 31, 2026. **Not a history** — that is the four
 [`results_grown/FINDINGS_GROWN.md`](results_grown/FINDINGS_GROWN.md),
 [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md),
 [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md),
-[`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md) and
-[`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md),
+[`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md),
+[`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md) and
+[`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -157,7 +158,9 @@ people keep, ownership files and firewalls, read for how their rules meet, in
 people changed in those ownership lists, and the edits that cost nothing, in
 `PLAN_REAL_DRIFT.md`**: nine more, closed on 2026-12-30 — plus **a model on other
 ownership lists, those whose first quarter says that they are moving, in
-`PLAN_REAL_MODEL.md`**: seven more, closed on 2026-12-31.
+`PLAN_REAL_MODEL.md`**: seven more, closed on 2026-12-31 — plus **the first year of
+other ownership lists, played by free programs that start with no list, in
+`PLAN_REAL_BIRTHS.md`**: nine more, closed on 2026-12-31.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -1312,6 +1315,30 @@ third recovers 61% of what full supervision buys, on corpus test.
 > it on 12 of the 22 lists, above it on 7. So how often an answer is exact, which `OM-e`
 > banded, is not what an arm is worth. No signed row moves (the same record, *Which of the
 > two to believe at a notice*).
+>
+> **[NOTE 2026-12-31, later still] A program that costs nothing can start an ownership list
+> from nothing, and by the end of a year it has nearly caught up with the one people
+> wrote.** [`PLAN_REAL_BIRTHS.md`](PLAN_REAL_BIRTHS.md) took 164 repositories and played the
+> first year after each wrote its `CODEOWNERS`, one file of each change. Every program
+> starts with no list, and is told the owner at half of the arrivals it gets wrong. **Over
+> the arrivals:**
+> - **`line`, which hands over the whole rule that had just failed, ends above no list at all
+>   on 159 of the 164** (`BI-a` holds). On the median list it decides 0.877 right, for the
+>   empty list's 0.456.
+> - **It is 2.5 points above the file's own folder** (`BI-b` holds), and 3.3 where somebody
+>   owns the file (`BI-c` holds). Writing the whole list again at each notice comes out level
+>   with it (`BI-d` refuted), on 25 rules for `line`'s 66.
+> - **What people wrote on the first day is worth 10.1 points in the first quarter** (`BI-e`
+>   holds), **and 0.8 in the last** (`BI-f` holds). Where that list had 13 rules or more it
+>   is still worth 2.2.
+> - **A proposer told the whole change would add 6.2 points to `line`** on the median list
+>   (`BI-g` holds). The bet was that it would not reach five. Over the best free program of
+>   each list, chosen after the fact, it adds 4.6.
+> - **On 70 of the 164 it is five points or more above every free program** (`BI-h` holds).
+>
+> No model was asked. Well-known repositories, lists born from 2017 to 2025, and a reviewer
+> who never errs.
+> [`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md).
 
 ---
 
@@ -1365,7 +1392,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Three hundred and seventy rows have been signed before the figures they name existed. This
+**Three hundred and seventy-nine rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1451,7 +1478,8 @@ a count behind it.
 | **RE** · rule lists people keep, read for how their rules meet (§0 of `PLAN_REAL_LISTS.md`) — *bands set on a development set* | 9 | 8 | **5** | 0 | 3 | 1 |
 | **OW** · ownership lists whose policy moved for a year, and what follows them at no cost (§0 of `PLAN_REAL_DRIFT.md`) — *bands set on a development set* | 9 | 8 | **4** | 0 | 4 | 1 |
 | **OM** · ownership lists that are moving, and what a model adds to the free rules (§0 of `PLAN_REAL_MODEL.md`) — *one row repeats a POST-RUN clause on new lists* | 7 | 6 | **5** | 0 | 1 | 1 |
-| **total** | **370** | **312** | **122** | **2** | **188** | **53** |
+| **BI** · ownership lists that start from nothing, and what a free program writes (§0 of `PLAN_REAL_BIRTHS.md`) — *bands set on a development set*, births that closed plans had spent | 9 | 8 | **1** | 0 | 7 | 1 |
+| **total** | **379** | **320** | **123** | **2** | **195** | **54** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1466,7 +1494,7 @@ a count behind it.
 `ED-b`, `ED-d`, `ED-f`, `SC-a`, `SC-b`, `DR-c`, `DR-d`, `DR-e`, `DR-g`,
 `MD-f`, `MD-g`, `GL-a`, `GL-d`, `RW-c`, `RW-e`, `RE-a`, `RE-d`, `RE-e`,
 `RE-f`, `RE-g`, `OW-c`, `OW-e`, `OW-f`, `OW-g`, `OM-a`, `OM-b`, `OM-c`,
-`OM-d`, `OM-e`.
+`OM-d`, `OM-e`, `BI-d`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1486,13 +1514,14 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `ME-b`, `ME-c`, `ME-d`, `ME-e`, `ME-f`, `SC-c`, `SC-d`, `SC-e`, `SC-f`,
 `SC-g`, `DR-a`, `DR-b`, `DR-f`, `DR-h`, `DR-i`, `MD-a`, `MD-b`, `MD-c`,
 `MD-d`, `MD-e`, `GL-b`, `GL-c`, `RW-a`, `RW-b`, `RW-d`, `RE-b`, `RE-c`,
-`RE-h`, `OW-a`, `OW-b`, `OW-d`, `OW-h`, `OM-f`.
+`RE-h`, `OW-a`, `OW-b`, `OW-d`, `OW-h`, `OM-f`, `BI-a`, `BI-b`, `BI-c`,
+`BI-e`, `BI-f`, `BI-g`, `BI-h`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
 `RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`, `SC-h`, `DR-j`, `MD-h`, `GL-e`,
-`RW-f`, `RE-i`, `OW-i`, `OM-g`.
+`RW-f`, `RE-i`, `OW-i`, `OM-g`, `BI-i`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1533,8 +1562,8 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 122 of 312 = **39.1%**
-refuted; without them, 120 of 306 = **39.2%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 123 of 320 = **38.4%**
+refuted; without them, 121 of 314 = **38.5%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
@@ -1544,11 +1573,12 @@ drafter had read. So they bet that a reading generalises rather than test the
 drafter's foresight. **The `RE` rows were set the same way**, on 23 lists read
 whole, **and they went the other way**: five of the eight were refuted. **So were the
 `OW` rows**, chosen from seventeen with 57 development years read, and four of the
-eight were refuted, as §0 had expected. Both are left out for how their lines were
-set, and not for how they came out. Without the
-four kinds the two ratios are 113 of 289 = **39.1%** and 111
+eight were refuted, as §0 had expected. **And so were the `BI` rows**, on 29 births that
+closed plans had spent, and only one of their eight was refuted. The three are left out
+for how their lines were set, and not for how they came out. Without the
+five kinds the two ratios are 113 of 289 = **39.1%** and 111
 of 283 = **39.2%**, which is the reading the calibration note should take. With the
-`RE` and `OW` rows kept in, they would be 122 of 305 and 120 of 299, nearly one point
+`RE`, `OW` and `BI` rows kept in, they would be 123 of 313 and 121 of 307, 0.2 points
 more.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
@@ -2070,6 +2100,19 @@ more.
 >   still 0.1 points as printed, and the paragraph that gives it says so. Without `OM-f`
 >   they would be 122 of 311, 120 of 305, 113 of 288 and 111 of 282: 39.2%, 39.3%, 39.2%
 >   and 39.4%.
+>
+> **[NOTE 2026-12-31, later] Recomputed with the `BI` thread, in the same commit as its
+> row.** Nine rows were signed and eight adjudicated: seven held and one was refuted, none
+> thinly. One was reported.
+> - **Six of the eight verdicts were the ones its drafter expected.** `BI-g` and `BI-h` are
+>   the two the drafter missed, and `BI-g`'s refutation was the bet.
+> - **The signature is in Claude's hand, at Sergi's word**, as an exception for that plan
+>   alone. The plan and its record both say so. The rows count as signed.
+> - **The table marks the thread as set on a development set.** So the first two ratios moved,
+>   both down, by 0.7 points, and the last two did not. The gap between the first two is
+>   still 0.1 points as printed, and the paragraph that gives it says so.
+> - **All eight read the same lists, and seven of them read `line` against
+>   something.** Each row counts once all the same.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -5813,6 +5856,13 @@ records inherits it.
     that people had written, and wrote none. It was asked once a notice, it read the
     repository's names, and no arm hides them. No loop has met such a list yet
     ([`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md),
+    *What this does not settle*).
+  - **[NOTE 2026-12-31, later] And the first lists written from nothing there.**
+    `PLAN_REAL_BIRTHS.md` had programs that cost nothing write 164 of them, over the
+    first year of each. No model wrote any. The lists are ones that lived, in
+    repositories that still stand, and 83 born since 2025-12-30 were counted and not
+    read
+    ([`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md),
     *What this does not settle*).
 - **The providers.** The records keep each call's provider from
   `PLAN_RANKING.md` on, and none before.

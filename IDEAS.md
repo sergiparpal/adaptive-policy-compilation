@@ -263,6 +263,10 @@ lists with room can be told in their first quarter, and that item is struck in p
 written up in `results_real_model/`. The item it answers is struck in place, and three others
 carry a note. **One thing its record left free was read POST-RUN the same day**, which of the
 two to believe at a notice, the model or the program, and that item is struck in place too.
+**Ownership lists that start from nothing, and what a free program writes, closed the same
+day**: `PLAN_REAL_BIRTHS.md`, nine signed rows, seven held, one refuted and one reported,
+written up in `results_real_births/`. The item it answers is struck in place, and three others
+carry a note.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -273,6 +277,17 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **Ownership lists that start from nothing.** December 31, 2026, `PLAN_REAL_BIRTHS.md`, zero
+  calls. It played the first year of 164 lists with programs that start with no list and hear
+  of half of their wrong decisions.
+  - **A program that costs nothing can be left to start one**, and it beats the file's own
+    folder.
+  - **What people wrote on the first day saves time.** By the end of the year it is worth
+    little on the typical list, and still something where that list was long.
+  - **There is room above it.** On the typical list a proposer that never errs would add more
+    than five points to that program. On two lists of every five it would to every free one.
+
+  What it leaves is in its own section below. `results_real_births/`.
 - **A model on the lists with room.** December 31, 2026, `PLAN_REAL_MODEL.md`, $2.93 billed.
   It asked `deepseek/deepseek-v4-flash`, with reasoning on, which files change hands with the
   one named, on 33 ownership lists nobody here had read, flagged as moving by their first
@@ -1046,6 +1061,62 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REAL_BIRTHS.md` opens and does not resolve
+
+Closed December 31, 2026, at zero calls. It played the first year of 164 ownership lists, each
+from the day it was born, with seven free programs that start with no list, and set them beside
+the list people wrote and a reference that never errs. What that leaves:
+
+- **A model that writes such a list from nothing.** It is the loop's half of *A second domain*,
+  and the bar is now known: every free program, on the same notices, and not `line` alone. The
+  reference clears all seven by five points on 70 lists of 164. A model gets a part of that at
+  most, and in `PLAN_REAL_MODEL.md` it got none that a program did not. 83 repositories whose
+  list was born since 2025-12-30 were counted for it and not read. Calls, and a plan. The next
+  item should come first.
+- **Whether the lists with room can be told early.** They are known here by the whole year. What
+  `line` hears in its first notices is in the committed runs, and it says when the program is
+  still learning too, which is when every list looks as if it had room. Free, POST-RUN.
+- **What the room is made of.** `line` writes files, folders and the whole tree, and people write
+  patterns. How much of what the reference adds is a region no folder can say, and how much is an
+  owner nobody had named yet, was not counted. The first is a program's to earn, and the second is
+  nobody's who waits for a notice. Free, from the histories, POST-RUN.
+- **To write the whole list first and hand over afterwards.** `shortest` is ahead of `line` in the
+  first quarter and not after it, ends with less than half of its rules, and does harm on fewer
+  lists. Whether one program can have both was not tried. These lists would be its development
+  set, so it needs others. Free in calls, a fetch and a plan.
+- **The one list where `line` does real harm.** `home-assistant/home-assistant.io`, where it ends
+  well below no list at all and `shortest` well above. The histories say which notices did it. Free,
+  POST-RUN.
+- **What a long first list holds that a year of complaints does not bring.** Where people wrote 13
+  rules or more, it was still worth something at the end. Whether that is files that never came
+  up, or owners that `line` had and lost, was not looked at. Free, from the histories, POST-RUN.
+- **A reviewer who errs from the first day.** A program that starts from nothing hears a great deal
+  at first, and has decided nothing in silence to set against a wrong notice. Free, and a plan.
+- **The same move in this project's own domain.** `line` hands over the whole rule that had just
+  failed. A program that starts from an empty base there, and does that at a reported error, is a
+  loop with no model. `PLAN_CORRECTIONS.md`'s runs could be read beside it on the same draws. What
+  the wider rule is, where a ticket is a row of attributes and nothing nests by itself, has to be
+  defined first. Free, and a plan.
+
+Lessons it leaves:
+
+- **Read the widest of your ranges.** §0 drew its rehearsal again in three ways. The one matched to
+  the new lists on a single count gave the narrowest ranges, and missed seven rows of eight. The one
+  that let the rehearsal itself vary missed none. §0 had said to read that one, and by it the bet
+  was close to a coin.
+- **Set the bar at every free program.** The row on room was read against one of them. Over the best
+  of each list it would have come out on the other side.
+- **Put the plainest program beside a row that asks for better than nothing.** Writing down one file
+  at a time met that line too, so holding it says little of the program the row names.
+- **A cut that says where an effect is does not say why a rehearsal missed it.** The room was on the
+  lists that change often, and the rehearsed births changed less. Among those births it went the
+  other way.
+- **Give the slow half of a stage its own estimate.** The plan called the stage quick, from the
+  rehearsal. The programs took under three minutes, and their second version nearly an hour and a
+  half.
+
+---
+
 ## What `PLAN_REAL_MODEL.md` opens and does not resolve
 
 Closed December 31, 2026, at $2.93 billed. It put a model on 33 ownership lists that were
@@ -1088,6 +1159,9 @@ level. What that leaves:
 - **The free move that turned up in the rehearsal.** `line` was the best free arm on half of these
   lists. It has no row of its own, on lists that move or on quiet ones, where harm would show.
   Free, on earlier years, and a plan.
+  **[NOTE 2026-12-31]** It has rows now on lists that start from nothing, in
+  `PLAN_REAL_BIRTHS.md`, and can be left to run there. On lists that people wrote it still has
+  none.
 
 Lessons it leaves:
 
@@ -1153,9 +1227,10 @@ that leaves:
 - **One name put in the place of another.** Half of the wrong arrivals had an owner the list
   no longer names. How many of them one replacement would answer, and how many notices it
   would take to see it, was not counted. Free, from the histories, POST-RUN.
-- **Lists that start from nothing.** 49 were born in the year, and the plain folder did best
+- ~~**Lists that start from nothing.** 49 were born in the year, and the plain folder did best
   there at the median. That is the nearest these lists come to a loop's first day. They have
-  no row. Free, and a plan.
+  no row. Free, and a plan.~~ **Asked on December 31, 2026, by `PLAN_REAL_BIRTHS.md`**, on
+  other repositories. *No longer here*, above.
 - **A reviewer who errs.** `PLAN_DRIFT.md`'s misread rule has a counterpart here: a team that
   claims a folder that is not its own. Free, and a plan.
 
@@ -1198,6 +1273,9 @@ actions does. What that leaves:
   **[NOTE 2026-12-31]** `PLAN_REAL_MODEL.md` chose them so, and a model that repaired such
   lists came out level with a program that costs nothing. It repaired lists that people had
   written. A loop that writes one has still not been run.
+  **[NOTE 2026-12-31, later]** `PLAN_REAL_BIRTHS.md` has since read what such a loop would have to
+  beat from the first day, and there is more room than on the lists that were already there. The
+  section *What `PLAN_REAL_BIRTHS.md` opens* says what comes first.
 - ~~**The free edits on lists nobody damaged for the purpose.** `PLAN_EDIT.md`,
   `PLAN_SELFCHECK.md` and `PLAN_DRIFT.md` ran on policies of one family. An
   ownership list damaged in known ways, with its files as traffic, is another
@@ -6765,6 +6843,7 @@ it is pre-registrable, because none of its figures exists:
   `PLAN_REAL_DRIFT.md` says what it would have to beat on one of the two.
   **[NOTE 2026-12-31]** A model has since repaired ownership lists, in `PLAN_REAL_MODEL.md`.
   The loop's half is still not asked: no model has written such a list from nothing.
+  **[NOTE 2026-12-31, later]** Programs that cost nothing have, in `PLAN_REAL_BIRTHS.md`.
   - ~~**The engine's half needs no LLM.** Step 0 under specificity, how often
     broad overrides sit above narrow rules, and ordering from labels all run on
     any first-match rule set. That would answer the clause §9.1 of

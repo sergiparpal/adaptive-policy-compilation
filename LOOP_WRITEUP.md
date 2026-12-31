@@ -687,6 +687,9 @@ there either.
 people had written. It came out level with a program that reads nothing
 (`OM-b` refuted, [`FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md)). It
 wrote no list, so no loop has met one yet.
+**[NOTE 2026-12-31, later]** Programs that cost nothing have since written such lists from
+nothing, over the first year of each, and they set what a loop there would have to beat
+([`FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md)). No loop has yet.
 
 **One model in the loop.** Every loop's rules were written by
 `deepseek/deepseek-v4-flash`. A second model answered three questions asked alone,

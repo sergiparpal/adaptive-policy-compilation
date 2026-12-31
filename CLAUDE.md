@@ -3858,6 +3858,70 @@ signal without each of its lists before writing a clause on it.**
 runs at a time, resumed it once the account had credit again, committed its record alone through
 the hook, and pushed nothing. Stage C ran detached from the agent's harness.
 
+**`PLAN_REAL_BIRTHS.md` closed on 2026-12-31: ownership lists that start from nothing, and what
+a free program writes.** Nine signed rows: eight adjudicated, seven held and one refuted, and one
+reported. §0 was signed on 2026-12-31, before any figure it governs existed. **Claude wrote that
+signature at Sergi's word**, because Sergi could not that day, and the line says so. It was an
+exception for that plan alone, and no precedent: hard rule 2 below stands for every other plan.
+- **What it asked.** The tree's free programs had always been given a list. This plan took other
+  repositories and played the first year after each wrote its `CODEOWNERS`, one file of each
+  change. Every program starts with no list, and is told the right owner at half of the arrivals
+  it gets wrong.
+  - **`line`** is `PLAN_REAL_MODEL.md`'s program: it hands over the whole of the rule that had just
+    failed. The rows read it.
+  - **Beside it** stand the plainest rules, the tree's edits, one that writes the whole list again
+    at each notice, the list as it was born, left alone and repaired, and a reference that never
+    errs.
+  - **The rows** read the arrivals: whether `line` can be left to start from nothing, what it is
+    worth over the file's own folder, what a first list is worth at the start and at the end, and
+    what the reference still adds.
+- **Where it is written up.** The record is `results_real_births/FINDINGS_REAL_BIRTHS.md`, and
+  `STATUS.md` indexes its figures.
+- **Everything in it is free.** The rows reproduce from the committed runs. The dry run and the
+  stage need the histories, which are not in the repository: `python3 -m real_births.fetch` takes
+  them again by their commits. **Never commit or print a list's text, a path of its repository or
+  an owner's name.**
+- **The reserve is not to be fetched or read.** The repositories whose list was born since
+  2025-12-30 were counted and kept for a paid plan. Reading one spends it.
+- **The gate.** Its one writer refuses while the plan carries a blank signature line. The gate
+  reads `PLAN_REAL_BIRTHS.md` and no other plan, counts every such line, and takes one without a
+  name or a date for blank.
+- **What it calls.** `real_drift/`, `real_model/`, `grown/`, `erring/` and `harness/` are called by
+  it, with their callees, and not edited. **Its programs are not touched**: an error found in
+  them is an erratum, with both readings given.
+
+The first command is blocking and writes nothing:
+
+    python3 -m real_births.score --dry-run          # BI-g1..BI-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m real_births.score   # BI-a to BI-h, the readings of BI-i
+
+**A program that costs nothing can start such a list from nothing** (`BI-a` holds), **and it is the
+free control of any loop there, from the first arrival on** (`BI-b` and `BI-c` hold). A plan that
+asks whether a program is better than nothing should set the plainest one beside it. Here writing
+down one file at a time met the line too.
+
+**What people wrote on the first day buys time, and on the typical list not a better policy**
+(`BI-e` and `BI-f` hold). Where that first list was long, it was still worth something at the end
+of the year. A plan that bands a median over lists should report the lists where it does not speak.
+
+**There is room above the free program** (`BI-g` and `BI-h` hold, and `BI-g`'s refutation was the
+bet). That is room over one program. Over the best free one of each list the typical list falls
+short of the line. A paid plan there should set its bar at every free program, and say in §0 how it
+chooses its lists.
+
+**The narrowest range of a rehearsal is the one to trust least.** §0 drew the rehearsal again in
+three ways. The one matched to the new lists on one count gave narrow ranges, and most of them
+missed. The one that let the rehearsal itself vary missed none, and §0 had said to read it. By that
+one the bet was close to a coin: a plan should state its bet's odds by the range it says to read.
+
+**To write the whole list again at each notice adds nothing** (`BI-d` refuted), and gives a much
+shorter list. A refutation of what a program adds should say what else it changes.
+
+**Its stage was launched by the agent, at Sergi's word**, detached from the agent's harness. The
+signature was committed alone, and the stage ran from that commit. The second playing took nearly
+all of its hour and a half: a plan should time the slow version of its programs before it says how
+long the stage takes.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17

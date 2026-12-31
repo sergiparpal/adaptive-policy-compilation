@@ -128,6 +128,7 @@ THREADS = {
     "RE": ("results_real_lists/score.json", ("rows",)),
     "OW": ("results_real_drift/score.json", ("rows",)),
     "OM": ("results_real_model/score.json", ("rows",)),
+    "BI": ("results_real_births/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -199,6 +200,7 @@ TABLES = {
     "results_real_lists/FINDINGS_REAL_LISTS.md": ("RE",),
     "results_real_drift/FINDINGS_REAL_DRIFT.md": ("OW",),
     "results_real_model/FINDINGS_REAL_MODEL.md": ("OM",),
+    "results_real_births/FINDINGS_REAL_BIRTHS.md": ("BI",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {
@@ -216,7 +218,8 @@ COPIES = ("STATUS.md", "IDEAS.md", "README.md", "CLAUDE.md", "PAIRWISE_WRITEUP.m
 # under the table, and checked against the marks in the table's thread column.
 DEVELOPMENT_SET = frozenset({"Y-a", "Y-b", "Y-c", "Y-d", "V-b", "V-c", "V-d",
                              "RE-a", "RE-b", "RE-c", "RE-d", "RE-e", "RE-f", "RE-g", "RE-h",
-                             "OW-a", "OW-b", "OW-c", "OW-d", "OW-e", "OW-f", "OW-g", "OW-h"})
+                             "OW-a", "OW-b", "OW-c", "OW-d", "OW-e", "OW-f", "OW-g", "OW-h",
+                             "BI-a", "BI-b", "BI-c", "BI-d", "BI-e", "BI-f", "BI-g", "BI-h"})
 
 HOLDS, REFUTED, DEAD, NONE, REPORTED = (
     "holds", "refuted", "dead zone", "not adjudicated", "reported")
