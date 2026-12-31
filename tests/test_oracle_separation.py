@@ -554,7 +554,7 @@ class TestTheOnlineLoopDoesNotSeeTheOracle(unittest.TestCase):
                      "nested", "erring", "again", "reviewer", "family", "handed",
                      "edit", "model_edit", "selfcheck", "drift",
                      "model_drift", "grown", "rewrite", "real_lists",
-                     "real_drift", "real_model"):
+                     "real_drift", "real_model", "real_births"):
             for f in (REPO / root).rglob("*.py"):
                 if "__pycache__" in f.parts:
                     continue
