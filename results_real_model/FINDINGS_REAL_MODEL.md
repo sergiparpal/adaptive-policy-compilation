@@ -369,6 +369,162 @@ with the record.
    here opens its reasoning.
 10. **Whether anything free tells the notices where the model is right from those where the program
     is.**
+    **[NOTE 2026-12-31]** Read POST-RUN the same day, on 22 of the lists: hardly, and where it does
+    a free program is right there more often than the model. *Which of the two to believe at a
+    notice*, below.
 11. **How much one draw of the model moves a list.** Each notice was asked once.
 12. **Whether the list in force was right.** Lists lag, and an arm is right here when it agrees
     with the list of that day.
+
+---
+
+## Which of the two to believe at a notice — POST-RUN
+
+**Opened at Sergi's word on 2026-12-31, after the record above.** Item 10 of its *What this does
+not settle* was free on the kept answers. This reading answers it. It spends nothing, moves no
+signed row and is no calibration event.
+
+**Nothing read here tells the model's right answers from the program's well enough to be worth a
+model.** The one signal that had seemed to, whether the program can answer at all, rested on two
+of the lists it was found on. And a paid answer is almost never the only right one: at 15 of 1,194
+notices the model is exact where no free candidate is.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_model.believe`, on 2026-12-31, from `b7ef16b`
+with its code clean, on the branch `real-model-believe`.
+- **`2fca3f1` carries the reading and its expectation**, committed before a signal had been worked
+  out on any of the 22 lists it reads. The clauses were read from it first, and `d2b7681` keeps
+  that record. `b7ef16b` then added one program, *The widest, played whole* below, which no clause
+  reads, and said so. The record was written again from there, in `78c902a`: its clauses, its
+  lists, its notices and its other tables came back the same.
+- **The development set** is eleven of the 33 lists, the first by a digest of their names, with 596
+  notices. The nine clauses and their lines were written on it, and all nine held there. **They
+  read the other 22 lists, with 1,194 notices.** What those 22 hold together could be had by
+  subtraction from the record above, and the expectation says which figures.
+- **The record is [`believe.json`](believe.json).** Its four gates passed:
+  - every history and every kept answer is the one the session paid for;
+  - each run played again is the session's record, step by step;
+  - the four candidates that the stage had read are exact where `runs.json.gz` says;
+  - the lists are the flagged 33, and the notices the stage's 1,790.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
+  is `785e2a0f96d82273`.
+- **A second version, written apart, gives every one of the 22 lists again**, and ten of the other
+  eleven: each candidate's files, what is exact, the worth and the silent decisions at every notice,
+  and the three programs and the model played whole. It takes the paths one by one, and shares
+  with the first the loading of the histories and the reading of an answer. `raycast/extensions`, a
+  development list, was left out for its size. It is not committed.
+- **It needs the histories and the answers**, which are not in the repository. The clauses come
+  back from the committed record alone.
+
+### How it is read
+
+- **Every candidate is read at the model's own notices, on the model's own list** as it stood. The
+  program here is what `line` would have said there, and not the arm `line`, whose list had gone
+  its own way.
+- **The free candidates are five**: the program's line; the file's own folder; the file alone;
+  `climbs`' move; and **the widest**, the widest folder above the file, short of the root, all of
+  whose files are now of whoever has this one or of its right owner. The last was written for this
+  reading, after a first table of the development lists had been seen.
+- **The program can answer** where the line that failed holds more than the file named and the
+  check would let it through. It is the signal the clauses lean on.
+- **The other signal** is how many of the last 500 arrivals' silent decisions the program's answer
+  would turn, fewer than ten or not.
+- **The worth** of an answer is what the next 500 arrivals gain if it is taken and nothing else
+  changes. It takes the truth to know.
+- **Two free programs were played whole**, over the arrivals of the rows: the program where it can
+  answer, and elsewhere the widest, or `climbs`' move. The model cannot be played so. Its answers
+  exist only at the notices of its own run.
+
+### The clauses
+
+| clause | what it says | line | development | the 22 lists | |
+|---|---|---|---|---|---|
+| `B1` | where the program can answer and the two differ, it is exact more often than the model | 3 for 2 | 122 for 36 | 149 for 121 | fails |
+| `B2` | where it cannot, the model is exact more often than the line | 3 for 1 | 86 for 7 | 89 for 68 | fails |
+| `B3` | the program where it can and the model elsewhere, over the better of the two alone | at least 1/20 of the notices | 0.133 | 0.018 | fails |
+| `B4` | where the program cannot answer, the widest is exact nearly as often as the model (**the bet**) | 9 for 10 | 88 for 86 | 146 for 89 | holds |
+| `B5` | the model is exact and no free candidate is | at most 1/50 | 5 of 596 | 15 of 1,194 | holds |
+| `B6` | where the two agree, they are right | at least 1/2 | 119 of 189 | 183 of 368 | fails |
+| `B7` | the program's lead where few silent decisions turn, over its lead where many do | twice | 0.481 for 0.114 | 0.093 for −0.051 | holds |
+| `B8` | where it can and the two differ, its answer is worth more than the model's, not less | twice as often | 159 for 42 | 274 for 123 | holds |
+| `B9` | the program, or the widest, played whole beside `line`, on the median list | within 1/100 | 0.001 | 0.000 | holds |
+
+**Five hold and four fail.** The drafter had trusted `B5` and `B9` most, and both hold. It had
+trusted `B6` and `B3` least, and both fail, `B6` by one notice. It had not expected `B1` and `B2`
+to fail. No clause but `B6` and `B8` turns on leaving out one list.
+
+### What it says of the two
+
+- **Knowing whether the program can answer hardly helps.** Believed where it can, with the model
+  elsewhere, the two are exact at 394 notices. The program alone is at 373 and the model alone at
+  366. One or the other is at 556, so nearly all of what choosing could earn is still there.
+- **`B1` had rested on `root-project/root`**, and the expectation said so: 69 of the 122. On the 22
+  the program's lead rests on two others. Without `kubevela/kubevela` and `paradedb/paradedb` the
+  program is exact 111 times there, and the model 121. By lists, the program leads on 10 and the
+  model on 11.
+- **`B2` fails at one list**, `mdn/content`. There the check refuses the line at 44 notices, and at
+  37 of those the line was right. Without that list it is 85 for 31, which would fail too.
+- **The two signals say something, and little.** Where the program's answer would turn fewer than
+  ten silent decisions it is ahead of the model, and where it would turn more, behind (`B7`). And
+  its answers are worth more than the model's twice as often as less (`B8`), exact or not.
+- **That the two agree is a sign, and not one to act on alone.** They are right at half of those
+  notices, for a third of all.
+
+### What it says of the model
+
+- **Where the program has nothing to say, a free folder is right more often than the model**
+  (`B4`, the bet): at 146 of the 259 notices, for 89.
+- **Over all the notices too.** The widest is exact at 508, the line at 373 and the model at 366. It
+  was above the model on 16 of the 22 lists, and below on 4.
+- **The model is almost never alone in being right** (`B5`). At least one of the five free
+  candidates is exact at 755 notices. So what is left to tell is which free candidate to believe,
+  and not whether to believe the model.
+
+| exact at | notices | model | line | the widest | own folder | `climbs`' move | the file alone |
+|---|---|---|---|---|---|---|---|
+| the program can answer, and the two agree | 331 | 156 | 156 | 153 | 73 | 78 | 41 |
+| it can, and they differ | 604 | 121 | 149 | 209 | 69 | 118 | 139 |
+| the line holds the file alone | 116 | 59 | 28 | 80 | 25 | 53 | 33 |
+| the check refuses the line | 143 | 30 | 40 | 66 | 16 | 21 | 10 |
+| all | 1,194 | 366 | 373 | 508 | 183 | 270 | 223 |
+
+### The widest, played whole
+
+**Added once the clauses had been read, and in none of them.** The widest had been exact more often
+than the model and the line, and no clause had asked what that is worth. So it was played whole, at
+every notice, behind the same check. Nothing was changed in it.
+
+| over the 22 lists | over `line`, the median list | above it | below it | arrivals in all | above every free arm |
+|---|---|---|---|---|---|
+| the widest | −0.4 points | 7 | 12 | −600 | 7 |
+| the model | +0.3 points | 12 | 9 | −4 | 10 |
+| the line where it can, or the widest | 0 | 7 | 9 | +45 | — |
+
+- **Right more often, it earns less.** It ends below `line`, and below the model. Four lists carry
+  most of it: `flashinfer-ai/flashinfer`, `armbian/build`, `kubevela/kubevela` and
+  `brave/brave-core` lose 613 arrivals between them.
+- **Nor does the worth of its answers one by one foretell it.** Summed over the notices, the
+  widest's answers are worth 7,989 arrivals and the line's 3,421. Those are read on the model's
+  list, each as if nothing followed. Played whole, each program meets the notices its own list
+  brings. Why the order turns was not read.
+- **So being exact is not what an arm is worth**, and `OM-e` banded being exact. Its verdict stands
+  as signed. What it says of the model is how often it names the right files, and no more.
+- **And choosing among the free ones earned nothing here** (`B9`). The program where it can answer,
+  with the widest elsewhere, comes out level with `line`.
+
+### What it says for a plan
+
+- **A program that asks the model only where the free one is silent is not worth a plan**, with this
+  model and this text. There, a folder that costs nothing is right more often.
+- **A plan that reads answers one at a time should not take them for the arm.** Asking a model at
+  single notices is cheap, and says how often it is exact. It does not say what its list would earn.
+- **A signal found on a few lists should be read without each of them before it is trusted.** The
+  expectation had done it, and wrote the clauses on the whole all the same.
+
+### What the reading does not settle
+
+1. **Which free candidate to believe.** At 755 of the notices some free one is exact, and at 508 the
+   best single one. The five were read, and no rule that picks among them but the two above.
+2. **Why the widest is right more often and earns less.**
+3. **Whether the model's own reasoning says when it is sure.** It is kept, and was not opened.
+4. **Another model, or another text.** The model errs narrow here, and its text may be why.
+5. **These lists are spent** for whatever rule comes out of this.

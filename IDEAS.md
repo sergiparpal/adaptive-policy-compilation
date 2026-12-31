@@ -261,7 +261,8 @@ lists with room can be told in their first quarter, and that item is struck in p
 **A model on ownership lists that are moving, beside what costs nothing, closed on December
 31, 2026**: `PLAN_REAL_MODEL.md`, seven signed rows, one held, five refuted and one reported,
 written up in `results_real_model/`. The item it answers is struck in place, and three others
-carry a note.
+carry a note. **One thing its record left free was read POST-RUN the same day**, which of the
+two to believe at a notice, the model or the program, and that item is struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1051,11 +1052,23 @@ Closed December 31, 2026, at $2.93 billed. It put a model on 33 ownership lists 
 moving, from their second quarter on, beside a program that costs nothing. The two came out
 level. What that leaves:
 
-- **Which of the two to believe at a notice.** The model and the program are right at different
+- ~~**Which of the two to believe at a notice.** The model and the program are right at different
   notices, and at least one of them at a little over half. What tells them apart before the
   truth is known, how many files each would move, whether they agree, how the folder looks, the
   committed runs can say in part and the kept answers in full. Free, POST-RUN. If something
-  does, a program that asks the model only there needs new lists and a plan.
+  does, a program that asks the model only there needs new lists and a plan.~~ **Read POST-RUN on
+  2026-12-31, and free** (`FINDINGS_REAL_MODEL.md`, *Which of the two to believe at a notice*).
+  Hardly anything read does. Whether the program can answer had told them apart on eleven lists,
+  and hardly did on the other 22. The model is almost never alone in being right, and where the
+  program is silent a free folder is right more often. So asking the model only there is not worth
+  a plan.
+- **Which free candidate to believe.** At nearly two notices in three some free one is exact, of
+  five, and the best single one is at two in five. Nothing that picks among them was looked for,
+  beyond where the line can answer. Free, but on other lists: these are spent.
+- **Why the folder that is right more often earns less.** The widest folder that had one owner is
+  exact at more notices than the line or the model, and its lists end below both. Four lists carry
+  most of it. What its wrong answers leave behind, against the line's, the histories can say. Free,
+  POST-RUN.
 - **Why it misses a line that changed hands.** Where the whole line had a new owner, the model
   said so at a third of the notices, with the line in front of it. Its reasoning is kept, on
   this machine only. A codebook over other people's paths can publish counts and no sentence.
@@ -1090,6 +1103,11 @@ Lessons it leaves:
   twice, because on one of them the check refused nearly everything.
 - **Guard the side the answers fall on.** The check was built for wide answers, and the model's
   were narrow.
+- **Being exact is not being worth more.** Read answer by answer a free folder beat the program,
+  and played whole it lost to it. A reading of single answers does not stand for the arm.
+- **Read a signal without each of its lists before writing the clause.** The one that seemed to tell
+  the model from the program rested on one list of eleven. The expectation said so, and wrote
+  its clauses on the whole.
 
 ---
 

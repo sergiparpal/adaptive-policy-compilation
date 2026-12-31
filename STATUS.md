@@ -1300,6 +1300,18 @@ third recovers 61% of what full supervision buys, on corpus test.
 > check, meets the first four. One model, one text and one draw, on well-known repositories,
 > with a reviewer who never errs. $2.93 billed.
 > [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md).
+>
+> **[NOTE 2026-12-31, later the same day] Nothing free that was read tells well the notices
+> where the model is right from those where the program is, read POST-RUN.** Nine clauses were
+> frozen on 11 of the 33 lists and read on the other 22, with 1,194 notices: five hold and
+> four fail. Whether the program can answer at all had parted the two on the 11, and hardly
+> does on the 22: choosing by it is exact at 394 notices, for 373 with the program alone and
+> 556 that one or the other has right. **The model is seldom needed where it is right**: at 15
+> notices it is exact and none of five free candidates is. The widest folder that had one
+> owner is exact at 508. **But played whole that folder earns less than the program**: below
+> it on 12 of the 22 lists, above it on 7. So how often an answer is exact, which `OM-e`
+> banded, is not what an arm is worth. No signed row moves (the same record, *Which of the
+> two to believe at a notice*).
 
 ---
 
