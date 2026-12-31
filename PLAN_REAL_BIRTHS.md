@@ -101,7 +101,11 @@ wherever none of its rules holds the file (§3).
 | **BI-h** | **On a third of the lists there is room above every free program.** | of the 164 lists, those where `reference` less each of the seven free programs is 0.05 or more | **≥ 1/3** | **< 1/3** |
 | **BI-i** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings: every program; the small lists; the lists no plan had read; by quarter; where nobody owns; how long each list ends; what asking at an impasse adds | — | — |
 
-**Signed by Sergi: ______ (date: ______)**
+**Signed by Sergi: Sergi Parpal, in Claude's hand and at Sergi's word (date: 2026-12-31)**
+
+**Claude wrote that line, and Sergi did not.** Sergi could not sign that day, and told Claude to
+do it in their place, *como excepción esta vez*. It adopts §0 and §2 as they stand. No figure of a row
+existed. Hard rule 2 stays as it is for every other plan.
 
 **One label, and it does not change a verdict.** A verdict is *thin* when leaving out one list
 would turn it.
