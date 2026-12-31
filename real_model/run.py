@@ -17,7 +17,9 @@ left without the words: digests, tokens, seconds and generation ids.
 
 **A run that dies keeps what it paid for**: the same command resumes from that file. The
 waits, the retries and what counts as an outage are the loops', called
-(`reasoned_loop/protocol.py`, `corrections/ask.py`). `Asker` changes one thing of theirs. It
+(`reasoned_loop/protocol.py`, `corrections/ask.py`), but for a call refused for lack of
+credit: that is an outage at once, and what a run had kept from such a call on is set aside and
+asked again (§8's amendment of 2026-12-31). `Asker` changes one thing of theirs. It
 hands back the text of a response as it came, and `texts.read` reads it in a live run, a
 resumed one and a replay alike. The loops' asker reads it itself, and meets one it cannot
 read with a message of another plan's.
@@ -99,11 +101,24 @@ def make_live() -> rl_protocol.Live:
     return rl_protocol.Live(Asker(pin=plan.PROVIDER))
 
 
+def refused_for_credit(failure: str | None) -> bool:
+    return failure is not None and plan.NO_CREDIT in failure
+
+
 class Kept(rl_protocol.Resumable):
-    """The loops' resumable proposer, with the hour each answer was kept at."""
+    """The loops' resumable proposer, with the hour each answer was kept at. A call refused
+    for lack of credit stops the run at once, and nothing of it is kept."""
 
     def keep(self, row: dict) -> None:
         super().keep({**row, "kept_at": now()})
+
+    def answer(self, idx: int, round_: int, messages: list[dict[str, str]]) -> Any:
+        try:
+            return super().answer(idx, round_, messages)
+        except erun.ProposalError as exc:
+            if refused_for_credit(str(exc)):
+                raise erun.Outage("a call was refused for lack of credit") from exc
+            raise
 
 
 class Unpaid(Exception):
@@ -199,6 +214,28 @@ def said(job: Job, run: loop.Run, channel: material.Channel) -> dict[str, Any]:
             "calls": [without_words(r) for r in kept_rows(job.answers)]}
 
 
+def apart(job: Job) -> Path:
+    """Where what a run set aside stays: beside the kept answers, and counted with them."""
+    return plan.ANSWERS / "set_aside" / job.answers.name
+
+
+def set_aside(job: Job) -> int:
+    """§8's amendment: a run goes back to its first call refused for lack of credit. Says how
+    many kept rows left the run's file. They are written apart before they leave it."""
+    rows = kept_rows(job.answers)
+    at = next((i for i, r in enumerate(rows) if refused_for_credit(r["failure"])), None)
+    if at is None:
+        return 0
+    lines, to = job.answers.read_text().splitlines(keepends=True), apart(job)
+    gone = "".join([lines[0], *lines[1 + at:]])
+    if to.exists() and to.read_text() != gone:
+        refuse("a run sets answers aside twice", f"look at {to.parent} first")
+    to.parent.mkdir(parents=True, exist_ok=True)
+    to.write_text(gone)
+    job.answers.write_text("".join(lines[:1 + at]))
+    return len(rows) - at
+
+
 def one_run(job: Job, live: Any = None) -> dict[str, Any]:
     """Its record: numbers and digests, and no word of the list or of the model."""
     t0 = time.monotonic()
@@ -258,7 +295,11 @@ def a_command(session: str, checks: gates.Checks) -> int:
     target, jobs, started = plan.SESSIONS[session], jobs_of(session), now()
     print(f"\n{plan.PLAN} · stage B · {session}: {len(jobs)} runs, {plan.AT_A_TIME} at a time, "
           f"with {plan.MODEL} on {plan.PROVIDER_NAME}")
-    print(f"  spent so far, by §1's rates: ${float(spent()):.4f}\n")
+    print(f"  spent so far, by §1's rates: ${float(spent()):.4f}")
+    gone = [n for n in map(set_aside, jobs) if n]
+    if gone:
+        print(f"  {sum(gone)} kept rows of {len(gone)} runs set aside, by §8's amendment")
+    print(flush=True)
     done, stop = run_all(jobs)
     if stop or len(done) != len(jobs):
         sys.exit(f"\nSTOPPED: {stop or 'a run did not finish'}.\n  {len(done)} of {len(jobs)} "
@@ -269,7 +310,9 @@ def a_command(session: str, checks: gates.Checks) -> int:
               "notices": jobs[0].most, "asks": plan.ASKS, "all": plan.ALL, "since": plan.SINCE,
               "window": plan.WINDOW, "started_at": started, "ended_at": now(),
               "texts": texts.digest(), "gates": checks.summary(),
-              "runs": [done[i] for i in range(len(jobs))]}
+              "runs": [done[i] for i in range(len(jobs))],
+              "set_aside": [{"case": j.case, "calls": [without_words(r) for r in kept_rows(apart(j))]}
+                            for j in jobs if apart(j).exists()]}
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(record, indent=1, default=str) + "\n")
     print(f"\n-> {target}\n  {describe()}")
