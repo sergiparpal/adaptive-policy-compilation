@@ -82,7 +82,7 @@ nothing can fall between a hold and a refutation.
 | **OM-f** | **The flag carries to lists it was not read on.** | of the flagged lists, those where `reference` less `climbs` is 1/20 or more | **≥ 1/2** | **< 1/2** |
 | **OM-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §9's readings | — | — |
 
-**Signed by Sergi: ______ (date: ______)**
+**Signed by Sergi: Sergi Parpal (date: 2026-12-31)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when leaving out one
 list would turn it.
