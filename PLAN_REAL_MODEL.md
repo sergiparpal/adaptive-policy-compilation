@@ -597,6 +597,41 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_model.run --session
   record alone through the pre-commit hook, with a message that shows no more than rule C
   allows. It never overwrites a record, never pushes before Sergi asks, and never merges.
 
+> **[AMENDED 2026-12-31 — drafted by Claude after the session's first launch, with 30 of its 33
+> runs finished and before anyone had read an outcome. One change to how a call refused for
+> lack of credit is recorded.]**
+>
+> **What happened.** From about 11:33 UTC the account had no credit left, and OpenRouter began to
+> refuse calls with HTTP 402. The session stopped at 11:51. The 30 finished runs hold no failed
+> call. The other three, the 24th, the 29th and the 32nd in this section's order, went on for a
+> while, because some of their calls still came back. Between them they kept 11 calls as failed,
+> each refused on its three attempts, and 29 answers given after the first of those.
+>
+> **What the text as signed does with that.** It stops a run at five failed calls in a row, and
+> keeps a call that failed among others as one the model did not answer. So 11 notices would
+> count as unanswered by a model that never saw them.
+>
+> **The change.**
+> - **A call refused for lack of credit on its last attempt is an outage, never an answer.** Its
+>   run stops there, at the first one. Nothing of the call is kept, and the same command resumes
+>   there.
+> - **The three runs go back to their first such call.** What they kept from it on, the 11
+>   refusals and the 29 answers, is set aside in a folder of its own beside the kept answers, and
+>   is asked again. The 29 were given on lists that lacked what the refused calls would have
+>   written.
+> - **What was set aside stays counted.** It cost $0.05 at §1's rates, which the ceiling goes on
+>   counting. The session's record holds those calls apart from the runs, under rule F, and no
+>   row reads them.
+>
+> **What does not move**: the lists, the texts, the check, the asks, the rows, their lines, the
+> pin and the ceiling. No finished run is asked anything again. The code's digest moves with this
+> change, so the session's differs from the smoke run's.
+>
+> **The gate now asks for two signatures**, §0's and this one. Until this line is filled in,
+> every writer of the plan refuses.
+
+**Signed by Sergi: ______ (date: ______)**
+
 ---
 
 ## 9. Scoring (free)
