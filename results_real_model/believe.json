@@ -1,14 +1,14 @@
 {
  "_env": {
-  "recorded_at": "2026-12-31T15:21:12Z",
+  "recorded_at": "2026-12-31T15:26:35Z",
   "python": "3.12.3",
   "openai": null,
   "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
   "pythonhashseed": "0",
-  "git_commit": "2fca3f16bf298c977ed18452d65a5ad6b1b9100b",
+  "git_commit": "b7ef16be1249c4f3e23fde659bab4eccb76a943e",
   "git_dirty": true,
   "code_dirty": false,
-  "code_digest": "0a0bba259c303370",
+  "code_digest": "785e2a0f96d82273",
   "coverage": 0.5,
   "draw": 0,
   "window": 500,
@@ -352,6 +352,50 @@
     "decimal": 0.017333
    }
   },
+  "the_widest_at_every_notice": {
+   "the widest, at every notice": {
+    "over_line": {
+     "median": {
+      "exact": "-1453/350168",
+      "decimal": -0.004149
+     },
+     "above": 7,
+     "below": 12,
+     "arrivals": -600
+    },
+    "over_climbs": {
+     "median": {
+      "exact": "31/3000",
+      "decimal": 0.010333
+     },
+     "above": 15,
+     "below": 6,
+     "arrivals": 495
+    },
+    "above_every_free_arm": 7
+   },
+   "model": {
+    "over_line": {
+     "median": {
+      "exact": "1/375",
+      "decimal": 0.002667
+     },
+     "above": 12,
+     "below": 9,
+     "arrivals": -4
+    },
+    "over_climbs": {
+     "median": {
+      "exact": "13/750",
+      "decimal": 0.017333
+     },
+     "above": 18,
+     "below": 4,
+     "arrivals": 1091
+    },
+    "above_every_free_arm": 10
+   }
+  },
   "by_list": {
    "modelcontextprotocol/modelcontextprotocol": {
     "notices": 15,
@@ -502,7 +546,8 @@
     "model": 515,
     "reference": 531,
     "line, or the widest": 503,
-    "line, or the move": 512
+    "line, or the move": 512,
+    "the widest, at every notice": 505
    },
    "asked": [
     [192,1,0,0,0,0,12,0,18,0,0,1,0,0,0,16,0,16],
@@ -536,7 +581,8 @@
     "model": 1437,
     "reference": 1465,
     "line, or the widest": 1437,
-    "line, or the move": 1430
+    "line, or the move": 1430,
+    "the widest, at every notice": 1443
    },
    "asked": [
     [501,1,0,1,1,0,1,1,1,1,1,1,0,1,1,2,2,2],
@@ -587,7 +633,8 @@
     "model": 1370,
     "reference": 1433,
     "line, or the widest": 1332,
-    "line, or the move": 1342
+    "line, or the move": 1342,
+    "the widest, at every notice": 1324
    },
    "asked": [
     [500,1,1,1,0,5,911,1403,1403,0,1,1,0,0,0,2,3,3],
@@ -665,7 +712,8 @@
     "model": 859,
     "reference": 1236,
     "line, or the widest": 993,
-    "line, or the move": 983
+    "line, or the move": 983,
+    "the widest, at every notice": 775
    },
    "asked": [
     [515,1,1,1,1,5,308,308,1,0,0,0,0,0,0,0,0,0],
@@ -834,7 +882,8 @@
     "model": 165,
     "reference": 230,
     "line, or the widest": 223,
-    "line, or the move": 223
+    "line, or the move": 223,
+    "the widest, at every notice": 145
    },
    "asked": [
     [94,1,1,1,0,54,26,1207,26,0,1,0,0,0,0,0,2,0],
@@ -901,7 +950,8 @@
     "model": 1440,
     "reference": 1495,
     "line, or the widest": 1469,
-    "line, or the move": 1469
+    "line, or the move": 1469,
+    "the widest, at every notice": 1458
    },
    "asked": [
     [503,1,1,1,0,41,286,326,471,0,0,1,0,0,0,20,20,33],
@@ -949,7 +999,8 @@
     "model": 1181,
     "reference": 1256,
     "line, or the widest": 1142,
-    "line, or the move": 1143
+    "line, or the move": 1143,
+    "the widest, at every notice": 1163
    },
    "asked": [
     [502,1,1,1,0,1,5,63,40,1,0,0,1,1,0,0,-2,0],
@@ -1110,7 +1161,8 @@
     "model": 1489,
     "reference": 1500,
     "line, or the widest": 1433,
-    "line, or the move": 1433
+    "line, or the move": 1433,
+    "the widest, at every notice": 1433
    },
    "asked": [
     [512,1,1,1,0,38,17,93,93,0,0,0,0,0,0,1,-78,-78],
@@ -1138,7 +1190,8 @@
     "model": 654,
     "reference": 686,
     "line, or the widest": 637,
-    "line, or the move": 649
+    "line, or the move": 649,
+    "the widest, at every notice": 646
    },
    "asked": [
     [297,1,1,1,1,1,26,26,26,1,1,1,1,1,0,0,0,0],
@@ -1219,7 +1272,8 @@
     "model": 1216,
     "reference": 1305,
     "line, or the widest": 1236,
-    "line, or the move": 1242
+    "line, or the move": 1242,
+    "the widest, at every notice": 1236
    },
    "asked": [
     [562,1,1,0,0,167,23,4251,23,1,0,1,1,1,0,1,-268,1],
@@ -1298,7 +1352,8 @@
     "model": 1384,
     "reference": 1472,
     "line, or the widest": 1443,
-    "line, or the move": 1437
+    "line, or the move": 1437,
+    "the widest, at every notice": 1384
    },
    "asked": [
     [513,1,1,1,0,3,22,753,22,0,0,0,0,0,1,0,1,0],
@@ -1362,7 +1417,8 @@
     "model": 883,
     "reference": 1328,
     "line, or the widest": 968,
-    "line, or the move": 943
+    "line, or the move": 943,
+    "the widest, at every notice": 680
    },
    "asked": [
     [500,1,1,1,1,0,17,17,17,1,1,1,1,0,0,4,4,4],
@@ -1531,7 +1587,8 @@
     "model": 1432,
     "reference": 1461,
     "line, or the widest": 1431,
-    "line, or the move": 1431
+    "line, or the move": 1431,
+    "the widest, at every notice": 1447
    },
    "asked": [
     [501,1,1,1,1,2,9,9,9,1,1,1,0,1,0,2,2,2],
@@ -1585,7 +1642,8 @@
     "model": 192,
     "reference": 207,
     "line, or the widest": 207,
-    "line, or the move": 207
+    "line, or the move": 207,
+    "the widest, at every notice": 207
    },
    "asked": [
     [86,1,1,1,0,2,1,111,111,0,0,0,0,1,0,0,7,7],
@@ -1611,7 +1669,8 @@
     "model": 1401,
     "reference": 1434,
     "line, or the widest": 1390,
-    "line, or the move": 1384
+    "line, or the move": 1384,
+    "the widest, at every notice": 1398
    },
    "asked": [
     [532,1,0,0,0,0,54,0,54,1,0,1,1,1,0,2,0,2],
@@ -1675,7 +1734,8 @@
     "model": 1453,
     "reference": 1479,
     "line, or the widest": 1457,
-    "line, or the move": 1450
+    "line, or the move": 1450,
+    "the widest, at every notice": 1443
    },
    "asked": [
     [537,1,1,1,0,56,55,76,1,0,0,1,0,1,1,-30,-33,3],
@@ -1714,7 +1774,8 @@
     "model": 1440,
     "reference": 1480,
     "line, or the widest": 1399,
-    "line, or the move": 1406
+    "line, or the move": 1406,
+    "the widest, at every notice": 1406
    },
    "asked": [
     [522,1,1,0,0,75,2,1289,35,1,0,0,0,0,0,6,-29,-3],
@@ -1767,7 +1828,8 @@
     "model": 525,
     "reference": 538,
     "line, or the widest": 535,
-    "line, or the move": 525
+    "line, or the move": 525,
+    "the widest, at every notice": 535
    },
    "asked": [
     [196,1,0,1,1,1,1,1,1,1,1,1,1,1,1,5,5,5],
@@ -1800,7 +1862,8 @@
     "model": 122,
     "reference": 145,
     "line, or the widest": 122,
-    "line, or the move": 138
+    "line, or the move": 138,
+    "the widest, at every notice": 98
    },
    "asked": [
     [61,1,1,1,0,2,61,623,623,0,1,1,0,0,0,0,1,1],
@@ -1839,7 +1902,8 @@
     "model": 1373,
     "reference": 1438,
     "line, or the widest": 1344,
-    "line, or the move": 1332
+    "line, or the move": 1332,
+    "the widest, at every notice": 1283
    },
    "asked": [
     [517,1,1,0,0,119,34,358,358,0,0,0,0,0,0,1,-99,-99],
@@ -1923,7 +1987,8 @@
     "model": 1329,
     "reference": 1493,
     "line, or the widest": 1260,
-    "line, or the move": 1217
+    "line, or the move": 1217,
+    "the widest, at every notice": 1261
    },
    "asked": [
     [502,1,1,1,0,54,1430,1454,1454,0,0,0,0,0,0,70,70,70],
@@ -2016,7 +2081,8 @@
     "model": 1341,
     "reference": 1420,
     "line, or the widest": 1289,
-    "line, or the move": 1284
+    "line, or the move": 1284,
+    "the widest, at every notice": 1335
    },
    "asked": [
     [506,1,1,1,0,0,1,81,1,1,0,1,0,1,1,0,10,0],
@@ -2394,6 +2460,50 @@
      "decimal": 0.005333
     }
    },
+   "the_widest_at_every_notice": {
+    "the widest, at every notice": {
+     "over_line": {
+      "median": {
+       "exact": "1/750",
+       "decimal": 0.001333
+      },
+      "above": 6,
+      "below": 5,
+      "arrivals": -505
+     },
+     "over_climbs": {
+      "median": {
+       "exact": "-1/183",
+       "decimal": -0.005464
+      },
+      "above": 5,
+      "below": 6,
+      "arrivals": -46
+     },
+     "above_every_free_arm": 3
+    },
+    "model": {
+     "over_line": {
+      "median": {
+       "exact": "-1/500",
+       "decimal": -0.002
+      },
+      "above": 4,
+      "below": 6,
+      "arrivals": -227
+     },
+     "over_climbs": {
+      "median": {
+       "exact": "2/375",
+       "decimal": 0.005333
+      },
+      "above": 6,
+      "below": 5,
+      "arrivals": 232
+     },
+     "above_every_free_arm": 0
+    }
+   },
    "by_list": {
     "raycast/extensions": {
      "notices": 150,
@@ -2478,7 +2588,8 @@
      "model": 1049,
      "reference": 1065,
      "line, or the widest": 1062,
-     "line, or the move": 1052
+     "line, or the move": 1052,
+     "the widest, at every notice": 1054
     },
     "asked": [
      [503,1,0,0,0,0,41,0,41,1,0,1,1,1,0,1,0,1],
@@ -2647,7 +2758,8 @@
      "model": 258,
      "reference": 278,
      "line, or the widest": 253,
-     "line, or the move": 248
+     "line, or the move": 248,
+     "the widest, at every notice": 260
     },
     "asked": [
      [146,1,1,1,1,27,60,60,1,0,0,1,0,0,1,-13,-13,12],
@@ -2683,7 +2795,8 @@
      "model": 1189,
      "reference": 1198,
      "line, or the widest": 1183,
-     "line, or the move": 1182
+     "line, or the move": 1182,
+     "the widest, at every notice": 923
     },
     "asked": [
      [411,1,1,1,1,-8,840,840,1,0,0,0,0,0,0,146,146,0],
@@ -2717,7 +2830,8 @@
      "model": 188,
      "reference": 205,
      "line, or the widest": 190,
-     "line, or the move": 190
+     "line, or the move": 190,
+     "the widest, at every notice": 189
     },
     "asked": [
      [78,1,1,1,0,2,239,296,296,0,1,1,0,0,0,2,2,2],
@@ -2747,7 +2861,8 @@
      "model": 1299,
      "reference": 1471,
      "line, or the widest": 1361,
-     "line, or the move": 1362
+     "line, or the move": 1362,
+     "the widest, at every notice": 1304
     },
     "asked": [
      [511,1,1,1,1,3,32,32,7,1,1,0,0,0,0,1,1,0],
@@ -2857,7 +2972,8 @@
      "model": 1435,
      "reference": 1472,
      "line, or the widest": 1463,
-     "line, or the move": 1457
+     "line, or the move": 1457,
+     "the widest, at every notice": 1463
     },
     "asked": [
      [553,1,0,0,0,0,2054,0,2054,1,0,1,0,0,0,1,0,1],
@@ -2909,7 +3025,8 @@
      "model": 1285,
      "reference": 1438,
      "line, or the widest": 1398,
-     "line, or the move": 1398
+     "line, or the move": 1398,
+     "the widest, at every notice": 1184
     },
     "asked": [
      [552,1,1,1,0,2,6,67,6,0,1,0,0,0,0,1,2,1],
@@ -3033,7 +3150,8 @@
      "model": 266,
      "reference": 305,
      "line, or the widest": 270,
-     "line, or the move": 266
+     "line, or the move": 266,
+     "the widest, at every notice": 271
     },
     "asked": [
      [123,1,0,1,1,3,1,1,1,1,1,1,0,1,1,1,1,1],
@@ -3107,7 +3225,8 @@
      "model": 254,
      "reference": 278,
      "line, or the widest": 237,
-     "line, or the move": 238
+     "line, or the move": 238,
+     "the widest, at every notice": 249
     },
     "asked": [
      [95,1,1,1,0,31,53,895,1,1,0,0,1,0,0,12,-19,0],
@@ -3140,7 +3259,8 @@
      "model": 484,
      "reference": 590,
      "line, or the widest": 528,
-     "line, or the move": 552
+     "line, or the move": 552,
+     "the widest, at every notice": 559
     },
     "asked": [
      [227,1,1,1,1,1,2,2,1,0,0,0,0,0,0,1,1,1],
@@ -3235,7 +3355,8 @@
      "model": 310,
      "reference": 341,
      "line, or the widest": 298,
-     "line, or the move": 303
+     "line, or the move": 303,
+     "the widest, at every notice": 283
     },
     "asked": [
      [208,1,1,0,0,161,9,1254,53,0,0,0,0,0,0,0,41,0],
