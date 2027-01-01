@@ -1039,8 +1039,193 @@ The last row is read against the one over it, and the others against the first.
    rate is made up.
 2. **Whether another question is better.** One that asks how far what they took reaches, and not about a
    file, was not read.
+   **[NOTE 2027-01-01, later]** It is read in the next section. One reply of that kind is worth about one
+   question about a file.
 3. **What a program made for each question would do.** This one was written for the plain one, and a yes
    about the line says more than it makes of it.
 4. **What should count as right where nobody owns the file.**
 5. **Whether these lists say anything of others.** They were flagged for how much they moved, and five
+   readings and two stages have now read them.
+
+## How far what they took reaches — POST-RUN
+
+**Opened at Sergi's word on 2027-01-01, after the three readings above**, all of them about a second
+file. Whoever took a part of a repository could say instead up to which folder they took it, which is
+one reply and not three. This asks no model, spends nothing, moves no signed row and is no calibration
+event.
+
+**One reply about how far is worth about one question about a file, and not three.** On the same lists,
+with a program that gives the owner the folder it is told:
+- **The right answer is a folder above the file, or the file alone, at 66 notices in 100.** At the
+  rest the line people wrote is a pattern of another kind, or a folder with a part that no answer
+  can leave out.
+- **Over whole lists it ends above every free rule on 12 of 22**, and three questions do on 16. It ends
+  level with those or above them on 7.
+- **Ask for what is mostly theirs, and not for what is theirs whole.** The strict reply is exactly right
+  more often and is worth less. It stops at the first exception, and the rest comes back as more notices.
+- **A step too far costs more than a step short**, and asking about two files of that last step mends it.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.reach`, on 2027-01-01, from `ee68348` with
+its code clean. It takes three quarters of a minute.
+- **`ee68348` carries the reading and its expectation**, committed before anybody had seen what a folder
+  gives on any of the 22 lists. The four largest had been timed, and only the seconds were printed.
+  `6c1737d` carries the record, as it came out.
+- **The development set** is the last two readings' ten lists, with 446 notices. The question, the
+  program and the twelve clauses were written on them, and all twelve held there. **They read the other
+  22, with 1,194.** The expectation says what of them had been seen: how they end with the free rules and
+  with questions about a file, and that no single pattern says the right answer at 319 notices.
+- **The record is [`reach.json`](reach.json).** Its three gates passed:
+  - the notices are [`asking.json`](asking.json)'s, and the free rule that answers with the widest folder
+    of one owner is exact at the same ones;
+  - where nobody ever knows how far, the program decides as many right and hears as many notices as that
+    record's free pair, list by list and draw by draw;
+  - the lists and their arrivals are that record's.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
+  `374e6986cc7ef241`.
+- **A second version, written apart, gives the same figures wherever it read.** It asks file by file who
+  owns what, over the second versions of the readings above. It played one run of each of the fifteen arms
+  on each of the 22 lists, 330 in all, and read 1,007 of the 1,194 notices whole, on 20 lists. Of the
+  development lists it read every notice, every run of the arms with no chance in them and one of each of
+  the others. It parts in one thing, which no clause reads: what to call the line, at three notices whose
+  folder holds that file alone, which it calls the file, and at one whose folder had once been a file, which
+  it calls a folder. It is not committed.
+- **It needs the histories and the answers**, which are not in the repository. The clauses come back from
+  the two committed records alone.
+
+### How it is read
+
+- **The reply** is a folder, from the file's own up to the whole repository, or the file alone. It is read
+  off the list in force, and it is the widest folder that meets a measure. Nobody knows what people would
+  mean by *it is ours*, so there are five: wholly theirs, nine files in ten, mostly theirs, which is
+  three in four, half, and a measure drawn anew at each notice from half to nearly all.
+- **The program** writes that folder down, and nothing refuses it. It learns from no list.
+- **Where it looks**, it then asks about one of the files that only the last step up takes from others,
+  and about a second if the first is not theirs. If neither is, it comes back a step.
+- **Reviewers who fail** are read for what is mostly theirs: a step short, a step too far, or *I do not
+  know*, at one notice in ten or in five. They fail at the same notices whatever the arm. Where they do
+  not know, the free pair answers.
+- **What counts as exact** is as above: it gives what the line in force gives that owner, among the
+  files an answer could give.
+
+### The clauses
+
+| clause | what it says | line | development | the 22 lists | |
+|---|---|---|---|---|---|
+| `F1` | the right answer is a folder above the file, or the file alone | 2/3 of the notices | 0.738 | 0.663 | fails |
+| `F2` | the widest that is mostly theirs is exact more often than three questions about a file leave it | more often | 0.628 for 0.545 | 0.496 for 0.556 | fails |
+| `F3` | the widest that is wholly theirs, less often than that | by 1/10 | 0.466 for 0.628 | 0.542 for 0.496 | fails |
+| `F4` | over whole lists, mostly theirs ends above every free rule | 1/2 of the lists | 8 of 10 | 12 of 22 | holds |
+| `F5` | and above one question about a file | 2/3 of the lists | 8 of 10 | 13 of 22 | fails |
+| `F6` | it is not far below three of them, on the typical list | by less than 0.01 | 0.0008 | 0.0053 | holds |
+| `F7` | and ends level with them or above (**the bet**) | 1/2 of the lists | 5 of 10 | 7 of 22 | fails |
+| `F8` | wholly theirs ends below one question about a file | 1/2 of the lists | 6 of 10 | 14 of 22 | holds |
+| `F9` | what they mean by mostly costs little, on the typical list | less than 0.01 | 0.0015 | 0.0001 | holds |
+| `F10` | one in five a step short, it still ends above every free rule | 1/2 of the lists | 8 of 10 | 12 of 22 | holds |
+| `F11` | one in five a step too far costs, on the typical list | 0.01 or more | 0.0180 | 0.0130 | holds |
+| `F12` | and less where the program looks | less than 0.01 | 0 | −0.0024 | holds |
+
+**Seven hold and five fail, the bet among them.** `F7` fails by far, and in each of the three draws read
+alone. `F1` fails by four notices, and would hold without any one of seven lists. `F4` and `F10` hold with one
+list to spare, and each fails in two of the three draws alone. `F10` also fails with one of the five reviewers
+alone, and `F11` with another. No other turns on a list, a draw or a reviewer. In `F12` the same
+replies, looked at, end above those that never go too far.
+
+**What the drafter foresaw.** It trusted `F11`, `F9` and `F4` most, and they hold. It trusted `F7`, `F1`
+and `F5` least, and they fail. Of `F2` and `F3`, which fail too, it had said neither. Its account was
+that people write their lists by folders. On the development lists the line is a folder at 312 of the 427
+notices where there is one. Here it is at 659 of 1,069.
+
+### What a folder can say
+
+At each kind of line, how often the right answer is there to be named, and how often each reply is exactly
+right:
+
+| the line that decides the file holds | notices | it is a folder, or the file | mostly theirs | wholly theirs | one question | three |
+|---|---|---|---|---|---|---|
+| a folder | 659 | 536 | 0.727 | 0.760 | 0.628 | 0.747 |
+| that file alone | 83 | 83 | 0.976 | 1.000 | 0.823 | 0.888 |
+| everything | 170 | 34 | 0.035 | 0.012 | 0.047 | 0.141 |
+| something else | 157 | 14 | 0.089 | 0.089 | 0.229 | 0.429 |
+| no line holds the file | 125 | 125 | 0.096 | 0.376 | 0.099 | 0.059 |
+| **all** | 1,194 | 792 | 0.496 | 0.542 | 0.451 | 0.556 |
+
+- **Where the line is a folder, one reply does nearly what three questions do.** Elsewhere it cannot.
+  Where the line is the whole repository less its exceptions, or a pattern over names, mostly no folder
+  says it. The questions reach some of those answers, for they choose among such patterns too.
+- **The strict reply is exact more often, which the drafter had the other way round.** At the 125 notices
+  where nobody owns the file it stops sooner, and there the file alone is counted right. Where the line
+  is a folder, mostly theirs takes in too much at 139.
+
+| what is named | exact | too little | too much | some of each |
+|---|---|---|---|---|
+| wholly theirs | 647 | 468 | 79 | 0 |
+| nine in ten theirs | 615 | 354 | 186 | 39 |
+| mostly theirs | 592 | 241 | 297 | 64 |
+| half theirs | 530 | 143 | 507 | 14 |
+
+### Over whole lists
+
+After the first quarter, on the 22 lists. The replies are a draw's, counting the notices, and the arrivals
+decided right are of 26,375. The last three rows are `asking.json`'s:
+
+| what is named | over the best free rule, median | above it | beside one question: above · level · below | beside three | replies | decided right |
+|---|---|---|---|---|---|---|
+| mostly theirs | 0.0024 | 12 | 13 · 2 · 7 | 6 · 1 · 15 | 2,363 | 23,757 |
+| wholly theirs | −0.0084 | 8 | 7 · 1 · 14 | 4 · 1 · 17 | 2,938 | 22,981 |
+| nine in ten theirs | −0.0053 | 7 | 10 · 1 · 11 | 4 · 1 · 17 | 2,661 | 23,300 |
+| half theirs | −0.0128 | 8 | 10 · 0 · 12 | 4 · 0 · 18 | 2,686 | 23,509 |
+| by a measure of their own | −0.0015 | 10 | 10 · 1 · 11 | 5 · 1 · 16 | 2,396 | 23,799 |
+| mostly, a step short at 1 in 5 | 0.0003 | 12 | 10 · 0 · 12 | 2 · 0 · 20 | 2,460 | 23,635 |
+| mostly, a step too far at 1 in 5 | −0.0210 | 3 | 4 · 0 · 18 | 1 · 0 · 21 | 2,938 | 23,155 |
+| mostly, not known at 1 in 5 | 0.0011 | 11 | 10 · 0 · 12 | 4 · 0 · 18 | 2,349 | 23,825 |
+| mostly, and it looks | 0.0024 | 12 | 14 · 1 · 7 | 7 · 1 · 14 | 3,029 | 23,826 |
+| a step too far at 1 in 5, and it looks | 0.0039 | 12 | 14 · 1 · 7 | 6 · 1 · 15 | 3,094 | 24,007 |
+| *one question about a file* | 0.0028 | 13 | — | 2 · 1 · 19 | 2,278 | 23,834 |
+| *three* | 0.0118 | 16 | 19 · 1 · 2 | — | 3,021 | 24,430 |
+| *the free pair, told of every error* | 0.0107 | 15 | 16 · 0 · 6 | 10 · 1 · 11 | 2,269 | 24,106 |
+
+- **It buys what one question buys.** It ends above one question on 13 lists, by 0.0043 on the median one,
+  and decides 77 arrivals fewer over them all.
+- **For as many replies, hearing of every error is worth more.** The free pair told of all of them
+  takes 2,269 replies and decides 349 arrivals more. On the median list it is 0.0048 above, and on 9 lists
+  it is below.
+- **Being exact is not being worth more, once again.** The strict reply is exact at 55 notices more and ends
+  777 arrivals below, under the program that hands over the failed line. It gives too little twice as often,
+  and the files it leaves come back: 1,656 notices a draw, and not 1,282.
+- **What they mean by mostly matters less than that they do not mean all.** A measure that changes at each
+  notice costs nothing. Nine in ten already costs 0.0024 on the median list.
+- **Too far is the dear side, and two questions mend it.** One reply in five a step too far costs 1.3
+  points on the median list, and one a step short 0.3. Looked at, the first ends above a reply that
+  never goes too far, on 13 lists and below on 5. It has room to find that they have more. But it takes as
+  many replies as three plain questions, and those decide 423 arrivals more.
+- **Not knowing costs next to nothing**, as with a file: 0.0017 on the median list at one notice in five.
+- **The gap with three questions lies on five lists.** It is over nine points on each, and 610 of the 673
+  arrivals it loses are theirs. On four of them half of the notices or more are at a line that holds
+  everything or is no folder, or at none. On `ydb-platform/ydb` nearly all are at folders, and the reply
+  takes in too much at 13 of 45.
+
+**Read after the clauses, and not foretold: the lists written by folders part from the others.** On the
+12 where three notices in four or more are at a folder's line, or the file's own, it ends level with three questions or
+above on 7, and on the other ten it ends below on all. On the development lists the same cut shows
+nothing: it is 2 of 5 and 3 of 5. It is a lead, and no finding.
+
+### What it says for a plan
+
+- **Ask whose a second file is, and up to three times.** Of what has been read, only asking by the same
+  line decides more, and by next to nothing.
+- **Ask how far only where one reply is all there is**, and then for what is mostly theirs. It is as good as
+  one question about a file, and no better.
+- **Before either, count hearing of more errors.** It is worth more than one reply of any kind tried here.
+- **If a folder is asked for, look at its last step.** Too wide is what costs, and it is easy to tell.
+
+### What the reading does not settle
+
+1. **Whether anybody would name that folder.** The reply is read off the list, which whoever answers may not
+   have in mind. How often they fall short, go too far or do not know is made up.
+2. **What the two questions give together.** On the development lists two questions about files
+   anywhere, after the folder, came out level with three without it, for about as many replies. It was not
+   read here.
+3. **Whether lists written by folders need fewer questions.** The cut above was made after the clauses.
+4. **What should count as right where nobody owns the file**, as above.
+5. **Whether these lists say anything of others.** They were flagged for how much they moved, and six
    readings and two stages have now read them.

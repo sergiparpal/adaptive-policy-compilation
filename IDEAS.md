@@ -274,7 +274,8 @@ reported, written up in `results_real_capable/`. The item it answers is struck i
 others carry a note. **One thing its record left free was read POST-RUN the same day**, whether the
 message those models read holds the answer, **and then what it opened first**, how much a question
 more to the reviewer is worth, **and what is left of that where the reviewer does not know, or errs,
-and whether another way of asking misleads less**. The four items are struck in place too.
+whether another way of asking misleads less, and what it is worth to ask how far it reaches**. The
+five items are struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1112,6 +1113,7 @@ again. The two are right equally often, and mostly at the same notices. What tha
   may often not know, and must seldom be wrong. Its reviewers should be able to say that they do not
   know, and it should band one who errs beside one who never does.
   **[NOTE 2027-01-01, later]** Its question can be the plain one, whose the file is. The next item says why.
+  And up to three of them: one reply about how far it reaches is worth one, as the item on it says.
 - ~~**A question that is not misled.** Where three questions missed an answer that was there, a reply
   had mostly been true for another reason: the second file was that owner's by another line, or had
   been taken back. Asked whether the second file changed hands with the first, the reviewer would not
@@ -1139,9 +1141,14 @@ again. The two are right equally often, and mostly at the same notices. What tha
   of the misleading replies fall there. What was counted right is the file alone. The one trial that kept to
   it did worse over a whole list. Whether the files around it had lost their owner too, and what an arm
   earns by saying so, can be read on the closed lists. Free, POST-RUN.
-- **Asking how far it reaches.** All three questions read so far are about a file. Whoever took a part of a
+- ~~**Asking how far it reaches.** All three questions read so far are about a file. Whoever took a part of a
   repository could say instead up to which folder, which is one reply and not three. What an answer like
-  that is worth, and how often it is a folder at all, can be counted on the closed lists. Free, POST-RUN.
+  that is worth, and how often it is a folder at all, can be counted on the closed lists. Free, POST-RUN.~~
+  **Read POST-RUN on 2027-01-01, and free** (`FINDINGS_REAL_CAPABLE.md`, *How far what they took
+  reaches*). It is a folder at two notices in three, or the file alone. The reply is worth about one
+  question about a file, and hearing of every error is worth more for as many replies. Where people write
+  their lists by folders it came close to three questions, in a cut made after the clauses that the
+  development lists do not show.
 - **What a whole line costs where a part was taken back.** The line's pattern would take files from
   other owners there. If nothing arrives at them it costs nothing, and being exact asks too much of
   an answer. Free, from the histories, POST-RUN.
@@ -1193,6 +1200,12 @@ Lessons it leaves:
   reaches, and a count of them would have cost nothing.
 - **A bet on *fewer than half* should say what half means.** It came out at half exactly, and lost. The gap
   it was about is three ten-thousandths on the typical list, and a count of lists does not say so.
+- **What the development lists are made of decides what is expected of the others.** People wrote ten of
+  them mostly by folders, and a question about folders did well there. The other 22 are written by folders
+  less. A count of what the lines hold reads no result, and could have been made on all before betting.
+- **An answer that is right more often can be worth less, and not for the first time here.** The
+  strict reply stopped short where it missed, and what it left came back as more notices. Say which way a
+  miss goes before reading how often it is one.
 
 ---
 
