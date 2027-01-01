@@ -99,7 +99,7 @@ folder that had one owner. **`pair`** does the first where it can and the second
 | **AK-f** | **It can be left in the place of the rule it takes over from.** | the reviewer who fails: of the 28 lists, those where `asks` decides no less right than `climbs` | **≥ 9/10** | **< 9/10** |
 | **AK-g** | *Reported, not adjudicated.* **What reading the rows needs.** | §8's readings | — | — |
 
-**Signed by Sergi: ______ (date: ____)**
+**Signed by Sergi: Sergi Parpal (date: 2027-01-02)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when leaving out one list
 would turn it.
