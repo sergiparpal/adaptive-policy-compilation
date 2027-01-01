@@ -407,7 +407,8 @@ The five lists where `line` does. The gains are over the arrivals (read after th
 
 - **On the 70 it is there all year**, and most of all at the start, where every program is learning.
 - **They are told apart by the whole year.** Whether the first notices say which they are was not
-  looked at.
+  looked at. **[NOTE 2027-01-01]** It has been since, POST-RUN, in *Whether the lists with room can
+  be told early*, below.
 - **On 25 of the 164 it is ten points or more** (read after the verdicts).
 
 ### What asking at an impasse adds
@@ -493,6 +494,8 @@ with the record.
 1. **Whether a model would get any of the room.** That needs calls, a plan and the reserve.
 2. **How to tell early the lists that leave room.** `PLAN_REAL_DRIFT.md`'s reading did it for lists
    that were already there.
+   **[NOTE 2027-01-01]** Read POST-RUN: the first notices say something of it, and not enough to
+   choose by alone. See *Whether the lists with room can be told early*, below.
 3. **What the first list cost whoever wrote it**, and so whether it is worth writing.
 4. **What a reviewer who errs would do to a list that starts from nothing.** Here every notice is
    right.
@@ -514,6 +517,148 @@ with the record.
 
 ---
 
+## Whether the lists with room can be told early — POST-RUN
+
+**Opened at Sergi's word on 2027-01-01, after the record above.** Item 2 of its *What this does not
+settle* was free on the runs. This reading answers it. It spends nothing, moves no signed row and is
+no calibration event.
+
+**The first notices say something, and less than they seemed to.** With no flag, 52 of the 110 lists
+read here have five points of room over every free program in the rest of the year. Of the 64 lists
+the flag takes, 38 do. Of the 46 it leaves, 14 do too, and the expectation was nine at most. Seven of
+the ten clauses hold, the bet among them, and three fail, all on the lists the flag leaves.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_births.early`, on 2027-01-01, from `ec71383`
+with its code clean, on the branch `real-births-early`.
+- **`ec71383` carries the reading and its expectation**, committed before what any of the 110 lists
+  had heard by any moment, or its room after one, was read. The record was committed alone after it,
+  as `b13b178`.
+- **The lists** are the 164 the rows read. **A third of them, 54 drawn by name, was the development
+  set**: the measures, the flag and the lines of the ten clauses were looked for there. **The clauses
+  read the other 110.** The 29 births the plan had rehearsed on were a second look, and no clause was
+  written on them.
+- **The record is [`early.json`](early.json).** Its four gates passed:
+  - every history is the one `population.json` fixes, and gives back the counts of the runs;
+  - the channel and the decisions give back every run's notices;
+  - over the whole year the room is `BI-h`'s value, and over `line` alone `BI-g`'s, list by list;
+  - the draw gives the same 54 names.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
+  is `f25905a0ca3bd6c9`.
+- **A second count, which shares no code with it**, gives every clause again, and the notices and the
+  room of each of the 164 lists. It is not committed.
+
+### How it is read
+
+- **The room** of a list is `BI-h`'s, over the arrivals after a moment: what `reference` decides
+  right less what each of the seven free programs does, and the least of the seven. A list **has
+  room** where that is five points or more.
+- **What is heard** is counted on `line`'s own run. A **repeat** is a notice whose right owner an
+  earlier notice had already named. Repeats are counted as a share of the arrivals so far, doubled,
+  since half of the wrong ones are reported, and the median over the draws is taken.
+- **The flag** takes a list whose repeats put `line`'s errors at one arrival in ten or more by the
+  end of its first quarter.
+- **The order** a signal gives is the share of the pairs, one list with room and one without, in
+  which the one with room has the higher signal. One half is chance.
+- **The lists have four owners or more**, which is known at the end of the year. A deployment would
+  not know it. With the 12 smaller ones in, the flag takes 65 and 38 of them have room, and 16 of the
+  57 it leaves do.
+
+### The clauses
+
+| clause | what it says | line | the 54 | the 29 births | the 110 | |
+|---|---|---|---|---|---|---|
+| `Q1` | the repeats order the lists | at least 2/3 | 0.739 | 0.703 | 0.678 | holds |
+| `Q2` | the closed reading's flag takes nearly every list | at least 3/4 | 46 of 54 | 24 of 29 | 97 of 110 | holds |
+| `Q3` | few of the lists it leaves have room | at most 1/5 | 2 of 23 | 1 of 14 | 14 of 46 | **fails** |
+| `Q4` | it finds most of the lists with room | at least 3/4 | 14 of 16 | 5 of 6 | 38 of 52 | **fails** |
+| `Q5` | the lists it takes have room (**the bet**) | at least 1/2 | 14 of 31 | 5 of 15 | 38 of 64 | holds |
+| `Q6` | by half the year the order is little better | at most 1/20 more | 0.004 less | 0.108 less | 0.033 more | holds |
+| `Q7` | few of those left at an eighth have room | at most 1/5 | 1 of 22 | 4 of 14 | 15 of 43 | **fails** |
+| `Q8` | the truth of that quarter orders them little better | at most 1/10 more | 0.065 more | 0.014 less | 0.025 more | holds |
+| `Q9` | the length of the first day's list says nothing | 1/3 to 2/3 | 0.487 | 0.453 | 0.483 | holds |
+| `Q10` | they tell the room over `line` alone better | above | 0.801 for 0.739 | 0.784 for 0.703 | 0.823 for 0.678 | holds |
+
+- **`Q5` holds by six lists, and holding says little.** Nearly half of the 110 have room, so as many
+  lists picked by lot would have met that line about one time in three. They would have found 38 or
+  more two times in a thousand. So the flag does tell, and its line asked for too little. The
+  expectation had seen that the base rate was higher here than where the clauses were written, and it
+  was for that reason that the drafter expected it to hold.
+- **`Q4` fails by one list.** `Q3` fails by five, and `Q7` by seven.
+- **`Q1` holds by a hundredth, and on the median of three draws.** No list left out turns it. But a
+  deployment hears one channel, and on each draw alone the order is 0.647, 0.657 and 0.664, under the
+  line.
+- **The drafter's trust was worth little on two of the three that fail.** The spent lists, drawn
+  again with that base rate, had given `Q3` 0.82 or more and `Q4` 0.85 or more, and the drafter had
+  named `Q4` among the three trusted most. `Q7` was the one trusted least.
+
+### What the flag finds, and what it leaves
+
+| at the quarter | lists | with room | median room | with room over `line` alone |
+|---|---|---|---|---|
+| all | 110 | 52 | 4.6 points | 72 |
+| flagged | 64 | 38 | 5.9 points | 55 |
+| left | 46 | 14 | 2.2 points | 17 |
+
+- **The flagged lists hold 0.75 of the room on 0.56 of the arrivals.** Of the 15 lists with ten
+  points or more, 14 are flagged.
+- **The room the flag leaves had mostly not begun.** In 13 of those 14 lists the first quarter itself
+  left less than five points, 1.6 on the median one. In the last quarter 13 of the 14 have five or
+  more. `PLAN_REAL_DRIFT.md`'s reading had found the same on lists that were already there. The
+  drafter's account had said the contrary here, that a young list is set by its first weeks.
+- **What the flag takes by mistake is mostly `line`'s own errors.** Of the 26 flagged lists with no
+  room, 17 leave five points over `line`, and some other free program has them already, `shortest` on
+  8. That is why the repeats tell the room over `line` well and the room over all seven less well.
+- **It is not the channel that hides the rest.** With the truth of the quarter in hand, the room so
+  far orders the lists at 0.703, for the repeats' 0.678.
+
+### When to look
+
+| after | lists | with room | order | flagged | of them with room | left | of them with room |
+|---|---|---|---|---|---|---|---|
+| an eighth | 110 | 51 | 0.645 | 67 | 36 | 43 | 15 |
+| a quarter | 110 | 52 | 0.678 | 64 | 38 | 46 | 14 |
+| half | 110 | 51 | 0.711 | 56 | 35 | 54 | 16 |
+| 100 arrivals | 110 | 55 | 0.696 | 65 | 41 | 45 | 14 |
+| 200 arrivals | 105 | 54 | 0.694 | 68 | 43 | 37 | 11 |
+| 400 arrivals | 80 | 35 | 0.699 | 47 | 26 | 33 | 9 |
+
+- **The first hundred arrivals say as much as a quarter of the year.** On the median list they are a
+  fourteenth of it. Both flags take the same 57 lists, and 8 and 7 more.
+- **At every moment read, more than one in four of the lists this flag leaves have room.** Waiting
+  does not make it safe.
+- **No other signal read does much better.** The notices of the second half of the quarter order the
+  lists at 0.701, and `shortest`'s notices at 0.674. The closed reading's two flags leave 13 and
+  28 lists at the quarter, and 4 and 8 of them have room.
+
+### What it says for a plan
+
+- **A paid plan on young lists can use the flag to save calls, and not to say where there is nothing
+  to earn.** On these 110 it would have paid for 64 lists to find 38 with room, where paying for all
+  finds 52.
+- **It should expect two in five of the lists it takes to have no room**, and say so in §0. That
+  weighs on a row that reads the median list: among the flagged the median room is under a point
+  above the line, for a proposer that never errs.
+- **Its bar is every free program.** The flag is far better at finding where `line` alone falls
+  short, and there another free program is often enough.
+- **If it flags, a hundred arrivals are enough.** That was read beside the clauses, and no clause
+  banded it.
+- **The 164 are spent for such a plan.** The repositories it was counted for were not read.
+
+### What the reading does not settle
+
+1. **What a model would earn on the lists flagged.** Nothing here is a model's.
+2. **Which free program to run on each list.** The room was measured over the best of the seven, and
+   that one was chosen with the rest of the year in hand.
+3. **Whether anything seen before the first notice tells.** Only the length of the first list was
+   read, and it says nothing. Who owns what on that day was not.
+4. **Whether a flag raised again later would find the lists that start late.** Each moment was read
+   alone.
+5. **Why a third of the lists drawn by name was kinder to the flag than the rest.** Of the lists left
+   there 2 of 23 had room, and here 14 of 46. Chance can do that, and so can having chosen the
+   measures there.
+
+---
+
 ## Files
 
 | file | what it is |
@@ -521,14 +666,17 @@ with the record.
 | [`population.json`](population.json) | each history's repository, its first and last commit, its number of changes and four digests: the 190 held-out ones and the 54 rehearsed births, with the counts of each step that chose them |
 | [`runs.json.gz`](runs.json.gz) | each list's first year as numbers, and for every run which arrivals it decided right, how many notices it heard, what it did with them and how its last list does. No path and no owner |
 | [`score.json`](score.json) | the checks, the eight verdicts, the readings of `BI-i`, and what each list brings to each row |
+| [`early.json`](early.json) | the POST-RUN reading: its gates, the ten clauses, its tables, and for each list what was heard by each moment and the room after it, the development third and the rehearsed births beside. No path and no owner |
 | `FINDINGS_REAL_BIRTHS.md` | this record |
 
 The code is `real_births/`: `plan.py`, `fetch.py`, `material.py`, `shortest.py`, `play.py`, `plain.py`,
-`rows.py`, `gates.py` and `score.py`, with `tests/test_real_births.py`. **The histories are not here**:
-the lists, the paths and the names are other people's. `real_births/fetch.py` takes each again by its
-commits, for as long as its repository stands. **The rows reproduce without them**, from `runs.json.gz`.
+`rows.py`, `gates.py` and `score.py`, with `tests/test_real_births.py`, and `early.py`, the POST-RUN
+reading, with `tests/test_real_births_early.py`. **The histories are not here**: the lists, the paths
+and the names are other people's. `real_births/fetch.py` takes each again by its commits, for as long
+as its repository stands. **The rows reproduce without them**, from `runs.json.gz`.
 The readings marked as read after the verdicts were counted from that file by a script that is not
 committed.
 
     python3 -m real_births.score --dry-run          # BI-g1..BI-g3; must pass first
     PYTHONHASHSEED=0 python3 -m real_births.score   # the stage: BI-a to BI-h, the readings of BI-i
+    PYTHONHASHSEED=0 python3 -m real_births.early   # POST-RUN: whether the lists with room can be told early

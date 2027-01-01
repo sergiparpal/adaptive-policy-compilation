@@ -1989,7 +1989,9 @@ Its gate reads that plan and no other, and counts its signature line. **Everythi
 free.** The stage takes an hour and a half on eight processes, nearly all of it a second version
 of the programs. **The histories are not in the repository**: they are other people's, and the
 dry run and the stage need them on disk. `python3 -m real_births.fetch` takes them again by their
-commits. Every row reproduces without them, from the committed runs.
+commits. Every row reproduces without them, from the committed runs. A POST-RUN reading,
+`real_births/early.py`, says whether the lists where a proposer would have something to add can be
+told by the first notices; it is free, takes seconds, and needs the histories too.
 
 ```bash
 python3 -m real_births.score --dry-run          # BI-g1..BI-g3, blocking; writes nothing · two minutes

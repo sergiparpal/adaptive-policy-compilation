@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of December 31, 2026. Rungs 1, 2, 3 and 4 closed; see
+Status as of January 1, 2027. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -266,7 +266,8 @@ two to believe at a notice, the model or the program, and that item is struck in
 **Ownership lists that start from nothing, and what a free program writes, closed the same
 day**: `PLAN_REAL_BIRTHS.md`, nine signed rows, seven held, one refuted and one reported,
 written up in `results_real_births/`. The item it answers is struck in place, and three others
-carry a note.
+carry a note. **One thing its record left free was read POST-RUN on January 1, 2027**, whether the
+lists with room can be told early there, and that item is struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1073,9 +1074,20 @@ the list people wrote and a reference that never errs. What that leaves:
   most, and in `PLAN_REAL_MODEL.md` it got none that a program did not. 83 repositories whose
   list was born since 2025-12-30 were counted for it and not read. Calls, and a plan. The next
   item should come first.
-- **Whether the lists with room can be told early.** They are known here by the whole year. What
+  **[NOTE 2027-01-01]** It has come, and it does not choose the lists well. Such a plan can take
+  every list, or flag them after a hundred arrivals and say in §0 that two in five of those will
+  have nothing for it.
+- ~~**Whether the lists with room can be told early.** They are known here by the whole year. What
   `line` hears in its first notices is in the committed runs, and it says when the program is
-  still learning too, which is when every list looks as if it had room. Free, POST-RUN.
+  still learning too, which is when every list looks as if it had room. Free, POST-RUN.~~ **Read
+  POST-RUN on 2027-01-01, and free** (`FINDINGS_REAL_BIRTHS.md`, *Whether the lists with room can be
+  told early*). A little. Being told twice of the same owner points at lists with room more often
+  than lot would. But almost one in three of the lists it leaves have room too, because theirs had
+  not begun. Where it is wrong the other way, another free program has the room already.
+- **What a list shows before its first notice.** Only the length of the first list was read, and it
+  says nothing of the room. Who owns what on that day, how deep, and who changes those folders, are
+  known before anybody complains. Free, from the histories, POST-RUN; but these lists are spent, and
+  a clause on them would only say where to look.
 - **What the room is made of.** `line` writes files, folders and the whole tree, and people write
   patterns. How much of what the reference adds is a region no folder can say, and how much is an
   owner nobody had named yet, was not counted. The first is a program's to earn, and the second is
@@ -1111,6 +1123,14 @@ Lessons it leaves:
 - **A cut that says where an effect is does not say why a rehearsal missed it.** The room was on the
   lists that change often, and the rehearsed births changed less. Among those births it went the
   other way.
+- **Ask a flag for more than its base rate.** The bet asked that half of the flagged lists have room,
+  and nearly half of all of them did. It held, and as many lists picked by lot would have held it one
+  time in three.
+- **A third drawn by name is still a small set.** The flag left 23 lists there, and 2 had room. On
+  the rest it left 46, and 14 did. Drawing the development set as the held-out one is drawn does not make
+  two lists of 23 a rate.
+- **Read a signal as a deployment would hear it.** The order held by the median of three draws of the
+  channel, and on each draw alone it falls just short.
 - **Give the slow half of a stage its own estimate.** The plan called the stage quick, from the
   rehearsal. The programs took under three minutes, and their second version nearly an hour and a
   half.

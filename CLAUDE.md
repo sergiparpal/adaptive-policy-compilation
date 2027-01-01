@@ -3883,7 +3883,7 @@ exception for that plan alone, and no precedent: hard rule 2 below stands for ev
   an owner's name.**
 - **The reserve is not to be fetched or read.** The repositories whose list was born since
   2025-12-30 were counted and kept for a paid plan. Reading one spends it.
-- **The gate.** Its one writer refuses while the plan carries a blank signature line. The gate
+- **The gate.** Both its writers refuse while the plan carries a blank signature line. The gate
   reads `PLAN_REAL_BIRTHS.md` and no other plan, counts every such line, and takes one without a
   name or a date for blank.
 - **What it calls.** `real_drift/`, `real_model/`, `grown/`, `erring/` and `harness/` are called by
@@ -3894,6 +3894,7 @@ The first command is blocking and writes nothing:
 
     python3 -m real_births.score --dry-run          # BI-g1..BI-g3; must pass first
     PYTHONHASHSEED=0 python3 -m real_births.score   # BI-a to BI-h, the readings of BI-i
+    PYTHONHASHSEED=0 python3 -m real_births.early   # POST-RUN: whether the lists with room can be told early
 
 **A program that costs nothing can start such a list from nothing** (`BI-a` holds), **and it is the
 free control of any loop there, from the first arrival on** (`BI-b` and `BI-c` hold). A plan that
@@ -3916,6 +3917,16 @@ one the bet was close to a coin: a plan should state its bet's odds by the range
 
 **To write the whole list again at each notice adds nothing** (`BI-d` refuted), and gives a much
 shorter list. A refutation of what a program adds should say what else it changes.
+
+**Read POST-RUN, a young list's first notices say a little of whether a proposer would have
+something to add, and not enough to leave it on their word.** Being told twice of the same owner
+points at such lists more often than lot would. Many of those it leaves have room too, and theirs had
+mostly not begun. Where it points wrong, another free program mostly has the room already. A paid
+plan there can flag its lists after the first arrivals to save calls, and should say in §0 how many
+of them it expects to have nothing for it. **And a line should ask for more than the base rate.** The
+bet held at a line that lists picked by lot would have met often enough. **And read a signal as a
+deployment would hear it**: this one held its line by the median of three draws, and by none of them
+alone.
 
 **Its stage was launched by the agent, at Sergi's word**, detached from the agent's harness. The
 signature was committed alone, and the stage ran from that commit. The second playing took nearly
