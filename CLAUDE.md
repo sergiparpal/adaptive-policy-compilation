@@ -3970,6 +3970,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m real_capable.score                   # Stage C, free, from the session
     PYTHONHASHSEED=0 python3 -m real_capable.message                 # POST-RUN: whether the message holds the answer
     PYTHONHASHSEED=0 python3 -m real_capable.asking                  # POST-RUN: what a question more to the reviewer is worth
+    PYTHONHASHSEED=0 python3 -m real_capable.unsure                  # POST-RUN: what is left of it where the reviewer does not know, or errs
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke    # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the session
 
@@ -4014,6 +4015,15 @@ file drawn at random says little. What stops it is a reply that is true for anot
 reviewer who always knows and never errs. **And a question is effort**: one a notice was worth less than
 hearing of more errors, for as many replies. A plan that asks a reviewer more should count every
 reply, set beside it an arm told of more errors, and look there before it pays another model.
+
+**Read POST-RUN, a reviewer who does not know takes little of that away, and one who is wrong takes
+much.** Not knowing up to half of the files still left the questions worth asking on most of the lists. A
+wrong reply now and then took the lead away, and a program that trusts each reply less kept a bare one.
+A wrong yes costs more than a wrong no, and whoever remembers an old list errs mostly by a no. A plan that
+asks a reviewer more should let them say that they do not know, say in §0 how often they may be wrong,
+and band one who errs beside one who never does. **And read the difference between two programs beside
+the clauses that part them**: one clause said that the first loses its lead and another that the second
+keeps it, and the two hardly differed.
 
 **Its runs were launched by the agent, at Sergi's word**, detached from the agent's harness, one launch
 each. The agent committed each record alone through the hook, and pushed nothing. No call failed.

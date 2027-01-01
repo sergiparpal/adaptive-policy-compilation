@@ -273,7 +273,8 @@ January 1, 2027**: `PLAN_REAL_CAPABLE.md`, six signed rows, one held, four refut
 reported, written up in `results_real_capable/`. The item it answers is struck in place, and four
 others carry a note. **One thing its record left free was read POST-RUN the same day**, whether the
 message those models read holds the answer, **and then what it opened first**, how much a question
-more to the reviewer is worth. Both items are struck in place too.
+more to the reviewer is worth, **and what is left of that where the reviewer does not know, or errs**.
+The three items are struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1107,13 +1108,28 @@ again. The two are right equally often, and mostly at the same notices. What tha
   lists one question a notice was worth less than that. Its §0 has to say how often the reviewer
   knows and errs. It needs lists that exist and are moving, so `PLAN_REAL_BIRTHS.md`'s reserve, whose
   lists start from nothing, is not for it. Free, and a plan.
+  **[NOTE 2027-01-01]** How far it can lean on the reviewer has been read since, two items below. They
+  may often not know, and must seldom be wrong. Its reviewers should be able to say that they do not
+  know, and it should band one who errs beside one who never does.
 - **A question that is not misled.** Where three questions missed an answer that was there, a reply
   had mostly been true for another reason: the second file was that owner's by another line, or had
   been taken back. Asked whether the second file changed hands with the first, the reviewer would not
   mislead so. How many questions that one takes can be counted on the closed lists. Free, POST-RUN.
-- **A reviewer who does not know, or errs, at the second file.** `PLAN_ERRING.md` seeded such
+- ~~**A reviewer who does not know, or errs, at the second file.** `PLAN_ERRING.md` seeded such
   reviewers for the loop's nested rules. Here the same could be read over the closed lists: how
-  many *I do not know*, and how many wrong replies, take away what the questions earn. Free, POST-RUN.
+  many *I do not know*, and how many wrong replies, take away what the questions earn. Free, POST-RUN.~~
+  **Read POST-RUN on 2027-01-01, and free** (`FINDINGS_REAL_CAPABLE.md`, *What is left of it where the
+  reviewer does not know, or errs*). Not knowing takes little away, up to half of the files. Wrong replies
+  take it away somewhere about one in ten, and a program that trusts each reply less holds on a
+  little longer. A wrong yes costs more than a wrong no.
+- **How often a person would be wrong there.** Every rate read so far is made up, and the answer
+  decides whether the questions are worth asking. On these lists it could be asked of people who own
+  something, which is no work of this repository. A share could be had from the histories: how often an
+  owner who changes a list has it changed back soon after. That says something of errors on the record
+  and nothing of a reply. Free, and it may not settle it.
+- **A program that doubts a yes more than a no.** Both weigh alike in the closed reading, and the yes
+  was the dearer to have wrong. How much lighter it should weigh can be read on the closed lists, and
+  would have to be read again on others. Free, POST-RUN.
 - **What a whole line costs where a part was taken back.** The line's pattern would take files from
   other owners there. If nothing arrives at them it costs nothing, and being exact asks too much of
   an answer. Free, from the histories, POST-RUN.
@@ -1154,6 +1170,12 @@ Lessons it leaves:
   many replies, it did not.
 - **An expectation should say something of every clause.** It named the clauses it trusted most and
   least, and the one that failed was neither.
+- **Two clauses on either side of a line can sit close together.** One said that a program loses its
+  lead and the other that a second program keeps it. Both held, and the two programs were a thousandth
+  apart on the typical list. Read such a pair's own difference beside them.
+- **Silence and error are two failures, and a protocol chooses between them.** A reviewer who may say
+  *I do not know* costs little. One pressed for a yes or a no turns what they do not know into what
+  costs most.
 
 ---
 

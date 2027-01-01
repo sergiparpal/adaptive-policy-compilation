@@ -671,16 +671,197 @@ After the first quarter, on the 22 lists. The notices and the questions are a dr
 - **The question can be better.** One that asks whether the second file changed hands *with* the first
   would not be misled as this one is. A reviewer may know that less often.
 - **Its §0 has to say who replies**: whether they know, how often they err, and what a question costs
-  them beside a notice.
+  them beside a notice. **[NOTE 2027-01-01]** How often they may fail has been read since, in the next
+  section.
 
 ### What the reading does not settle
 
 1. **Whether anybody could reply so.** Whoever knows that one file changed hands may not know whose
    another is. Here the reply is always there and always right.
 2. **What a wrong reply does.** One that was true for another reason already costs nearly every
-   notice it falls on.
+   notice it falls on. **[NOTE 2027-01-01]** Read since, in the next section.
 3. **How much of the gain is these lists'.** They were flagged for how much they moved in their first
    quarter. On a list that hardly moves there is little to ask about.
 4. **Whether other numbers would do better.** How heavy a free rule's answer starts, how far a
    contradicted one falls and when to stop were chosen among some thirty versions on eleven lists.
 5. **These lists are spent** for whatever comes out of this.
+
+## What is left of it where the reviewer does not know, or errs — POST-RUN
+
+**Opened at Sergi's word on 2027-01-01, after the reading above**, whose reviewer always knew and
+never erred. It asks no model, spends nothing, moves no signed row and is no calibration event.
+
+**Not knowing costs little, and being wrong costs much.** The same three questions a notice are put
+to somebody who may fail at the second file.
+- **Where they do not know half of the files**, and say so, the program still ends above every free
+  rule on 13 of 22 lists. Where they always knew it was 16.
+- **One wrong reply in twenty leaves it on 15, and one in ten takes the lead away**: 10 of 22.
+- **A program that trusts each reply less keeps a lead there, and a bare one**: 13 of 22, by under
+  two thousandths on the typical list.
+- **At one in five neither does.** They end above on 4 and on 5.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.unsure`, on 2027-01-01, from `7f6a267`
+with its code clean.
+- **`7f6a267` carries the reading and its expectation**, committed before any of the 22 lists had been
+  played with a reviewer who fails. `c9701c2` carries the record, as it first came out.
+- **The development set** is ten of the eleven lists of the reading above. `raycast/extensions` is
+  left out for its size. The reviewers, the program that trusts less and the eleven clauses were
+  written on those ten, and all eleven held there. **They read the other 22.** The expectation says what
+  of them had been seen: how they end with a reviewer who knows.
+- **The record is [`unsure.json`](unsure.json).** Its two gates passed:
+  - asked of a reviewer who knows, the program decides as many right, hears as many notices and puts as
+    many questions as [`asking.json`](asking.json) says, in each draw the decisions;
+  - the lists and their arrivals are that record's.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
+  is `e3af1ace8944b150`.
+- **It took five minutes**, and not the one or two its own text says.
+- **A second version, written apart, decides as many right wherever it read.** It walks the list rule by
+  rule, over the second version of the reading above. On the 22 it played 258 runs on the ten smallest
+  lists, one of nearly each arm a list, 342 more on the six smallest, of five arms, and 42 on ten of the
+  twelve others. Some thirty are the same run twice. That is some 610 of the 7,986, on 20 of the 22
+  lists. Where it played the whole of an arm over a list, the notices, the questions and the failures
+  are the record's too. Before the 22 were read it had played 591 on eight development lists. It parted
+  nowhere. It is not committed.
+- **It needs the histories**, which are not in the repository. The clauses come back from the two
+  committed records alone.
+
+### How it is read
+
+- **Only the second file is in doubt.** Who the named file belongs to is always told right, as it is to
+  the free rules.
+- **The reviewers** are made up, each at a rate of files. They do not know, and say so. They err, to
+  either side, to one side only, or at a whole notice at once. They reply by the list as it stood when
+  the year began. Or they know only the files near the named one. Where chance has a part there are five
+  a list and a draw, and a list is read by their mean.
+- **The program is the one above**, with three questions a notice. One that goes unanswered counts, and
+  nothing more is made of it.
+- **The wary program** differs in one number. What a reply contradicts weighs nine times less, and not
+  fifty. Nine is what a reply is worth from somebody who errs one time in ten.
+- **The best free rule** is each list's own, chosen after the fact, as above. `line` is the one that can
+  be chosen beforehand.
+
+### The clauses
+
+| clause | what it says | line | development | the 22 lists | |
+|---|---|---|---|---|---|
+| `R1` | not knowing half of the files, it still ends above every free rule | 1/2 of the lists | 7 of 10 | 13 of 22 | holds |
+| `R2` | at one file in five a wrong reply costs more than none, on the typical list | by 0.01 | 0.0281 | 0.0310 | holds |
+| `R3` | one wrong reply in ten takes the lead away | under 1/2 of the lists | 4 of 10 | 10 of 22 | holds |
+| `R4` | the wary program keeps it there (**the bet**) | 1/2 of the lists | 6 of 10 | 13 of 22 | holds |
+| `R5` | at one in five it does not either | under 1/2 of the lists | 4 of 10 | 5 of 22 | holds |
+| `R6` | being wary costs little where nobody errs, on the typical list | under 0.01 | 0.0008 | 0.0027 | holds |
+| `R7` | at one file in five a wrong yes costs more than a wrong no, there | by 0.01 | 0.0148 | 0.0125 | holds |
+| `R8` | with one wrong in ten the wary program is not below `climbs` | 9/10 of the lists | 10 of 10 | 20 of 22 | holds |
+| `R9` | by the list the year began with, it ends below `line` | 1/2 of the lists | 8 of 10 | 19 of 22 | holds |
+| `R10` | knowing only the named file's own folder is not worth it, over `line` | under 0.01 | 0.0010 | −0.0024 | holds |
+| `R11` | knowing the one above it too is | by 0.01 | 0.0415 | 0.0158 | holds |
+
+**All eleven hold, the bet among them, and none turns on a list.** Three are near their lines. `R3`
+would fail with one list more above, and `R8` with one more below. Two of `R4`'s 13 lists are ahead by
+less than a twentieth of a point, and without them it would be at its line. Read with each of the five
+reviewers alone, `R4` holds with all five, `R1` and `R7` with four, and `R3` and `R8` with three. The other
+six hold with all five.
+
+**What the drafter foresaw.** It expected twelve or thirteen lists for `R4` and seven to ten for `R3`.
+They came out at 13 and 10, the top of both. It gave what one wrong reply in ten costs as the gap
+between two medians, 0.03 for the one program and 0.008 for the wary one. As the median of each
+list's gap it had been 0.0168 and 0.0061 there, and it is 0.0137 and 0.0066 here.
+
+### How much they may err
+
+After the first quarter, on the 22 lists, as medians. *Above it* is how many lists end above their best
+free rule:
+
+| the reviewer | over `line` | over the best free rule | above it | wary: over `line` | over the best free rule | above it |
+|---|---|---|---|---|---|---|
+| always knows | 0.0257 | 0.0118 | 16 | 0.0186 | 0.0121 | 16 |
+| is wrong at 1 in 20 | 0.0219 | 0.0072 | 15 | 0.0158 | 0.0087 | 16 |
+| 1 in 10 | 0.0151 | −0.0023 | 10 | 0.0120 | 0.0017 | 13 |
+| 1 in 5 | −0.0050 | −0.0155 | 4 | 0.0023 | −0.0077 | 5 |
+| 3 in 10 | −0.0273 | −0.0356 | 2 | −0.0076 | −0.0180 | 2 |
+| at 1 notice in 10, every reply | 0.0114 | −0.0018 | 9 | 0.0102 | 0.0038 | 12 |
+
+- **The two programs are closer than `R3` and `R4` make them look.** At one wrong in ten the wary one
+  ends above the other on 13 lists, by under a thousandth on the typical one. At one in five it gains
+  0.0095. Where nobody errs it loses 0.0027. So to doubt the reviewer is worth little until they err
+  often, and by then asking is worth little.
+- **Over `line`, the last rate at which it pays is higher.** The wary program is above `line` on 18 lists
+  at one in ten and on 12 at one in five.
+- **Errors that come together cost the trusting program less** than as many scattered ones, by 0.0038
+  on the typical list. They spoil fewer notices.
+- **Behind the closed plan's check**, at one in five, the wary program ends above the best free rule on
+  10 lists and not on 5. At one in ten the check changes next to nothing. No clause said so, and over all
+  the lists together it decides fewer arrivals right at both rates.
+
+### Which failures cost
+
+The program of the reading above:
+
+| the reviewer | over `line` | over the best free rule | above it |
+|---|---|---|---|
+| does not know 1 in 5 | 0.0209 | 0.0090 | 15 |
+| 1 in 2 | 0.0124 | 0.0052 | 13 |
+| 7 in 10 | 0.0041 | −0.0068 | 9 |
+| 9 in 10 | −0.0059 | −0.0156 | 2 |
+| says no at 1 in 10 | 0.0222 | 0.0084 | 16 |
+| 1 in 5 | 0.0186 | 0.0054 | 14 |
+| 3 in 10 | 0.0144 | 0.0017 | 13 |
+| says yes at 1 in 10 | 0.0163 | −0.0007 | 11 |
+| 1 in 5 | −0.0028 | −0.0109 | 6 |
+| 3 in 10 | −0.0194 | −0.0231 | 3 |
+| replies by the first list at 1 in 5 | 0.0207 | 0.0055 | 14 |
+| always | −0.0968 | −0.1046 | 0 |
+| knows only the file's own folder | −0.0024 | −0.0075 | 6 |
+| and the one above it | 0.0158 | 0.0094 | 15 |
+| and the next | 0.0233 | 0.0117 | 16 |
+
+- **It is the wrong yes that costs** (`R7`). Somebody who always says yes at one file in five is wrong in
+  0.100 of the replies, and who says no, in 0.116. On the typical list the first costs 0.0278, and the other
+  0.0058. A wrong yes makes for a wider answer, which takes files from others.
+- **Whoever remembers an old list errs where it is asked** (`R9`): at 0.877 of the files. The file that
+  parts the answers best lies where the owner has just changed.
+- **But they err by a no.** Counted apart, in the first draw, 3,947 of their 3,963 wrong replies were a
+  no. So where they reply so of one file in five, the program still ends above on 14 lists.
+- **To know what is near is mostly enough** (`R10`, `R11`). Up to the folder above the file's own, over a
+  third of the questions go unanswered, and the program is above on 15 lists. With its own folder alone
+  three in four go unanswered.
+
+### What it costs them
+
+A draw's replies over the 22 lists, counting the notices, and the arrivals decided right, of 26,375:
+
+| arm | replies | asked in vain | decided right |
+|---|---|---|---|
+| `line` | 1,520 | — | 23,286 |
+| the pair, told of every error | 2,269 | — | 24,106 |
+| three questions, always knows | 3,021 | — | 24,430 |
+| does not know half | 2,582 | 1,403 | 23,979 |
+| one wrong in twenty | 3,481 | — | 24,094 |
+| one wrong in ten, wary | 4,108 | — | 23,883 |
+| one wrong in five, wary | 4,599 | — | 23,570 |
+
+**A reviewer who errs is asked more**, because a list that is wrong more often has more notices. **And
+the arm told of every error passes it soon**: with one wrong reply in twenty already, or half of the
+files unknown, it decides as many right or more, for fewer replies. That arm is always told right, and it has
+errors to hear of that somebody has to notice.
+
+### What it says for a plan
+
+- **Let the reviewer say that they do not know.** A program that presses them for a yes or a no buys
+  the dearer failure.
+- **Measure how often they err before anything else.** Under one in twenty the questions pay, at one in
+  ten hardly, and at one in five not. No record of this project says what a person's rate is.
+- **Doubt a yes more than a no.** That was not tried. Here both replies weigh alike.
+- **Ask of files near the named one**, where whoever replies is likelier to know.
+- **The arm told of more errors is the one to beat**, as the reading above said, and it needs a
+  reviewer who errs as well.
+
+### What the reading does not settle
+
+1. **How often anybody errs, or does not know.** Every rate here is made up.
+2. **What happens where the first reply is wrong too.** Who owns the named file is told right throughout.
+   `PLAN_DRIFT.md` and `PLAN_ERRING.md` read such reviewers elsewhere.
+3. **Whether nine is the number.** It is the right one for one rate, and nobody knows theirs. Some
+   fifteen programs had been tried on ten lists.
+4. **Whether these lists say anything of others.** They were flagged for how much they moved, and they
+   have now been read by four readings and two stages.

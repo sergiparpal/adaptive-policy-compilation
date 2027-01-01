@@ -1394,6 +1394,16 @@ third recovers 61% of what full supervision buys, on corpus test.
 > that never errs. One question a notice is worth less than hearing of every error, which costs the
 > reviewer as many replies. The reviewer always knew, and never erred. No signed row moves (the same
 > record, *What a question more to the reviewer is worth*).
+>
+> **[NOTE 2027-01-01, last of the day] Of those questions, a reviewer who does not know takes little
+> away, and one who is wrong takes much.** Read POST-RUN and free, on the same 22 lists, with eleven
+> clauses written on ten others. All eleven hold, the bet among them, three of them near their lines.
+> Three questions a notice end above every free rule on 16 lists where the reviewer always knows, on 13
+> where they do not know half of the files, on 15 with one wrong reply in twenty and on 10 with one in
+> ten. A program that trusts each reply less stays above on 13 there, by 0.0017 on the median list. At
+> one in five neither does. A wrong yes costs more than a wrong no. Only the second file was in doubt, and
+> every rate is made up. No signed row moves (the same record, *What is left of it where the reviewer
+> does not know, or errs*).
 
 ---
 
