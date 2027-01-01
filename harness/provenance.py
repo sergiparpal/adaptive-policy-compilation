@@ -87,8 +87,9 @@ REPO = Path(__file__).resolve().parent.parent
 # `real_lists` 2026-12-30 with PLAN_REAL_LISTS.md's, `real_drift` 2026-12-30
 # with PLAN_REAL_DRIFT.md's, `real_model` 2026-12-31 with
 # PLAN_REAL_MODEL.md's, `real_births` 2026-12-31 with
-# PLAN_REAL_BIRTHS.md's, and `real_capable` 2027-01-01 with
-# PLAN_REAL_CAPABLE.md's.
+# PLAN_REAL_BIRTHS.md's, `real_capable` 2027-01-01 with
+# PLAN_REAL_CAPABLE.md's, and `real_asking` 2027-01-02 with
+# PLAN_REAL_ASKING.md's.
 CODE_ROOTS = ("harness", "rung2", "rung3", "rung4", "sensitivity", "ilp",
               "reuse", "fidelity", "edges", "primacy", "why", "authorship",
               "overlap", "blind", "screen", "bound", "ranking", "students",
@@ -99,7 +100,8 @@ CODE_ROOTS = ("harness", "rung2", "rung3", "rung4", "sensitivity", "ilp",
               "questions", "nested", "erring", "again", "reviewer", "family",
               "handed", "edit", "model_edit", "selfcheck", "drift",
               "model_drift", "grown", "rewrite", "real_lists", "real_drift",
-              "real_model", "real_births", "real_capable", "run_experiment.py")
+              "real_model", "real_births", "real_capable", "real_asking",
+              "run_experiment.py")
 
 DIGEST_CHARS = 16
 
