@@ -4189,7 +4189,8 @@ beat" is above the system's ceiling.
     python3 -m venv .venv
     .venv/bin/pip install -r requirements.txt
 
-Only `openai`, pinned in `requirements.txt` (OpenRouter is OpenAI-compatible). To
+`openai`, pinned in `requirements.txt` (OpenRouter is OpenAI-compatible), and since
+2027-01-01 Anthropic's own SDK, pinned there too, which no record before then used. To
 rebuild the records' environment to the digit, install `requirements.lock.txt`
 instead: it carries the full transitive closure.
 

@@ -334,7 +334,8 @@ class TestThePairwiseRowsKeepThem(unittest.TestCase):
 # 4. No call site goes unrecorded
 # ---------------------------------------------------------------------------
 
-CALLS_THE_API = re.compile(r"chat\.completions\.create\(")
+# OpenAI's way, which OpenRouter takes, and Anthropic's own.
+CALLS_THE_API = re.compile(r"chat\.completions\.create\(|\.messages\.(?:create|stream)\(")
 
 EXEMPT = {
     "harness/proposers.py":
@@ -377,7 +378,8 @@ class TestNoCallSiteGoesUnrecorded(unittest.TestCase):
                                         "manual/ask.py",
                                         "queue_alone/ask.py",
                                         "first_match/ask.py",
-                                        "real_model/run.py"})
+                                        "real_model/run.py",
+                                        "real_capable/claude.py"})
 
     def test_every_exemption_says_why(self):
         for module, why in EXEMPT.items():

@@ -14,7 +14,8 @@
 # providers.
 openai==2.53.0
 
-# Only if you use --provider anthropic. Unpinned on purpose: it has not been
-# used in any recorded run, so there is no version to reproduce. If it ever is
-# used, pin it here before running anything.
-# anthropic>=0.40.0
+# Anthropic's own SDK, pinned on 2027-01-01 for PLAN_REAL_CAPABLE.md, whose one
+# paid stage asks a model of Anthropic's API (real_capable/claude.py). Every record
+# before that plan's was produced without it, and nothing else needs it but rung 1's
+# --provider anthropic, which no recorded run has used.
+anthropic==2.25.0
