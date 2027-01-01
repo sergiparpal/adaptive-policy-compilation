@@ -182,7 +182,7 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
         self.assertEqual(guarded(), marked)
 
     def test_the_guarded_writers_are_the_ones_that_spend(self):
-        """Forty modules, and each of them costs API calls: the rung 1 run,
+        """Forty-one modules, and each of them costs API calls: the rung 1 run,
         the rung 2 runs, the pairwise judgement, `PLAN_REUSE.md`'s Stage B since
         2026-09-29, `PLAN_FIDELITY.md`'s since 2026-10-02,
         `PLAN_AUTHORSHIP.md`'s since 2026-10-05, `PLAN_OVERLAP.md`'s since
@@ -203,8 +203,9 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
         2026-12-10, `PLAN_HANDED.md`'s two since 2026-12-11,
         `PLAN_MODEL_EDIT.md`'s since 2026-12-18, `PLAN_MODEL_DRIFT.md`'s since
         2026-12-28, `PLAN_GROWN.md`'s since 2026-12-29, `PLAN_REWRITE.md`'s
-        since 2026-12-30, and `PLAN_REAL_MODEL.md`'s since 2026-12-31. The last
-        thirty-seven refuse while their plan is unsigned. (Until
+        since 2026-12-30, `PLAN_REAL_MODEL.md`'s since 2026-12-31, and
+        `PLAN_REAL_CAPABLE.md`'s since 2027-01-01. The last
+        thirty-eight refuse while their plan is unsigned. (Until
         2026-12-05 this said twenty-nine and twenty-six, one short since
         `PLAN_DEFAULT.md`'s package added its writer to the set and not to the
         count.)"""
@@ -227,7 +228,8 @@ class TestOnlyWhatCostsMoneyIsGuarded(unittest.TestCase):
                                      "family/ask.py", "handed/run.py",
                                      "handed/ask.py", "model_edit/run.py",
                                      "model_drift/run.py", "grown/run.py",
-                                     "rewrite/ask.py", "real_model/run.py"})
+                                     "rewrite/ask.py", "real_model/run.py",
+                                     "real_capable/ask.py"})
 
     def test_no_free_writer_imports_the_guard(self):
         for module in sorted(writers() - guarded()):

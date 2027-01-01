@@ -31,6 +31,11 @@ try:
 except Exception:                                   # noqa: BLE001
     OPENAI_INSTALADO = None
 
+try:
+    ANTHROPIC_INSTALLED = _version("anthropic")
+except Exception:                                   # noqa: BLE001
+    ANTHROPIC_INSTALLED = None
+
 
 def pins(path: Path) -> dict[str, str]:
     out = {}
@@ -74,6 +79,13 @@ class TestRequirements(unittest.TestCase):
         """If this fails, the live environment is no longer the records':
         either reinstall, or update the pin AND note the change."""
         self.assertEqual(OPENAI_INSTALADO, pins(REQ)["openai"])
+
+    def test_anthropics_sdk_is_the_pinned_one_wherever_it_is(self):
+        """It joined on 2027-01-01, for PLAN_REAL_CAPABLE.md's paid stage alone."""
+        self.assertEqual(pins(LOCK)["anthropic"], pins(REQ)["anthropic"])
+        if ANTHROPIC_INSTALLED is None:
+            self.skipTest("anthropic is not installed here")
+        self.assertEqual(ANTHROPIC_INSTALLED, pins(REQ)["anthropic"])
 
 
 if __name__ == "__main__":

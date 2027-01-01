@@ -147,3 +147,7 @@ results_rewrite/*.partial.jsonl
 # Nothing of either is ever to be written beside its records.
 results_real_model/*.jsonl
 results_real_model/answers/
+# The answers of PLAN_REAL_CAPABLE.md (real_capable/) quote the same lists, and
+# live there too.
+results_real_capable/*.jsonl
+results_real_capable/answers/
