@@ -396,9 +396,14 @@ Nothing read here picks it out better than the widest folder that had one owner,
 508. A program taught to choose on other lists is exact at 476, and the model is at 366.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.message`, on 2027-01-01, from `5c33521`
-with its code clean.
+with its code clean, on the branch of #413. On `main` that commit is `3d68c54`.
 - **`5c33521` carries the reading and its expectation**, committed before it had been run on any of
-  the 22 lists it reads. `07959fc` carries the record, as it first came out. Both are the branch's.
+  the 22 lists it reads. `07959fc`, which is `eb4c694` on `main`, carries the record, as it first came
+  out.
+- **The reading, its record and this section** reached `main` in #413, merged by rebase on
+  2027-01-01 at Sergi's word. GitHub merged it once the first of the two runs of CI on its last head
+  was green. The other was green eleven seconds after the merge. Each pair of commits has the same
+  subject, the same tree and the same `git patch-id --stable`.
 - **The notices are `PLAN_REAL_MODEL.md`'s**, 1,790 on 33 lists, and not this plan's sample alone.
   The message was the same text in both plans. **The development set** is that of *Which of the two
   to believe at a notice*, in [that plan's record](../results_real_model/FINDINGS_REAL_MODEL.md):
@@ -411,7 +416,8 @@ with its code clean.
   - the lists are its 33, and the notices the same;
   - this plan's sample is among them, with right answers of the same size.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
-  is `574fad2411b033fc`.
+  is `574fad2411b033fc`. It is the same at #413's last commit on `main`, `0f5eecc`: no line of code
+  changed between them.
 - **A second version, written apart, gives the same at every notice it read**: 532 of the 1,194, and
   327 of the development set's. It read all of the small lists, and a part of the large ones spread
   over the whole run. It takes the patterns from the text of the message itself and matches them path
