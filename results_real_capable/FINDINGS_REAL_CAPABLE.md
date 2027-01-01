@@ -1066,10 +1066,15 @@ with a program that gives the owner the folder it is told:
 - **A step too far costs more than a step short**, and asking about two files of that last step mends it.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.reach`, on 2027-01-01, from `ee68348` with
-its code clean. It takes three quarters of a minute.
+its code clean, on the branch of #421. On `main` that commit is `1927d24`. It takes three quarters of a
+minute.
 - **`ee68348` carries the reading and its expectation**, committed before anybody had seen what a folder
   gives on any of the 22 lists. The four largest had been timed, and only the seconds were printed.
-  `6c1737d` carries the record, as it came out.
+  `6c1737d`, which is `9a2afbc` on `main`, carries the record, as it came out.
+- **The reading, its record and this section** reached `main` in #421, merged by rebase on
+  2027-01-01 at Sergi's word. GitHub merged it once the first of the two runs of the tests on its last head
+  was green, with the other still running. Each pair of commits has the same subject, the same tree and
+  the same `git patch-id --stable`.
 - **The development set** is the last two readings' ten lists, with 446 notices. The question, the
   program and the twelve clauses were written on them, and all twelve held there. **They read the other
   22, with 1,194.** The expectation says what of them had been seen: how they end with the free rules and
@@ -1081,7 +1086,8 @@ its code clean. It takes three quarters of a minute.
     record's free pair, list by list and draw by draw;
   - the lists and their arrivals are that record's.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
-  `374e6986cc7ef241`.
+  `374e6986cc7ef241`. It is the same at #421's last commit on `main`, `2ee7f4b`: no line of code changed
+  between them.
 - **A second version, written apart, gives the same figures wherever it read.** It asks file by file who
   owns what, over the second versions of the readings above. It played one run of each of the fifteen arms
   on each of the 22 lists, 330 in all, and read 1,007 of the 1,194 notices whole, on 20 lists. Of the
