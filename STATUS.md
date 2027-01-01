@@ -1395,7 +1395,7 @@ third recovers 61% of what full supervision buys, on corpus test.
 > reviewer as many replies. The reviewer always knew, and never erred. No signed row moves (the same
 > record, *What a question more to the reviewer is worth*).
 >
-> **[NOTE 2027-01-01, last of the day] Of those questions, a reviewer who does not know takes little
+> **[NOTE 2027-01-01, after that one] Of those questions, a reviewer who does not know takes little
 > away, and one who is wrong takes much.** Read POST-RUN and free, on the same 22 lists, with eleven
 > clauses written on ten others. All eleven hold, the bet among them, three of them near their lines.
 > Three questions a notice end above every free rule on 16 lists where the reviewer always knows, on 13
@@ -1404,6 +1404,16 @@ third recovers 61% of what full supervision buys, on corpus test.
 > one in five neither does. A wrong yes costs more than a wrong no. Only the second file was in doubt, and
 > every rate is made up. No signed row moves (the same record, *What is left of it where the reviewer
 > does not know, or errs*).
+>
+> **[NOTE 2027-01-01, last of the day] And the plain question is nearly as good as two that were to
+> mislead less.** Read POST-RUN and free, on the same 22 lists, with eleven clauses written on the same ten
+> others. Eight hold and three fail, the bet among them, at its line. Asked whether the second file came to
+> them in the same change of the list as the first, a reviewer misleads as often. Asked whether the same
+> line decides it, the program is exact at 0.581 of the notices after three questions, and not 0.556, and
+> ends above the plain question on 11 lists, level on 8 and below on 3, by 0.0003 on the median one. Where
+> they cannot tell at one file in five, it ends below the plain one on 19. Of the 447 draws in which a
+> misleading reply went with a missed answer, 353 are at notices where nobody owns the file. No
+> signed row moves (the same record, *How the question to the reviewer is put*).
 
 ---
 
