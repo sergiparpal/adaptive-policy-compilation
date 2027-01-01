@@ -529,10 +529,14 @@ the flag takes, 38 do. Of the 46 it leaves, 14 do too, and the expectation was n
 the ten clauses hold, the bet among them, and three fail, all on the lists the flag leaves.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_births.early`, on 2027-01-01, from `ec71383`
-with its code clean, on the branch `real-births-early`.
+with its code clean, on the branch of #409. On `main` that commit is `79e1161`.
 - **`ec71383` carries the reading and its expectation**, committed before what any of the 110 lists
   had heard by any moment, or its room after one, was read. The record was committed alone after it,
-  as `b13b178`.
+  as `b13b178`, which is `171456f` on `main`.
+- **The reading, its record and this section** reached `main` in #409, merged by rebase on 2027-01-01
+  at Sergi's word. GitHub's auto-merge merged it on the first green `ci-complete`, and the other
+  run, on the same head, ended green two minutes later. Each pair of commits has the same subject,
+  the same tree and the same `git patch-id --stable`: the write-up's `5b04b85` is `065b97e`.
 - **The lists** are the 164 the rows read. **A third of them, 54 drawn by name, was the development
   set**: the measures, the flag and the lines of the ten clauses were looked for there. **The clauses
   read the other 110.** The 29 births the plan had rehearsed on were a second look, and no clause was
@@ -543,7 +547,8 @@ with its code clean, on the branch `real-births-early`.
   - over the whole year the room is `BI-h`'s value, and over `line` alone `BI-g`'s, list by list;
   - the draw gives the same 54 names.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
-  is `f25905a0ca3bd6c9`.
+  is `f25905a0ca3bd6c9`. Rebuilt from git's trees, it is the same at each of #409's three commits on
+  `main`, the last of them `065b97e`.
 - **A second count, which shares no code with it**, gives every clause again, and the notices and the
   room of each of the 164 lists. It is not committed.
 
