@@ -1,0 +1,854 @@
+{
+ "_env": {
+  "recorded_at": "2027-01-01T12:03:55Z",
+  "python": "3.12.3",
+  "openai": "2.53.0",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "975fe9c0f9aee0772f603f460669526d2f97e8ac",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "325aa1d8f2686501",
+  "anthropic": "2.25.0"
+ },
+ "stage": "B",
+ "plan": "PLAN_REAL_CAPABLE.md",
+ "session": "smoke",
+ "requests": {
+  "capable": {
+   "model": "claude-sonnet-5-5",
+   "at": "https://api.anthropic.com",
+   "max_tokens": 32000,
+   "thinking": {
+    "type": "adaptive",
+    "display": "summarized"
+   },
+   "output_config": {
+    "effort": "high"
+   }
+  },
+  "again": {
+   "model": "deepseek/deepseek-v4-flash",
+   "provider": {
+    "order": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false
+   },
+   "settings": {
+    "reasoning": {
+     "effort": "high"
+    },
+    "max_tokens": 32000
+   }
+  }
+ },
+ "texts": "48b7f008254b5aeb78288312bc6edfbdb77523a3f0b0ff0402d4dff5fc2bdb74",
+ "notices": "9249d3a8fd083d4b34449c362508d377a51e18210b1a04ce8c6b123c2c93d558",
+ "calls": 2,
+ "order_seed": "order/17/smoke",
+ "at_a_time": 8,
+ "started_at": "2027-01-01T12:02:15+00:00",
+ "ended_at": "2027-01-01T12:03:55+00:00",
+ "resumed": false,
+ "gates": {
+  "CM-g1": {
+   "passes": true,
+   "what": "the suite is green, the closed runs come back and the sample is \u00a77's"
+  },
+  "CM-g2": {
+   "passes": true,
+   "what": "the questions are the closed session's, and the requests are \u00a72.4's"
+  },
+  "CM-g3": {
+   "passes": true,
+   "what": "the scoring gives back the closed reading, twice, and \u00a70's table"
+  },
+  "CM-g4": {
+   "passes": true,
+   "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_CAPABLE.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment."
+  }
+ },
+ "asks": [
+  {
+   "case": "root-project/root",
+   "arrival": 1335,
+   "arm": "again",
+   "position": 0,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "65698fe13a39b6f1",
+     "said": "921ceac7274ee1cadd7e0b8374986c4d7d99607286bd80fc76f2e5f54a69ec8a",
+     "read": true,
+     "reasoned": 25001,
+     "retries": [],
+     "seconds": 29.49,
+     "kept_at": "2027-01-01T12:02:45+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804932-8MhdqhUjQxLz7eAhnEIR",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3226,
+       "completion_tokens": 6474,
+       "reasoning_tokens": 6306,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1059,
+   "arm": "again",
+   "position": 1,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "8e0aea1f7a099acf",
+     "said": "3cb007304afefbd78b6ee5a19c4290cf4a9b8e9a923dc979e4617b1277f5f107",
+     "read": true,
+     "reasoned": 12701,
+     "retries": [],
+     "seconds": 18.47,
+     "kept_at": "2027-01-01T12:02:34+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804932-yIoWxhSq3YIZAU2AwwRl",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 1882,
+       "completion_tokens": 3064,
+       "reasoning_tokens": 3005,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 62,
+   "arm": "capable",
+   "position": 2,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "ffcded3b29ff3fcb",
+     "said": "4b1f9c04c00668dfa22e057b9ca00123401ccb961c0e378936ef8923ab03a1de",
+     "read": true,
+     "reasoned": 446,
+     "retries": [],
+     "seconds": 3.9,
+     "kept_at": "2027-01-01T12:02:20+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfNaGQjj4rBtNf6FNVH",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 2856,
+       "completion_tokens": 356,
+       "reasoning_tokens": 268,
+       "error": null,
+       "request_id": "req_011CibfNZosvokSse2WFvKp2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1634,
+   "arm": "again",
+   "position": 3,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "0af11ff99b611ba8",
+     "said": "8bfb561ef42edcd324ff11c74eff114cef257daafa66c93a3d6dbdf5f013823f",
+     "read": true,
+     "reasoned": 22752,
+     "retries": [],
+     "seconds": 30.17,
+     "kept_at": "2027-01-01T12:02:46+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804932-torIeFShxUR0VCSVkZHo",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 2733,
+       "completion_tokens": 5498,
+       "reasoning_tokens": 5449,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1718,
+   "arm": "again",
+   "position": 4,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "fd22f3c83461ebd2",
+     "said": "7c5a804fa4e60c5d5e00308031bdbb37e875fdda667b5f541a0f2710e46d8555",
+     "read": true,
+     "reasoned": 41633,
+     "retries": [],
+     "seconds": 43.87,
+     "kept_at": "2027-01-01T12:02:59+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804932-uZt0TdSEBdquTVAiebQ6",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4380,
+       "completion_tokens": 9814,
+       "reasoning_tokens": 9740,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 174,
+   "arm": "again",
+   "position": 5,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "8ed028badadcb7ae",
+     "said": "2230c67d3cdba52c85ee96b8ae80ace0cc925388fea2c44f0ed810bc36c5995d",
+     "read": true,
+     "reasoned": 15981,
+     "retries": [],
+     "seconds": 22.47,
+     "kept_at": "2027-01-01T12:02:38+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804932-mLwfzdZsazT7NRTpSkYH",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 2523,
+       "completion_tokens": 4244,
+       "reasoning_tokens": 4159,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1844,
+   "arm": "capable",
+   "position": 6,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "6463371835b31292",
+     "said": "e27ee5a7fdf402deac3bb28e2601ddf76fdec91ac4777c5d3aed4ea1397fd9ca",
+     "read": true,
+     "reasoned": 652,
+     "retries": [],
+     "seconds": 4.11,
+     "kept_at": "2027-01-01T12:02:20+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfNaFvCQ2vq2iLfkasu",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 2672,
+       "completion_tokens": 453,
+       "reasoning_tokens": 325,
+       "error": null,
+       "request_id": "req_011CibfNZo8hhUK4tochKZwE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1024,
+   "arm": "capable",
+   "position": 7,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "72fc3c832cfb3399",
+     "said": "34bcf70f9c1182fbfa828eb934b428e635f885e3625fd7edfe0bc61838d7929d",
+     "read": true,
+     "reasoned": 784,
+     "retries": [],
+     "seconds": 8.39,
+     "kept_at": "2027-01-01T12:02:24+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfNaHAJLHbwS5PdXe8M",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 7805,
+       "completion_tokens": 853,
+       "reasoning_tokens": 761,
+       "error": null,
+       "request_id": "req_011CibfNZosqY8nR5NVCEwcc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1844,
+   "arm": "again",
+   "position": 8,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "6463371835b31292",
+     "said": "ec4b700a82945ebfbffbea9fa64c8629c59e5a9315f38a6382efcaa576f06326",
+     "read": true,
+     "reasoned": 15233,
+     "retries": [],
+     "seconds": 20.52,
+     "kept_at": "2027-01-01T12:02:40+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804935-emhV08Wf1QdTay5o7tFj",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 1906,
+       "completion_tokens": 3593,
+       "reasoning_tokens": 3529,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "modelcontextprotocol/modelcontextprotocol",
+   "arrival": 393,
+   "arm": "again",
+   "position": 9,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "b78c3c26866c92da",
+     "said": "504a1c1b1630629100d414261eed6f7ec1eaa09a3377d1fbf240c1fbb373e2cf",
+     "read": true,
+     "reasoned": 25079,
+     "retries": [],
+     "seconds": 32.85,
+     "kept_at": "2027-01-01T12:02:53+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804936-wdVMXAH6buO4cWmK7Hhc",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 2417,
+       "completion_tokens": 6031,
+       "reasoning_tokens": 5970,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "paradedb/paradedb",
+   "arrival": 545,
+   "arm": "again",
+   "position": 10,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "b3bc797920a344d5",
+     "said": "0b363c1f37afa1e97eef985781610c2ffc91276d8f9e10878194cd35fa474b94",
+     "read": true,
+     "reasoned": 30854,
+     "retries": [],
+     "seconds": 38.31,
+     "kept_at": "2027-01-01T12:03:02+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804940-M6Xa3e5nL3C5fXtPbeTG",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3461,
+       "completion_tokens": 7646,
+       "reasoning_tokens": 7594,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1024,
+   "arm": "again",
+   "position": 11,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "72fc3c832cfb3399",
+     "said": "a714e4c10dd36c911d4d4ed82e98cef3904c33d6afaf7d067c6a87131def5b27",
+     "read": true,
+     "reasoned": 21504,
+     "retries": [],
+     "seconds": 26.87,
+     "kept_at": "2027-01-01T12:03:01+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804950-U5DIzZtEv7qInvvmx1IS",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 6008,
+       "completion_tokens": 5129,
+       "reasoning_tokens": 5063,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 174,
+   "arm": "capable",
+   "position": 12,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "8ed028badadcb7ae",
+     "said": "3ac80a5b277bd99344d0d5ba5260a875789668af63aba29d2f50a5b0ba6f58a7",
+     "read": true,
+     "reasoned": 470,
+     "retries": [],
+     "seconds": 4.4,
+     "kept_at": "2027-01-01T12:02:42+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfQE91AtJMoT6wHj4is",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 3744,
+       "completion_tokens": 335,
+       "reasoning_tokens": 235,
+       "error": null,
+       "request_id": "req_011CibfQDnvEQGDntqGzsfLw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 532,
+   "arm": "again",
+   "position": 13,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "13ae6eeebaad5c20",
+     "said": "e679a9186c26cffe88eb186931384447be0df0aaae235f90e87c4642ed8b8468",
+     "read": true,
+     "reasoned": 22861,
+     "retries": [],
+     "seconds": 28.12,
+     "kept_at": "2027-01-01T12:03:08+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804956-gs2qwdnQlgHAhVwqIetm",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 3690,
+       "completion_tokens": 5516,
+       "reasoning_tokens": 5448,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 62,
+   "arm": "again",
+   "position": 14,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "ffcded3b29ff3fcb",
+     "said": "b8d0ad435fc228b0a83978a304a03531c772f32ac5fe1dd207a8117f3f2c2074",
+     "read": true,
+     "reasoned": 16135,
+     "retries": [],
+     "seconds": 24.37,
+     "kept_at": "2027-01-01T12:03:07+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804958-W4RYtNLl54TQDDshbSKp",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 2045,
+       "completion_tokens": 4039,
+       "reasoning_tokens": 3977,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "cloudflare/workerd",
+   "arrival": 575,
+   "arm": "capable",
+   "position": 15,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "de0f3c25988d29f0",
+     "said": "5fae23eac466de68d5f67e4c34f75581620ea078480ba8cdbf975cf94e435bdb",
+     "read": true,
+     "reasoned": 1807,
+     "retries": [],
+     "seconds": 13.99,
+     "kept_at": "2027-01-01T12:02:59+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfQjsfiFWsCevEybpGi",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 6190,
+       "completion_tokens": 1751,
+       "reasoning_tokens": 1575,
+       "error": null,
+       "request_id": "req_011CibfQjjEZWZBXfoKYGr4f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1335,
+   "arm": "capable",
+   "position": 16,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "65698fe13a39b6f1",
+     "said": "d7ffe9cd0533459f2c17839ae513c755fbeb06e944e78355f6963e7518504574",
+     "read": true,
+     "reasoned": 838,
+     "retries": [],
+     "seconds": 8.78,
+     "kept_at": "2027-01-01T12:02:55+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfQnonHq5WYYDeK5zSn",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 4617,
+       "completion_tokens": 970,
+       "reasoning_tokens": 857,
+       "error": null,
+       "request_id": "req_011CibfQnebvtzg7DVCivV8a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1718,
+   "arm": "capable",
+   "position": 17,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "fd22f3c83461ebd2",
+     "said": "f43912d47f911b43c18f8a2186145f3965d90105b1d3ccad2f717721c09ba11c",
+     "read": true,
+     "reasoned": 513,
+     "retries": [],
+     "seconds": 5.77,
+     "kept_at": "2027-01-01T12:02:58+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfRJ8PTyj41LaTcYQhW",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 6445,
+       "completion_tokens": 615,
+       "reasoning_tokens": 498,
+       "error": null,
+       "request_id": "req_011CibfRHmKG7usx893P63Ln"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1634,
+   "arm": "capable",
+   "position": 18,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "0af11ff99b611ba8",
+     "said": "1367509128487bdecaf36d4defb4f31963b9958bf3f5c8e58b0cafb90dfdea80",
+     "read": true,
+     "reasoned": 564,
+     "retries": [],
+     "seconds": 6.12,
+     "kept_at": "2027-01-01T12:03:01+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfRSBpn4CEQcbDuVcZR",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 3787,
+       "completion_tokens": 630,
+       "reasoning_tokens": 507,
+       "error": null,
+       "request_id": "req_011CibfRS2QMNLTSobGzz8ki"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "modelcontextprotocol/modelcontextprotocol",
+   "arrival": 393,
+   "arm": "capable",
+   "position": 19,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "b78c3c26866c92da",
+     "said": "38bad87d95371861ccbe3ee7a74fb7e5851d849ff977c0f452cdd5720084f539",
+     "read": true,
+     "reasoned": 539,
+     "retries": [],
+     "seconds": 4.81,
+     "kept_at": "2027-01-01T12:03:03+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfRiNQaTkVfG7vHzZd1",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 3378,
+       "completion_tokens": 593,
+       "reasoning_tokens": 499,
+       "error": null,
+       "request_id": "req_011CibfRiCjtULGDCRePGhwu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "paradedb/paradedb",
+   "arrival": 545,
+   "arm": "capable",
+   "position": 20,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "b3bc797920a344d5",
+     "said": "bf64fc3004e8d9da1dcd18ad062be855114c885a44285f03ee9e6a705a9bab62",
+     "read": true,
+     "reasoned": 911,
+     "retries": [],
+     "seconds": 7.07,
+     "kept_at": "2027-01-01T12:03:06+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfRmYQfUQfbHsH4LiwB",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 5141,
+       "completion_tokens": 833,
+       "reasoning_tokens": 727,
+       "error": null,
+       "request_id": "req_011CibfRmPyiUmrns4j1Xomc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1059,
+   "arm": "capable",
+   "position": 21,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "8e0aea1f7a099acf",
+     "said": "89005de8a7a97b9ba95160015811e3688820b0a2a030c6839b0a49b613e9aa08",
+     "read": true,
+     "reasoned": 535,
+     "retries": [],
+     "seconds": 5.02,
+     "kept_at": "2027-01-01T12:03:04+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfRoP33y633jo8qFX1b",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 2869,
+       "completion_tokens": 477,
+       "reasoning_tokens": 365,
+       "error": null,
+       "request_id": "req_011CibfRoEMeZWadguXcVNdx"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "cloudflare/workerd",
+   "arrival": 575,
+   "arm": "again",
+   "position": 22,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "de0f3c25988d29f0",
+     "said": "c8112e9985648ee852e70a4ca19915747074184cf9e4174c8c21843b6313428a",
+     "read": true,
+     "reasoned": 42583,
+     "retries": [],
+     "seconds": 53.81,
+     "kept_at": "2027-01-01T12:03:54+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "gen-1798804977-BHYTzMOO4i19QEe4PRdB",
+       "provider": "DeepInfra",
+       "model": "deepseek/deepseek-v4-flash",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "stop",
+       "prompt_tokens": 4283,
+       "completion_tokens": 9836,
+       "reasoning_tokens": 9748,
+       "error": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 532,
+   "arm": "capable",
+   "position": 23,
+   "calls": [
+    {
+     "call": 0,
+     "asked": "13ae6eeebaad5c20",
+     "said": "7946133157d87bf074272efc6f5a6fd94e27adfc6ae30559b51a718499aed321",
+     "read": true,
+     "reasoned": 910,
+     "retries": [],
+     "seconds": 7.69,
+     "kept_at": "2027-01-01T12:03:09+00:00",
+     "call_attempts": [
+      {
+       "generation_id": "msg_011CibfRuepAoLukLy6PETPR",
+       "provider": "Anthropic",
+       "model": "claude-sonnet-5-5",
+       "system_fingerprint": null,
+       "finish_reason": "stop",
+       "native_finish_reason": "end_turn",
+       "prompt_tokens": 5248,
+       "completion_tokens": 840,
+       "reasoning_tokens": 728,
+       "error": null,
+       "request_id": "req_011CibfRuVtFiijoZ9ZsKv7C"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
