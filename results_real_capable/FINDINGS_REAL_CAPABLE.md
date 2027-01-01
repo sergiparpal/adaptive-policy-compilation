@@ -701,9 +701,14 @@ to somebody who may fail at the second file.
 - **At one in five neither does.** They end above on 4 and on 5.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.unsure`, on 2027-01-01, from `7f6a267`
-with its code clean.
+with its code clean, on the branch of #417. On `main` that commit is `47ff2ae`.
 - **`7f6a267` carries the reading and its expectation**, committed before any of the 22 lists had been
-  played with a reviewer who fails. `c9701c2` carries the record, as it first came out.
+  played with a reviewer who fails. `c9701c2`, which is `c744468` on `main`, carries the record,
+  as it first came out.
+- **The reading, its record and this section** reached `main` in #417, merged by rebase on
+  2027-01-01 at Sergi's word. GitHub merged it once the first of the two runs of CI on its last head
+  was green. The other was green nine seconds after the merge. Each pair of commits has the same
+  subject, the same tree and the same `git patch-id --stable`.
 - **The development set** is ten of the eleven lists of the reading above. `raycast/extensions` is
   left out for its size. The reviewers, the program that trusts less and the eleven clauses were
   written on those ten, and all eleven held there. **They read the other 22.** The expectation says what
@@ -713,7 +718,8 @@ with its code clean.
     many questions as [`asking.json`](asking.json) says, in each draw the decisions;
   - the lists and their arrivals are that record's.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
-  is `e3af1ace8944b150`.
+  is `e3af1ace8944b150`. It is the same at #417's last commit on `main`, `9d22c28`: no line of code
+  changed between them.
 - **It took five minutes**, and not the one or two its own text says.
 - **A second version, written apart, decides as many right wherever it read.** It walks the list rule by
   rule, over the second version of the reading above. On the 22 it played 258 runs on the ten smallest
