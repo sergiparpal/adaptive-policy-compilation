@@ -357,6 +357,9 @@ The plan's §12 declared the first eight before it ran, and nothing here moves t
 with the record.
 
 1. **Another model.** A stronger one may name the right files as often as the lines ask.
+   **[NOTE 2027-01-01] Asked since**, by `PLAN_REAL_CAPABLE.md`, at 237 of these notices, with the same
+   messages. One more capable model is exact as often as this one, and no more
+   ([`FINDINGS_REAL_CAPABLE.md`](../results_real_capable/FINDINGS_REAL_CAPABLE.md)).
 2. **What the model knows of a repository, apart from what it is shown.**
 3. **The lists the flag misses**, about half of those with room.
 4. **A reviewer who errs**, or who hears more or less than half.

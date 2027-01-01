@@ -268,6 +268,10 @@ day**: `PLAN_REAL_BIRTHS.md`, nine signed rows, seven held, one refuted and one 
 written up in `results_real_births/`. The item it answers is struck in place, and three others
 carry a note. **One thing its record left free was read POST-RUN on January 1, 2027**, whether the
 lists with room can be told early there, and that item is struck in place too.
+**The questions of the closed session on ownership lists, asked of a more capable model, closed on
+January 1, 2027**: `PLAN_REAL_CAPABLE.md`, six signed rows, one held, four refuted and one
+reported, written up in `results_real_capable/`. The item it answers is struck in place, and four
+others carry a note.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -278,6 +282,14 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A more capable model at those notices.** January 1, 2027, `PLAN_REAL_CAPABLE.md`, $5.31. It sent
+  237 of the closed session's questions, byte for byte, to Claude Sonnet 5.5 and to the first model
+  again, and played no list.
+  - **It is right as often as the first model**, and mostly at the same notices.
+  - **Two free rules are right more often**, and it seldom says what nothing free says.
+  - **So the lists kept for a paid plan stay unread.**
+
+  What it leaves is in its own section below. `results_real_capable/`.
 - **Ownership lists that start from nothing.** December 31, 2026, `PLAN_REAL_BIRTHS.md`, zero
   calls. It played the first year of 164 lists with programs that start with no list and hear
   of half of their wrong decisions.
@@ -1062,6 +1074,43 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REAL_CAPABLE.md` opens and does not resolve
+
+Closed January 1, 2027, at $5.31. It took 237 notices at which `PLAN_REAL_MODEL.md` had asked its
+model which files change hands, and sent the same messages to a more capable model and to the first
+again. The two are right equally often, and mostly at the same notices. What that leaves:
+
+- **Whether the message holds the answer.** Two models of two makers miss the same notices, as much as
+  one model misses them twice. Either the message does not say what the owner took, or the text
+  asks for too little. At how many notices two different answers fit the same message, the histories
+  and the questions can say in part. Free, POST-RUN. It should come before any other model is paid.
+- **What both say where both miss.** The first model's reasoning is kept whole, and the new one's as a
+  summary, on this machine only. A codebook can publish counts and no sentence. Free, POST-RUN.
+- **Another text, at the same notices.** Both models err narrow, under a text that warns of what a
+  wide answer takes away. One that offers the line that had just failed, or says that a whole line
+  often changes hands, costs the first model some forty cents for as many notices. The 781 that this plan
+  left out can be read to write it on. Calls, and a plan.
+- **The free pair, played whole.** The line where it can answer and its check lets it through, and
+  elsewhere the widest folder. It was right more often than either model, and it was chosen on these
+  lists. Being right more often is not being worth more. Free, on other lists, and a plan.
+- **A model above this one.** They cost four times as much, or are too new for these notices. Nothing
+  here gives a reason to expect more of one, and the item on the message could.
+
+Lessons it leaves:
+
+- **Ask one question before spending what does not come back.** The sample took a quarter of an hour and
+  five dollars, and kept 83 lists unread that the next plan would have used up.
+- **Set two models' agreement beside one model's with itself.** Without the first model asked twice,
+  *they are right at the same notices* would have looked like news of the new one.
+- **A general ranking does not say what a model does at one question.** The one the plan found with both
+  models in it puts the new one well ahead, and it came out level.
+- **Price a new model from its own tokens.** §1 took the first model's length and was more than
+  three times too high. Twelve asks an arm came closer, and a sixth too low.
+- **Two equal counts are worth a check before they are published.** The new model was right at as many
+  notices as the closed answers, in both of the counts the rows read. They were other notices, in part.
+
+---
+
 ## What `PLAN_REAL_BIRTHS.md` opens and does not resolve
 
 Closed December 31, 2026, at zero calls. It played the first year of 164 ownership lists, each
@@ -1077,6 +1126,9 @@ the list people wrote and a reference that never errs. What that leaves:
   **[NOTE 2027-01-01]** It has come, and it does not choose the lists well. Such a plan can take
   every list, or flag them after a hundred arrivals and say in §0 that two in five of those will
   have nothing for it.
+  **[NOTE 2027-01-01, later]** `PLAN_REAL_CAPABLE.md` has since asked whether a more capable model
+  would be worth the reserve, asked as the closed one was. It would not. What comes first now is
+  another way of asking.
 - ~~**Whether the lists with room can be told early.** They are known here by the whole year. What
   `line` hears in its first notices is in the committed runs, and it says when the program is
   still learning too, which is when every list looks as if it had room. Free, POST-RUN.~~ **Read
@@ -1168,9 +1220,13 @@ level. What that leaves:
   away, and three in four of the model's wrong answers were too narrow with nothing too wide.
   Whether another text moves that is a question for one notice asked alone, which costs little,
   before any run. The lists read here are spent for the runs. Calls, and a plan.
-- **A model that is right more often.** The protocol had room: a program that always gives the
+  **[NOTE 2027-01-01]** A more capable model errs narrower still under the same text, in
+  `PLAN_REAL_CAPABLE.md`. So this one is the next to ask.
+- ~~**A model that is right more often.** The protocol had room: a program that always gives the
   right line met every line the model missed. Another model, at the same notices asked alone,
-  would say whether any is near that. Calls, and a plan.
+  would say whether any is near that. Calls, and a plan.~~ **Asked on January 1, 2027, by
+  `PLAN_REAL_CAPABLE.md`**, of one more capable model, at 237 of the notices. It is right as often as
+  the first. *No longer here*, above.
 - **Several notices at once.** One notice shows one file of a change, and an owner who took
   several folders shows as several. `PLAN_MODEL_EDIT.md` asked at every tenth. Calls, and a plan.
 - **What no notice had named yet.** It is the largest part of what the model's lists got wrong
@@ -2114,6 +2170,8 @@ none of its records' lines. What that leaves:
 - **A more capable model.** hy3 is of deepseek's class. *Prior to the four
   rungs* asks for a more capable model with the model as the only variable.
   Calls.
+  **[NOTE 2027-01-01]** One has been asked since, in `PLAN_REAL_CAPABLE.md`, and of none of these
+  three asks: it met questions about ownership lists.
 - **A third family.** Two families that agree are not every family. Calls.
 - **The provider.** hy3's one endpoint is its maker's, so here the family and
   the provider are one variable. Calls, once another provider serves it.
@@ -8139,6 +8197,8 @@ too, in part, by `PLAN_FAMILY.md`: see its item below.
   another family and of the same class, `tencent/hy3`, on three closed asks
   and no loop. The model and its pin were the only variables, and each prompt
   was asked twice. A more capable model is still not asked (its §12, item 1).
+  **[NOTE 2027-01-01] One has since answered one question**, in `PLAN_REAL_CAPABLE.md`, with the same
+  messages and no loop. The comparison this item asks for, over the corpus, is not run.
 - Compiler to ASP (clingo) keeping the same input schema
 - Promotion by directed test-case generation (independent generator)
 - Full cost accounting -> is there an optimal base size?

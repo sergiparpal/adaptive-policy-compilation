@@ -696,6 +696,11 @@ nothing, over the first year of each, and they set what a loop there would have 
 and no more capable one has been asked anything
 ([`FINDINGS_FAMILY.md`](results_family/FINDINGS_FAMILY.md)). The hosted model is not
 deterministic, so the paid runs cannot be repeated, only read again.
+**[NOTE 2027-01-01]** A more capable one has since been asked one question, which files change
+hands with the one named, at notices on ownership lists that people keep. It was right as often as
+the loops' model (`CM-b` refuted,
+[`FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md)). It has written no rule
+in any loop.
 
 **The trigger that works reads the truth.** The loops of §§7 to 9 that heard of their
 errors heard of all or of half, at once and never falsely. No loop that grows its

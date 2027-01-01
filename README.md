@@ -88,6 +88,7 @@ up in four places at once.
 | **OW** · ownership lists whose policy moved for a year, and what follows them at no cost | the 149 `CODEOWNERS` files of `PLAN_REAL_LISTS.md` as they stood a year before, and every change to their repositories since, one file of each played in order, with the right owner named at half of the arrivals the list gets wrong: the old list untouched, one that writes each file down, one that writes its folder, `PLAN_EDIT.md`'s edit carried to paths, the same with `PLAN_DRIFT.md`'s log and window, a folder that climbs as far as its own silence lets it, and a reference told the whole region of the line in force, with no model and no call, to see whether what the edits learned on policies a program drew carries to lists people changed, and how much a free rule leaves for a model — closed 2026-12-30 | [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md) |
 | **OM** · ownership lists that are moving, and what a model adds to the free rules | 145 repositories nobody here had read, of 3,000 to 15,999 stars, one an owner, and of them the 33 whose `CODEOWNERS` was wrong at one arrival in twenty or more in the first quarter of a year, as `PLAN_REAL_DRIFT.md`'s climbing folder was told of it: from the second quarter on, at every notice, `deepseek/deepseek-v4-flash` with reasoning on, pinned to DeepInfra, is shown the file, its new owner and what surrounds it, and says which other files go to that owner, behind a check that reads what the arm had decided in silence, beside a program in its place that hands over the whole line that had just failed, that plan's free arms and its reference, read over the arrivals after the first quarter, to see whether a model that reads names is worth paying for where a list is moving — closed 2026-12-31 | [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md) |
 | **BI** · ownership lists that start from nothing, and what a free program writes | 164 public repositories of 3,000 stars or more, one an organisation, and the first year after each wrote its `CODEOWNERS`, born from 2017 to 2025: every change to the main branch, one file of each played in order against the list in force that day, with the right owner named at half of the arrivals a program gets wrong, for seven programs with no model and no call that start with no list at all, among them `PLAN_REAL_MODEL.md`'s, which hands over the whole rule that had just failed, and one that writes the cheapest list again at every notice, beside the list as it was born, left alone and repaired, and a reference told the whole region of the line in force, to see how far rules written from what goes wrong come to decide what follows, what a first list is worth, and how much is left for a model — closed 2026-12-31 | [`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md) |
+| **CM** · the same notices, asked of a more capable model and of the first again | 237 of the 1,790 questions `PLAN_REAL_MODEL.md`'s session had asked about 29 of its ownership lists, at most ten a list, each resting on a file that changed hands after the new model's training data end, rebuilt from the kept answers and sent again byte for byte to Claude Sonnet 5.5 on Anthropic's own API, reasoning at high effort, and in the same minutes to `deepseek/deepseek-v4-flash` on DeepInfra, beside that model's closed answers and five free rules at the same notices, read for how often each moves exactly the files the list in force would and with no list played, to see whether a better model is worth the lists nobody here has read — closed 2027-01-01 | [`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -1997,6 +1998,33 @@ told by the first notices; it is free, takes seconds, and needs the histories to
 python3 -m real_births.score --dry-run          # BI-g1..BI-g3, blocking; writes nothing · two minutes
 PYTHONHASHSEED=0 python3 -m real_births.score   # BI-a to BI-h, and BI-i
 PYTHONHASHSEED=0 python3 -m real_births.early   # POST-RUN · whether the lists with room can be told from the first notices · seconds
+```
+
+**[`PLAN_REAL_CAPABLE.md`](PLAN_REAL_CAPABLE.md) closed on 2027-01-01**: the same notices, asked of a
+more capable model. Sergi signed §0 on 2027-01-01, before either model had been sent a question by
+it.
+- **What it asked.** Whether a more capable model, given the closed session's messages byte for byte,
+  names exactly the right files more often than the first did.
+- **What it scored.** How often its answer is exact, beside what an arm needs to earn something, beside
+  the first model asked again, and beside two free rules; how often it is where no free rule is; and
+  whether the first model had moved since.
+- **Why.** The next paid plan on ownership lists would use up the last ones nobody here has read. This
+  is the filter before it, and it plays no list.
+
+Its record is
+[`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md).
+Its gate reads that plan and no other, and counts its signature line. **Stage B spent**, of two
+accounts: one arm is asked of Anthropic's own API, through its SDK, and the other of OpenRouter. Its
+records are guarded, and a re-run neither overwrites them nor gives the same answers back. Stages A and
+C are free. **The questions are rebuilt from the closed session's kept answers, so the dry run, the
+sample and the stage run only where those are.** Every row can be counted from `score.json` anywhere.
+
+```bash
+python3 -m real_capable.ask --dry-run                            # CM-g1..CM-g4, blocking; writes nothing · five minutes
+PYTHONHASHSEED=0 python3 -m real_capable.sample                  # Stage A · the notices drawn
+PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke    # Stage B · spends
+PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the session
+PYTHONHASHSEED=0 python3 -m real_capable.score                   # Stage C · CM-a to CM-e, and CM-f
 ```
 
 What each of them should produce is in the record it belongs to; the corrected

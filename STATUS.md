@@ -55,8 +55,9 @@ What is known, as of January 1, 2027. **Not a history** — that is the four
 [`results_rewrite/FINDINGS_REWRITE.md`](results_rewrite/FINDINGS_REWRITE.md),
 [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md),
 [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md),
-[`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md) and
-[`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md),
+[`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md),
+[`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md) and
+[`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -160,7 +161,9 @@ people changed in those ownership lists, and the edits that cost nothing, in
 ownership lists, those whose first quarter says that they are moving, in
 `PLAN_REAL_MODEL.md`**: seven more, closed on 2026-12-31 — plus **the first year of
 other ownership lists, played by free programs that start with no list, in
-`PLAN_REAL_BIRTHS.md`**: nine more, closed on 2026-12-31.
+`PLAN_REAL_BIRTHS.md`**: nine more, closed on 2026-12-31 — plus **237 of the questions
+`PLAN_REAL_MODEL.md` had asked its model, sent again to a more capable one and to the
+first, in `PLAN_REAL_CAPABLE.md`**: six more, closed on 2027-01-01.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -1350,6 +1353,27 @@ third recovers 61% of what full supervision buys, on corpus test.
 > mistake `line` does fall short, and another free program does not. The first hundred arrivals
 > say as much as the quarter. No signed row moves (the same record, *Whether the lists with room
 > can be told early*).
+>
+> **[NOTE 2027-01-01, later] A more capable model is exactly right at a notice as often as the
+> first, and less often than two free rules.** [`PLAN_REAL_CAPABLE.md`](PLAN_REAL_CAPABLE.md)
+> took 237 of the questions `PLAN_REAL_MODEL.md` had asked and sent each again, byte for byte,
+> to Claude Sonnet 5.5 and, beside it, to `deepseek/deepseek-v4-flash`. All rest on a file that
+> changed hands after the day to which the new model had been trained. **An answer is exact when
+> it moves the files the list in force would, and no other:**
+> - **Claude Sonnet 5.5 is exact at 80 of the 237**, for the 138 an arm needs to earn a point
+>   (`CM-a` refuted, the bet).
+> - **The first model is exact at 79** (`CM-b` refuted), and was at 80 in the closed session
+>   (`CM-e` holds).
+> - **A free pair is exact at 105** (`CM-c` refuted): the line that had decided the file, where
+>   its check lets it through, and elsewhere the widest folder that had one owner.
+> - **At the 93 notices where no free rule is exact, the new model is at 7** (`CM-d` refuted).
+> - **The two models are right at the same notices**, 64 of them, as often as the first model
+>   agrees with itself, at 62.
+>
+> So the 83 repositories of `PLAN_REAL_BIRTHS.md`'s reserve are not spent on a model asked in
+> this way. No list was played, both models read one text, written for the first, and each
+> notice was asked once. Everything cost $5.31.
+> [`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md).
 
 ---
 
@@ -1403,7 +1427,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Three hundred and seventy-nine rows have been signed before the figures they name existed. This
+**Three hundred and eighty-five rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1490,7 +1514,8 @@ a count behind it.
 | **OW** · ownership lists whose policy moved for a year, and what follows them at no cost (§0 of `PLAN_REAL_DRIFT.md`) — *bands set on a development set* | 9 | 8 | **4** | 0 | 4 | 1 |
 | **OM** · ownership lists that are moving, and what a model adds to the free rules (§0 of `PLAN_REAL_MODEL.md`) — *one row repeats a POST-RUN clause on new lists* | 7 | 6 | **5** | 0 | 1 | 1 |
 | **BI** · ownership lists that start from nothing, and what a free program writes (§0 of `PLAN_REAL_BIRTHS.md`) — *bands set on a development set*, births that closed plans had spent | 9 | 8 | **1** | 0 | 7 | 1 |
-| **total** | **379** | **320** | **123** | **2** | **195** | **54** |
+| **CM** · the same notices, asked of a more capable model and of the first again (§0 of `PLAN_REAL_CAPABLE.md`) | 6 | 5 | **4** | 0 | 1 | 1 |
+| **total** | **385** | **325** | **127** | **2** | **196** | **55** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1505,7 +1530,7 @@ a count behind it.
 `ED-b`, `ED-d`, `ED-f`, `SC-a`, `SC-b`, `DR-c`, `DR-d`, `DR-e`, `DR-g`,
 `MD-f`, `MD-g`, `GL-a`, `GL-d`, `RW-c`, `RW-e`, `RE-a`, `RE-d`, `RE-e`,
 `RE-f`, `RE-g`, `OW-c`, `OW-e`, `OW-f`, `OW-g`, `OM-a`, `OM-b`, `OM-c`,
-`OM-d`, `OM-e`, `BI-d`.
+`OM-d`, `OM-e`, `BI-d`, `CM-a`, `CM-b`, `CM-c`, `CM-d`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1526,13 +1551,13 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `SC-g`, `DR-a`, `DR-b`, `DR-f`, `DR-h`, `DR-i`, `MD-a`, `MD-b`, `MD-c`,
 `MD-d`, `MD-e`, `GL-b`, `GL-c`, `RW-a`, `RW-b`, `RW-d`, `RE-b`, `RE-c`,
 `RE-h`, `OW-a`, `OW-b`, `OW-d`, `OW-h`, `OM-f`, `BI-a`, `BI-b`, `BI-c`,
-`BI-e`, `BI-f`, `BI-g`, `BI-h`.
+`BI-e`, `BI-f`, `BI-g`, `BI-h`, `CM-e`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
 `RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`, `SC-h`, `DR-j`, `MD-h`, `GL-e`,
-`RW-f`, `RE-i`, `OW-i`, `OM-g`, `BI-i`.
+`RW-f`, `RE-i`, `OW-i`, `OM-g`, `BI-i`, `CM-f`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1573,8 +1598,8 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 123 of 320 = **38.4%**
-refuted; without them, 121 of 314 = **38.5%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 127 of 325 = **39.1%**
+refuted; without them, 125 of 319 = **39.2%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
@@ -1587,9 +1612,9 @@ whole, **and they went the other way**: five of the eight were refuted. **So wer
 eight were refuted, as §0 had expected. **And so were the `BI` rows**, on 29 births that
 closed plans had spent, and only one of their eight was refuted. The three are left out
 for how their lines were set, and not for how they came out. Without the
-five kinds the two ratios are 113 of 289 = **39.1%** and 111
-of 283 = **39.2%**, which is the reading the calibration note should take. With the
-`RE`, `OW` and `BI` rows kept in, they would be 123 of 313 and 121 of 307, 0.2 points
+five kinds the two ratios are 117 of 294 = **39.8%** and 115
+of 288 = **39.9%**, which is the reading the calibration note should take. With the
+`RE`, `OW` and `BI` rows kept in, they would be 127 of 318 and 125 of 312, 0.1 points
 more.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
@@ -2124,6 +2149,18 @@ more.
 >   still 0.1 points as printed, and the paragraph that gives it says so.
 > - **All eight read the same lists, and seven of them read `line` against
 >   something.** Each row counts once all the same.
+>
+> **[NOTE 2027-01-01] Recomputed with the `CM` thread, in the same commit as its row.** Six
+> rows were signed and five adjudicated: four were refuted and one held, none thinly. One was
+> reported.
+> - **The five verdicts were the ones its drafter expected**, the bet, `CM-a`'s refutation,
+>   among them.
+> - **The lines were drawn with the free rules' and the closed session's answers at the same
+>   notices in view.** §0 says so. No answer of the new model had been seen, so the thread is not
+>   marked as set on a development set, and it stays in every ratio.
+> - **All but `CM-e` read the same 237 answers of one model.** Each row counts once all the same.
+> - **The four ratios moved, all up, by 0.6 or 0.7 points.** The gap between the first two is
+>   still 0.1 points as printed, and the paragraph that gives it says so.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -5800,6 +5837,13 @@ records inherits it.
     Every other record names deepseek alone. No loop has run with another
     model as its proposer, and no model of greater capability has been asked.
     Its FINDINGS states both limits.
+  - **[NOTE 2027-01-01] And one has asked a more capable one.** `PLAN_REAL_CAPABLE.md`
+    asked `claude-sonnet-5-5` 237 questions about ownership lists, beside deepseek in the
+    same minutes. Each was asked once, under a text written for deepseek, and no list was
+    played. It was asked of its maker, so the model and the service that answers are one
+    variable. Still no loop has run with another model as its proposer
+    ([`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md),
+    *What this does not settle*).
 - **One hidden policy and one corpus.** Every record answers the same policy,
   on the same seeded corpus or its case space, which hard rules 1 and 4 of
   [`CLAUDE.md`](CLAUDE.md) keep fixed.
@@ -5883,6 +5927,8 @@ records inherits it.
     and DeepInfra's fp8 endpoint from `PLAN_PLACEMENT.md` on.
     `PLAN_FAMILY.md` pinned hy3 to Tencent's fp8 endpoint, its maker's and its
     only one, so there the family and the provider are one variable.
+    **[NOTE 2027-01-01]** `PLAN_REAL_CAPABLE.md` asked Claude Sonnet 5.5 of Anthropic's
+    own API, where there is no provider to pin.
   - **What a pin means.** A pinned thread's rows are one provider's. Few
     readings set two providers side by side. Two that do are `PLAN_APPLY.md`'s
     rows, read POST-RUN within Baidu's answers, and `PLAN_PLACEMENT.md`'s
