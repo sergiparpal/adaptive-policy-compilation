@@ -375,5 +375,144 @@ the record.
 11. **How many of these notices can be answered from the message at all.** The list in force is a human
     decision, and the message may not hold what it turned on. That two models miss the same notices
     points there, and does not prove it.
+    **[NOTE 2027-01-01] Read POST-RUN the same day**, over the closed session's notices: *Whether the
+    message holds the answer*, below.
 12. **Whether the list in force was right.** Lists lag, and an answer is exact here when it agrees with
     the list of that day.
+
+---
+
+## Whether the message holds the answer — POST-RUN
+
+**Opened at Sergi's word on 2027-01-01, after the record above.** Item 11 of its *What this does
+not settle* was free on the kept answers. This reading answers part of it. It spends nothing, moves
+no signed row and is no calibration event.
+
+**The message nearly always shows the line that people wrote, and does not say which of the things it
+shows is the one.** At 1,133 of 1,194 notices the pattern of the line in force is among those the
+message names. At 262 of those, other lines of that list take back a part of it, and no named
+answer moves the right files. That leaves 871 where one does, among eight on the median notice.
+Nothing read here picks it out better than the widest folder that had one owner, which is exact at
+508. A program taught to choose on other lists is exact at 476, and the model is at 366.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.message`, on 2027-01-01, from `5c33521`
+with its code clean.
+- **`5c33521` carries the reading and its expectation**, committed before it had been run on any of
+  the 22 lists it reads. `07959fc` carries the record, as it first came out. Both are the branch's.
+- **The notices are `PLAN_REAL_MODEL.md`'s**, 1,790 on 33 lists, and not this plan's sample alone.
+  The message was the same text in both plans. **The development set** is that of *Which of the two
+  to believe at a notice*, in [that plan's record](../results_real_model/FINDINGS_REAL_MODEL.md):
+  eleven lists, with 596 notices. The ten clauses and their lines were written on it, and all ten
+  held there. **They read the other 22, with 1,194.** The expectation says what of them had been
+  seen.
+- **The record is [`message.json`](message.json).** Its four gates passed:
+  - each run played again is the session's record, and each message has the digest of the one sent;
+  - the model and the free rules are exact where `believe.json` says, and worth as much;
+  - the lists are its 33, and the notices the same;
+  - this plan's sample is among them, with right answers of the same size.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
+  is `574fad2411b033fc`.
+- **A second version, written apart, gives the same at every notice it read**: 532 of the 1,194, and
+  327 of the development set's. It read all of the small lists, and a part of the large ones spread
+  over the whole run. It takes the patterns from the text of the message itself and matches them path
+  by path. It was held to the record at how many answers there are, whether the right one is among
+  them or near, whether another holds the same changes, and what the reader picks on the 22. It takes
+  the reader's weights as they were fitted, and did not read `raycast/extensions`, a development
+  list, for its size. It is not committed.
+- **It needs the histories and the answers**, which are not in the repository. The clauses come
+  back from the committed record alone.
+
+### How it is read
+
+- **A named answer** is one pattern that holds the file and can be written from what the message
+  shows: the file, each folder above it, each line it shows, and the file's ending in or under each of
+  those folders. Patterns that move the same files are one answer. Several together are not read.
+- **The reader** is a program that picks one of the named answers. It is told seventeen things of
+  each, thirteen of its shape and four of what happened inside it over the last 500 changes. It weighs
+  them as the right answers of the eleven development lists teach it. **With the shapes alone** it is
+  taught again without the other four. What it gets right is a floor of what can be read there, and
+  never a ceiling.
+- **The free rules** are the five of the record above, and the pair. **The model** is the closed
+  session's first answer.
+
+### The clauses
+
+| clause | what it says | line | development | the 22 lists | |
+|---|---|---|---|---|---|
+| `S1` | the right answer is among those the message names | 7/10 of the notices | 483 of 596 | 871 of 1,194 | holds |
+| `S2` | where it is not, a named one shares nine tenths of its files with it | 1/2 | 73 of 113 | 83 of 323 | fails |
+| `S3` | where it is, another named answer holds the same remembered changes | 1/3 | 238 of 483 | 404 of 871 | holds |
+| `S4` | it was named where both models of the sample missed | 1/2 | 33 of 56 | 47 of 86 | holds |
+| `S5` | the reader is exact more often than the best free rule (**the bet**) | by 1/20 of the notices | 404 for 325 | 476 for 508 | fails |
+| `S6` | and more often than the model | by 3/20 | 404 for 237 | 476 for 366 | fails |
+| `S7` | with the shapes alone it is exact nearly as often | 4/5 | 380 for 404 | 468 for 476 | holds |
+| `S8` | the model is exact more often at an owner's first notice than at later ones | twice the share | 0.741 for 0.191 | 0.458 for 0.250 | fails |
+| `S9` | at later ones, the reader is exact more often than the model | twice | 215 for 71 | 337 for 217 | fails |
+| `S10` | the reader's answer is worth more than the model's, not less | twice as often | 215 for 48 | 290 for 288 | fails |
+
+**Four hold and six fail, the bet among them.** The drafter had trusted `S1`, `S8` and `S10` most, and
+two of those fail. It had trusted `S2` and `S5` least, and both fail. No clause turns on leaving out
+one list.
+
+### What the message holds
+
+- **The line people wrote is nearly always in it.** Its pattern is missing at 61 of the 1,194 notices.
+- **What is often missing is what that line does not decide.** At 262 notices the pattern is there,
+  and other lines of the list in force decide a part of what it holds. Nobody had told the arm of
+  them. Seldom is the part small: a named answer shares nine tenths of its files with the right
+  one at 83 of the 323 where none is right (`S2`). On the development set it had been at most of them,
+  and the expectation said that one list carried it.
+- **So a part of what both models miss is the message's doing.** Of the 86 notices of the sample where
+  both were wrong, 39 have no right answer among those named. Where either was right, that is so at 5
+  of 67.
+- **Several patterns together seldom make up for it.** The model was exact at 8 of the 323.
+
+### Why it is not told from the others
+
+- **What happened often cannot tell.** At 404 of the 871, another named answer holds exactly the same
+  remembered changes (`S3`). Nothing in the last 500 arrivals parts the two.
+- **What lists usually do is not the same from one to another.** The reader had learned it on eleven
+  lists, and read each of those with what the other ten had taught it. It was ahead of the best free
+  rule there by 79 notices, and on the 22 it is behind it by 32.
+- **One list says how far behind, and not that the clause fails.** On `mdn/content` the
+  reader is exact at 12 of 74 notices, its shapes alone at 46 and the widest at 67. Without that list
+  the reader is ahead, by 464 to 441 of 1,120, which is under half of what `S5` asks. By lists it is
+  ahead of the widest on 7 and behind on 10.
+- **The model is no better placed.** The reader is exact more often than it on 16 of the 22 lists, and
+  less often on 4. Its answers are still not worth more (`S10`): more at 290 notices, less at 288.
+
+| exact at | notices | named | model | the reader | the pair | line | the widest | the file alone |
+|---|---|---|---|---|---|---|---|---|
+| an owner's first notice | 325 | 265 | 149 | 139 | 152 | 131 | 147 | 57 |
+| another remembered | 869 | 606 | 217 | 337 | 299 | 242 | 361 | 166 |
+| both models of the sample missed | 86 | 47 | 8 | 30 | 26 | 23 | 29 | 5 |
+| all | 1,194 | 871 | 366 | 476 | 451 | 373 | 508 | 223 |
+
+The model's 8 on the third line are the closed session's answers, given before the sample was asked.
+
+### What it says for a plan
+
+- **Nothing here asks for a more capable model under this message.** `CM-a` asks an answer to be exact
+  at 58 in 100. To get there by naming one pattern, a model would have to choose right at four in five
+  of the notices where the right one is named. The best read here does at 508 of 871.
+- **Another text can move the choice, and not what is missing.** The closed text warns of what a wide
+  answer takes away. Another one could help where the right answer is there. It cannot say what no
+  notice had said.
+- **What the message lacks, somebody knows.** The reviewer who named the file knows whose the one
+  beside it is. Eight answers are left at the median notice, and one question more about a second file
+  would part some of them, where nothing that happened does. How many questions it takes is free to
+  count on these lists. What it earns is a plan's, on others.
+- **A program that learned on a few lists should be read on others before it is trusted.** Reading
+  each list with what the other ten taught it did not warn of this. The clauses had been written on
+  those same eleven, and so had the choice of what the reader is told.
+
+### What the reading does not settle
+
+1. **Whether a better reader could tell.** This one weighs seventeen signs. A model reads names,
+   endings and owners that it is not told of. Two models have, and were exact less often.
+2. **What another message could show.** The changes of a longer past, who works in each folder, or the
+   earlier lists, are not in this one.
+3. **What an answer that is not exact costs.** At the 262 notices the line's whole pattern would take
+   files from other owners. How often anything arrives there was not read.
+4. **Why `mdn/content` misleads the reader** once it is told what happened.
+5. **These lists are spent** for whatever comes out of this.

@@ -3968,6 +3968,7 @@ The first command is blocking and writes nothing:
     python3 -m real_capable.ask --dry-run                            # CM-g1..CM-g4; must pass first
     PYTHONHASHSEED=0 python3 -m real_capable.sample                  # Stage A, free
     PYTHONHASHSEED=0 python3 -m real_capable.score                   # Stage C, free, from the session
+    PYTHONHASHSEED=0 python3 -m real_capable.message                 # POST-RUN: whether the message holds the answer
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke    # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the session
 
@@ -3995,6 +3996,15 @@ high. The smoke run came closer, and too low. Say how few asks an estimate rests
 **An account that gives no price back gives tokens.** Anthropic's answers carry none. The record works
 its cost out at the listed prices and says so. A plan that asks a second service should say in §0 how
 its bill is read.
+
+**Read POST-RUN, the message nearly always shows the line people wrote, and does not say which of the
+things it shows is the one.** Often the new list has also taken back a part of that line, and no notice
+had said so. What had happened seldom parts the right answer from the others, and a program taught to
+choose on other lists did no better than the widest folder that had one owner. So nothing there asks
+for a more capable model under that message. A plan that pays for an answer should count first at how many
+questions the answer is there, and whether anything in them picks it out. **And leaving out one list of
+a development set is not reading another**: every clause had held so, and most failed on the lists
+nobody had read.
 
 **Its runs were launched by the agent, at Sergi's word**, detached from the agent's harness, one launch
 each. The agent committed each record alone through the hook, and pushed nothing. No call failed.
