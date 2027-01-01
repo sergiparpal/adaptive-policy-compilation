@@ -541,9 +541,14 @@ thousandths below a program that never errs on the typical one. **The reviewer h
 never errs.**
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.asking`, on 2027-01-01, from `aafc904`
-with its code clean.
+with its code clean, on the branch of #415. On `main` that commit is `1e6cebf`.
 - **`aafc904` carries the reading and its expectation**, committed before it had been run on any of
-  the 22 lists it reads. `fc445b0` carries the record, as it first came out.
+  the 22 lists it reads. `fc445b0`, which is `47b3a67` on `main`, carries the record, as it first came
+  out.
+- **The reading, its record and this section** reached `main` in #415, merged by rebase on
+  2027-01-01 at Sergi's word. GitHub merged it once the first of the two runs of CI on its last head
+  was green. The other's two suites were both green two minutes after the merge. Each pair of commits
+  has the same subject, the same tree and the same `git patch-id --stable`.
 - **The development set** is the reading above's, eleven lists with 596 notices. The program and the
   ten clauses were written on it, and all ten held there. **They read the other 22, with 1,194.** The
   expectation says what of them had been seen.
@@ -554,7 +559,8 @@ with its code clean.
     first draw, and the widest folder and the pair as many as `believe.json` says;
   - the lists and the notices are the session's.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
-  is `78e6779264cb510f`.
+  is `78e6779264cb510f`. It is the same at #415's last commit on `main`, `de4d56b`: no line of code
+  changed between them.
 - **A second version, written apart, gives the same wherever it read.** It walks the list rule by rule
   and file by file, on sets of paths, over the closed plan's own second version. It was given fourteen
   minutes, the small lists first. It played 478 of 682 pieces, on 16 of the 22 lists: an arm over a
