@@ -3971,6 +3971,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m real_capable.message                 # POST-RUN: whether the message holds the answer
     PYTHONHASHSEED=0 python3 -m real_capable.asking                  # POST-RUN: what a question more to the reviewer is worth
     PYTHONHASHSEED=0 python3 -m real_capable.unsure                  # POST-RUN: what is left of it where the reviewer does not know, or errs
+    PYTHONHASHSEED=0 python3 -m real_capable.wording                 # POST-RUN: how the question to the reviewer is put
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke    # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the session
 
@@ -4024,6 +4025,12 @@ asks a reviewer more should let them say that they do not know, say in §0 how o
 and band one who errs beside one who never does. **And read the difference between two programs beside
 the clauses that part them**: one clause said that the first loses its lead and another that the second
 keeps it, and the two hardly differed.
+
+**Read POST-RUN, the plain question, whose the file is, is nearly as good as two that were to mislead
+less.** Whether the file came to them with the first misleads as often. Whether the same line decides it
+misleads less, earns next to nothing more, and needs somebody who knows the list. So a plan can ask the
+plain one. **And count where a fault falls before mending the wording**: most of the misleading replies were
+at notices where nobody owned the file, and there no way of asking helped.
 
 **Its runs were launched by the agent, at Sergi's word**, detached from the agent's harness, one launch
 each. The agent committed each record alone through the hook, and pushed nothing. No call failed.

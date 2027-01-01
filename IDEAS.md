@@ -273,8 +273,8 @@ January 1, 2027**: `PLAN_REAL_CAPABLE.md`, six signed rows, one held, four refut
 reported, written up in `results_real_capable/`. The item it answers is struck in place, and four
 others carry a note. **One thing its record left free was read POST-RUN the same day**, whether the
 message those models read holds the answer, **and then what it opened first**, how much a question
-more to the reviewer is worth, **and what is left of that where the reviewer does not know, or errs**.
-The three items are struck in place too.
+more to the reviewer is worth, **and what is left of that where the reviewer does not know, or errs,
+and whether another way of asking misleads less**. The four items are struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1111,10 +1111,15 @@ again. The two are right equally often, and mostly at the same notices. What tha
   **[NOTE 2027-01-01]** How far it can lean on the reviewer has been read since, two items below. They
   may often not know, and must seldom be wrong. Its reviewers should be able to say that they do not
   know, and it should band one who errs beside one who never does.
-- **A question that is not misled.** Where three questions missed an answer that was there, a reply
+  **[NOTE 2027-01-01, later]** Its question can be the plain one, whose the file is. The next item says why.
+- ~~**A question that is not misled.** Where three questions missed an answer that was there, a reply
   had mostly been true for another reason: the second file was that owner's by another line, or had
   been taken back. Asked whether the second file changed hands with the first, the reviewer would not
-  mislead so. How many questions that one takes can be counted on the closed lists. Free, POST-RUN.
+  mislead so. How many questions that one takes can be counted on the closed lists. Free, POST-RUN.~~
+  **Read POST-RUN on 2027-01-01, and free** (`FINDINGS_REAL_CAPABLE.md`, *How the question to the
+  reviewer is put*). That one misleads as often: whoever takes one part of a repository takes others
+  in the same change. Asked whether the same line decides the second file, they mislead less, and over
+  whole lists it is worth next to nothing more. It needs somebody who knows the list.
 - ~~**A reviewer who does not know, or errs, at the second file.** `PLAN_ERRING.md` seeded such
   reviewers for the loop's nested rules. Here the same could be read over the closed lists: how
   many *I do not know*, and how many wrong replies, take away what the questions earn. Free, POST-RUN.~~
@@ -1130,6 +1135,13 @@ again. The two are right equally often, and mostly at the same notices. What tha
 - **A program that doubts a yes more than a no.** Both weigh alike in the closed reading, and the yes
   was the dearer to have wrong. How much lighter it should weigh can be read on the closed lists, and
   would have to be read again on others. Free, POST-RUN.
+- **What to do where nobody owns the file.** One notice in ten is so on those lists, and most
+  of the misleading replies fall there. What was counted right is the file alone. The one trial that kept to
+  it did worse over a whole list. Whether the files around it had lost their owner too, and what an arm
+  earns by saying so, can be read on the closed lists. Free, POST-RUN.
+- **Asking how far it reaches.** All three questions read so far are about a file. Whoever took a part of a
+  repository could say instead up to which folder, which is one reply and not three. What an answer like
+  that is worth, and how often it is a folder at all, can be counted on the closed lists. Free, POST-RUN.
 - **What a whole line costs where a part was taken back.** The line's pattern would take files from
   other owners there. If nothing arrives at them it costs nothing, and being exact asks too much of
   an answer. Free, from the histories, POST-RUN.
@@ -1176,6 +1188,11 @@ Lessons it leaves:
 - **Silence and error are two failures, and a protocol chooses between them.** A reviewer who may say
   *I do not know* costs little. One pressed for a yes or a no turns what they do not know into what
   costs most.
+- **Count where a fault falls before mending its wording.** An item here had put the misleading replies
+  down to how the question was asked. Most were at notices where nobody owns the file, which no wording
+  reaches, and a count of them would have cost nothing.
+- **A bet on *fewer than half* should say what half means.** It came out at half exactly, and lost. The gap
+  it was about is three ten-thousandths on the typical list, and a count of lists does not say so.
 
 ---
 

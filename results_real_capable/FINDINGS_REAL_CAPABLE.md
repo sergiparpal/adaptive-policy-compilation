@@ -624,7 +624,9 @@ The share of the notices at which the answer is exact, over the three draws:
 - **What stops it is a reply that is true for another reason** (`A4`). The file asked about was
   already that owner's by another line, or somebody else had taken it back. Where none of the first
   three replies was so, the program ends at the right answer in 1,991 of 2,176 draws. Where one was,
-  in 2 of 449.
+  in 2 of 449. **[NOTE 2027-01-01]** Counted since: 353 of the 447 draws of `A4` are at notices where
+  no line holds the named file, and the reason there is neither of those two. *How the question to the
+  reviewer is put*, below.
 - **Questions do not reach what no single pattern says.** That is 319 of the 1,194 notices.
 
 ### Over whole lists
@@ -669,7 +671,8 @@ After the first quarter, on the 22 lists. The notices and the questions are a dr
   arm that hears of no more errors and asks nothing, a part of the gain is only the effort's.
 - **Any model there is to be told the same replies, and to beat this program.**
 - **The question can be better.** One that asks whether the second file changed hands *with* the first
-  would not be misled as this one is. A reviewer may know that less often.
+  would not be misled as this one is. A reviewer may know that less often. **[NOTE 2027-01-01]** Read
+  since, and it is misled as often: *How the question to the reviewer is put*, below.
 - **Its §0 has to say who replies**: whether they know, how often they err, and what a question costs
   them beside a notice. **[NOTE 2027-01-01]** How often they may fail has been read since, in the next
   section.
@@ -871,3 +874,167 @@ errors to hear of that somebody has to notice.
    fifteen programs had been tried on ten lists.
 4. **Whether these lists say anything of others.** They were flagged for how much they moved, and they
    have now been read by four readings and two stages.
+
+## How the question to the reviewer is put — POST-RUN
+
+**Opened at Sergi's word on 2027-01-01, after the two readings above**, the first of which had said
+that the question could be better. It asks no model, spends nothing, moves no signed row and is no
+calibration event.
+
+**The plain question is nearly as good as the two that were to mislead less.** Asked whose a second
+file is, a yes misleads where the file is that owner's by another line of the list. Two other ways of asking were tried, on the same
+lists and with the same program.
+- **Whether the file came to them in the same change as the first misleads as often**, and is worth no
+  more. An owner who takes one part of a repository takes others with it.
+- **Whether the same line decides it misleads less, and finds the right answer little more often**: at 58
+  notices in 100, and not 56. Over whole lists it ends above the plain question on 11 of 22 and below on
+  3, by a third of a point at most on all but one.
+- **It loses that and more if it is known less often.** With one file in five they cannot tell, it ends
+  below a plain question that is always answered on 19 of 22.
+- **Most of what misled was not the wording.** It was at notices where nobody owns the file, and no way of
+  asking tried here helps there.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.wording`, on 2027-01-01, from `ca0ae90`
+with its code clean.
+- **`69e6901` carries the reading and its expectation**, committed before either of the two new ways of
+  asking had been tried on any of the 22 lists. `50ca69c` carries the record, as it came out.
+- **Its first launch was stopped after ten minutes**, before it printed or wrote anything. One list has
+  440 versions of some 1,260 lines, and each arm went back over them anew. `ca0ae90` shares that work, and
+  changes no reply, no clause and no word of the expectation. The ten development lists came out the
+  same, count by count. **It then took two minutes.**
+- **The development set** is the reading above's ten lists, with 446 notices. The two new ways of asking
+  and the eleven clauses were written on them, and all eleven held there. **They read the other 22, with
+  1,194.** The expectation says what of them had been seen: how they end with the plain question.
+- **The record is [`wording.json`](wording.json).** Its four gates passed:
+  - asked the plain question, the program is exact where [`asking.json`](asking.json) says, notice by
+    notice and after each question;
+  - over the whole lists it decides as many right, hears as many notices and asks as many questions as
+    that record says;
+  - and as [`unsure.json`](unsure.json) says, of a reviewer who does not know or errs;
+  - the lists and their arrivals are those records'.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
+  is `1c92d0a1b83e4d11`.
+- **A second version, written apart, gives the same wherever it read.** It walks the list rule by rule and
+  file by file, over the second versions of the two readings above. On the 15 smallest lists it played one
+  run of each of the twelve arms that ask in a new way, and it read 497 of the 1,194 notices, each in full:
+  what is exact after each question, the replies, those astray and what the next arrivals side with. It did
+  not reach the seven longest lists. Whether a file came with another was also read anew, line by line, at
+  10,580 pairs of files drawn by lot on the four lists of most versions, three of those seven among
+  them. Before the 22 were read it had played 103 pieces on eight development lists. It parted nowhere.
+  It is not committed.
+- **It needs the histories and the answers**, which are not in the repository. The clauses come back
+  from the three committed records alone.
+
+### How it is read
+
+- **Whose it is**: is the file now of the same owner? It is the plain question, the two readings'
+  above.
+- **If it came with the first**: and has it been theirs since the same change of the list? What was
+  theirs when the year began came together.
+- **If the same line gives it**: does the line that decides the first file decide it too? Where no line
+  holds the first, a file that none holds is a yes. To reply, one has to know the list, and not only
+  one's own files.
+- **The program does not change.** It weighs the same answers, asks first about the same file, and
+  makes of a yes or a no what it did.
+- **A reply is astray** if it contradicts what the line in force gives that owner, among the files the
+  arm could give. That is also what an exact answer moves. Where no line holds the file, it is the file
+  alone.
+
+### The clauses
+
+| clause | what it says | line | development | the 22 lists | |
+|---|---|---|---|---|---|
+| `W1` | whether it came with the first misleads nearly as often | 2/3 of the draws or more | 180 for 216 | 527 for 499 | holds |
+| `W2` | so it finds the right answer hardly more often | by less than 1/20 | 0.573 for 0.545 | 0.554 for 0.556 | holds |
+| `W3` | whether the same line gives it does find it more often | by 1/20 | 0.638 for 0.545 | 0.581 for 0.556 | fails |
+| `W4` | and two of those find it as often as three plain ones | as often | 0.578 for 0.545 | 0.552 for 0.556 | fails |
+| `W5` | where the two leave different answers, the next arrivals side with the same line's | 1/2 of the draws or fewer | 58 of 159 | 61 of 146 | holds |
+| `W6` | over whole lists, whether it came with the first is worth no more, on the typical one | within 0.01 | 0 | 0 | holds |
+| `W7` | nor is whether the same line gives it | within 0.01 | 0 | 0.0003 | holds |
+| `W8` | it ends above the plain question (**the bet**) | fewer than 1/2 of the lists | 4 of 10 | 11 of 22 | fails |
+| `W9` | one of those a notice is below three plain ones, on the typical list | by 0.01 | 0.0150 | 0.0109 | holds |
+| `W10` | with one wrong reply in ten and the wary program the two are as good, there | within 0.01 | 0 | 0.0002 | holds |
+| `W11` | not known at one file in five, it ends below the plain one always known | 1/2 of the lists | 7 of 10 | 19 of 22 | holds |
+
+**Eight hold and three fail, the bet among them.** `W8` fails at its line: it asked for fewer than half,
+and half came out. Without any one of those 11 lists it would hold, and in each of the three draws read
+alone it does, with 7, 8 and 9. `W9` holds by a thousandth, would fail without any one of eleven lists,
+and fails in one of the draws. No other turns on a list. None of the others over whole lists comes out
+otherwise in one draw, or with one of the five reviewers alone.
+
+**What the drafter foresaw.** It trusted `W1`, `W6` and `W7` most, and they hold. It trusted `W11`, `W3`
+and `W8` least. The first holds by far and the other two fail. Of `W4` it had said neither. It had written
+that `W3` would be well past its line *unless most are notices that no line holds*, and most were.
+
+### What misled
+
+Of the 2,625 draws in which the right answer is there to be found, the plain question missed 632, as
+the reading before the last says, and in 447 of those some reply was astray. Parted by whether a line
+still holds the named file:
+
+| | notices | found with no question | whose it is | if it came with the first | if the same line gives it |
+|---|---|---|---|---|---|
+| a line holds it | 750 | 0.427 | 0.876 | 0.868 | 0.915 |
+| none does | 125 | 0.688 | 0.059 | 0.088 | 0.061 |
+
+- **353 of those 447 are at notices where nobody owns the file.** At 97 of the 125 the list had dropped
+  it since the year began, and at 28 it had never held it. What is counted right there is the file
+  alone, and a yes means that another file has no owner either. The three ways of asking go astray there
+  alike, and three questions spoil what none would.
+- **Where a line holds it, the plain question misses little**: 279 draws of 2,250. Only 94 of those had a
+  reply astray. Asked by the line, the misses are 192.
+- **Whether it came with the first misleads on its own account too.** Of its 206 replies astray there,
+  146 are a yes, of 164 that the plain question has. The other 60 are a no, of files which the same line gives
+  and which had been theirs from before.
+
+**So being exact is the wrong measure at the 125.** In the one trial made there, on the development
+lists, the question by the line was answered with a no wherever no line holds the first file. That
+leaves the file alone, as counted right. It lost nine points on one list.
+
+### Over whole lists
+
+After the first quarter, on the 22 lists, with three questions a notice. The replies are a draw's,
+counting the notices, and the arrivals decided right are of 26,375:
+
+| the question | over the best free rule, median | above it | against the plain one: above · level · below | replies | decided right |
+|---|---|---|---|---|---|
+| whose it is | 0.0118 | 16 | — | 3,021 | 24,430 |
+| if it came with the first | 0.0124 | 16 | 9 · 11 · 2 | 2,996 | 24,448 |
+| if the same line gives it | 0.0125 | 17 | 11 · 8 · 3 | 2,958 | 24,471 |
+| the last, two questions | 0.0113 | 17 | 6 · 5 · 11 | 2,798 | 24,296 |
+| the last, not known at 1 file in 5 | 0.0101 | 17 | 3 · 0 · 19 | 3,302 | 24,355 |
+| whose it is, 1 wrong in 10, wary | 0.0017 | 13 | — | 4,108 | 23,883 |
+| if the same line gives it, the same | 0.0033 | 13 | 12 · 5 · 5 | 3,995 | 23,945 |
+
+The last row is read against the one over it, and the others against the first.
+
+- **The gain is next to nothing.** Some forty arrivals more in 26,375, for some sixty replies fewer. On
+  `paradedb/paradedb` it is 1.5 points. On no other list is it over 0.33, and where it loses, it loses
+  under 0.2.
+- **It hardly has where to gain.** The two leave different answers in 146 draws of 3,582. In 144 of them a
+  line holds the file, and in 138 of those the plain one's is simply the wider.
+- **Being right about the line is not being right about the files** (`W5`). The next arrivals side with
+  the wider answer in 48 of the 146, with the same line's in 61, and with neither in 37. The
+  drafter had put that down to the owner having most of the files it adds. Here they have 47 in 100 of
+  them in the median draw of those 144, and not the seven in ten of the development lists.
+
+### What it says for a plan
+
+- **Ask whose the file is.** Whoever owns files can answer that.
+- **Ask by the line only of whoever keeps the list**, and if they can tell it nearly always. It wants a
+  plan of its own only if somebody knows the one better than the other.
+- **Do not ask if it came with the first.** It misleads as often, and is harder to know.
+- **Look elsewhere for what is left.** No single pattern says the right answer at 319 of the 1,194
+  notices, and a wrong reply costs more than any of these wordings earns.
+
+### What the reading does not settle
+
+1. **How often anybody knows either thing.** That the line is known less often is supposed here, and the
+   rate is made up.
+2. **Whether another question is better.** One that asks how far what they took reaches, and not about a
+   file, was not read.
+3. **What a program made for each question would do.** This one was written for the plain one, and a yes
+   about the line says more than it makes of it.
+4. **What should count as right where nobody owns the file.**
+5. **Whether these lists say anything of others.** They were flagged for how much they moved, and five
+   readings and two stages have now read them.

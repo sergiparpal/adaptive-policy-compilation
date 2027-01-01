@@ -2028,7 +2028,7 @@ PYTHONHASHSEED=0 python3 -m real_capable.score                   # Stage C · CM
 PYTHONHASHSEED=0 python3 -m real_capable.message                 # POST-RUN · whether the message holds the answer · a minute or two
 PYTHONHASHSEED=0 python3 -m real_capable.asking                  # POST-RUN · what a question more to the reviewer is worth · three minutes
 PYTHONHASHSEED=0 python3 -m real_capable.unsure                  # POST-RUN · what is left of it where the reviewer does not know, or errs · five minutes
-PYTHONHASHSEED=0 python3 -m real_capable.wording                 # POST-RUN · how the question to the reviewer is put · a minute
+PYTHONHASHSEED=0 python3 -m real_capable.wording                 # POST-RUN · how the question to the reviewer is put · two minutes
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
