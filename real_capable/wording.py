@@ -140,6 +140,7 @@ from typing import Any, Callable, Iterable, Iterator, NamedTuple, Sequence
 from erring.score import dumps
 from harness.provenance import describe, environment
 from real_drift.early import plain
+from real_drift.play import Field
 from real_model import believe, loop, material, run
 from real_model import plan as OM
 
@@ -188,25 +189,51 @@ NAMES = tuple(a.name for a in ARMS)
 # What is asked of whoever named the file
 # ---------------------------------------------------------------------------
 
-class Reviewer(asking.Reviewer):
-    """Whoever named the file, asked in one of the three ways. What leaves is a yes or a no."""
+class Owned:
+    """Whose the files are, version by version of the list. A list of many versions is long to go
+    back over, so whoever is asked of it shares one."""
 
-    def __init__(self, force: material.Force, channel: material.Channel, form: str):
-        super().__init__(force, channel)
-        self.form = form
+    def __init__(self, field: Field):
+        self.field, self.lines = field, field.year.versions
+        self.files: dict[tuple[int, Any], int] = {}
+        self.touched: dict[int, int] = {}
+
+    def whole(self, version: int, owner: Any) -> int:
+        """The files of an owner, or of nobody, in one version."""
+        files = above = 0
+        for x in reversed(self.lines[version]):
+            holds = self.field.holds(x.pattern)
+            if x.owners == owner:
+                files |= holds & ~above
+            above |= holds
+        return files if owner else files | self.field.all & ~above
+
+    def between(self, version: int) -> int:
+        """All that the lines changed from that version to the next hold, in the one or the other:
+        what they share before and after those lines is set aside."""
+        if version not in self.touched:
+            a, b = self.lines[version], self.lines[version + 1]
+            low = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+            high = next((i for i, (x, y) in enumerate(zip(a[low:][::-1], b[low:][::-1])) if x != y),
+                        min(len(a), len(b)) - low)
+            files = 0
+            for x in (*a[low:len(a) - high], *b[low:len(b) - high]):
+                files |= self.field.holds(x.pattern)
+            self.touched[version] = files
+        return self.touched[version]
 
     def held(self, version: int, owner: Any) -> int:
-        """The files of an owner, or of nobody, in one version of the list."""
         if (version, owner) not in self.files:
-            lines = self.field.year.versions
-            if version and lines[version] == lines[version - 1]:
-                self.files[version, owner] = self.held(version - 1, owner)
-            else:
-                files = 0
-                for i in [i for i, x in enumerate(lines[version]) if x.owners == owner] \
-                        + [-1] * (not owner):
-                    files |= self.field.decided(version, i)
-                self.files[version, owner] = files
+            after = self.files.get((version + 1, owner))
+            if owner and after is not None:
+                theirs = after
+                for x in self.lines[version]:
+                    if x.owners == owner:
+                        theirs |= self.field.holds(x.pattern)
+                if theirs & self.between(version):
+                    after = None               # the change may have touched them
+            self.files[version, owner] = self.whole(version, owner) \
+                if not owner or after is None else after
         return self.files[version, owner]
 
     def since(self, version: int, owner: Any, k: int) -> int:
@@ -218,13 +245,22 @@ class Reviewer(asking.Reviewer):
             files &= self.held(version, owner)
         return files & ~self.held(version - 1, owner) if version else files
 
+
+class Reviewer(asking.Reviewer):
+    """Whoever named the file, asked in one of the three ways. What leaves is a yes or a no."""
+
+    def __init__(self, force: material.Force, channel: material.Channel, form: str,
+                 lists: Owned | None = None):
+        super().__init__(force, channel)
+        self.form, self.lists = form, lists or Owned(force.field)
+
     def yes(self, n: loop.Notice) -> int:
         """The files of which the reply is yes."""
         a = self.in_force[n.j]
         if self.form == WHOSE:
-            return self.held(a.version, n.owner)
+            return self.lists.held(a.version, n.owner)
         if self.form == WITH:
-            return self.since(a.version, n.owner, n.k)
+            return self.lists.since(a.version, n.owner, n.k)
         return self.field.decided(a.version, a.line)
 
     def of(self, n: loop.Notice) -> Callable[[int], bool]:
@@ -268,7 +304,8 @@ def worth(mask: int, coming: Counter[int]) -> int:
 def at_the_notices(case: str) -> list[Row]:
     """The closed session's run again, and what each way of asking would have left there."""
     h = score.held(case)
-    who_replies = {f: Reviewer(h.force, h.channel, f) for f in FORMS}
+    lists = Owned(h.force.field)
+    who_replies = {f: Reviewer(h.force, h.channel, f, lists) for f in FORMS}
     watched = believe.Watched(h.force, h.channel, believe.given(
         run.kept_rows(questions.job_of(case).answers)))
     endings, out = asking.endings_of(case), []
@@ -337,11 +374,12 @@ def one(job: Job) -> Done:
     if draw is None:
         return case, None, n - quarter, at_the_notices(case)
     out: dict[str, list[tuple[int, ...]]] = {}
+    lists = Owned(h.force.field)
     for arm in ARMS:
         out[arm.name] = []
         for reviewer in range(unsure.REVIEWERS if arm.reviewer.by_chance else 1):
-            who = unsure.Unsure(Reviewer(h.force, h.channel, arm.form), arm.reviewer, case, draw,
-                                reviewer)
+            who = unsure.Unsure(Reviewer(h.force, h.channel, arm.form, lists), arm.reviewer, case,
+                                draw, reviewer)
             program = Asking(case, draw, who, endings, arm)
             heard = asking.Heard(h.year, draw)
             bits = heard.agreed(loop.play(h.field, heard, asking.unchecked(program),
