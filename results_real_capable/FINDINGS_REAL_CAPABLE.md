@@ -508,6 +508,7 @@ The model's 8 on the third line are the closed session's answers, given before t
   beside it is. Eight answers are left at the median notice, and one question more about a second file
   would part some of them, where nothing that happened does. How many questions it takes is free to
   count on these lists. What it earns is a plan's, on others.
+  **[NOTE 2027-01-01] Counted the same day**: *What a question more to the reviewer is worth*, below.
 - **A program that learned on a few lists should be read on others before it is trusted.** Reading
   each list with what the other ten taught it did not warn of this. The clauses had been written on
   those same eleven, and so had the choice of what the reader is told.
@@ -521,4 +522,159 @@ The model's 8 on the third line are the closed session's answers, given before t
 3. **What an answer that is not exact costs.** At the 262 notices the line's whole pattern would take
    files from other owners. How often anything arrives there was not read.
 4. **Why `mdn/content` misleads the reader** once it is told what happened.
+5. **These lists are spent** for whatever comes out of this.
+
+---
+
+## What a question more to the reviewer is worth — POST-RUN
+
+**Opened at Sergi's word on 2027-01-01, after the reading above**, whose *What it says for a plan*
+had left it free to count. It asks no model, spends nothing, moves no signed row and is no
+calibration event.
+
+**Two or three questions are enough, and one is not.** Whoever named the file is asked whose another
+file is, and a program that has learned from no list chooses which. At the closed session's notices,
+after one such question its answer is exact at 45 in 100, hardly above the 43 of the best free rule.
+After two it is at 53 and after three at 56. Three more add under four points. Over whole
+lists, with three questions a notice, it ends above every free rule on 16 of 22 lists, and two
+thousandths below a program that never errs on the typical one. **The reviewer here always knows, and
+never errs.**
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.asking`, on 2027-01-01, from `aafc904`
+with its code clean.
+- **`aafc904` carries the reading and its expectation**, committed before it had been run on any of
+  the 22 lists it reads. `fc445b0` carries the record, as it first came out.
+- **The development set** is the reading above's, eleven lists with 596 notices. The program and the
+  ten clauses were written on it, and all ten held there. **They read the other 22, with 1,194.** The
+  expectation says what of them had been seen.
+- **The record is [`asking.json`](asking.json).** Its four gates passed:
+  - each of the session's runs played again is its record;
+  - the model and the free rules are exact where `believe.json` says, notice by notice;
+  - over the whole lists, each arm the closed stage played decides the same arrivals right in the
+    first draw, and the widest folder and the pair as many as `believe.json` says;
+  - the lists and the notices are the session's.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
+  is `78e6779264cb510f`.
+- **A second version, written apart, gives the same wherever it read.** It walks the list rule by rule
+  and file by file, on sets of paths, over the closed plan's own second version. It was given fourteen
+  minutes, the small lists first. It played 478 of 682 pieces, on 16 of the 22 lists: an arm over a
+  list in a draw, or all of a list's notices, of which it read 571 of the 1,194. It was held to the
+  arrivals decided right, the notices, the questions put, and what is exact after each. It did not
+  reach the longest lists. It was first held to eight development lists, before the 22 were read. There
+  it parted once, by a slip of its own, and not after it was mended. It is not committed.
+- **It needs the histories and the answers**, which are not in the repository. The clauses come
+  back from the committed record alone.
+
+### How it is read
+
+- **An answer** is one pattern that holds the file: the file, each folder above it, each line of the
+  list that holds it, and the file's ending in or under each of those folders. They are the reading
+  above's, with every such line and not only those a message shows. There are eight on the median
+  notice, and the right one is among them at 875 of 1,194.
+- **A question** is one file, and a yes or a no: is it now of the same owner? The reply is read off
+  the list in force that day. It says whose the file is. It does not say whether the file changed
+  hands with the first.
+- **The program** weighs the answers. One that a free rule gives starts heavier. It asks about the file
+  whose yes or no parts the weight most evenly, makes fifty times lighter what the reply contradicts,
+  and stops once one answer has nine tenths of the weight.
+- **Over a whole list** it takes the model's place from the second quarter on, and hears of half of
+  the errors, as every arm of the closed plan did. Nothing it writes is refused. Everything is read
+  over three draws of which errors are heard.
+
+### The clauses
+
+| clause | what it says | line | development | the 22 lists | |
+|---|---|---|---|---|---|
+| `A1` | after one question it is exact hardly more often than the best free rule | by less than 1/20 | 0.518 for 0.545 | 0.451 for 0.425 | holds |
+| `A2` | after two, it is exact more often | by 1/10 | 0.648 for 0.545 | 0.532 for 0.425 | holds |
+| `A3` | where the right answer is there, three find it | 2/3 of the draws | 1,169 of 1,452 | 1,993 of 2,625 | holds |
+| `A4` | where they miss it, some reply was so for another reason | 1/2 | 187 of 283 | 447 of 632 | holds |
+| `A5` | after two files drawn it is exact less often than after two chosen | by 1/10 | 0.402 for 0.648 | 0.364 for 0.532 | holds |
+| `A6` | with three a notice it ends above every free rule (**the bet**) | 1/2 of the lists | 8 of 11 | 16 of 22 | holds |
+| `A7` | with one a notice it is above `line`, on the typical list | by 0.01 | 0.0444 | 0.0091 | fails |
+| `A8` | with three it is not below `climbs` | 9/10 of the lists | 10 of 11 | 21 of 22 | holds |
+| `A9` | with three it is as good as `never errs`, on the typical list | within 0.01 | 0.0024 below | 0.0019 below | holds |
+| `A10` | with three it is worth what hearing of every error is to `line`, there | within 0.02 | 0.0009 below | 0.0063 above | holds |
+
+**Nine hold, the bet among them, and one fails.** `A7` fails by a thousandth, holds in two of the
+three draws, and would hold without any one of eleven lists. `A2` holds by less than a point, and
+would fail without any one of four. No other turns on a list. The drafter had trusted `A2` and `A10`
+least, and both hold. It had said nothing of `A7`.
+
+`A6`, `A7` and `A8` carry the lines of `OM-a`, `OM-b` and `OM-d`, which the model missed. Those rows
+read one draw and seven free arms, and these three draws and eight.
+
+### How many questions it takes
+
+The share of the notices at which the answer is exact, over the three draws:
+
+| questions | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| the file chosen | 0.340 | 0.451 | 0.532 | 0.556 | 0.583 | 0.593 | 0.591 |
+| where the right answer is there | 0.464 | 0.616 | 0.726 | 0.759 | 0.796 | 0.809 | 0.806 |
+| the file drawn | 0.340 | 0.336 | 0.364 | 0.398 | 0.442 | 0.492 | 0.524 |
+
+- **A file drawn says little.** Six of them come short of two chosen ones (`A5`).
+- **What stops it is a reply that is true for another reason** (`A4`). The file asked about was
+  already that owner's by another line, or somebody else had taken it back. Where none of the first
+  three replies was so, the program ends at the right answer in 1,991 of 2,176 draws. Where one was,
+  in 2 of 449.
+- **Questions do not reach what no single pattern says.** That is 319 of the 1,194 notices.
+
+### Over whole lists
+
+After the first quarter, on the 22 lists. The notices and the questions are a draw's, over all of them:
+
+| arm | right, median | over `line`, median | over the best free rule, median | above · level · below it | notices | questions |
+|---|---|---|---|---|---|---|
+| `line` | 0.9204 | — | −0.0093 | 0 · 5 · 17 | 1,520 | — |
+| the pair | 0.9218 | 0.0012 | −0.0048 | 0 · 7 · 15 | 1,472 | — |
+| **one question** | 0.9327 | 0.0091 | 0.0028 | 13 · 0 · 9 | 1,235 | 1,044 |
+| **two** | 0.9498 | 0.0226 | 0.0109 | 16 · 1 · 5 | 1,036 | 1,793 |
+| **three** | 0.9523 | 0.0257 | 0.0118 | 16 · 1 · 5 | 955 | 2,066 |
+| three, behind the closed check | 0.9428 | 0.0223 | 0.0088 | 16 · 1 · 5 | 1,165 | 2,334 |
+| three, the files drawn | 0.9269 | 0.0065 | −0.0025 | 10 · 0 · 12 | 1,274 | 3,257 |
+| `line`, told of every error | 0.9304 | 0.0131 | 0.0089 | 16 · 0 · 6 | 2,335 | — |
+| the pair, told of every error | 0.9374 | 0.0190 | 0.0107 | 15 · 0 · 7 | 2,269 | — |
+| `never errs`, no check | 0.9553 | 0.0255 | 0.0117 | 17 · 1 · 4 | 990 | — |
+
+- **The gain is small on most lists and large on a few.** Over the best free rule of each list, chosen
+  after the fact, three questions are worth a point or more on 13, two on 9 and five on 3:
+  `mdn/content`, `armbian/build` and `flashinfer-ai/flashinfer`. Where it ends below that rule, it is
+  by 1.3 points at most.
+- **Reply for reply, a question is worth less than hearing of one more error.** One question a notice
+  costs the reviewer some 2,280 replies a draw, counting the notices, and the pair told of every error
+  2,270. The pair then decides more arrivals right, by some 270 a draw. Three questions cost some
+  3,020, and decide some 320 more than that pair, which has no more errors to hear of.
+- **The two are not for sale alike.** An error nobody notices cannot be bought. A question is put to
+  somebody who is already there.
+- **Set beside the closed model**, in the first draw, three questions end above it on 21 of the 22
+  lists, by 1.9 points on the median one. **The model was told none of those replies**, so this says
+  what the replies are worth, and not that the program chooses better.
+- **There is still something above it.** `reference`, told the whole region of the line in force,
+  ends above it on 21 of the 22 in the first draw, by 1.8 points on the median one. An answer here is
+  a single pattern.
+
+### What it says for a plan
+
+- **It is worth other lists and a signed plan**, before another model is paid. Such a plan would be
+  free, up to where a model chooses the question or reads the replies.
+- **Its control at equal effort is the arm told of more errors**, with every reply counted. Beside an
+  arm that hears of no more errors and asks nothing, a part of the gain is only the effort's.
+- **Any model there is to be told the same replies, and to beat this program.**
+- **The question can be better.** One that asks whether the second file changed hands *with* the first
+  would not be misled as this one is. A reviewer may know that less often.
+- **Its §0 has to say who replies**: whether they know, how often they err, and what a question costs
+  them beside a notice.
+
+### What the reading does not settle
+
+1. **Whether anybody could reply so.** Whoever knows that one file changed hands may not know whose
+   another is. Here the reply is always there and always right.
+2. **What a wrong reply does.** One that was true for another reason already costs nearly every
+   notice it falls on.
+3. **How much of the gain is these lists'.** They were flagged for how much they moved in their first
+   quarter. On a list that hardly moves there is little to ask about.
+4. **Whether other numbers would do better.** How heavy a free rule's answer starts, how far a
+   contradicted one falls and when to stop were chosen among some thirty versions on eleven lists.
 5. **These lists are spent** for whatever comes out of this.

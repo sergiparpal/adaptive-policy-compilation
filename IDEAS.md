@@ -272,7 +272,8 @@ lists with room can be told early there, and that item is struck in place too.
 January 1, 2027**: `PLAN_REAL_CAPABLE.md`, six signed rows, one held, four refuted and one
 reported, written up in `results_real_capable/`. The item it answers is struck in place, and four
 others carry a note. **One thing its record left free was read POST-RUN the same day**, whether the
-message those models read holds the answer, and that item is struck in place too.
+message those models read holds the answer, **and then what it opened first**, how much a question
+more to the reviewer is worth. Both items are struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1091,12 +1092,28 @@ again. The two are right equally often, and mostly at the same notices. What tha
   right answer is there with some seven others, and a program that had learned to choose on other
   lists does no better than the widest folder. So nothing asks for a more capable model under this
   message.
-- **One question more to the reviewer.** What the message lacks, whoever named the file knows. Told
+- ~~**One question more to the reviewer.** What the message lacks, whoever named the file knows. Told
   whose a second file is, chosen to part the answers the message leaves, the arm could drop some of
   them, and hear of a part taken back. How many questions leave one answer can be counted on the
   closed lists, free, POST-RUN. `PLAN_NESTED.md` and `PLAN_QUESTIONS.md` chose questions so for a
   rule base, and only the first beat its free rivals in every run. What it earns needs other lists and a plan, and a
-  free program could ask as well as a model.
+  free program could ask as well as a model.~~
+  **Read POST-RUN on 2027-01-01, and free** (`FINDINGS_REAL_CAPABLE.md`, *What a question more to the
+  reviewer is worth*). Two or three are enough, and one is not. With three a notice, a program that has
+  learned from no list ends above every free rule on most of the lists, close to one that never
+  errs. The reviewer there always knew, and never erred.
+- **A plan that asks the reviewer more.** It is the next free one, on other lists of the same kind.
+  Its control at equal effort is an arm told of more errors, with every reply counted: on the closed
+  lists one question a notice was worth less than that. Its §0 has to say how often the reviewer
+  knows and errs. It needs lists that exist and are moving, so `PLAN_REAL_BIRTHS.md`'s reserve, whose
+  lists start from nothing, is not for it. Free, and a plan.
+- **A question that is not misled.** Where three questions missed an answer that was there, a reply
+  had mostly been true for another reason: the second file was that owner's by another line, or had
+  been taken back. Asked whether the second file changed hands with the first, the reviewer would not
+  mislead so. How many questions that one takes can be counted on the closed lists. Free, POST-RUN.
+- **A reviewer who does not know, or errs, at the second file.** `PLAN_ERRING.md` seeded such
+  reviewers for the loop's nested rules. Here the same could be read over the closed lists: how
+  many *I do not know*, and how many wrong replies, take away what the questions earn. Free, POST-RUN.
 - **What a whole line costs where a part was taken back.** The line's pattern would take files from
   other owners there. If nothing arrives at them it costs nothing, and being exact asks too much of
   an answer. Free, from the histories, POST-RUN.
@@ -1130,6 +1147,13 @@ Lessons it leaves:
   with each list read by one that had not learned from it, and all ten clauses held so. Six failed on
   the other 22. What it
   is told, and the clauses, had been chosen on those eleven.
+- **Look for who knows before asking who is cleverer.** Two models were paid to say what nothing in
+  their message could settle, and a few replies from whoever named the file settle much of it.
+- **A question to a person is effort, and effort has a control.** Beside an arm that heard half of the
+  errors and asked nothing, one question looked worth having. Beside one told of every error, for as
+  many replies, it did not.
+- **An expectation should say something of every clause.** It named the clauses it trusted most and
+  least, and the one that failed was neither.
 
 ---
 
@@ -1152,7 +1176,8 @@ the list people wrote and a reference that never errs. What that leaves:
   would be worth the reserve, asked as the closed one was. It would not. What comes first now is
   another way of asking.
   **[NOTE 2027-01-01, last]** What its message lacks has been read since, and it points at asking the
-  reviewer more, before asking another model.
+  reviewer more, before asking another model. Read on the closed lists, that pays, for a program that
+  asks no model.
 - ~~**Whether the lists with room can be told early.** They are known here by the whole year. What
   `line` hears in its first notices is in the committed runs, and it says when the program is
   still learning too, which is when every list looks as if it had room. Free, POST-RUN.~~ **Read
