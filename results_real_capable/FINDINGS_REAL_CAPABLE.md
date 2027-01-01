@@ -895,9 +895,14 @@ lists and with the same program.
   asking tried here helps there.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_capable.wording`, on 2027-01-01, from `ca0ae90`
-with its code clean.
-- **`69e6901` carries the reading and its expectation**, committed before either of the two new ways of
-  asking had been tried on any of the 22 lists. `50ca69c` carries the record, as it came out.
+with its code clean, on the branch of #419. On `main` that commit is `e7274ef`.
+- **`69e6901`, which is `b79eaac` on `main`, carries the reading and its expectation**, committed before
+  either of the two new ways of asking had been tried on any of the 22 lists. `50ca69c`, which is
+  `cb1605b` there, carries the record, as it came out.
+- **The reading, its record and this section** reached `main` in #419, merged by rebase on
+  2027-01-01 at Sergi's word. GitHub merged it once the first of the two runs of CI on its last head
+  was green. The other was green two and a half minutes after the merge. Each pair of commits has the
+  same subject, the same tree and the same `git patch-id --stable`.
 - **Its first launch was stopped after ten minutes**, before it printed or wrote anything. One list has
   440 versions of some 1,260 lines, and each arm went back over them anew. `ca0ae90` shares that work, and
   changes no reply, no clause and no word of the expectation. The ten development lists came out the
@@ -913,7 +918,8 @@ with its code clean.
   - and as [`unsure.json`](unsure.json) says, of a reviewer who does not know or errs;
   - the lists and their arrivals are those records'.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest
-  is `1c92d0a1b83e4d11`.
+  is `1c92d0a1b83e4d11`. It is the same at #419's last commit on `main`, `d54e8a0`: no line of code
+  changed between them.
 - **A second version, written apart, gives the same wherever it read.** It walks the list rule by rule and
   file by file, over the second versions of the two readings above. On the 15 smallest lists it played one
   run of each of the twelve arms that ask in a new way, and it read 497 of the 1,194 notices, each in full:
