@@ -2,8 +2,16 @@
 
 Record opened on January 1, 2027, under [`PLAN_REAL_CAPABLE.md`](../PLAN_REAL_CAPABLE.md). Sergi
 signed §0 on 2027-01-01, before either model had been sent a question by this plan, in a commit of
-its own: `bca78d5`, on the branch `plan-real-capable`. The commits this record names are that
-branch's.
+its own: `bca78d5` on the branch of #411, which is `fd66327` on `main`.
+- **The plan, its package, the signature, the sample, the smoke run, the session, the stage, this
+  record, the indexes and the banner that closes the plan** reached `main` in #411, merged by rebase on
+  2027-01-01 at Sergi's word, once both runs of CI were green on its last head.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same subject, the same tree
+  and the same `git patch-id --stable`: the drafts' `78f9076`, `8e5a633` and `553136a` are `e9f0e06`,
+  `8bce275` and `1e78c5d`, the package's `6b691c2` is `8ba06d9`, the sample's `975fe9c` is `c94bcb6`, the
+  smoke run's `5a0083d` is `2f42771`, the session's `fb23259` is `3e807ef`, the stage's `8eca93a` is
+  `ab3a808`, and those of the closing, `0bccdae` and `071364e`, are `6d0e459` and `b1dd005`. Each
+  record's `_env` names a commit of the branch, as it was when the record was written.
 
 **Every hour here is UTC**, as the records keep it. The machine's commits carry CET, an hour
 ahead.
@@ -11,7 +19,9 @@ ahead.
 The stage's record, [`score.json`](score.json), names in its `_env` the commit it was written
 from: `fb23259`, the session's.
 - **Its code digest is `325aa1d8f2686501`, and `code_dirty` is false.** The sample's, the smoke
-  run's and the session's records have the same digest. No line of code changed between them.
+  run's and the session's records have the same digest. No line of code changed between them. Rebuilt
+  from git's trees on `main`, it is the same at every commit from the package's, `8ba06d9`, to #411's
+  last, `b1dd005`.
 - **`git_dirty` is true, for files that are not the repository's.** Empty placeholder files sat
   untracked in the repository's root, named `.bashrc`, `.gitconfig`, `.claude/` and the like. No
   module reads them, and no commit staged one.
@@ -121,8 +131,9 @@ twelve asks an arm.
 asks were shuffled together, eight at a time, so the two arms share every minute. One launch each,
 and nothing was resumed.
 
-**The stage**, `PYTHONHASHSEED=0 python3 -m real_capable.score`, ran from `fb23259`: 353.5 seconds,
-295.4 of them the checks, on eight processes. It is committed alone as `8eca93a`.
+**The stage**, `PYTHONHASHSEED=0 python3 -m real_capable.score`, ran from `fb23259`, `3e807ef` on
+`main`: 353.5 seconds, 295.4 of them the checks, on eight processes. It is committed alone as
+`8eca93a`, `ab3a808` on `main`.
 - **`CM-g1`**: the suite is green, 5,981 tests, 8 skipped. The 33 closed runs come back from their
   kept answers, and the sample is §7's.
 - **`CM-g2`**: the questions have the digests the closed session recorded, name no owner by its
