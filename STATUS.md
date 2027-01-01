@@ -1374,6 +1374,16 @@ third recovers 61% of what full supervision buys, on corpus test.
 > this way. No list was played, both models read one text, written for the first, and each
 > notice was asked once. Everything cost $5.31.
 > [`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md).
+>
+> **[NOTE 2027-01-01, last] The message those models read nearly always shows the line that people
+> wrote, and does not say which of the things it shows is the one.** Read POST-RUN and free over the
+> closed session, with ten clauses written on eleven of its lists and read on the other 22. Four hold
+> and six fail, the bet among them. At 871 of the 1,194 notices one of the answers the message names
+> is exact, of eight on the median notice. At 262 more the line's pattern is there, and the list in
+> force takes back a part of it that nobody had told. A program taught on other lists to choose among
+> them is exact at 476, behind the widest folder's 508, and the model at 366. At 404 of the 871 nothing
+> that had happened parts the right answer from another. No signed row moves (the same record,
+> *Whether the message holds the answer*).
 
 ---
 

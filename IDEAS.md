@@ -271,7 +271,8 @@ lists with room can be told early there, and that item is struck in place too.
 **The questions of the closed session on ownership lists, asked of a more capable model, closed on
 January 1, 2027**: `PLAN_REAL_CAPABLE.md`, six signed rows, one held, four refuted and one
 reported, written up in `results_real_capable/`. The item it answers is struck in place, and four
-others carry a note.
+others carry a note. **One thing its record left free was read POST-RUN the same day**, whether the
+message those models read holds the answer, and that item is struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1080,16 +1081,33 @@ Closed January 1, 2027, at $5.31. It took 237 notices at which `PLAN_REAL_MODEL.
 model which files change hands, and sent the same messages to a more capable model and to the first
 again. The two are right equally often, and mostly at the same notices. What that leaves:
 
-- **Whether the message holds the answer.** Two models of two makers miss the same notices, as much as
+- ~~**Whether the message holds the answer.** Two models of two makers miss the same notices, as much as
   one model misses them twice. Either the message does not say what the owner took, or the text
   asks for too little. At how many notices two different answers fit the same message, the histories
-  and the questions can say in part. Free, POST-RUN. It should come before any other model is paid.
+  and the questions can say in part. Free, POST-RUN. It should come before any other model is paid.~~
+  **Read POST-RUN on 2027-01-01, and free** (`FINDINGS_REAL_CAPABLE.md`, *Whether the message holds
+  the answer*). In part. The line that people wrote is nearly always among what the message shows.
+  At one notice in five the new list takes back a part of it that nobody had told. Elsewhere the
+  right answer is there with some seven others, and a program that had learned to choose on other
+  lists does no better than the widest folder. So nothing asks for a more capable model under this
+  message.
+- **One question more to the reviewer.** What the message lacks, whoever named the file knows. Told
+  whose a second file is, chosen to part the answers the message leaves, the arm could drop some of
+  them, and hear of a part taken back. How many questions leave one answer can be counted on the
+  closed lists, free, POST-RUN. `PLAN_NESTED.md` and `PLAN_QUESTIONS.md` chose questions so for a
+  rule base, and only the first beat its free rivals in every run. What it earns needs other lists and a plan, and a
+  free program could ask as well as a model.
+- **What a whole line costs where a part was taken back.** The line's pattern would take files from
+  other owners there. If nothing arrives at them it costs nothing, and being exact asks too much of
+  an answer. Free, from the histories, POST-RUN.
 - **What both say where both miss.** The first model's reasoning is kept whole, and the new one's as a
   summary, on this machine only. A codebook can publish counts and no sentence. Free, POST-RUN.
 - **Another text, at the same notices.** Both models err narrow, under a text that warns of what a
   wide answer takes away. One that offers the line that had just failed, or says that a whole line
   often changes hands, costs the first model some forty cents for as many notices. The 781 that this plan
   left out can be read to write it on. Calls, and a plan.
+  **[NOTE 2027-01-01]** It can move the choice, and not what the message does not show. The right
+  answer is there at nearly three notices in four, which leaves it room.
 - **The free pair, played whole.** The line where it can answer and its check lets it through, and
   elsewhere the widest folder. It was right more often than either model, and it was chosen on these
   lists. Being right more often is not being worth more. Free, on other lists, and a plan.
@@ -1108,6 +1126,10 @@ Lessons it leaves:
   three times too high. Twelve asks an arm came closer, and a sixth too low.
 - **Two equal counts are worth a check before they are published.** The new model was right at as many
   notices as the closed answers, in both of the counts the rows read. They were other notices, in part.
+- **Leaving out one list of eleven is not reading another.** The reader of the message was ahead
+  with each list read by one that had not learned from it, and all ten clauses held so. Six failed on
+  the other 22. What it
+  is told, and the clauses, had been chosen on those eleven.
 
 ---
 
@@ -1129,6 +1151,8 @@ the list people wrote and a reference that never errs. What that leaves:
   **[NOTE 2027-01-01, later]** `PLAN_REAL_CAPABLE.md` has since asked whether a more capable model
   would be worth the reserve, asked as the closed one was. It would not. What comes first now is
   another way of asking.
+  **[NOTE 2027-01-01, last]** What its message lacks has been read since, and it points at asking the
+  reviewer more, before asking another model.
 - ~~**Whether the lists with room can be told early.** They are known here by the whole year. What
   `line` hears in its first notices is in the committed runs, and it says when the program is
   still learning too, which is when every list looks as if it had room. Free, POST-RUN.~~ **Read
@@ -1208,6 +1232,9 @@ level. What that leaves:
 - **Which free candidate to believe.** At nearly two notices in three some free one is exact, of
   five, and the best single one is at two in five. Nothing that picks among them was looked for,
   beyond where the line can answer. Free, but on other lists: these are spent.
+  **[NOTE 2027-01-01]** A program that learned to choose, among these and the rest of what the
+  message names, was no better than the best single one on lists it had not learned from
+  (`FINDINGS_REAL_CAPABLE.md`, *Whether the message holds the answer*).
 - **Why the folder that is right more often earns less.** The widest folder that had one owner is
   exact at more notices than the line or the model, and its lists end below both. Four lists carry
   most of it. What its wrong answers leave behind, against the line's, the histories can say. Free,
