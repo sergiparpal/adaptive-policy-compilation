@@ -79,7 +79,7 @@ nothing can fall between a hold and a refutation.
 | **CM-e** | **The first model has not moved.** | `again`'s share less `kept`'s, which is 80 of 237, without its sign | **≤ 1/10** | **> 1/10** |
 | **CM-f** | *Reported, not adjudicated.* **What reading the rows needs.** | §9's readings | — | — |
 
-**Signed by Sergi: ______________________ (date: ____________)**
+**Signed by Sergi: Sergi Parpal (date: 2027-01-01)**
 
 **One label, and it does not change a verdict.** A verdict is *thin* when leaving out one list
 would turn it.
