@@ -1,5 +1,33 @@
 # PLAN_REAL_CAPABLE — the same notices, asked of a more capable model
 
+> **[CLOSED 2027-01-01] Executed in full, with §0 signed.** Sergi filled in the signature line on
+> 2027-01-01, before either model had been sent a question by this plan. The sample, the smoke run, the
+> session and the stage ran that same day, launched by the agent at Sergi's word, and the five rows
+> were read from them.
+> - **`CM-e` holds.**
+> - **`CM-a`, `CM-b`, `CM-c` and `CM-d` are refuted.**
+> - `CM-f` is reported. No verdict is thin.
+>
+> **The bet is won.** It was `CM-a`'s refutation. §0 expected the five verdicts as they came out.
+>
+> **The figures are owned by
+> [`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md)**, and
+> no result is to be read off this file. §0's and §1's figures are of the free rules, the stand-ins and
+> the closed session's answers, and stand as what the drafter had seen. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, the last outcome applies.** `CM-a` is refuted, so the reserve is not spent
+> on a model asked in this way, at this price or above it. `CM-b` is refuted too: a more capable model did
+> not help at this question, as it is put.
+>
+> **The reserve stands.** `PLAN_REAL_BIRTHS.md`'s 83 repositories were not fetched or read.
+>
+> **§1's price was far too high.** It had taken the first model's length, and said that no record held an
+> answer of this one. The findings give what it cost.
+>
+> **The text below is the plan as it was signed**, its first paragraph included, which still calls it
+> unsigned.
+
 **Status: drafted by Claude on 2027-01-01, unsigned. This is the second draft of that day.** Sergi
 asked for the first, and then chose the model and the way to pay for it (§2.1). Its package,
 `real_capable/`, is written, and writing it corrected the draft. What changed each time is in §0.
