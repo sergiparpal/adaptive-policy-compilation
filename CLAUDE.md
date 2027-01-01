@@ -3972,6 +3972,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m real_capable.asking                  # POST-RUN: what a question more to the reviewer is worth
     PYTHONHASHSEED=0 python3 -m real_capable.unsure                  # POST-RUN: what is left of it where the reviewer does not know, or errs
     PYTHONHASHSEED=0 python3 -m real_capable.wording                 # POST-RUN: how the question to the reviewer is put
+    PYTHONHASHSEED=0 python3 -m real_capable.reach                   # POST-RUN: what it is worth to ask how far it reaches
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke    # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the session
 
@@ -4031,6 +4032,14 @@ less.** Whether the file came to them with the first misleads as often. Whether 
 misleads less, earns next to nothing more, and needs somebody who knows the list. So a plan can ask the
 plain one. **And count where a fault falls before mending the wording**: most of the misleading replies were
 at notices where nobody owned the file, and there no way of asking helped.
+
+**Read POST-RUN, asking how far what they took reaches is worth one question about a file, and not three.**
+It is one reply, and the right answer is often a folder, but not often enough. Asked for what is wholly
+theirs, they stop at the first exception, and the rest comes back as more notices. Too far costs more than
+too short, and two files of the last step tell it. A plan that can ask once should first count hearing of
+more errors, which is worth more for as many replies. **And count what the development lists are made of
+beside the others before betting**: the ten were written by folders more than the rest, a count that reads no
+result.
 
 **Its runs were launched by the agent, at Sergi's word**, detached from the agent's harness, one launch
 each. The agent committed each record alone through the hook, and pushed nothing. No call failed.
