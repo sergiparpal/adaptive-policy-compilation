@@ -1,10 +1,11 @@
 # PLAN_REAL_ASKING — ownership lists that are moving, and a program that asks whoever complains
 
-**Status: drafted by Claude on 2027-01-01, unsigned.** Sergi asked for the draft. Under hard
-rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **Nothing is scored and no
-record is written until Sergi has signed §0**, before any figure its rows name exists, in a
-commit of its own, staged by name. Nothing here costs a call, and §9 says why the gate binds
-anyway. Its package, `real_asking/`, is not written yet (§2.9).
+**Status: drafted by Claude on 2027-01-01, corrected on 2027-01-02, unsigned.** Sergi asked for the
+draft, and then for the package before the signature. Under hard rule 2 of `CLAUDE.md` a model may
+draft a band and may not sign it. **Nothing is scored and no record is written until Sergi has signed
+§0**, before any figure its rows name exists, in a commit of its own, staged by name. Nothing here
+costs a call, and §9 says why the gate binds anyway. Its package, `real_asking/`, is written, and has
+played the spent lists alone. §0 says what writing it corrected here.
 
 **This plan exists because the best thing the ownership lists have shown was never bet on.**
 
@@ -150,8 +151,8 @@ is worth having. Nine in ten is `OM-d`'s, for whether something can take over fr
 
   | program | decided right, median | less the best free rule, median | lists above it, level, below | lists below `climbs` | notices | questions or checks |
   |---|---|---|---|---|---|---|
-  | `folder` | 0.8447 | −0.0544 | 0, 7, 62 | 42 | 0 | 0 |
-  | `climbs` | 0.8640 | −0.0328 | 0, 6, 63 | 0 | 0 | 0 |
+  | `folder` | 0.8447 | −0.0544 | 0, 7, 62 | 42 | 7,640 | 0 |
+  | `climbs` | 0.8640 | −0.0328 | 0, 6, 63 | 0 | 6,587 | 0 |
   | `line` | 0.8949 | −0.0073 | 0, 19, 50 | 15 | 4,966 | 0 |
   | `widest` | 0.8931 | −0.0180 | 0, 19, 50 | 20 | 6,162 | 0 |
   | `pair` | 0.8973 | −0.0049 | 0, 22, 47 | 19 | 5,001 | 0 |
@@ -162,7 +163,8 @@ is worth having. Nine in ten is `OM-d`'s, for whether something can take over fr
   | **`asks`**, asking one who fails | 0.9284 | +0.0010 | 38, 1, 30 | 7 | 3,963 | 11,093 |
   | `checks`, asking one who fails | 0.8920 | −0.0096 | 6, 1, 62 | 23 | 5,000 | 9,977 |
 
-  The last two columns are sums over the lists, each list's being the mean of its draws.
+  The last two columns are sums over the lists, each list's being the mean of its draws. The notices
+  are the complaints after the first quarter.
 - **What was tried to get there.** On the 32: one, two and three questions; ten ways to weigh a
   yes and a no; one, two or three checks a notice, at any arrival, only at files of the two owners
   of the complaint, or only at files that the last line written decides; and reviewers who are
@@ -182,6 +184,17 @@ is worth having. Nine in ten is `OM-d`'s, for whether something can take over fr
   5. The limit of 150 notices a run, which the closed plans needed for a model's bill, was then
      taken away from every program, and the 69 were played again whole. On 21 of them some
      program that had been stopped there hears more. The table is of that second playing.
+- **What writing the package corrected**, on 2027-01-02 and before the signature. No row, line,
+  program or expectation moved, and §0's tables came back from it to the digit but for the first item.
+  1. The table said that `folder` and `climbs` had no notices. They have as many as their errors
+     bring, and the drafter's script had not counted them.
+  2. The closed reading's program looked ahead, in one thing. Where several patterns hand over the
+     same files it wrote the one that held fewest files of the whole year, those to come included.
+     Here only the files known that day count (§3). On the 69 lists no run's count of right
+     decisions, complaints or replies changes for it.
+  3. §3 did not say what settles the last ties, nor what stands for the file in a seed, nor what
+     becomes of a file that had the name of a later folder. The last was found by the second version.
+  4. §9's layout had no module to fetch the histories again.
 - **Of the new lists themselves**, only §1's counts. Nothing has been played on them past the first
   quarter, and no text, path or owner of theirs has been printed.
 
@@ -249,9 +262,9 @@ before any history was fetched (§0).
 
 - **They have 28,156 arrivals after the first quarter**, and 12 of the lists have the full
   2,000. Three have fewer than 400.
-- **It is quick.** The 69 rehearsed lists took under eight minutes on six processes, with every
-  program of §0 and most of §8's. Each process has to drop a list before it takes another: the first
-  try kept them, and filled the machine's memory.
+- **It is quick.** The checks of §7, the suite and both versions over the 69 included, took under
+  twelve minutes on eight processes. Each process has to drop a list before it takes another: the
+  drafter's first try kept them, and filled the machine's memory.
 
 ---
 
@@ -320,9 +333,8 @@ runs only for whoever fetches the histories again by their commits.
 
 ### 2.9 The package before the signature — the drafter recommends it
 
-It is not written. Writing it has corrected every draft so far, and what it corrects here would be
-dated in §0 before Sergi signs. It would play the 69 spent lists, and nothing of the new ones past
-the first quarter.
+Sergi asked for it, and it was written on 2027-01-02. What it corrected here is dated in §0. It has
+played the 69 spent lists, and nothing of the new ones past the first quarter.
 
 ### 2.10 The thread's name and letters
 
@@ -370,10 +382,18 @@ the answer that weighs most is written in its place, by the narrowest pattern th
 - **The files it could give** are those known by that arrival, from the starting tree and the changes
   so far, less `t`'s own and less those that a later line of the list decides. The reviewer replies by
   the list in force that day.
-- **Ties.** Of groups that part the weight alike, the one of most files. Of answers that weigh the
-  same, the one of fewest files.
-- **It is `real_capable/asking.py`'s program**, with nine in the place of fifty and no limit of
-  notices, called with its seed for the file drawn.
+- **The pattern written** is, of those that hand over the same files, the one that holds fewest of the
+  files known that day, less those that a later line decides. Of those level, the first in this order:
+  the file; from its own folder up to the root, its ending directly in the folder, its ending anywhere
+  under it, and the folder; and the lines of the list, from the one that decides first.
+- **Ties.** Of groups that part the weight alike, the one of most files. Of those still level, the one
+  that is handed over by the widest answer to tell them apart. Of answers that weigh the same, the one
+  of fewest files. Of two with as many, the one without the last file, by name, that tells them apart.
+- **A file that had a folder's very name**, from before it was a folder, counts among that folder's
+  files for what an answer would hand over and for `widest`, as in the closed plans. The folder's
+  pattern does not hold it.
+- **It is `real_capable/asking.py`'s program**, called with its seed for the file drawn, with nine in
+  the place of fifty, no limit of notices, and the pattern chosen as above.
 
 **`checks`** is `pair`, and each notice that a complaint brings gives it two checks. One is spent at
 each of the next arrivals that bring no complaint. Where the program had the file wrong, the reviewer
@@ -389,7 +409,8 @@ names its right owner, and that is a notice. Where it had it right nothing happe
   wrong, a wrong decision passes for right, and a right one is given to the owner that the last
   complaint had named, or, if that one had it, to the one it had taken the file from.
 - The seed is `PLAN_REAL_ASKING/rehearsal/{case}/{draw}/{reviewer}/{arrival}/{file}`, with the word
-  `check` for the file at a check. The stage keeps it.
+  `check` for the file at a check. Elsewhere `{file}` is its place, from 0, among all the files of the
+  year by name. The stage keeps it.
 
 **What is scored.** The arrivals after the first quarter that a program's list gave to the right owner,
 each before its own notice, added over the three draws, and over the three reviewers where they
@@ -495,6 +516,7 @@ All are free, all run by `--dry-run`, and **any failure stops the plan before a 
   |---|---|
   | the 136 histories | `046650051ebe6051f768e10858ce00e8e259b6fa3bf43d76f2ebf1c151fa06ed` |
   | the 28 flagged | `8a4be7d0b743e8abdf8621bd1ef226c8f9d337ef5358373ff90ca450e4e94b8f` |
+  | the 69 rehearsed | `46f27463a86c31041a42b1b4f7bcfff7a3c31f7f44c950c05d3f30e0dfe1ff7f` |
 
   Each is of the compact JSON of `real_drift/material.py`'s rows, by repository.
 - **AK-g2 — The programs do what §3 says.** A second version of `asks` and of `checks`, written from
@@ -503,14 +525,15 @@ All are free, all run by `--dry-run`, and **any failure stops the plan before a 
   known, each program gives it, in both versions. Over a year without its later lists, a program whose
   replies are written down beforehand decides the same: nothing but a reply brings it the truth.
 - **AK-g3 — The rehearsal comes back.** The package gives §0's two tables and what is said under the
-  first. Where the limit of 150 is put back, it gives the closed readings' figures for the programs
-  they share.
+  first. Its 9,108 runs over the 69 lists have the digest
+  `80bc5ec0bb1fbc68f5437f37bc584a9f54ebf1f5dda06582aed936209c397da4`, of their sorted rows: the list,
+  the draw, the program, the reviewer and which of the three, the complaints, the replies and the
+  first twelve digits of the sha256 of the decisions. Where the limit of 150 is put back, it gives the
+  closed readings' figures for the programs they share, and the closed plans' for their own.
 - **AK-g4 — The signature**, §9.
 
-**What the drafter has checked so far**: with the limit in place and a reply weighing fifty, the
-rehearsal's harness gives back `asking.json`'s runs for one, two and three questions, on the 32 lists
-and in every draw. So do the other programs the two share, wherever the limit did not bind. The rest
-is for the package.
+**All but the signature passed on 2027-01-02.** The tests play every other program twice too, on
+made-up lists and on random histories.
 
 ---
 
@@ -575,9 +598,10 @@ writes anything. What the gate protects is not money but the order of events
 ```
 real_asking/__init__.py
 real_asking/plan.py        the gate and the constants of this section
+real_asking/fetch.py       the new histories again, by the commits the record keeps
 real_asking/material.py    the new lists and the spent ones, their digests and counts
 real_asking/play.py        the programs and the reviewers, over the closed packages
-real_asking/plain.py       asks and checks from §3, sharing no code with the rest
+real_asking/plain.py       every program from §3, sharing no code with the rest
 real_asking/rows.py        every figure, from the committed runs alone
 real_asking/gates.py       AK-g1 to AK-g4
 real_asking/score.py       the stage: AK-a to AK-f, the readings of AK-g
