@@ -1,11 +1,11 @@
 # PLAN_REAL_CAPABLE — the same notices, asked of a more capable model
 
 **Status: drafted by Claude on 2027-01-01, unsigned. This is the second draft of that day.** Sergi
-asked for the first, and then chose the model and the way to pay for it (§2.1). What changed is in
-§0.
-Its package, `real_capable/`, is not written. Under hard rule 2 of `CLAUDE.md` a model may
-draft a band and may not sign it. **No call is made until Sergi has signed §0**, before any
-figure its rows name exists, in a commit of its own, staged by name.
+asked for the first, and then chose the model and the way to pay for it (§2.1). Its package,
+`real_capable/`, is written, and writing it corrected the draft. What changed each time is in §0.
+Under hard rule 2 of `CLAUDE.md` a model may draft a band and may not sign it. **No call is made
+until Sergi has signed §0**, before any figure its rows name exists, in a commit of its own, staged by
+name.
 
 **This plan exists because one thing stands between the project and its last unread lists.**
 
@@ -135,6 +135,10 @@ make `CM-c` hold, and `CM-b` too unless `again` rises past 114.
 - **OpenRouter's public listing and Anthropic's and OpenAI's model pages**, read on 2027-01-01:
   prices, dates, indices and where training ends.
 - **Programs in the model's place on the 33 spent lists**, for the table below.
+- **The package's own scoring, run on the closed answers to test it.** They stood in both models'
+  places. Besides the figures above it gave three readings of `CM-f` for `kept`. A chooser would be
+  exact at 104. The check would have refused 5 of its answers, 2 of them exact. Over the next 500
+  arrivals they were worth more than the free pair's at 25 notices, and less at 68.
 - **No answer of `claude-sonnet-5-5` to any of these questions**, or to any `CODEOWNERS`
   here. It has answered nothing in this project.
 - **The drafter is a Claude model, and so is `capable`.** The drafter recommended it, and Sergi chose
@@ -147,6 +151,18 @@ make `CM-c` hold, and `CM-b` too unless `again` rises past 114.
 - **`CM-a`'s line was 11/20.** On the new sample the stand-ins part a little higher, and the line went
   with them. The move makes the drafter's bet easier, so it is said here.
 - **The model was to be asked through OpenRouter.**
+
+**What writing the package changed, on 2027-01-01.** No model had been asked anything. No row, line,
+expectation or count moved, and the table below came back from the package's own programs.
+- **The smoke run asked that every answer be reasoned.** `capable` decides for itself when to
+  reason, so §8 now asks it of ten of its twelve. `again`'s must all be.
+- **What stops a session is wider.** Only lack of credit did. Now any request that Anthropic will
+  not take does, since the next one would fare alike (§8).
+- **An answer that arrives cut is a failed call.** Anthropic's SDK hands over what had come as if it
+  were whole (§3).
+- **The command itself refuses a session priced above $25**, and takes a flag for Sergi's word (§8).
+- **What was left unsaid is said**: the seeds of the smoke run's draw and of the order, what goes
+  back to a model with the second message (§3), and what the chooser of §9 does.
 
 **The arithmetic.** Programs that know the list in force stood in the model's place on the 33
 lists, and each list was played whole, five times each. They answer some of the time with the
@@ -352,8 +368,8 @@ session does not start without Sergi's word (§8).
 
 - **`PLAN_REAL_CAPABLE.md`**, rows `CM-a` to `CM-f`, for *capable model*; package `real_capable/`,
   records in `results_real_capable/`. `CM` names no thread. The naming is Sergi's to overrule.
-- **The package is written before the signature**, if Sergi wants the plan to go on, so that
-  `--dry-run` passes before anybody signs. What writing it corrects here is dated in §0.
+- **The package was written before the signature**, at Sergi's word, so that `--dry-run` passes before
+  anybody signs. What writing it corrected here is in §0.
 - **Who launches the session is Sergi's to say**, with no recommendation.
 
 ---
@@ -384,9 +400,13 @@ the answer is the first that can be read; or none
   refusal, and an answer cut off at its budget.
 - **A call that failed on every attempt is not an answer.** Nothing of it is kept, and the same
   command asks again.
-- **The order.** The 474 asks are shuffled together by a seed of this plan's, so that the arms
+  So is a call whose answer arrived cut, before the end of its message.
+- **What goes back with the second message** is the model's own turn: for `capable` its blocks as
+  they came, the summary of its reasoning among them, and for `again` its text, as in the closed
+  session. Three dots stand for a turn without a word.
+- **The order.** The 474 asks are shuffled together by the seed `order/17/session`, so that the arms
   share their hours. They go eight at a time through `harness/ask_pool.py`: none depends on
-  another.
+  another. While a call waits, for the rate or after a failure, no new ask starts.
 - **No answer meets the check**, and none changes a list. The check's verdict on it is a reading.
 
 **What is exact** is `PLAN_REAL_MODEL.md` §3's, called and not rewritten. Of the files known at
@@ -492,8 +512,8 @@ and print no figure but §1's counts. **Any failure stops the plan.**
 
   §1's counts and the two closed figures, 80 and 105, come back.
 - **CM-g2 — The questions and the request.** Each question has the digest that the closed session
-  recorded. `again`'s request is that session's, and `capable`'s is §2.4's, field by
-  field. No module that asks names a truth.
+  recorded, and names no owner by its handle. `again`'s request is that session's, and `capable`'s is
+  §2.4's, field by field. No module that asks names a truth.
 - **CM-g3 — The scoring.** On the kept answers it gives back what `believe.json` has at the same
   notices, for the model and for each free rule. A second version, sharing no code with the first,
   agrees at the 237. §0's table comes back.
@@ -503,25 +523,33 @@ and print no figure but §1's counts. **Any failure stops the plan.**
 
 ## 8. The calls (gated on §0)
 
+- **Anthropic's SDK is installed first** in the project's environment, from `requirements.txt`. Nothing
+  free needs it.
 - **Before anything is spent**, the command checks both keys. It asks OpenRouter what kind of key it
   has, and refuses a management key. It asks Anthropic for the model's page in its API, which is free
   and shows that the key is taken. Neither shows that the credits are there: Sergi reads Anthropic's in
   its console, and the first paid call shows it.
-- **The smoke run**: twelve notices, one from each of twelve lists, drawn among the 781 that
-  §2.2 leaves out. Both arms, so 24 asks. None is of the sample.
-  - **It passes** if every answer came from the model and the place §2.5 says, reasoned and ended by
-    itself, and at least ten of each arm's twelve can be read. If not, nothing else starts (rule H).
-  - **Its bills price the session.** OpenRouter's are read by generation id. Anthropic's answers give
-    tokens and no price, so they are counted at its listed rates and held against its console. Above
-    $25, the agent stops and asks Sergi. They are twelve asks an arm, and the findings say so.
+- **The smoke run**: twelve notices, one from each of twelve lists, drawn by the seed `smoke/17` among
+  the 781 that §2.2 leaves out. Both arms, so 24 asks. None is of the sample.
+  - **It passes** if every answer came from the model and the place §2.5 says and ended by itself; if
+    all of `again`'s were reasoned, and ten of `capable`'s twelve; and if at least ten of each arm's
+    twelve can be read. If not, nothing else starts (rule H).
+  - **It prices the session**, from the tokens of both arms at §1's rates. Above $25 the command
+    refuses, and `--over-25`, typed at Sergi's word alone, lets it go on. OpenRouter's bills are read
+    by generation id beside it. Anthropic's answers give tokens and no price, and are held against its
+    console. They are twelve asks an arm, and the findings say so.
 - **One session**: the 474 asks. One record, `results_real_capable/session.json`, with
   `call_attempts` from `harness/call_record.py`. `capable`'s keep the same fields, and Anthropic's
   identifier of each message.
-- **A session that dies keeps what it paid for.** Each answer goes at once to a file outside git,
-  and the same command resumes there.
+- **A session that dies keeps what it paid for.** What each call brings goes at once to a file outside
+  git, and the same command resumes there, even between the two calls of an ask.
 - **A call refused for the rate is waited out**, as in the loops.
 - **A call refused for lack of credit is an outage, and never an answer.** The session stops at
-  the first one and waits to be resumed.
+  the first one and waits to be resumed. So it does at any request that Anthropic will not take, such
+  as one under a key it does not know. That is told by the status and the type of the error, never by
+  its words.
+- **Five asks in a row without an answer**, as they come back, are an outage too. If any ask is left
+  without one at the end, no record is written, and the same command asks for what is missing.
 
 ```
 PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke
@@ -539,6 +567,7 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session
 `python3 -m real_capable.sample` writes `results_real_capable/sample.json` first, before any call.
 `PYTHONHASHSEED=0 python3 -m real_capable.score` writes `results_real_capable/score.json`, after
 `CM-g1` to `CM-g3` and once the session has its record.
+It holds each notice as numbers, and the rows can be counted again from it alone.
 `results_real_capable/FINDINGS_REAL_CAPABLE.md` then owns every figure.
 
 **`CM-f`, reported:**
@@ -550,7 +579,8 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session
 - **Where the two models agree**, and how often they are right there.
 - **`again` beside `kept`, notice by notice**: how wide one question's draw is.
 - **What a chooser would get**: the free pair, and `capable` only where no free rule has anything
-  to say.
+  to say. That is where the line has no answer that the check lets through, and the widest folder
+  holds no file but the one named: 21 of the 237. So this chooser can gain little, whatever the model is.
 - **The check**: how many of `capable`'s answers it would have refused, and how many of those were
   exact.
 - **What an answer is worth over the next 500 arrivals**, with its caveat.
@@ -566,13 +596,12 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session
 **The gate.** Every module of this plan that writes a record refuses while §0 is unsigned, before
 it builds a client, measures or writes. It reads `PLAN_REAL_CAPABLE.md` and no other plan, and
 counts every line that starts with the words *Signed by Sergi* in bold. The counting is
-`reuse/plan.py`'s, called, and a line without a name or a date counts as blank too. No flag skips
-it.
+`real_drift/plan.py`'s, called: a line without a name or a date counts as blank. No flag skips it.
 
 **Constants fixed here and to be pinned by tests**: the lines, 29/50, 1/10, 1/10, 1/5 and 1/10; the
-day, 2026-06-30; ten a list; the seed of the draw; the two models, where each is asked and their
-requests; eight at a time; 32,000 tokens; the ceiling of forty dollars and the stop at twenty-five;
-§7's digest and §1's counts.
+day, 2026-06-30; ten a list; the seeds of the draw, of the smoke run and of the order; the two
+models, where each is asked and their requests; eight at a time; 32,000 tokens; the ceiling of forty
+dollars and the stop at twenty-five; the ten of twelve, twice; §7's digest, §1's counts and §0's table.
 
 ```
 real_capable/__init__.py
@@ -589,7 +618,8 @@ tests/test_real_capable.py
 
 **The plumbing, in the same commit as the modules**: the roots of `harness/provenance.py` and of the
 oracle scan, the guarded writers of `tests/test_writer_lists.py`, the call sites of
-`tests/test_call_record.py`, Anthropic's SDK in both requirements files, and the README's tables.
+`tests/test_call_record.py`, Anthropic's SDK in both requirements files and in what `CLAUDE.md` says
+of them, and the README's tables.
 
 ---
 
