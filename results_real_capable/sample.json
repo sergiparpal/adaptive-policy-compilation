@@ -1,0 +1,1529 @@
+{
+ "_env": {
+  "recorded_at": "2027-01-01T11:47:08Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "bca78d5cb54b38e18e63c2876ac21f8fb99a7c30",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "325aa1d8f2686501"
+ },
+ "plan": "PLAN_REAL_CAPABLE.md",
+ "stage": "A",
+ "what": "the notices of PLAN_REAL_MODEL.md's session whose file changed hands after the more capable model's training data end, at most ten a list, drawn",
+ "after": "2026-06-30",
+ "a_list": 10,
+ "draw_seed": "draft/17/{}",
+ "smoke_seed": "smoke/17",
+ "sha256": "c7b73f84bf8ae836bb96caf7355062dfd41b3d907013c4023ae1c3519cb7c8b2",
+ "counts": {
+  "asked": [1790,33],
+  "after": [1009,29],
+  "sample": [237,29],
+  "left out": [781,31],
+  "from the start": 111,
+  "three lists": 316,
+  "sizes": [10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,8,7,4,3,2,1,1,1],
+  "after it came out": 110
+ },
+ "sample": [
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1237,
+   "handed": "2026-07-13",
+   "question": "8ab7a9a73930a321"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1261,
+   "handed": "2026-07-01",
+   "question": "741e94c46561f1b1"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1262,
+   "handed": "2026-08-21",
+   "question": "6fc46fa6924b6d73"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1547,
+   "handed": "2026-11-02",
+   "question": "5e0c13ce2190748e"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1606,
+   "handed": "2026-07-23",
+   "question": "2ebaca4995d2e24c"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1647,
+   "handed": "2026-10-07",
+   "question": "5ac0f4687d2809a6"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1708,
+   "handed": "2026-11-14",
+   "question": "9e7a93ff9994fabe"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1719,
+   "handed": "2026-11-02",
+   "question": "93e2dbd615ca0ae2"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1770,
+   "handed": "2026-10-19",
+   "question": "83873fa4f951c2dc"
+  },
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1986,
+   "handed": "2026-10-07",
+   "question": "78aa6e9014a0bd86"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1162,
+   "handed": "2026-07-03",
+   "question": "ae81b0045e455613"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1163,
+   "handed": "2026-07-20",
+   "question": "7208cfcde8d41d5a"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1196,
+   "handed": "2026-07-10",
+   "question": "5a1e361189b9dc26"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1295,
+   "handed": "2026-08-07",
+   "question": "fea04f650613558e"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1684,
+   "handed": "2026-10-15",
+   "question": "954f1faae5879f93"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1721,
+   "handed": "2026-07-15",
+   "question": "d05edc2308217bc5"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1811,
+   "handed": "2026-11-04",
+   "question": "fc909763275f2275"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1948,
+   "handed": "2026-09-08",
+   "question": "6934962816a7184f"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1949,
+   "handed": "2026-09-08",
+   "question": "61f8364cddba3243"
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "arrival": 1951,
+   "handed": "2026-09-08",
+   "question": "1d10d9288b4dc683"
+  },
+  {
+   "case": "RLinf/RLinf",
+   "arrival": 693,
+   "handed": "2026-10-28",
+   "question": "eedba67addd55b22"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1252,
+   "handed": "2026-10-16",
+   "question": "0f24d1b6c85806d0"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1302,
+   "handed": "2026-10-16",
+   "question": "0a38c2ab5b591d14"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1358,
+   "handed": "2026-10-16",
+   "question": "36df4b1791110bc5"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1361,
+   "handed": "2026-10-16",
+   "question": "769791717adedcf9"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1394,
+   "handed": "2026-10-16",
+   "question": "e62921c2f05defcf"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1429,
+   "handed": "2026-10-16",
+   "question": "f0b01064e33a18b5"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1444,
+   "handed": "2026-10-16",
+   "question": "3174c5227fa8c0f9"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1563,
+   "handed": "2026-10-16",
+   "question": "ec576a16b9948c2f"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1737,
+   "handed": "2026-10-16",
+   "question": "16923f3171763175"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1749,
+   "handed": "2026-10-16",
+   "question": "25801321b70e1fe7"
+  },
+  {
+   "case": "SchemaStore/schemastore",
+   "arrival": 1086,
+   "handed": "2026-10-05",
+   "question": "db0d2e2af7295de2"
+  },
+  {
+   "case": "SchemaStore/schemastore",
+   "arrival": 1203,
+   "handed": "2026-09-21",
+   "question": "387cd35d86f3295c"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 208,
+   "handed": "2026-08-27",
+   "question": "bc0f8fab71c5387c"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 219,
+   "handed": "2026-08-27",
+   "question": "f7e38b8ca4cbb843"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 220,
+   "handed": "2026-08-31",
+   "question": "08481f2c63fa3d96"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 222,
+   "handed": "2026-08-27",
+   "question": "35b12f382476a41e"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 231,
+   "handed": "2026-08-31",
+   "question": "9ab80cd57246a7e3"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 236,
+   "handed": "2026-08-27",
+   "question": "6520ce247e857d37"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 244,
+   "handed": "2026-08-27",
+   "question": "bfeca27d44c95bc3"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 284,
+   "handed": "2026-08-27",
+   "question": "b173b819ee85db4c"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 287,
+   "handed": "2026-08-27",
+   "question": "ed4e60d6e02c1c0a"
+  },
+  {
+   "case": "ag2ai/faststream",
+   "arrival": 289,
+   "handed": "2026-08-27",
+   "question": "0218e937d09c558b"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 786,
+   "handed": "2026-08-04",
+   "question": "df20dd14554521c8"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 789,
+   "handed": "2026-08-04",
+   "question": "7da4b9b995842b4e"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 827,
+   "handed": "2026-08-04",
+   "question": "09121866d1858d9c"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 924,
+   "handed": "2026-08-04",
+   "question": "fb8859bd82298d51"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 1002,
+   "handed": "2026-08-22",
+   "question": "e732ce39d38ea560"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 1101,
+   "handed": "2026-08-14",
+   "question": "f21ecb366d2a8305"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 1157,
+   "handed": "2026-09-07",
+   "question": "eae665279c69d64f"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 1183,
+   "handed": "2026-10-15",
+   "question": "17bfa663c9114a6e"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 1210,
+   "handed": "2026-10-15",
+   "question": "fa89b7fa35382a91"
+  },
+  {
+   "case": "armbian/build",
+   "arrival": 1242,
+   "handed": "2026-10-15",
+   "question": "39cfa630db751346"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 546,
+   "handed": "2026-07-20",
+   "question": "1aac1ab83904d5c4"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 563,
+   "handed": "2026-07-21",
+   "question": "f87fdf43a23c74ac"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 589,
+   "handed": "2026-07-31",
+   "question": "318cb6523d80167f"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 681,
+   "handed": "2026-08-04",
+   "question": "b860a4e988a65c7e"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 693,
+   "handed": "2026-08-20",
+   "question": "ab10de5f5c205428"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 797,
+   "handed": "2026-10-23",
+   "question": "b3bd33e1743a14cc"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 813,
+   "handed": "2026-10-23",
+   "question": "50bf081756759119"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 938,
+   "handed": "2026-11-07",
+   "question": "e6629f9e06c8d80a"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 981,
+   "handed": "2026-11-17",
+   "question": "cbff131fa44ddf3a"
+  },
+  {
+   "case": "awslabs/mcp",
+   "arrival": 1001,
+   "handed": "2026-11-18",
+   "question": "83f4fd08c00d70bf"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 956,
+   "handed": "2026-07-22",
+   "question": "f724559f33abd1d5"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1019,
+   "handed": "2026-07-20",
+   "question": "98c543bdfc3098c2"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1171,
+   "handed": "2026-07-22",
+   "question": "cbab054e333eef56"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1441,
+   "handed": "2026-09-17",
+   "question": "d27ff10e7e27981a"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1517,
+   "handed": "2026-09-17",
+   "question": "ff36292997d61d24"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1651,
+   "handed": "2026-08-10",
+   "question": "6494095812fb380f"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1825,
+   "handed": "2026-09-17",
+   "question": "c4f6030cd2c476cd"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1829,
+   "handed": "2026-08-10",
+   "question": "495ce7642126f44c"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1839,
+   "handed": "2026-09-17",
+   "question": "f7a66a2401854c5b"
+  },
+  {
+   "case": "brave/brave-core",
+   "arrival": 1855,
+   "handed": "2026-09-17",
+   "question": "b505494bf16219c1"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 957,
+   "handed": "2026-07-16",
+   "question": "77b320da6f47c4e9"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1031,
+   "handed": "2026-07-13",
+   "question": "0aa7222d5176c477"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1081,
+   "handed": "2026-07-13",
+   "question": "6a7cb7c703e99a60"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1263,
+   "handed": "2026-07-13",
+   "question": "67b855374aa97eaf"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1477,
+   "handed": "2026-10-02",
+   "question": "f21c303556a76971"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1688,
+   "handed": "2026-09-28",
+   "question": "6b976947dc543db0"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1733,
+   "handed": "2026-11-24",
+   "question": "faeaa6ec32d6d0a2"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1740,
+   "handed": "2026-10-02",
+   "question": "d32b521e35e1a03e"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1751,
+   "handed": "2026-10-02",
+   "question": "ff953fc9975c05df"
+  },
+  {
+   "case": "camunda/camunda",
+   "arrival": 1903,
+   "handed": "2026-07-13",
+   "question": "0e29830a1db73d4a"
+  },
+  {
+   "case": "element-hq/element-web",
+   "arrival": 1536,
+   "handed": "2026-09-18",
+   "question": "1a0b066bbfb195ff"
+  },
+  {
+   "case": "element-hq/element-web",
+   "arrival": 1578,
+   "handed": "2026-09-17",
+   "question": "b1a9c1f0cca66b53"
+  },
+  {
+   "case": "element-hq/element-web",
+   "arrival": 1828,
+   "handed": "2026-09-17",
+   "question": "e9b5dcc86b59f925"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 114,
+   "handed": "2026-08-17",
+   "question": "4e1d88f8a5dbf1a2"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 117,
+   "handed": "2026-08-17",
+   "question": "a6b60fc130d14276"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 130,
+   "handed": "2026-08-17",
+   "question": "27f45537ab89723f"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 198,
+   "handed": "2026-11-02",
+   "question": "fb18f861fe80474a"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 202,
+   "handed": "2026-11-02",
+   "question": "cfb234679eb07be8"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 223,
+   "handed": "2026-11-02",
+   "question": "db12f9b1df8a2279"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 229,
+   "handed": "2026-11-10",
+   "question": "348a070ecaa53bd4"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 257,
+   "handed": "2026-11-02",
+   "question": "11719c7d614f2147"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 262,
+   "handed": "2026-11-02",
+   "question": "3f6278eb12643e31"
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "arrival": 263,
+   "handed": "2026-11-02",
+   "question": "083e2a4800c7c3d2"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 516,
+   "handed": "2026-09-11",
+   "question": "70e5d884dcb92a2d"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 573,
+   "handed": "2026-09-11",
+   "question": "02ebd72e48d95df2"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 589,
+   "handed": "2026-09-29",
+   "question": "8fa73d54508f908d"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 628,
+   "handed": "2026-09-29",
+   "question": "ea6d333bc6f77ecc"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 707,
+   "handed": "2026-10-06",
+   "question": "86d9255b0fb3221f"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 735,
+   "handed": "2026-10-06",
+   "question": "9c2c6fb705bca4ee"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 765,
+   "handed": "2026-10-13",
+   "question": "8a8af1a664e03bc3"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 838,
+   "handed": "2026-10-13",
+   "question": "f55b3f45d4ea8cde"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 1017,
+   "handed": "2026-10-22",
+   "question": "64ac5f7211db356f"
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "arrival": 1139,
+   "handed": "2026-10-28",
+   "question": "2e875de0656f20f5"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1092,
+   "handed": "2026-07-09",
+   "question": "54e8100770360829"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1694,
+   "handed": "2026-10-21",
+   "question": "7e386fc134ebf693"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1745,
+   "handed": "2026-11-20",
+   "question": "07dd21a64335a45d"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1746,
+   "handed": "2026-10-24",
+   "question": "8b8f1adf07af60fb"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1768,
+   "handed": "2026-11-25",
+   "question": "806570dddf168099"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1916,
+   "handed": "2026-10-28",
+   "question": "189c103a67d5243d"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1986,
+   "handed": "2026-11-30",
+   "question": "1b4584bcbc57eef7"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1988,
+   "handed": "2026-12-29",
+   "question": "4c1d373882ad98fd"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1989,
+   "handed": "2026-12-16",
+   "question": "fbdc48a0fc5f592c"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1994,
+   "handed": "2026-10-20",
+   "question": "e7ddbd06a50dc510"
+  },
+  {
+   "case": "freebsd/freebsd-src",
+   "arrival": 1265,
+   "handed": "2026-09-10",
+   "question": "372787bde72ca58a"
+  },
+  {
+   "case": "freebsd/freebsd-src",
+   "arrival": 1337,
+   "handed": "2026-09-21",
+   "question": "a3dcce7bded1c180"
+  },
+  {
+   "case": "freebsd/freebsd-src",
+   "arrival": 1342,
+   "handed": "2026-09-26",
+   "question": "2d4541d5619fd7d9"
+  },
+  {
+   "case": "freebsd/freebsd-src",
+   "arrival": 1533,
+   "handed": "2026-09-10",
+   "question": "931e9342187559b9"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 110,
+   "handed": "2026-08-21",
+   "question": "049b2cc74e301c2e"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 139,
+   "handed": "2026-08-21",
+   "question": "92038dd0e68f9ec5"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 146,
+   "handed": "2026-10-07",
+   "question": "9c6b6b3c461c0a16"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 163,
+   "handed": "2026-10-07",
+   "question": "f72f8a4c61906d86"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 171,
+   "handed": "2026-10-07",
+   "question": "cf5e571cab5175f3"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 182,
+   "handed": "2026-10-07",
+   "question": "89e8e200f367cef6"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 202,
+   "handed": "2026-10-07",
+   "question": "80f60b470206fd15"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 213,
+   "handed": "2026-10-07",
+   "question": "d60cee46a7e0f200"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 234,
+   "handed": "2026-10-07",
+   "question": "9bec37271f290a15"
+  },
+  {
+   "case": "kubevela/kubevela",
+   "arrival": 310,
+   "handed": "2026-10-07",
+   "question": "7b02d6a8245ee2f0"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 774,
+   "handed": "2026-07-27",
+   "question": "fa4c70a1c5830bfb"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 864,
+   "handed": "2026-07-29",
+   "question": "93b88fa6c99ef78d"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1182,
+   "handed": "2026-07-29",
+   "question": "68126cee5c0e0996"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1365,
+   "handed": "2026-10-26",
+   "question": "178bad9de7f50199"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1710,
+   "handed": "2026-11-04",
+   "question": "4d7e745d9a85c85f"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1779,
+   "handed": "2026-11-30",
+   "question": "b3c12202e641d329"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1840,
+   "handed": "2026-11-04",
+   "question": "d8836c238e2a18a9"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1886,
+   "handed": "2026-11-04",
+   "question": "6855dd5f76759968"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1909,
+   "handed": "2026-11-30",
+   "question": "65bf2052109a191f"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1985,
+   "handed": "2026-12-02",
+   "question": "a3d3a8b67095dcf8"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 389,
+   "handed": "2026-09-18",
+   "question": "9fa1430e51a1ce38"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 404,
+   "handed": "2026-09-18",
+   "question": "9015b694487a3f48"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 410,
+   "handed": "2026-09-18",
+   "question": "33dbf8a20191b4a9"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 423,
+   "handed": "2026-09-18",
+   "question": "a7378528c557b283"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 438,
+   "handed": "2026-09-18",
+   "question": "13bbd6442fe8eeee"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 450,
+   "handed": "2026-09-18",
+   "question": "8b3cc2c49ab096bd"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 456,
+   "handed": "2026-12-01",
+   "question": "570c3262837d0d55"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 461,
+   "handed": "2026-09-18",
+   "question": "8589cc8994495ca0"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 463,
+   "handed": "2026-09-18",
+   "question": "88690b28d1c5f94d"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 468,
+   "handed": "2026-09-18",
+   "question": "98d46d1134d3e89b"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1064,
+   "handed": "2026-07-24",
+   "question": "a9b8097a71c4a3f6"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1140,
+   "handed": "2026-07-24",
+   "question": "8db95dfd132b1b6c"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1172,
+   "handed": "2026-07-24",
+   "question": "e7e033a554f73836"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1187,
+   "handed": "2026-07-24",
+   "question": "5676d17c6885bc02"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1256,
+   "handed": "2026-07-24",
+   "question": "7b0591258d105b63"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1273,
+   "handed": "2026-07-24",
+   "question": "efcf06e4f14de550"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1277,
+   "handed": "2026-07-24",
+   "question": "8499aba6fda7fd72"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1358,
+   "handed": "2026-07-24",
+   "question": "ddfb240209afc73f"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1457,
+   "handed": "2026-07-24",
+   "question": "00f5999cf501dcf3"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 1592,
+   "handed": "2026-07-24",
+   "question": "feb804569158033a"
+  },
+  {
+   "case": "modelcontextprotocol/modelcontextprotocol",
+   "arrival": 585,
+   "handed": "2026-07-28",
+   "question": "b187deb88676af7b"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 254,
+   "handed": "2026-08-28",
+   "question": "a02064a544e3b1aa"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 259,
+   "handed": "2026-08-28",
+   "question": "96d875be7bcda536"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 261,
+   "handed": "2026-08-28",
+   "question": "2b90a23cef00f04b"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 269,
+   "handed": "2026-08-28",
+   "question": "6a87fac9bba92961"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 279,
+   "handed": "2026-08-28",
+   "question": "b4afe496103b17f5"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 296,
+   "handed": "2026-08-28",
+   "question": "466c8872afdda50d"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 310,
+   "handed": "2026-08-28",
+   "question": "46415b84bd004cc6"
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "arrival": 339,
+   "handed": "2026-08-28",
+   "question": "e4aea52398462496"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 206,
+   "handed": "2026-12-11",
+   "question": "c60d023e2c5c4496"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 207,
+   "handed": "2026-12-11",
+   "question": "5d40ed329a3ec305"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 210,
+   "handed": "2026-12-11",
+   "question": "b33a255825dc99f2"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 211,
+   "handed": "2026-12-11",
+   "question": "b46a9f81fd8ce719"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 212,
+   "handed": "2026-12-11",
+   "question": "ccfcd234e66a6445"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 217,
+   "handed": "2026-12-11",
+   "question": "00381453b10c8a51"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 218,
+   "handed": "2026-12-11",
+   "question": "6adde52813468917"
+  },
+  {
+   "case": "paradedb/paradedb",
+   "arrival": 944,
+   "handed": "2026-07-21",
+   "question": "3fdddf0773465427"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1127,
+   "handed": "2026-07-14",
+   "question": "019eb77b95a369e9"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1130,
+   "handed": "2026-07-14",
+   "question": "13fa19621a4abd8e"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1157,
+   "handed": "2026-07-14",
+   "question": "e43cc51a9f35e79a"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1205,
+   "handed": "2026-07-14",
+   "question": "47988424ae1cb960"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1213,
+   "handed": "2026-07-27",
+   "question": "c6f4857810918419"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1311,
+   "handed": "2026-07-14",
+   "question": "c06fe4b012ee6860"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1320,
+   "handed": "2026-07-14",
+   "question": "ac1354d5e33a6559"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1422,
+   "handed": "2026-07-14",
+   "question": "3beb1c8930bee143"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1456,
+   "handed": "2026-07-14",
+   "question": "6f54762cca615622"
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "arrival": 1469,
+   "handed": "2026-07-14",
+   "question": "f6531cc61de0634f"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1085,
+   "handed": "2026-09-11",
+   "question": "310c9c61e722d861"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1531,
+   "handed": "2026-10-29",
+   "question": "40faefe828b46cef"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1541,
+   "handed": "2026-10-29",
+   "question": "45906d696a25d84e"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1591,
+   "handed": "2026-10-29",
+   "question": "dbc370da36c28464"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1610,
+   "handed": "2026-10-29",
+   "question": "c0c330ee7a9905d2"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1752,
+   "handed": "2026-10-29",
+   "question": "099474c74f757a6e"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1759,
+   "handed": "2026-10-29",
+   "question": "c034b0c23dfdc1f6"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1905,
+   "handed": "2026-11-04",
+   "question": "f88c7d0912c5e3c5"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1975,
+   "handed": "2026-12-14",
+   "question": "8fa43e0a448ea74b"
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "arrival": 1982,
+   "handed": "2026-12-14",
+   "question": "fa78e438c34bc614"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 997,
+   "handed": "2026-09-10",
+   "question": "ce3ae20eec9f2867"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1033,
+   "handed": "2026-08-06",
+   "question": "6f520c086a8703a0"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1044,
+   "handed": "2026-09-07",
+   "question": "fcabd183597db854"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1090,
+   "handed": "2026-08-12",
+   "question": "8b077e62c2307bba"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1188,
+   "handed": "2026-08-24",
+   "question": "ba8286f6dd96ba5d"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1219,
+   "handed": "2026-10-14",
+   "question": "faa53228d3601f86"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1260,
+   "handed": "2026-10-01",
+   "question": "40964ef32d61bcd3"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1361,
+   "handed": "2026-11-06",
+   "question": "bad5557fc6144b5a"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1466,
+   "handed": "2026-11-19",
+   "question": "7e34373e00d7e59e"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1587,
+   "handed": "2026-08-27",
+   "question": "30a82d7d0fdb2784"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1310,
+   "handed": "2026-09-21",
+   "question": "99acae3984bf3fe3"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1311,
+   "handed": "2026-09-21",
+   "question": "1ab8acb93874f9c2"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1382,
+   "handed": "2026-10-02",
+   "question": "46e1f92d7bc7b795"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1387,
+   "handed": "2026-10-02",
+   "question": "dbc6f06aff64b63a"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1466,
+   "handed": "2026-10-02",
+   "question": "f9f185a4979dbc72"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1473,
+   "handed": "2026-10-02",
+   "question": "aed15483edd7874d"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1494,
+   "handed": "2026-10-02",
+   "question": "2f15355359bc9781"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1563,
+   "handed": "2026-09-21",
+   "question": "f4a1af570580a0b0"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1763,
+   "handed": "2026-10-02",
+   "question": "e2ef2870b14afa4f"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1929,
+   "handed": "2026-10-02",
+   "question": "6a6ade35fc26ac8f"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 349,
+   "handed": "2026-10-16",
+   "question": "4207f65ce18cc9e7"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 375,
+   "handed": "2026-10-24",
+   "question": "c657015ed6485df2"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 398,
+   "handed": "2026-10-24",
+   "question": "a8de0dd7acabc5e2"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 402,
+   "handed": "2026-10-24",
+   "question": "61951cb0608136c4"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 408,
+   "handed": "2026-10-24",
+   "question": "99f7e7d0260462c8"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 426,
+   "handed": "2026-10-24",
+   "question": "b7baf18c7b0cd785"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 493,
+   "handed": "2026-10-24",
+   "question": "45a4316a8c5ca9e4"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 618,
+   "handed": "2026-11-11",
+   "question": "f2b4c20085ed5dbb"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 651,
+   "handed": "2026-10-24",
+   "question": "f369be5912d31e08"
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "arrival": 744,
+   "handed": "2026-11-11",
+   "question": "f584c489c2a05ae8"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 900,
+   "handed": "2026-07-07",
+   "question": "453b522d139559e8"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 943,
+   "handed": "2026-07-29",
+   "question": "536dc81a6b1efbba"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1117,
+   "handed": "2026-08-12",
+   "question": "417b8c9930c35c40"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1130,
+   "handed": "2026-08-12",
+   "question": "99205bf8d1b82d52"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1207,
+   "handed": "2026-08-06",
+   "question": "07e4a9532150bef2"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1217,
+   "handed": "2026-08-12",
+   "question": "798180e1858a5d98"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1324,
+   "handed": "2026-07-24",
+   "question": "a3d62c51fb480a09"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1533,
+   "handed": "2026-10-22",
+   "question": "3d80906e65561b83"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1678,
+   "handed": "2026-09-24",
+   "question": "800e99cec75ce197"
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "arrival": 1808,
+   "handed": "2026-09-01",
+   "question": "8e5dc86a9c7d909e"
+  }
+ ],
+ "smoke": [
+  {
+   "case": "DataDog/datadog-agent",
+   "arrival": 1718,
+   "handed": null,
+   "question": "fd22f3c83461ebd2"
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "arrival": 1059,
+   "handed": "2026-03-08",
+   "question": "8e0aea1f7a099acf"
+  },
+  {
+   "case": "cloudflare/workerd",
+   "arrival": 575,
+   "handed": null,
+   "question": "de0f3c25988d29f0"
+  },
+  {
+   "case": "fleetdm/fleet",
+   "arrival": 1844,
+   "handed": "2026-01-19",
+   "question": "6463371835b31292"
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "arrival": 1634,
+   "handed": null,
+   "question": "0af11ff99b611ba8"
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "arrival": 174,
+   "handed": "2026-04-01",
+   "question": "8ed028badadcb7ae"
+  },
+  {
+   "case": "mdn/content",
+   "arrival": 532,
+   "handed": "2026-02-06",
+   "question": "13ae6eeebaad5c20"
+  },
+  {
+   "case": "modelcontextprotocol/modelcontextprotocol",
+   "arrival": 393,
+   "handed": "2026-02-09",
+   "question": "b78c3c26866c92da"
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "arrival": 62,
+   "handed": "2026-05-11",
+   "question": "ffcded3b29ff3fcb"
+  },
+  {
+   "case": "paradedb/paradedb",
+   "arrival": 545,
+   "handed": "2026-03-13",
+   "question": "b3bc797920a344d5"
+  },
+  {
+   "case": "raycast/extensions",
+   "arrival": 1024,
+   "handed": "2026-03-09",
+   "question": "72fc3c832cfb3399"
+  },
+  {
+   "case": "root-project/root",
+   "arrival": 1335,
+   "handed": "2026-06-12",
+   "question": "65698fe13a39b6f1"
+  }
+ ]
+}
