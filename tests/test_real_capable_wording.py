@@ -87,6 +87,24 @@ class TestTheThreeWays(unittest.TestCase):
             self.assertFalse(with_it.yes(n) & ~whose.yes(n))
             self.assertFalse(by_it.yes(n) & ~whose.yes(n))
 
+    def test_going_back_over_the_versions_skips_no_change(self):
+        """Gone back over in order, each version gives an owner what it gives worked out whole."""
+        for seed in (3, 4, 5):
+            field = Field(RM.Year(a_year(seed, moves=60)))
+            lists, versions = W.Owned(field), field.year.versions
+            owners = {x.owners for lines in versions for x in lines} | {()}
+            kept = 0
+            for owner in sorted(owners):
+                for v in reversed(range(len(versions))):
+                    with mock.patch.object(lists, "whole", wraps=lists.whole) as whole:
+                        got = lists.held(v, owner)
+                    kept += not whole.called
+                    self.assertEqual(got, W.Owned(field).held(v, owner), (seed, owner, v))
+                    self.assertEqual(got, field.mask([
+                        k for k, p in enumerate(field.paths)
+                        if RM.Deciding(versions[v]).owner(p) == owner]))
+            self.assertGreater(kept, 0)
+
     def test_the_program_is_handed_no_list(self):
         text = inspect.getsource(W.Asking)
         for name in ("force", "version", "held", "since", "form", "line", "yes"):
