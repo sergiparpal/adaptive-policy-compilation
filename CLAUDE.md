@@ -3969,6 +3969,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m real_capable.sample                  # Stage A, free
     PYTHONHASHSEED=0 python3 -m real_capable.score                   # Stage C, free, from the session
     PYTHONHASHSEED=0 python3 -m real_capable.message                 # POST-RUN: whether the message holds the answer
+    PYTHONHASHSEED=0 python3 -m real_capable.asking                  # POST-RUN: what a question more to the reviewer is worth
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --smoke    # Stage B: spends — only if asked
     PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the session
 
@@ -4005,6 +4006,14 @@ for a more capable model under that message. A plan that pays for an answer shou
 questions the answer is there, and whether anything in them picks it out. **And leaving out one list of
 a development set is not reading another**: every clause had held so, and most failed on the lists
 nobody had read.
+
+**Read POST-RUN, whoever named the file can settle much of what the message does not.** Asked whose
+another file is, two or three times a notice, a program that has learned from no list beats the free
+rules on most of the lists, and comes close to one that never errs. One question is not enough, and a
+file drawn at random says little. What stops it is a reply that is true for another reason. That is a
+reviewer who always knows and never errs. **And a question is effort**: one a notice was worth less than
+hearing of more errors, for as many replies. A plan that asks a reviewer more should count every
+reply, set beside it an arm told of more errors, and look there before it pays another model.
 
 **Its runs were launched by the agent, at Sergi's word**, detached from the agent's harness, one launch
 each. The agent committed each record alone through the hook, and pushed nothing. No call failed.

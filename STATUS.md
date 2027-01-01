@@ -1384,6 +1384,16 @@ third recovers 61% of what full supervision buys, on corpus test.
 > them is exact at 476, behind the widest folder's 508, and the model at 366. At 404 of the 871 nothing
 > that had happened parts the right answer from another. No signed row moves (the same record,
 > *Whether the message holds the answer*).
+>
+> **[NOTE 2027-01-01, after it] Two or three questions to whoever named the file are enough, and one is
+> not.** Read POST-RUN and free on the same lists, with ten clauses. Nine hold, the bet among them, and
+> one fails by a thousandth. A program that has learned from no list asks whose another file is, and
+> chooses which. At the 1,194 notices its answer is exact at 0.451 after one question, 0.532 after two
+> and 0.556 after three, beside the widest folder's 0.425. Over whole lists, with three a notice, it
+> ends above every free rule on 16 of 22, by 1.2 points on the median one, and 0.2 below a program
+> that never errs. One question a notice is worth less than hearing of every error, which costs the
+> reviewer as many replies. The reviewer always knew, and never erred. No signed row moves (the same
+> record, *What a question more to the reviewer is worth*).
 
 ---
 
