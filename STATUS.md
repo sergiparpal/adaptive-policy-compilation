@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of December 31, 2026. **Not a history** — that is the four
+What is known, as of January 1, 2027. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -1339,6 +1339,17 @@ third recovers 61% of what full supervision buys, on corpus test.
 > No model was asked. Well-known repositories, lists born from 2017 to 2025, and a reviewer
 > who never errs.
 > [`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md).
+>
+> **[NOTE 2027-01-01] The first notices say something of which of those lists have room, and not
+> enough to leave a list on their word, read POST-RUN.** Ten clauses were written on 54 of the
+> 164 lists, drawn by name, and read on the other 110. Seven hold, the bet among them, and three
+> fail. A list has room where the proposer that never errs is worth five points or more over
+> every free program in the rest of the year: 52 of the 110. **By the end of the first quarter
+> the flag takes 64 lists, and 38 of them have it. Of the 46 it leaves, 14 do too**, for the nine
+> at most that the clause asked. Their room had mostly not begun. On 17 of the 26 lists it takes by
+> mistake `line` does fall short, and another free program does not. The first hundred arrivals
+> say as much as the quarter. No signed row moves (the same record, *Whether the lists with room
+> can be told early*).
 
 ---
 
