@@ -2027,7 +2027,7 @@ PYTHONHASHSEED=0 .venv/bin/python -m real_capable.ask --session  # then the sess
 PYTHONHASHSEED=0 python3 -m real_capable.score                   # Stage C · CM-a to CM-e, and CM-f
 PYTHONHASHSEED=0 python3 -m real_capable.message                 # POST-RUN · whether the message holds the answer · a minute or two
 PYTHONHASHSEED=0 python3 -m real_capable.asking                  # POST-RUN · what a question more to the reviewer is worth · three minutes
-PYTHONHASHSEED=0 python3 -m real_capable.unsure                  # POST-RUN · what is left of it where the reviewer does not know, or errs · a minute or two
+PYTHONHASHSEED=0 python3 -m real_capable.unsure                  # POST-RUN · what is left of it where the reviewer does not know, or errs · five minutes
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
