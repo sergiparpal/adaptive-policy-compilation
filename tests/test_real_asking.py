@@ -233,7 +233,8 @@ class TestTheGate(unittest.TestCase):
         played.assert_not_called()
 
     def test_a_new_list_is_played_in_the_stage_alone(self):
-        """The checks look at its first quarter, by the closed plan's own reading, and play none."""
+        """The checks look at its first quarter, by the closed plan's own reading, and play none.
+        After the verdicts a POST-RUN reading plays them too (`failures.the_28`)."""
         named = {f.name for f in (REPO / "real_asking").glob("*.py")
                  for node in ast.walk(ast.parse(f.read_text()))
                  if isinstance(node, ast.Attribute) and node.attr in ("new", "new_runs")}
