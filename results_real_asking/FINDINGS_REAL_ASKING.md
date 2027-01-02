@@ -2,14 +2,23 @@
 
 Record opened on January 2, 2027, under [`PLAN_REAL_ASKING.md`](../PLAN_REAL_ASKING.md). Sergi signed
 §0 on 2027-01-02, before any program had run past the first quarter of a new list, in a commit of its
-own: `267cc2b`, on the branch `plan-real-asking`. The commits this record names are that branch's.
+own: `267cc2b` on the branch of #423, which is `d21653a` on `main`.
+- **The plan, its package, the signature, the stage's record, this one, the indexes and the banner that
+  closes the plan** reached `main` in #423, merged by rebase on 2027-01-02 at Sergi's word, once both
+  runs of CI were green on its last head.
+- **The rebase gave the branch's commits new hashes.** Each pair has the same subject, the same tree and
+  the same `git patch-id --stable`: the drafts' `b80526c` and `684d110` are `5d4aea9` and `e1e7078`, the
+  package's `1eaeb11` is `9ebac87`, the stage's `87a72e7` is `56b1b8d`, and those of the closing,
+  `883b0af` and `af57d7c`, are `826f6c9` and `f9c0c5f`. The record's `_env` names a commit of the branch,
+  as it was when the record was written.
 
 **Every hour here is UTC**, as the record keeps it. The machine's commits carry CET, an hour ahead.
 So the signature, dated January 2 by its line and by its commit, was made at 23:43 on January 1.
 
 The stage's record, [`score.json`](score.json), names in its `_env` the commit it was written
 from: `267cc2b`, the signature's.
-- **Its code digest is `81e84ce61294f33b`, and `code_dirty` is false.**
+- **Its code digest is `81e84ce61294f33b`, and `code_dirty` is false.** Rebuilt from git's trees on
+  `main`, it is the same at every commit from the package's, `9ebac87`, to #423's last, `f9c0c5f`.
 - **`git_dirty` is true, for files that are not the repository's.** Empty placeholder files sat
   untracked in the repository's root, named `.bashrc`, `.gitconfig`, `.claude/` and the like. No
   module reads them, and no commit staged one.
@@ -96,12 +105,13 @@ the traffic of the rest of this repository.
 
 ## What was run
 
-**The stage**, `PYTHONHASHSEED=0 python3 -m real_asking.score`, from `267cc2b`, by the agent, detached
-from its harness.
+**The stage**, `PYTHONHASHSEED=0 python3 -m real_asking.score`, from `267cc2b`, `d21653a` on `main`, by
+the agent, detached from its harness.
 - **It ran from 23:47 on 2027-01-01 to 00:02 on 2027-01-02**, through one launch: 875.2 seconds, 699.0
   of them the checks and 80.8 every program on the 28 lists, on eight processes. Nearly all the rest
   was the second playing.
-- **It wrote** the population, the runs and the record, committed alone as `87a72e7`.
+- **It wrote** the population, the runs and the record, committed alone as `87a72e7`,
+  `56b1b8d` on `main`.
 - **A recount** of the six rows from the committed runs, which shares no code with the package, gives
   the same values and verdicts. It is not committed.
 
