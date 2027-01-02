@@ -89,6 +89,7 @@ up in four places at once.
 | **OM** · ownership lists that are moving, and what a model adds to the free rules | 145 repositories nobody here had read, of 3,000 to 15,999 stars, one an owner, and of them the 33 whose `CODEOWNERS` was wrong at one arrival in twenty or more in the first quarter of a year, as `PLAN_REAL_DRIFT.md`'s climbing folder was told of it: from the second quarter on, at every notice, `deepseek/deepseek-v4-flash` with reasoning on, pinned to DeepInfra, is shown the file, its new owner and what surrounds it, and says which other files go to that owner, behind a check that reads what the arm had decided in silence, beside a program in its place that hands over the whole line that had just failed, that plan's free arms and its reference, read over the arrivals after the first quarter, to see whether a model that reads names is worth paying for where a list is moving — closed 2026-12-31 | [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md) |
 | **BI** · ownership lists that start from nothing, and what a free program writes | 164 public repositories of 3,000 stars or more, one an organisation, and the first year after each wrote its `CODEOWNERS`, born from 2017 to 2025: every change to the main branch, one file of each played in order against the list in force that day, with the right owner named at half of the arrivals a program gets wrong, for seven programs with no model and no call that start with no list at all, among them `PLAN_REAL_MODEL.md`'s, which hands over the whole rule that had just failed, and one that writes the cheapest list again at every notice, beside the list as it was born, left alone and repaired, and a reference told the whole region of the line in force, to see how far rules written from what goes wrong come to decide what follows, what a first list is worth, and how much is left for a model — closed 2026-12-31 | [`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md) |
 | **CM** · the same notices, asked of a more capable model and of the first again | 237 of the 1,790 questions `PLAN_REAL_MODEL.md`'s session had asked about 29 of its ownership lists, at most ten a list, each resting on a file that changed hands after the new model's training data end, rebuilt from the kept answers and sent again byte for byte to Claude Sonnet 5.5 on Anthropic's own API, reasoning at high effort, and in the same minutes to `deepseek/deepseek-v4-flash` on DeepInfra, beside that model's closed answers and five free rules at the same notices, read for how often each moves exactly the files the list in force would and with no list played, to see whether a better model is worth the lists nobody here has read — closed 2027-01-01 | [`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md) |
+| **AK** · ownership lists that are moving, and a program that asks whoever complains | 28 repositories nobody here had read, of 500 to 2,999 stars, one an organisation, whose `CODEOWNERS` was wrong at one arrival in twenty or more in the first quarter of a year, and every change to them after it, one file of each played in order, with the right owner named at half of the arrivals a program gets wrong: a program with no model that at each of those complaints asks the same person up to three times whose another file is, and writes the pattern that the replies leave, beside nine free rules that ask nothing, beside one of them that spends as many replies on having its next decisions checked, beside the same told of every error, and beside a reference that never errs, asked of a reviewer who always knows and of one who does not know one file in four and is wrong at one reply in ten, to see whether what was read on closed lists carries to new ones and what any model there would have to beat — closed 2027-01-02 | [`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md) |
 
 **The two `P`/`B` rows have a write-up.**
 [`PAIRWISE_WRITEUP.md`](PAIRWISE_WRITEUP.md) presents both threads as one result
@@ -2032,6 +2033,28 @@ PYTHONHASHSEED=0 python3 -m real_capable.wording                 # POST-RUN · h
 PYTHONHASHSEED=0 python3 -m real_capable.reach                   # POST-RUN · what it is worth to ask how far it reaches · a minute
 ```
 
+**[`PLAN_REAL_ASKING.md`](PLAN_REAL_ASKING.md) closed on 2027-01-02**: a program that asks whoever
+complains. Sergi signed §0 on 2027-01-02, before any program had run past the first quarter of a new
+list.
+- **What it asked.** Whether two or three questions to the person who named a file, whose another one
+  is, are worth on new lists what they had been on closed ones.
+- **What it scored.** The share of arrivals decided right after the first quarter, beside the best of
+  nine free rules, beside the same replies spent on hearing of more errors, and beside hearing of every
+  error: once with a reviewer who always knows, and once with one who fails.
+- **Why.** Two models had not been able to say which files change hands together. Whoever complains often
+  can, and a program that asks them is what any model there would have to beat.
+
+Its record is
+[`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md). Everything
+in it is free. Its gate reads that plan and no other, and counts its signature line. **The histories are
+not in the repository**: `python3 -m real_asking.fetch` takes the new ones again by their commits, and the
+dry run reads the closed plans' as well. The rows can be counted from `runs.json.gz` anywhere.
+
+```bash
+python3 -m real_asking.score --dry-run          # AK-g1..AK-g4, blocking; writes nothing · twelve minutes on eight processes
+PYTHONHASHSEED=0 python3 -m real_asking.score   # AK-a to AK-f, and AK-g · a quarter of an hour
+```
+
 What each of them should produce is in the record it belongs to; the corrected
 figures are indexed in [`STATUS.md`](STATUS.md). And before touching anything,
 the test suite — **no API calls and no writes to `results*/`**:
@@ -3901,7 +3924,7 @@ adaptive-policy-compilation/
     results_model_edit/  results_selfcheck/  results_drift/
     results_model_drift/  results_grown/  results_rewrite/
     results_real_lists/  results_real_drift/  results_real_model/
-    results_real_births/  results_real_capable/
+    results_real_births/  results_real_capable/  results_real_asking/
     The records. FINDINGS*.md are the conclusions with their dated
     errata; the .json files are the raw data, for post-hoc slicing
     without paying for any run again. They are versioned on purpose:

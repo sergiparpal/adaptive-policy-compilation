@@ -1,6 +1,6 @@
 # Status
 
-What is known, as of January 1, 2027. **Not a history** — that is the four
+What is known, as of January 2, 2027. **Not a history** — that is the four
 `FINDINGS` records, [`results3/FINDINGS_AUDIT.md`](results3/FINDINGS_AUDIT.md),
 [`results3/FINDINGS_ORDERS.md`](results3/FINDINGS_ORDERS.md) and
 [`results/FINDINGS_DEFAULT_RULE.md`](results/FINDINGS_DEFAULT_RULE.md),
@@ -56,8 +56,9 @@ What is known, as of January 1, 2027. **Not a history** — that is the four
 [`results_real_lists/FINDINGS_REAL_LISTS.md`](results_real_lists/FINDINGS_REAL_LISTS.md),
 [`results_real_drift/FINDINGS_REAL_DRIFT.md`](results_real_drift/FINDINGS_REAL_DRIFT.md),
 [`results_real_model/FINDINGS_REAL_MODEL.md`](results_real_model/FINDINGS_REAL_MODEL.md),
-[`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md) and
-[`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md),
+[`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md),
+[`results_real_capable/FINDINGS_REAL_CAPABLE.md`](results_real_capable/FINDINGS_REAL_CAPABLE.md) and
+[`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md),
 each with its dated errata in place. Every figure here already exists in one
 of them.
 
@@ -163,7 +164,9 @@ ownership lists, those whose first quarter says that they are moving, in
 other ownership lists, played by free programs that start with no list, in
 `PLAN_REAL_BIRTHS.md`**: nine more, closed on 2026-12-31 — plus **237 of the questions
 `PLAN_REAL_MODEL.md` had asked its model, sent again to a more capable one and to the
-first, in `PLAN_REAL_CAPABLE.md`**: six more, closed on 2027-01-01.
+first, in `PLAN_REAL_CAPABLE.md`**: six more, closed on 2027-01-01 — plus **a free
+program that asks whoever complained, on ownership lists that are moving, in
+`PLAN_REAL_ASKING.md`**: seven more, closed on 2027-01-02.
 
 **In one sentence.** The priority of a stratified policy is not in the shape of
 its rules; of the three ways of supplying it — infer it from the syntax, have the
@@ -1424,6 +1427,25 @@ third recovers 61% of what full supervision buys, on corpus test.
 > One reply in five a step too far costs 1.3 points on the median list, and nothing where the program then
 > asks about two files of that step. The right answer is a folder above the file, or the file alone, at 792
 > of the 1,194 notices. No signed row moves (the same record, *How far what they took reaches*).
+>
+> **[NOTE 2027-01-02] On lists nobody here had read, asking whoever complained beats every free rule on
+> most of them where that person always knows, and not where they are wrong at one reply in ten.**
+> [`PLAN_REAL_ASKING.md`](PLAN_REAL_ASKING.md) took 28 other ownership lists that were moving, of
+> repositories of 500 to 2,999 stars, and played the last three quarters of a year of each. A program with
+> no model asks up to three questions at each complaint, whose another file is:
+> - **Asking somebody who always knows, it is above every one of nine free rules on 18 of the 28**
+>   (`AK-a` holds). It decides 0.929 of the arrivals right on the median list.
+> - **That is worth 1.4 points over the same replies spent on hearing of more errors** (`AK-b` holds),
+>   and as much as hearing of every error (`AK-c` holds, thin), for more replies.
+> - **Asking somebody who does not know one file in four, and is wrong at one reply in ten of the rest, it
+>   is above them on 13** (`AK-d` refuted, the bet), one list short of half.
+> - **There it is worth 1.7 points over the same replies** (`AK-e` holds), and ends no lower than the rule
+>   it would take over from on 26 of the 28 (`AK-f` holds).
+>
+> So the program is the free control of any model on a list that is moving, and it is for people who are
+> hardly ever wrong. Wrong at one reply in twenty it would be above on 16 lists, and at one in five on 7.
+> Every rate is made up, and nobody was asked.
+> [`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md).
 
 ---
 
@@ -1477,7 +1499,7 @@ the audit cost zero API calls.
 
 ## The signed rows, and how they came out
 
-**Three hundred and eighty-five rows have been signed before the figures they name existed. This
+**Three hundred and ninety-two rows have been signed before the figures they name existed. This
 is their scoreboard**, and it is a fact about the drafter rather than about the
 material. It exists because the standing calibration note in
 [`IDEAS.md`](IDEAS.md) is *directional* — it tells whoever writes the next entry
@@ -1565,7 +1587,8 @@ a count behind it.
 | **OM** · ownership lists that are moving, and what a model adds to the free rules (§0 of `PLAN_REAL_MODEL.md`) — *one row repeats a POST-RUN clause on new lists* | 7 | 6 | **5** | 0 | 1 | 1 |
 | **BI** · ownership lists that start from nothing, and what a free program writes (§0 of `PLAN_REAL_BIRTHS.md`) — *bands set on a development set*, births that closed plans had spent | 9 | 8 | **1** | 0 | 7 | 1 |
 | **CM** · the same notices, asked of a more capable model and of the first again (§0 of `PLAN_REAL_CAPABLE.md`) | 6 | 5 | **4** | 0 | 1 | 1 |
-| **total** | **385** | **325** | **127** | **2** | **196** | **55** |
+| **AK** · ownership lists that are moving, and a program that asks whoever complains (§0 of `PLAN_REAL_ASKING.md`) — *bands set on a development set*, lists that closed plans had spent | 7 | 6 | **1** | 0 | 5 | 1 |
+| **total** | **392** | **331** | **128** | **2** | **201** | **56** |
 
 **Named, so that the table can be recomputed by hand.** Refuted: `Q-d`, `Q-f`,
 `S-a`, `S-b`, `S-c`, `S-d`, `R-a`, `D-a`, `D-c`, `P-d`, `P-e`, `B-b`, `B-c`,
@@ -1580,7 +1603,7 @@ a count behind it.
 `ED-b`, `ED-d`, `ED-f`, `SC-a`, `SC-b`, `DR-c`, `DR-d`, `DR-e`, `DR-g`,
 `MD-f`, `MD-g`, `GL-a`, `GL-d`, `RW-c`, `RW-e`, `RE-a`, `RE-d`, `RE-e`,
 `RE-f`, `RE-g`, `OW-c`, `OW-e`, `OW-f`, `OW-g`, `OM-a`, `OM-b`, `OM-c`,
-`OM-d`, `OM-e`, `BI-d`, `CM-a`, `CM-b`, `CM-c`, `CM-d`.
+`OM-d`, `OM-e`, `BI-d`, `CM-a`, `CM-b`, `CM-c`, `CM-d`, `AK-d`.
 Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `R-c`, `C-b`, `C-c`, `D-b`, `P-c`, `B-a`, `B-d`, `A-c`, `A-d`, `A-e`, `I-d`,
 `U-a`, `U-b`, `U-c`, `U-e`, `F-a`, `F-b`, `F-d`, `F-e`, `W-a`, `L-b`, `Y-a`,
@@ -1601,13 +1624,14 @@ Hold: `Q-a`, `Q-b`, `Q-c`, `Q-e`, `S-e`, `S-f`,
 `SC-g`, `DR-a`, `DR-b`, `DR-f`, `DR-h`, `DR-i`, `MD-a`, `MD-b`, `MD-c`,
 `MD-d`, `MD-e`, `GL-b`, `GL-c`, `RW-a`, `RW-b`, `RW-d`, `RE-b`, `RE-c`,
 `RE-h`, `OW-a`, `OW-b`, `OW-d`, `OW-h`, `OM-f`, `BI-a`, `BI-b`, `BI-c`,
-`BI-e`, `BI-f`, `BI-g`, `BI-h`, `CM-e`.
+`BI-e`, `BI-f`, `BI-g`, `BI-h`, `CM-e`, `AK-a`, `AK-b`, `AK-c`, `AK-e`,
+`AK-f`.
 Reported: `R-d`, `C-d`, `D-d`, `U-f`, `F-f`, `W-d`, `L-c`, `Y-e`, `E-e`, `O-d`,
 `K-f`, `V-e`, `H-e`, `M-f`, `T-f`, `J-f`, `N-f`, `Z-f`, `G-g`, `X-g`, `QA-g`,
 `FM-g`, `RR-e`, `RL-h`, `CH-g`, `PL-g`, `WR-g`, `HV-g`, `CR-g`, `RK-g`, `CA-g`,
 `IM-g`, `DE-h`, `RP-g`, `DF-g`, `MS-g`, `QU-g`, `NE-g`, `ER-g`, `AG-g`,
 `RV-f`, `FA-g`, `HD-g`, `ED-h`, `ME-g`, `SC-h`, `DR-j`, `MD-h`, `GL-e`,
-`RW-f`, `RE-i`, `OW-i`, `OM-g`, `BI-i`, `CM-f`.
+`RW-f`, `RE-i`, `OW-i`, `OM-g`, `BI-i`, `CM-f`, `AK-g`.
 
 **`I-b` is signed and NOT adjudicated, and it is the first of its kind.** It holds
 at one declared beam width and is refuted at the other, so `I-g4` refuses it a
@@ -1648,8 +1672,8 @@ not the same drafting behaviour, and the thread that bet on arrivals *differing*
 from the space is the one that stopped being refuted.
 
 **The convention chosen is the milder of the two available, and that is declared
-here rather than left to be found later.** With the `Q` rows, 127 of 325 = **39.1%**
-refuted; without them, 125 of 319 = **39.2%**. `Q` is in because of the common
+here rather than left to be found later.** With the `Q` rows, 128 of 331 = **38.7%**
+refuted; without them, 126 of 325 = **38.8%**. `Q` is in because of the common
 drafter and the sample size, not because of the figure — and it moves the figure
 0.1 points the flattering way, which is exactly why saying so is not optional.
 **The `Y` rows, and three of the `V` rows, flatter it more, and for a reason of
@@ -1660,12 +1684,13 @@ drafter's foresight. **The `RE` rows were set the same way**, on 23 lists read
 whole, **and they went the other way**: five of the eight were refuted. **So were the
 `OW` rows**, chosen from seventeen with 57 development years read, and four of the
 eight were refuted, as §0 had expected. **And so were the `BI` rows**, on 29 births that
-closed plans had spent, and only one of their eight was refuted. The three are left out
-for how their lines were set, and not for how they came out. Without the
-five kinds the two ratios are 117 of 294 = **39.8%** and 115
+closed plans had spent, and only one of their eight was refuted. **And so were the `AK`
+rows**, on 69 lists that closed plans had spent, with one of six refuted, the bet. The four are
+left out for how their lines were set, and not for how they came out. Without the
+six kinds the two ratios are 117 of 294 = **39.8%** and 115
 of 288 = **39.9%**, which is the reading the calibration note should take. With the
-`RE`, `OW` and `BI` rows kept in, they would be 127 of 318 and 125 of 312, 0.1 points
-more.
+`RE`, `OW`, `BI` and `AK` rows kept in, they would be 128 of 324 and 126 of 318, 0.3 points
+less.
 
 > **[ERRATUM 2026-08-29] That paragraph had been stale since the `B` thread
 > landed, and this file is where it should have been caught.** It read *11 of 24 =
@@ -2211,6 +2236,17 @@ more.
 > - **All but `CM-e` read the same 237 answers of one model.** Each row counts once all the same.
 > - **The four ratios moved, all up, by 0.6 or 0.7 points.** The gap between the first two is
 >   still 0.1 points as printed, and the paragraph that gives it says so.
+>
+> **[NOTE 2027-01-02] Recomputed with the `AK` thread, in the same commit as its row.** Seven
+> rows were signed and six adjudicated: five held, one of them thinly, and one was refuted. One
+> was reported.
+> - **Four of the six verdicts were the ones its drafter expected.** `AK-c` and `AK-d` are the two
+>   the drafter missed, and `AK-d` holding was the bet.
+> - **The table marks the thread as set on a development set.** So the first two ratios moved, both
+>   down, by 0.4 points, and the last two did not. The gap between the first two is still 0.1
+>   points as printed, and the paragraph that gives it says so.
+> - **All six read `asks` on the same 28 lists, against something.** Each row counts once all the
+>   same.
 
 **Where the verdicts are read from.** The `Q` column comes from *the predictions
 of §0, one by one* in the first part of
@@ -5968,6 +6004,12 @@ records inherits it.
     repositories that still stand, and 83 born since 2025-12-30 were counted and not
     read
     ([`results_real_births/FINDINGS_REAL_BIRTHS.md`](results_real_births/FINDINGS_REAL_BIRTHS.md),
+    *What this does not settle*).
+  - **[NOTE 2027-01-02] And the first where the reviewer is asked more.** `PLAN_REAL_ASKING.md`
+    played 28 lists of smaller repositories, of 500 to 2,999 stars. The answers come from each
+    list's own history, and how often a reviewer does not know or is wrong is made up. Each of
+    their failures is drawn apart, every complaint is right, and nobody was asked anything
+    ([`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md),
     *What this does not settle*).
 - **The providers.** The records keep each call's provider from
   `PLAN_RANKING.md` on, and none before.

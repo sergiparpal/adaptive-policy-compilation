@@ -1,0 +1,541 @@
+# Ownership lists that are moving, and a program that asks whoever complains — findings
+
+Record opened on January 2, 2027, under [`PLAN_REAL_ASKING.md`](../PLAN_REAL_ASKING.md). Sergi signed
+§0 on 2027-01-02, before any program had run past the first quarter of a new list, in a commit of its
+own: `267cc2b`, on the branch `plan-real-asking`. The commits this record names are that branch's.
+
+**Every hour here is UTC**, as the record keeps it. The machine's commits carry CET, an hour ahead.
+So the signature, dated January 2 by its line and by its commit, was made at 23:43 on January 1.
+
+The stage's record, [`score.json`](score.json), names in its `_env` the commit it was written
+from: `267cc2b`, the signature's.
+- **Its code digest is `81e84ce61294f33b`, and `code_dirty` is false.**
+- **`git_dirty` is true, for files that are not the repository's.** Empty placeholder files sat
+  untracked in the repository's root, named `.bashrc`, `.gitconfig`, `.claude/` and the like. No
+  module reads them, and no commit staged one.
+
+**This record owns every figure in it**, those §0 and §1 of the plan give on the rehearsal and on the
+new lists as they were counted included.
+
+**What it asked.** On an ownership list that is moving, somebody complains that a file went to the
+wrong owner, and says whose it is. Which other files changed hands with it, the complaint does not
+say, and two models had not been able to tell. This plan asked the same person. A program puts up to
+three questions at each complaint, whose another file is, and writes a line. It played 28 lists
+nobody here had read, beside nine free rules that ask nothing and beside programs that spend as many
+replies on hearing of more errors. It was played twice over: with a reviewer who always knows, and
+with one who does not know one file in four and is wrong at one reply in ten of the rest.
+
+**The stage ran across the midnight that ended 2027-01-01, and adjudicated the six signed rows.
+`AK-a`, `AK-b`, `AK-c`, `AK-e` and `AK-f` hold, `AK-c` thinly. `AK-d` is refuted, and it was the bet.
+`AK-g` is reported.** Zero API calls.
+
+- **Asking somebody who always knows beats every free rule on 18 of the 28 lists** (`AK-a` holds). It
+  decides 0.929 of the arrivals right on the median list.
+- **It is worth 1.4 points over the same replies spent on hearing of more errors** (`AK-b` holds).
+- **It comes out level with hearing of every error** (`AK-c` holds, thin): above on 14 lists and below
+  on 14.
+- **Asking somebody who fails, it beats every free rule on 13, one short of the line** (`AK-d`
+  refuted).
+- **The replies are still better spent so**, by 1.7 points (`AK-e` holds).
+- **And it can stand in for the rule it takes over from**, `climbs`: it ends no lower on 26 of the 28
+  (`AK-f` holds, on its line).
+
+**What follows, by the plan's own terms.**
+- **`AK-a` and `AK-b` hold, so the program is the free control of any model on a list that is
+  moving.** A paid plan there has to beat a program that asks, reply for reply.
+- **`AK-d` is refuted, so asking is for people who are hardly ever wrong, and the program is no
+  default**, whatever `AK-a` says. The readings say where between: wrong at one reply in twenty it
+  would be above on 16 lists, and at one in five on 7.
+- **`AK-c` holds, so on the typical list asking makes up for the half of the errors that nobody
+  reports.** It takes more replies to do it: 4,411 a run over the 28 lists, for the 2,552 complaints
+  of the program that hears of every error.
+
+**The drafter called four of the six verdicts, and lost the bet.** §0 expected `AK-d` to hold and
+`AK-c` to be refuted. It had trusted `AK-c` and `AK-f` least, each close to a coin.
+
+> **PROVENANCE: PRE-REGISTERED, WITH THE ROWS SET ON A DEVELOPMENT SET.** `AK-a` to `AK-f` were
+> signed before any of their figures existed. **`AK-g` is reported, not adjudicated.**
+> - **The drafter had read every program on 69 lists that closed plans had spent**, and set the rows
+>   and the weight of a reply on them. So a hold says that a reading carries to new lists. The
+>   scoreboard marks the thread so.
+> - **The program is `real_capable/asking.py`'s**, which was written and read POST-RUN on other lists.
+> - **The readings chosen after the verdicts say so where they stand.** They read the runs the stage
+>   committed, and move no verdict.
+>
+> **WHAT WAS SEEN BEFORE THE STAGE** is in §0, and its figures are below, in *What was seen before
+> the signature*. Between the signature and the stage nothing ran but the commit hook's suite.
+
+**Each figure is over the arrivals after the first quarter**: of up to 2,000 changes of a list's
+year, one file each, those that come once the flag has said that the list is moving. They are decided
+as they come, by the list the program holds then. They chain with neither the corpus, the space nor
+the traffic of the rest of this repository.
+
+**The words** are the plan's.
+- **An owner** is the whole set of names a line gives. **Nobody** is one too, where no line matches a
+  file or the line names none.
+- **A list's value**, for a program less another, is the difference between their shares decided right,
+  over three draws of the channel, and over three reviewers too where the reviewer fails. **A point**
+  is a hundredth of the arrivals.
+- **The nine free rules ask nothing.** `untouched` leaves the list as it was. `table` gives the owner
+  the file alone, and `folder` its own folder. `told` is `PLAN_EDIT.md`'s edit carried to paths, and
+  `checked` the same with `PLAN_DRIFT.md`'s log and window. `climbs` takes the folder above the file
+  that its log favours most. `line` hands over the whole of the line that had just failed. `widest`
+  hands over the widest folder that had one owner. `pair` does as `line` where it can, and as
+  `widest` elsewhere. **The best free rule** of a list is chosen once its year is known.
+- **`asks`** is the program. Each pattern that holds the file is an answer. It asks about the file
+  that parts the weight of the answers most evenly, and an answer that a reply contradicts weighs
+  nine times less.
+- **`checks`** is `pair`, and each complaint buys it the reviewer's word on two of the next files that
+  nobody complains of. **`hears all`** is `pair` told of every error and not of half. **`never errs`**
+  is handed the pattern of the line in force.
+- **The reviewer who fails** does so at the questions and at the checks, and never at a complaint.
+
+**A verdict is *thin*** when leaving out one list would turn it.
+
+---
+
+## What was run
+
+**The stage**, `PYTHONHASHSEED=0 python3 -m real_asking.score`, from `267cc2b`, by the agent, detached
+from its harness.
+- **It ran from 23:47 on 2027-01-01 to 00:02 on 2027-01-02**, through one launch: 875.2 seconds, 699.0
+  of them the checks and 80.8 every program on the 28 lists, on eight processes. Nearly all the rest
+  was the second playing.
+- **It wrote** the population, the runs and the record, committed alone as `87a72e7`.
+- **A recount** of the six rows from the committed runs, which shares no code with the package, gives
+  the same values and verdicts. It is not committed.
+
+**The blocking checks passed again before a program ran past the first quarter of a new list.** They had
+passed once in a dry run, before the signature, in 685 seconds.
+- **`AK-g1`, the material.** The suite is green: 6,152 tests, 9 skipped. The 136 histories, the 28
+  flagged and the 69 rehearsed have §7's digests, and §1's counts came back.
+- **`AK-g2`, the programs.** Two versions that share no code played `asks` and `checks` with both
+  reviewers on the 69 rehearsed lists, and no arrival parted. The three made-up lists gave their
+  known answers in both.
+- **`AK-g3`, the rehearsal.** §0's two tables came back, and the 9,108 runs have §7's digest. With the
+  closed plans' limit of notices put back, the closed records' figures came back too.
+- **`AK-g4`.** One signature line, filled in.
+
+**The new lists were played twice in the first draw.** The second versions of `asks` and `checks`, with
+both reviewers, decided every arrival alike on the 28. The other draws and programs were played once.
+
+---
+
+## The six rows
+
+| row | statistic, over the arrivals after the first quarter | line | value | share or median | in the rehearsal | §0's middle nine tenths, the rehearsal drawn again | verdict |
+|---|---|---|---|---|---|---|---|
+| `AK-a` | the reviewer knows: lists where `asks` is above each of the nine free rules | ≥ 1/2 | **18** of 28 | **0.6429** | 52 of 69 | 0.607 to 0.893 | **holds** |
+| `AK-b` | the reviewer knows: `asks` less `checks`, median list | ≥ 0.01 | 28 lists | **0.0140** | +0.0147 | +0.007 to +0.034 | **holds** |
+| `AK-c` | the reviewer knows: `asks` less `hears all`, median list | ≥ 0 | 28 lists | **0.0006** | −0.0002 | −0.006 to +0.013 | **holds**, thin |
+| `AK-d` (the bet was that it holds) | the reviewer fails: lists where `asks` is above each of the nine | ≥ 1/2 | **13** of 28 | **0.4643** | 38 of 69 | 0.357 to 0.714 | **refuted** |
+| `AK-e` | the reviewer fails: `asks` less `checks`, median list | ≥ 0.01 | 28 lists | **0.0172** | +0.0153 | +0.006 to +0.029 | **holds** |
+| `AK-f` | the reviewer fails: lists where `asks` is no lower than `climbs` | ≥ 9/10 | **26** of 28 | **0.9286** | 62 of 69 | 0.786 to 1.000 | **holds** |
+
+`AK-g` is reported, and everything below that is not in the table is its.
+
+- **`AK-d` misses by one list.** It is not thin by §0's words, since no list left out turns it: 13 of 27
+  is still under a half. Leaving out two that count against it would (read after the verdicts).
+- **`AK-f` stands on its line.** 26 is the fewest that holds, and no list left out turns it.
+- **`AK-c` turns when any of the 14 lists above zero is left out** (read after the verdicts). Level is
+  what it says, and no more.
+- **Every row came out inside the range §0 had told to read.**
+
+How the lists spread on each row (read after the verdicts but for the medians and the counts of `AK-a`,
+`AK-d` and `AK-f`):
+
+| row | least | quartiles | most | lists above zero · level · below | lists on the band's side |
+|---|---|---|---|---|---|
+| `AK-a` | −0.0758 | −0.002 · +0.010 · +0.034 | +0.1747 | 18 · 2 · 8 | 18 |
+| `AK-b` | −0.0404 | +0.001 · +0.014 · +0.035 | +0.1267 | 22 · 1 · 5 | 16 |
+| `AK-c` | −0.0707 | −0.020 · +0.001 · +0.025 | +0.1184 | 14 · 0 · 14 | 14 |
+| `AK-d` | −0.0387 | −0.009 · −0.002 · +0.015 | +0.1213 | 13 · 0 · 15 | 13 |
+| `AK-e` | −0.0348 | +0.002 · +0.017 · +0.041 | +0.1018 | 21 · 1 · 6 | 16 |
+| `AK-f` | −0.0109 | +0.022 · +0.051 · +0.086 | +0.3825 | 26 · 0 · 2 | 26 |
+
+The rows on each draw of the channel alone, and for each of the three reviewers who fail alone (read
+after the verdicts):
+
+| row | first draw | second | third | first reviewer | second | third |
+|---|---|---|---|---|---|---|
+| `AK-a` | 18 of 28 | 18 of 28 | 17 of 28 | — | — | — |
+| `AK-b` | +0.0157 | +0.0146 | +0.0160 | — | — | — |
+| `AK-c` | +0.0010 | +0.0039 | +0.0007 | — | — | — |
+| `AK-d` | 11 of 28 | 11 of 28 | 13 of 28 | 13 of 28 | 11 of 28 | 16 of 28 |
+| `AK-e` | +0.0177 | +0.0197 | +0.0179 | +0.0172 | +0.0162 | +0.0170 |
+| `AK-f` | 24 of 28 | 27 of 28 | 27 of 28 | 27 of 28 | 25 of 28 | 26 of 28 |
+
+- **`AK-d` is refuted in each of the three draws.** One of the three reviewers alone would have held
+  it. They share the arrivals and the channel, and only their failures differ.
+- **`AK-f` would be refuted in the first draw alone**, on 24 of the 28.
+
+### What the verdicts say
+
+- **`AK-a` and `AK-d` set a bar no deployment meets.** The best of nine is chosen once the year is
+  known. Against any one of the nine, chosen beforehand, the program is above on most of the lists,
+  even asking somebody who fails: above `line` on 21 of the 28, and above `pair`, the nearest of them,
+  on 18.
+- **`AK-d` refuted does not say that asking somebody who fails is worth nothing.** It says that it is
+  not enough to drop the free rules unseen. It is mostly close. On the median list of the 28 it is 0.2
+  points under the best free rule, and on the median one of the 15 where it falls short 0.9 (read after
+  the verdicts).
+- **`AK-e` is larger than `AK-b`, and not because the questions got better.** Failing costs `asks` 1.0
+  point on the median list and `checks` 1.4 (read after the verdicts). A check that is answered wrongly
+  gives a file that was right to somebody else.
+- **`AK-c` compares results, and not effort.** The program that hears of everything gets 2,552
+  complaints and nothing else. `asks` gets 1,197, and asks for 3,214 replies more.
+
+---
+
+## The readings of `AK-g`
+
+### Every program
+
+Over the 28 lists. The last two columns are sums over the lists, each list's being the mean of its runs,
+after the first quarter:
+
+| program | decided right, median | less the best free rule, median | lists above it · level · below | less `climbs`, median | lists below `climbs` | complaints | questions or checks |
+|---|---|---|---|---|---|---|---|
+| `untouched` | 0.4143 | −0.3334 | 0 · 0 · 28 | −0.3212 | 28 | 8,111 | 0 |
+| `table` | 0.6127 | −0.2477 | 0 · 1 · 27 | −0.2107 | 24 | 6,006 | 0 |
+| `folder` | 0.8537 | −0.0754 | 0 · 4 · 24 | −0.0139 | 16 | 2,519 | 0 |
+| `told` | 0.7888 | −0.0939 | 0 · 1 · 27 | −0.0353 | 18 | 3,465 | 0 |
+| `checked` | 0.7502 | −0.1220 | 0 · 2 · 26 | −0.0877 | 22 | 4,292 | 0 |
+| `climbs` | 0.8650 | −0.0532 | 0 · 1 · 27 | — | — | 2,633 | 0 |
+| `line` | 0.9008 | −0.0091 | 0 · 6 · 22 | +0.0352 | 5 | 1,698 | 0 |
+| `widest` | 0.8926 | −0.0199 | 0 · 6 · 22 | +0.0193 | 8 | 2,449 | 0 |
+| `pair` | 0.9040 | −0.0097 | 0 · 12 · 16 | +0.0357 | 4 | 1,707 | 0 |
+| **`asks`**, the reviewer knows | 0.9295 | +0.0100 | 18 · 2 · 8 | +0.0570 | 1 | 1,197 | 3,214 |
+| `checks`, the same | 0.9114 | −0.0007 | 13 · 1 · 14 | +0.0398 | 3 | 1,523 | 3,040 |
+| `hears all` | 0.9364 | +0.0092 | 19 · 0 · 9 | +0.0601 | 2 | 2,552 | 0 |
+| `never errs` | 0.9235 | +0.0104 | 21 · 0 · 7 | +0.0663 | 1 | 1,044 | 0 |
+| **`asks`**, the reviewer fails | 0.9117 | −0.0017 | 13 · 0 · 15 | +0.0511 | 2 | 1,385 | 3,882 |
+| `checks`, the same | 0.8938 | −0.0127 | 3 · 0 · 25 | +0.0335 | 7 | 1,719 | 3,431 |
+
+- **The free rules that hand over a region are close to each other.** `pair` is the best of the nine on
+  12 of the 28 lists, `line` on 6 and `widest` on 6, counting a tie for each of those in it. `pair` is
+  level with `line` on the median list (read after the verdicts).
+- **Asking cuts the complaints by three in ten**, from `pair`'s 1,707 to 1,197, and multiplies what is
+  asked of the reviewer. Complaints and questions together are 4,411.
+
+Each program by quarter of the year, and by whether somebody owns the file, medians over the lists:
+
+| program | second quarter | third | fourth | where somebody owns the file | where nobody does |
+|---|---|---|---|---|---|
+| `climbs` | 0.8803 | 0.8776 | 0.8663 | 0.8325 | 0.9172 |
+| `line` | 0.9228 | 0.9280 | 0.8929 | 0.8961 | 0.9463 |
+| `widest` | 0.9054 | 0.8973 | 0.8818 | 0.8805 | 0.9112 |
+| `pair` | 0.9275 | 0.9223 | 0.8956 | 0.8944 | 0.9598 |
+| **`asks`**, the reviewer knows | 0.9404 | 0.9459 | 0.9398 | 0.9192 | 0.9664 |
+| `checks`, the same | 0.9310 | 0.9375 | 0.9013 | 0.9051 | 0.9598 |
+| `hears all` | 0.9347 | 0.9513 | 0.9340 | 0.9227 | 0.9703 |
+| `never errs` | 0.9308 | 0.9511 | 0.9482 | 0.9197 | 0.9730 |
+| **`asks`**, the reviewer fails | 0.9296 | 0.9295 | 0.9230 | 0.9017 | 0.9664 |
+| `checks`, the same | 0.9204 | 0.9222 | 0.8891 | 0.8849 | 0.9598 |
+
+- **`asks` holds its level to the end of the year**, where the four free rules in this table lose some of
+  theirs in the last quarter.
+
+Over the 28,156 arrivals taken together, and not list by list (read after the verdicts): `pair` leaves
+3,400 wrong a run, `line` 3,397 and the best free rule of each list 3,056. `asks` leaves 2,419 where the
+reviewer knows and 2,776 where they fail. **What the last leaves fewer than the best free rules comes
+from two lists**, `AI-Hypercomputer/maxtext` and `cozystack/cozystack`. On the other 26 together it
+leaves 12 more, of some 2,180.
+
+### `asks` against each free rule alone
+
+| free rule | the reviewer knows: median | above · level · below | the reviewer fails: median | above · level · below |
+|---|---|---|---|---|
+| `untouched` | +0.3461 | 28 · 0 · 0 | +0.3400 | 28 · 0 · 0 |
+| `table` | +0.2557 | 27 · 0 · 1 | +0.2523 | 27 · 0 · 1 |
+| `folder` | +0.0855 | 26 · 0 · 2 | +0.0773 | 26 · 0 · 2 |
+| `told` | +0.0831 | 27 · 0 · 1 | +0.0710 | 27 · 0 · 1 |
+| `checked` | +0.1265 | 27 · 0 · 1 | +0.1206 | 27 · 0 · 1 |
+| `climbs` | +0.0570 | 27 · 0 · 1 | +0.0511 | 26 · 0 · 2 |
+| `line` | +0.0259 | 23 · 2 · 3 | +0.0155 | 21 · 0 · 7 |
+| `widest` | +0.0345 | 25 · 1 · 2 | +0.0206 | 22 · 0 · 6 |
+| `pair` | +0.0212 | 22 · 1 · 5 | +0.0123 | 18 · 0 · 10 |
+
+### List by list
+
+What each list brings to each row, in points of one, in the order of `AK-d` (the best free rule read after
+the verdicts):
+
+| list | arrivals scored | lines at the start | best free rule | `AK-a` | `AK-b` | `AK-c` | `AK-d` | `AK-e` | `AK-f` |
+|---|---|---|---|---|---|---|---|---|---|
+| `AI-Hypercomputer/maxtext` | 1,500 | 22 | `folder` | +0.1747 | +0.1158 | +0.0902 | +0.1213 | +0.0936 | +0.3698 |
+| `cozystack/cozystack` | 1,328 | 1 | `line` | +0.1237 | +0.0934 | +0.0602 | +0.0823 | +0.0775 | +0.3825 |
+| `Comfy-Org/ComfyUI_frontend` | 1,500 | 33 | `line` | +0.0567 | +0.0656 | +0.0482 | +0.0343 | +0.0672 | +0.0499 |
+| `celestiaorg/celestia-node` | 321 | 2 | `folder` | +0.0789 | +0.1267 | +0.1184 | +0.0343 | +0.1018 | +0.2928 |
+| `LedgerHQ/ledger-live` | 1,500 | 183 | `pair` | +0.0382 | +0.0267 | +0.0158 | +0.0280 | +0.0378 | +0.0298 |
+| `HDFGroup/hdf5` | 320 | 4 | `widest` | +0.0365 | +0.0615 | +0.0635 | +0.0187 | +0.0715 | +0.2188 |
+| `ROCm/TheRock` | 1,500 | 3 | `checked` | +0.0244 | +0.0329 | +0.0202 | +0.0176 | +0.0296 | +0.0656 |
+| `wormhole-foundation/wormhole` | 210 | 63 | `widest` | +0.0286 | +0.0556 | +0.0603 | +0.0148 | +0.0571 | +0.0799 |
+| `Xilinx/mlir-aie` | 846 | 28 | `pair` | +0.0370 | +0.0016 | −0.0213 | +0.0118 | −0.0056 | +0.2931 |
+| `wundergraph/cosmo` | 822 | 24 | `pair` | +0.0219 | +0.0085 | −0.0203 | +0.0115 | +0.0149 | +0.0845 |
+| `freriadoc/Avalon` | 1,500 | 105 | `pair` | +0.0140 | +0.0136 | +0.0020 | +0.0104 | +0.0168 | +0.0167 |
+| `matrixorigin/matrixone` | 1,500 | 153 | `line` | +0.0333 | +0.0347 | +0.0142 | +0.0061 | +0.0274 | +0.1361 |
+| `wasmCloud/wasmCloud` | 1,500 | 1 | `widest` | +0.0047 | +0.0189 | +0.0024 | +0.0026 | +0.0214 | +0.0077 |
+| `thunder-id/thunderid` | 1,500 | 32 | `widest` | +0.0020 | +0.0156 | +0.0242 | −0.0013 | +0.0176 | +0.0439 |
+| `radius-project/radius` | 1,028 | 10 | `pair` | +0.0091 | +0.0084 | +0.0026 | −0.0022 | +0.0026 | +0.0264 |
+| `lf-edge/eve` | 1,500 | 67 | `pair` | +0.0109 | +0.0031 | −0.0249 | −0.0061 | +0.0024 | +0.0261 |
+| `zama-ai/tfhe-rs` | 950 | 18 | `pair` | +0.0228 | +0.0144 | −0.0063 | −0.0064 | +0.0069 | +0.0743 |
+| `yt-project/yt` | 168 | 8 | `line`, `pair` | 0.0000 | 0.0000 | −0.0099 | −0.0066 | −0.0026 | +0.0132 |
+| `smithy-lang/smithy-rs` | 314 | 33 | `line`, `widest`, `pair` | +0.0074 | +0.0011 | −0.0350 | −0.0071 | 0.0000 | +0.0524 |
+| `matrix-org/matrix-js-sdk` | 426 | 16 | `table`, `checked` | −0.0070 | +0.0329 | +0.0282 | −0.0086 | +0.0344 | +0.0219 |
+| `autowarefoundation/autoware_universe` | 1,119 | 252 | `widest`, `pair` | −0.0006 | −0.0098 | −0.0435 | −0.0089 | −0.0037 | +0.0801 |
+| `omegat-org/omegat` | 336 | 13 | `climbs` | −0.0099 | +0.0377 | −0.0040 | −0.0109 | +0.0493 | −0.0109 |
+| `NethermindEth/nethermind` | 1,500 | 41 | `line` | 0.0000 | +0.0096 | −0.0009 | −0.0118 | +0.0024 | −0.0004 |
+| `finos/architecture-as-code` | 1,037 | 12 | `pair` | −0.0084 | −0.0103 | −0.0209 | −0.0136 | −0.0116 | +0.0921 |
+| `catppuccin/userstyles` | 194 | 123 | `folder` | −0.0137 | +0.0120 | −0.0034 | −0.0206 | +0.0069 | +0.0378 |
+| `openeverest/openeverest` | 737 | 2 | `told` | −0.0222 | −0.0054 | −0.0167 | −0.0217 | −0.0005 | +0.0204 |
+| `flagos-ai/FlagGems` | 1,500 | 8 | `folder` | −0.0758 | −0.0340 | −0.0511 | −0.0333 | +0.0180 | +0.0603 |
+| `dfinity/ic` | 1,500 | 276 | `pair` | −0.0291 | −0.0404 | −0.0707 | −0.0387 | −0.0348 | +0.0059 |
+
+- **Five lists part `AK-a` from `AK-d`**: `thunder-id/thunderid`, `radius-project/radius`, `lf-edge/eve`,
+  `zama-ai/tfhe-rs` and `smithy-lang/smithy-rs`. Each falls short by under a point, and the nearest by a
+  tenth of one. None goes the other way.
+- **On eight lists a free rule is better even where the reviewer always knows.** Four of the eight have
+  a rule that hands over little as their best: the file, its own folder, or what an edit writes.
+
+### The replies
+
+Complaints, and questions or checks, after the first quarter, summed over the lists:
+
+| program | the reviewer knows | the reviewer fails |
+|---|---|---|
+| `asks` | 4,411 | 5,268 |
+| `checks` | 4,563 | 5,149 |
+| `hears all` | 2,552 | — |
+| `pair` | 1,707 | — |
+
+- **The two rivals cost about the same in all, and not list by list.** `checks` had as many replies or
+  more on 16 of the 28 where the reviewer knows, and there `asks` is worth 3.3 points over it. Where they
+  fail it had so on 12, and there `asks` is worth 4.2.
+- **A reviewer who fails is asked more**: 3,882 questions for 3,214. Of those, 971 had no answer and 298
+  a wrong one.
+
+### Fewer questions, another weight, and other rates of failing
+
+The rows, which are adjudicated as signed alone:
+
+| row | as signed | one question | two questions | a reply weighs fifty | wrong one time in twenty | wrong one time in five |
+|---|---|---|---|---|---|---|
+| `AK-a` | 18 of 28 | 12 of 28 | 17 of 28 | 20 of 28 | — | — |
+| `AK-b` | +0.0140 | +0.0066 | +0.0086 | +0.0180 | — | — |
+| `AK-c` | +0.0006 | −0.0069 | −0.0049 | +0.0036 | — | — |
+| `AK-d` | 13 of 28 | 8 of 28 | 11 of 28 | 9 of 28 | 16 of 28 | 7 of 28 |
+| `AK-e` | +0.0172 | +0.0076 | +0.0123 | +0.0077 | +0.0141 | +0.0213 |
+| `AK-f` | 26 of 28 | 25 of 28 | 27 of 28 | 25 of 28 | 27 of 28 | 25 of 28 |
+
+- **One question a complaint is not enough**, as the closed reading had found: it would meet neither
+  `AK-a`'s line nor `AK-b`'s. Two would meet the first and not the second.
+- **No weight does for both reviewers.** With fifty a reply the program is above on 20 lists where the
+  reviewer knows, and on 9 where they fail. Nine, as signed, gives 18 and 13.
+- **How often the reviewer is wrong moves `AK-d` as §2.4 had said**: 16, 13 and 7 lists at one wrong reply
+  in twenty, in ten and in five. All three do not know one file in four.
+
+**Asking and hearing of every error add up.** Told of every error, `asks` is 1.8 points above `hears all`
+on the median list, above on 23, level on 1 and below on 4. It is above `asks` as signed on all 28.
+
+### What the questions did at a notice
+
+Counted over every notice of the three draws, and of the three reviewers where they fail. An answer is
+exact when it writes what the line in force would:
+
+| at the notices where | notices | exact before any question | exact after them | put right | misled |
+|---|---|---|---|---|---|
+| the reviewer knows, somebody owns the file | 3,433 | 1,045 (0.304) | 1,838 (0.535) | 808 | 15 |
+| the reviewer knows, nobody owns the file | 159 | 66 (0.415) | 26 (0.164) | 2 | 42 |
+| the reviewer fails, somebody owns the file | 11,796 | 3,227 (0.274) | 5,010 (0.425) | 2,081 | 298 |
+| the reviewer fails, nobody owns the file | 673 | 305 (0.453) | 127 (0.189) | 16 | 194 |
+
+- **Where somebody owns the file, the questions put right far more than they mislead.** They are still
+  exact at hardly more than half of the notices.
+- **Where nobody owns it they do harm, as in the closed reading.** Where no line matches the file, what
+  counts as right is the file alone, and a yes for another file leads away from it. These are 159 of
+  3,592 notices where the reviewer knows. Over the arrivals that nobody owns, `asks` still ends no lower
+  than `pair` on the median list.
+
+What it wrote, and how often that was exact:
+
+| what it wrote | the reviewer knows: notices | exact | the reviewer fails: notices | exact |
+|---|---|---|---|---|
+| the file alone | 664 | 0.402 | 2,501 | 0.316 |
+| the line that failed | 1,624 | 0.595 | 5,448 | 0.481 |
+| the widest folder | 852 | 0.554 | 3,033 | 0.445 |
+| its own folder | 272 | 0.397 | 1,022 | 0.281 |
+| another | 180 | 0.283 | 465 | 0.189 |
+
+### Where it does harm
+
+- **Where the reviewer knows it ends below `climbs` on one list**, `omegat-org/omegat`, by 1.0 point. Every
+  arrival it turned wrong there is in the last quarter.
+- **Where they fail it does on two**, that one by 1.1 points and `NethermindEth/nethermind` by 0.04. Of
+  the arrivals it turned wrong on those two, 110 of 322 are at files that nobody owns.
+
+### The rows on other lists
+
+No verdict is read here:
+
+| row | as signed | without the arrivals at files somebody had been asked about | on the 25 lists of 400 arrivals or more | on the 23 flagged in all three draws |
+|---|---|---|---|---|
+| `AK-a` | 18 of 28 | 18 of 28 | 17 of 25 | 16 of 23 |
+| `AK-b` | +0.0140 | +0.0135 | +0.0144 | +0.0156 |
+| `AK-c` | +0.0006 | −0.0001 | +0.0020 | +0.0020 |
+| `AK-d` | 13 of 28 | 13 of 28 | 12 of 25 | 13 of 23 |
+| `AK-e` | +0.0172 | +0.0156 | +0.0176 | +0.0180 |
+| `AK-f` | 26 of 28 | 26 of 28 | 23 of 25 | 21 of 23 |
+
+- **The files somebody was asked about do not carry the rows.** Without them only `AK-c` changes sides, by
+  a ten-thousandth.
+- **On the 23 lists that every draw flags, `AK-d` would hold**, on 13. The five that one draw leaves out
+  all count against it. They are the ones nearest to not moving.
+
+Two cuts at the median, chosen after the verdicts:
+
+| lists | `AK-a` | `AK-b` | `AK-c` | `AK-d` | `AK-e` | `AK-f` |
+|---|---|---|---|---|---|---|
+| fewer than 19 complaints in the first quarter, in the first draw (14) | 7 of 14 | +0.0085 | −0.0069 | 4 of 14 | +0.0047 | 13 of 14 |
+| 19 or more (14) | 11 of 14 | +0.0172 | +0.0083 | 9 of 14 | +0.0197 | 13 of 14 |
+| `never errs` under 0.0104 above the best free rule (14) | 6 of 14 | +0.0085 | −0.0067 | 3 of 14 | +0.0047 | 13 of 14 |
+| 0.0104 or more (14) | 12 of 14 | +0.0338 | +0.0150 | 10 of 14 | +0.0337 | 13 of 14 |
+
+- **The questions pay where the list moves most, and where there is most to earn.** The first of the two
+  can be known beforehand, from the first quarter. It is a lead and no more: it was looked for once the
+  rows were known, and the halves have 14 lists each.
+
+### The rehearsal, beside it
+
+The 69 lists that closed plans had spent gave, under the same programs:
+
+| row | in the rehearsal | one question | two questions | a reply weighs fifty | wrong one time in twenty | wrong one time in five |
+|---|---|---|---|---|---|---|
+| `AK-a` | 52 of 69 | 44 of 69 | 51 of 69 | 53 of 69 | — | — |
+| `AK-b` | +0.0147 | +0.0038 | +0.0126 | +0.0189 | — | — |
+| `AK-c` | −0.0002 | −0.0069 | −0.0018 | +0.0042 | — | — |
+| `AK-d` | 38 of 69 | 22 of 69 | 34 of 69 | 23 of 69 | 43 of 69 | 19 of 69 |
+| `AK-e` | +0.0153 | +0.0059 | +0.0134 | +0.0053 | +0.0142 | +0.0140 |
+| `AK-f` | 62 of 69 | 58 of 69 | 62 of 69 | 56 of 69 | 63 of 69 | 52 of 69 |
+
+- **The new lists came out below the rehearsal where the program is set against the best of nine**, and
+  level or above it against one rival. They are smaller repositories, and the drafter does not know that
+  this is why.
+
+---
+
+## What was seen before the signature
+
+§0 and §1 gave these figures. They are kept here because no record owned them.
+
+**How the new lists were chosen.** The rule was written before any was counted, and widened once, from
+1,000 stars down to 500, before any history was fetched:
+
+| step | repositories |
+|---|---|
+| public, not a fork, 500 to 2,999 stars on 2027-01-01, as GitHub's search gave them | 106,187 |
+| with a `CODEOWNERS` that day | 4,897 |
+| of 1,000 bytes or more | 514 |
+| of an organisation none of whose lists a plan here had read, `PLAN_REAL_BIRTHS.md`'s reserve included | 369 |
+| with 200 commits or more in the year, and a list at its start | 149 |
+| the most starred of each organisation, and its history could be fetched | 136 |
+| 200 arrivals or more, and a line in the list when the year began | 123 |
+| flagged as moving by the first quarter, one arrival in twenty wrong or more | **28** |
+
+| quartiles over the 28 | |
+|---|---|
+| arrivals in the year | 537.75, 1,436.5, 2,000 |
+| lines when the year began | 8, 23, 64 |
+| files when the year began | 1,182, 2,662.5, 3,965.25 |
+| notices in the first quarter, in the first draw | 9, 18.5, 29 |
+| of its arrivals, said to be wrong | 0.081, 0.119, 0.221 |
+| stars | 723.25, 1,251, 1,866.75 |
+
+They have 28,156 arrivals after the first quarter. Twelve have the full 2,000 in the year, and three fewer
+than 400. From 500 to 999 stars there were 51 candidates, 9 of them flagged.
+
+**The rehearsal**: every program on 69 lists, over 62 repositories. 32 are `PLAN_REAL_MODEL.md`'s flagged
+lists, all but one, and 37 the flagged years of `PLAN_REAL_DRIFT.md`, on which no question had been played:
+
+| program | decided right, median | less the best free rule, median | lists above it, level, below | lists below `climbs` | notices | questions or checks |
+|---|---|---|---|---|---|---|
+| `folder` | 0.8447 | −0.0544 | 0, 7, 62 | 42 | 7,640 | 0 |
+| `climbs` | 0.8640 | −0.0328 | 0, 6, 63 | 0 | 6,587 | 0 |
+| `line` | 0.8949 | −0.0073 | 0, 19, 50 | 15 | 4,966 | 0 |
+| `widest` | 0.8931 | −0.0180 | 0, 19, 50 | 20 | 6,162 | 0 |
+| `pair` | 0.8973 | −0.0049 | 0, 22, 47 | 19 | 5,001 | 0 |
+| **`asks`** | 0.9376 | +0.0133 | 52, 3, 14 | 3 | 3,466 | 9,065 |
+| `checks` | 0.9027 | +0.0004 | 37, 4, 28 | 14 | 4,489 | 8,956 |
+| `hears all` | 0.9237 | +0.0124 | 49, 1, 19 | 6 | 7,443 | 0 |
+| `never errs` | 0.9524 | +0.0153 | 53, 4, 12 | 1 | 3,178 | 0 |
+| **`asks`**, asking one who fails | 0.9284 | +0.0010 | 38, 1, 30 | 7 | 3,963 | 11,093 |
+| `checks`, asking one who fails | 0.8920 | −0.0096 | 6, 1, 62 | 23 | 5,000 | 9,977 |
+
+- **§0's arithmetic** gave each row its chance of holding, as drawn and with the rehearsal drawn again:
+  `AK-a` 1.00 and 0.99; `AK-b` 0.93 and 0.90; `AK-c` 0.47 and 0.47; `AK-d` 0.77 and 0.73; `AK-e` 0.90 and
+  0.87; `AK-f` 0.45 and 0.49.
+- **On the 32 and on the 37 apart** the rows were 24 and 28 lists, +0.0132 and +0.0176, −0.0007 and
+  +0.0004, 20 and 18 lists, +0.0151 and +0.0167, and 30 and 32 lists. So `AK-d` would have held on the
+  first, where the weight of a reply was chosen, and been refuted on the second by one list.
+- **What was tried to get there**, on the 32: one, two and three questions; ten ways to weigh a yes and a
+  no; one, two or three checks a complaint, of three kinds; and reviewers wrong at one reply in twenty, in
+  ten and in five. Three checks cost a third more replies than `asks` and ended 0.0110 below it on the
+  median list, and two 0.0132 below.
+- **`checks` cost some 13,450 replies** there for the 12,530 of `asks` where the reviewer knows, complaints
+  counted, and 14,980 for 15,060 where they fail.
+
+**What writing the package corrected**, before the signature and dated in §0. Two counts of complaints had
+been left at zero. And the closed reading's program looked ahead in one thing: to choose between two ways
+of writing the same rule it counted files that had not come yet. Here it does not. On the 69 lists no
+run's counts change for it, so no figure of
+[`FINDINGS_REAL_CAPABLE.md`](../results_real_capable/FINDINGS_REAL_CAPABLE.md) does.
+
+---
+
+## What this does not settle
+
+The plan's §11 declared the first seven before it ran, and nothing here moves them. The others came with the
+record.
+
+1. **How often people do not know, or are wrong.** `AK-d` turns on it, every rate here is made up, and it
+   needs people.
+2. **Whether they would answer**, and how many questions they would bear.
+3. **What a reviewer who is wrong when they complain does to a program that asks.** Here every complaint is
+   right.
+4. **Whether a model would ask better questions**, or make more of the same replies.
+5. **Lists that do not move, and lists that start from nothing.** `PLAN_REAL_BIRTHS.md`'s reserve was not
+   fetched or read.
+6. **Whether the loop's proposer could use the same questions in the invented domain.** There a case is a
+   row of attributes, and nothing nests for free.
+7. **Repositories smaller than these, private ones, and lists under 1,000 bytes.**
+8. **Which of its failures costs the program its lead.** The reviewer who fails does both, not knowing and
+   being wrong, and only the second was varied here. The closed reading had put most of it on the wrong
+   replies.
+9. **People whose mistakes go together.** Each failure here is drawn apart. Somebody who remembers an old
+   list is wrong at many files for one reason, and where the questions fall.
+10. **How to tell beforehand where asking pays.** The first quarter seems to say something of it.
+11. **Whether the list in force was right.** Lists lag, and a program is right here when it agrees with the
+    list of that day.
+12. **Whether two people would write these programs alike.** The two versions share no code, and one hand
+    wrote both.
+
+---
+
+## Files
+
+| file | what it is |
+|---|---|
+| [`population.json`](population.json) | each history's repository, its first and last commit, its counts and digests: the 136 new ones and the 69 rehearsed |
+| [`runs.json.gz`](runs.json.gz) | the 97 lists as numbers, the 28 and the 69, and for every run which arrivals it decided right, how many complaints and replies it had and what came of them. No path and no owner |
+| [`score.json`](score.json) | the checks, the six verdicts, the readings of `AK-g`, and what each list brings to each row |
+| `FINDINGS_REAL_ASKING.md` | this record |
+
+The code is `real_asking/`: `plan.py`, `fetch.py`, `material.py`, `play.py`, `plain.py`, `rows.py`,
+`gates.py` and `score.py`, with `tests/test_real_asking.py`. **The histories are not here**: the lists, the
+paths and the names are other people's. `real_asking/fetch.py` takes each of the new ones again by its
+commits, for as long as its repository stands. **The rows reproduce without them**, from `runs.json.gz`.
+The readings marked as read after the verdicts were counted from that file by a script that is not
+committed.
+
+    python3 -m real_asking.score --dry-run          # AK-g1..AK-g3; must pass first
+    PYTHONHASHSEED=0 python3 -m real_asking.score   # the stage: AK-a to AK-f, the readings of AK-g

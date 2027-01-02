@@ -666,7 +666,9 @@ After the first quarter, on the 22 lists. The notices and the questions are a dr
 ### What it says for a plan
 
 - **It is worth other lists and a signed plan**, before another model is paid. Such a plan would be
-  free, up to where a model chooses the question or reads the replies.
+  free, up to where a model chooses the question or reads the replies. **[NOTE 2027-01-02]** It has been
+  signed and run, on 28 other lists: `PLAN_REAL_ASKING.md`
+  ([`FINDINGS_REAL_ASKING.md`](../results_real_asking/FINDINGS_REAL_ASKING.md)).
 - **Its control at equal effort is the arm told of more errors**, with every reply counted. Beside an
   arm that hears of no more errors and asks nothing, a part of the gain is only the effort's.
 - **Any model there is to be told the same replies, and to beat this program.**

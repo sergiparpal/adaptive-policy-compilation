@@ -709,6 +709,11 @@ one ticket in a hundred was enough to spoil the edit without a log
 (`ED-f` refuted, [`FINDINGS_EDIT.md`](results_edit/FINDINGS_EDIT.md)), and with the
 log the edit stood it where much was wrong
 (`SC-c` holds, [`FINDINGS_SELFCHECK.md`](results_selfcheck/FINDINGS_SELFCHECK.md)).
+**[NOTE 2027-01-02]** On ownership lists that people keep, a program with no model has since asked the
+reviewer more, whose another file is. It beats every free rule on most lists where they always know
+(`AK-a` holds), and not where they are wrong at one reply in ten (`AK-d` refuted,
+[`FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md)). No loop has asked anybody
+anything.
 
 **The best loops are given the policy.** §§7 and 8 measure whether a loop can
 compile a policy that is already in its prompt. That is a test of the loop, and not
