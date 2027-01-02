@@ -691,9 +691,12 @@ tenth of its first quarter or more on the wrong owner:
   been seen.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_asking.early`, on 2027-01-02, from `93e945f` with its
-code clean. It takes seconds.
+code clean, on the branch of #427. On `main` that commit is `cd7adfb`. It takes seconds.
 - **`93e945f` carries the reading and its expectation**, committed before any clause had been read on the 69.
-  `850e3e1` carries the record, as it came out.
+  `850e3e1`, which is `e969cbf` on `main`, carries the record, as it came out.
+- **The reading, its record and this section** reached `main` in #427, merged by rebase on 2027-01-02 at
+  Sergi's word, once both runs of CI were green on its last head. Each pair of commits has the same
+  subject, the same tree and the same `git patch-id --stable`.
 - **The development set is the 28 lists of the rows**, the other way round from the reading above, because the
   cut had been seen on them. The clauses read the 69. The expectation says what of those had been seen: that
   asking pays on 38 with somebody who fails and on 52 with somebody who knows, and some figure of what asking
@@ -704,7 +707,8 @@ code clean. It takes seconds.
   - `AK-a` and `AK-d` come back as [`score.json`](score.json) has them, list by list on the 28 and in all on
     the 69.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
-  `df3bd6bc62fcd63a`.
+  `df3bd6bc62fcd63a`. Rebuilt from git's trees on `main`, it is the same at #427's three commits, up to its
+  last, `5865d5d`.
 - **The nine clauses were counted again** by a script that shares no code with the reading, on the 28 and on the
   69, and every figure of theirs is the same. It is not committed.
 - **It needs no history.** Everything comes from [`runs.json.gz`](runs.json.gz).
