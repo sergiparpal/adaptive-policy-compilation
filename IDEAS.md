@@ -278,9 +278,10 @@ whether another way of asking misleads less, and what it is worth to ask how far
 five items are struck in place too.
 **A program that asks whoever complained, on ownership lists that are moving, closed on January 2,
 2027**: `PLAN_REAL_ASKING.md`, seven signed rows, five held, one refuted and one reported, written up
-in `results_real_asking/`. The item it answers is struck in place, and five others carry a note. **One
-thing its record left free was read POST-RUN the same day**, which of the reviewer's two failures costs
-the program its lead, and that item is struck in place too.
+in `results_real_asking/`. The item it answers is struck in place, and five others carry a note. **Two
+things its record left free were read POST-RUN the same day**: which of the reviewer's two failures costs
+the program its lead, and whether a list's first complaints say that asking will pay there, which they do
+not. Those two items are struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1111,10 +1112,16 @@ What that leaves:
   somebody made to guess takes it away.
 - **Mistakes that go together.** Each failure was drawn apart. Somebody who remembers an old list is
   wrong at many files for one reason, and mostly says no. The histories hold the old list. Free, POST-RUN.
-- **Telling beforehand where asking pays.** On the 14 lists whose first quarter brought more complaints
+- ~~**Telling beforehand where asking pays.** On the 14 lists whose first quarter brought more complaints
   the program beats every free rule on 9, even asking somebody who fails, and on 4 of the other 14. That
   cut was looked for once the rows were known. The 69 rehearsed lists are in the committed runs, and can
-  say whether it was there too. Free, POST-RUN, and then other lists.
+  say whether it was there too. Free, POST-RUN, and then other lists.~~
+  **Read POST-RUN on 2027-01-02, and free** (`FINDINGS_REAL_ASKING.md`, *Whether the first quarter's
+  complaints say where asking pays*). It was not there. Asking pays as often on the lists that complain
+  little.
+- **Trying it, where nothing tells.** A deployment could play the program that asks beside a free rule for a
+  while, and keep the one its complaints favour. What that costs in questions, and how often it keeps the
+  right one, the histories can say. Free, POST-RUN, on spent lists.
 - **How to split what a reviewer will bear.** Asking and hearing of every error add up. With so many
   replies a month to spend, how many should go to each has not been read. Free, POST-RUN.
 - **The same question to two people.** A wrong reply is the dear failure, and a second person might catch
@@ -1138,6 +1145,9 @@ Lessons it leaves:
   replies as the questions on about half of the lists. §0 had said what it would read there.
 - **A reviewer who fails in two ways cannot say which failure lost the row.** `AK-d` had both in one. A plan
   that bands somebody who fails should play each failure alone beside it, which costs nothing.
+- **A cut looked for once the results are known is worth what it says on other lists.** On the 28 where it had
+  been seen nine clauses about it held, and on the 69 two. Those had been played already, so to ask them took
+  seconds. A lead of this kind should be read so before a plan is drafted on it.
 - **A median of nothing can hold.** `AK-c` asked for no less than zero and got six ten-thousandths. It
   says *level*, and a line at zero cannot say more.
 
