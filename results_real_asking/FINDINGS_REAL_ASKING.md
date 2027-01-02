@@ -821,9 +821,13 @@ many, or where the news is slow:
   remembered mistake being a no.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_asking.remembers`, on 2027-01-02, from `9d3ce4c` with its
-code clean. It took eleven and a half minutes on eight processes.
+code clean, on the branch of #429. On `main` that commit is `96954a2`. It took eleven and a half minutes on
+eight processes.
 - **`9d3ce4c` carries the reading and its expectation**, committed before anybody had replied by an older list
-  on the 28. `8a257a1` carries the record, as it came out.
+  on the 28. `8a257a1`, which is `27228fd` on `main`, carries the record, as it came out.
+- **The reading, its record and this section** reached `main` in #429, merged by rebase on 2027-01-02 at
+  Sergi's word, once both runs of CI were green on its last head. Each pair of commits has the same
+  subject, the same tree and the same `git patch-id --stable`.
 - **The development set** is the 69 lists of the rehearsal. The reviewers and the eleven clauses were written
   on them, and all eleven held there. **They read the 28.** The expectation says what of them had been seen.
   It says too that a version thrown away had tried other shares and 500 arrivals late, and that they said the
@@ -834,7 +838,8 @@ code clean. It took eleven and a half minutes on eight processes.
     replies;
   - each history is the one [`population.json`](population.json) fixes.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
-  `0a24dc304148068c`.
+  `0a24dc304148068c`. Rebuilt from git's trees on `main`, it is the same at #429's three commits, up to its
+  last, `8107dc0`.
 - **A second version, over the stage's own second one, decides as many right wherever it played.** It played each
   of the fourteen reviewers that go by an older list, or stand beside one, on 27 of the 28: in every draw on the
   14 with the smallest histories, and mostly in one on the others. On the largest list it had time for two runs.
