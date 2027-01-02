@@ -1446,6 +1446,16 @@ third recovers 61% of what full supervision buys, on corpus test.
 > hardly ever wrong. Wrong at one reply in twenty it would be above on 16 lists, and at one in five on 7.
 > Every rate is made up, and nobody was asked.
 > [`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md).
+>
+> **[NOTE 2027-01-02, later] And being wrong costs that program more than not knowing, though with
+> either alone it still leads on half of the lists or more.** Read POST-RUN and free, on the same 28
+> lists, with eleven clauses written on the 69 of the rehearsal. All eleven hold. With somebody who does
+> not know one file in four and is never wrong, it is above every free rule on 18 lists, as with
+> somebody who always knows. With somebody who always replies and is wrong at the same files as before,
+> on 15, and with both failures, on 13. A wrong reply costs 0.76 arrivals and no reply 0.08. If they say
+> that they do not know where they would have been wrong, it is above on 18 again, and if they guess
+> where they do not know, on 8. Alone, being wrong at one file in ten leaves it on 13. No signed row
+> moves (the same record, *Which of the reviewer's two failures costs the lead*).
 
 ---
 

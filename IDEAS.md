@@ -278,7 +278,9 @@ whether another way of asking misleads less, and what it is worth to ask how far
 five items are struck in place too.
 **A program that asks whoever complained, on ownership lists that are moving, closed on January 2,
 2027**: `PLAN_REAL_ASKING.md`, seven signed rows, five held, one refuted and one reported, written up
-in `results_real_asking/`. The item it answers is struck in place, and five others carry a note.
+in `results_real_asking/`. The item it answers is struck in place, and five others carry a note. **One
+thing its record left free was read POST-RUN the same day**, which of the reviewer's two failures costs
+the program its lead, and that item is struck in place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1100,9 +1102,13 @@ What that leaves:
 
 - **How often people are wrong.** It is an item of the section below, and it comes first now: the
   verdict that was lost turns on a rate nobody has measured.
-- **Which of the two failures costs the lead.** The reviewer who fails does not know one file in four
+- ~~**Which of the two failures costs the lead.** The reviewer who fails does not know one file in four
   and is wrong at one in ten of the rest. Only the second was varied. A reviewer who never errs and
-  does not know, and one who always answers and errs, would say it on these lists. Free, POST-RUN.
+  does not know, and one who always answers and errs, would say it on these lists. Free, POST-RUN.~~
+  **Read POST-RUN on 2027-01-02, and free** (`FINDINGS_REAL_ASKING.md`, *Which of the reviewer's two
+  failures costs the lead*). Being wrong costs more, and neither takes the lead away by itself on most
+  lists. Somebody who says that they do not know where they would have been wrong gives it back, and
+  somebody made to guess takes it away.
 - **Mistakes that go together.** Each failure was drawn apart. Somebody who remembers an old list is
   wrong at many files for one reason, and mostly says no. The histories hold the old list. Free, POST-RUN.
 - **Telling beforehand where asking pays.** On the 14 lists whose first quarter brought more complaints
@@ -1113,6 +1119,7 @@ What that leaves:
   replies a month to spend, how many should go to each has not been read. Free, POST-RUN.
 - **The same question to two people.** A wrong reply is the dear failure, and a second person might catch
   it, for one reply more. What it buys depends on whether they err together. Free, and made up as well.
+  **[NOTE 2027-01-02, later]** That it is the dear one was read since, with each failure alone.
 - **A model in the program's place.** It would be told the same replies and have to beat this program
   reply for reply, on other lists. It could choose the question, or read what was said. The lists that
   are left are quieter, smaller, or the reserve. Calls, and a plan.
@@ -1129,6 +1136,8 @@ Lessons it leaves:
   counted files that had not come yet. No count changed, and it could have.
 - **Two rivals that cost the same in all do not cost the same on each list.** The checks had as many
   replies as the questions on about half of the lists. §0 had said what it would read there.
+- **A reviewer who fails in two ways cannot say which failure lost the row.** `AK-d` had both in one. A plan
+  that bands somebody who fails should play each failure alone beside it, which costs nothing.
 - **A median of nothing can hold.** `AK-c` asked for no less than zero and got six ten-thousandths. It
   says *level*, and a line at zero cannot say more.
 
@@ -1193,7 +1202,8 @@ again. The two are right equally often, and mostly at the same notices. What tha
   and nothing of a reply. Free, and it may not settle it.
   **[NOTE 2027-01-02]** It is now what the verdict turns on. In `PLAN_REAL_ASKING.md` the program beats
   every free rule on 16, 13 and 7 of 28 lists as the reviewer is wrong at one reply in twenty, in ten
-  and in five.
+  and in five. Read later that day, whether they can tell that they do not know matters too: to say so
+  instead of being wrong gives the lead back.
 - **A program that doubts a yes more than a no.** Both weigh alike in the closed reading, and the yes
   was the dearer to have wrong. How much lighter it should weigh can be read on the closed lists, and
   would have to be read again on others. Free, POST-RUN.

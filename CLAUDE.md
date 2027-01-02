@@ -4075,6 +4075,7 @@ The first command is blocking and writes nothing:
 
     python3 -m real_asking.score --dry-run          # AK-g1..AK-g4; must pass first
     PYTHONHASHSEED=0 python3 -m real_asking.score   # AK-a to AK-f, the readings of AK-g
+    PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN: which of the reviewer's two failures costs the lead
 
 **Asking whoever complained beats every free rule on most lists where that person always knows** (`AK-a`
 holds), **and the same replies are worth less spent on hearing of more errors** (`AK-b` and `AK-e` hold). So
@@ -4097,6 +4098,12 @@ several should band one named beforehand beside it.
 **Write a closed reading's program again before a plan rests on it.** Doing so found that the old one counted
 files that had not come yet. Nothing published changed, and it could have. And play the two versions side by
 side on made-up histories too: one of those showed a slip that no real list had.
+
+**Read POST-RUN, being wrong costs that program more than not knowing, and neither takes its lead away by
+itself on most lists.** Both at once do. Somebody who says that they do not know where they would have been
+wrong gives the lead back, and somebody who has to guess takes it away. A plan that asks a reviewer more
+should let them say that they do not know, and find out first how often they are wrong. **And play each
+failure alone beside the two together**: a row whose reviewer has both cannot say which one lost it.
 
 **A rival matched in all is not matched list by list.** The checks had as many replies as the questions on
 about half of the lists. Say in §0 what is read there, as this plan did.

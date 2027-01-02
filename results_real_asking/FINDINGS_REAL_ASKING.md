@@ -520,7 +520,8 @@ record.
 7. **Repositories smaller than these, private ones, and lists under 1,000 bytes.**
 8. **Which of its failures costs the program its lead.** The reviewer who fails does both, not knowing and
    being wrong, and only the second was varied here. The closed reading had put most of it on the wrong
-   replies.
+   replies. **[NOTE 2027-01-02, later]** Read below, POST-RUN. Being wrong costs more, and with
+   either alone it still leads on half of the lists or more.
 9. **People whose mistakes go together.** Each failure here is drawn apart. Somebody who remembers an old
    list is wrong at many files for one reason, and where the questions fall.
 10. **How to tell beforehand where asking pays.** The first quarter seems to say something of it.
@@ -528,6 +529,138 @@ record.
     list of that day.
 12. **Whether two people would write these programs alike.** The two versions share no code, and one hand
     wrote both.
+
+## Which of the reviewer's two failures costs the lead — POST-RUN
+
+**Opened at Sergi's word on 2027-01-02, after the verdicts.** `AK-d` was lost by one list, and its
+reviewer fails in two ways at once: they do not know one file in four, and they are wrong at one reply in
+ten of the rest. This plays the signed program on the same 28 lists with each failure alone. It asks no
+model, spends nothing, moves no signed row and is no calibration event.
+
+**Being wrong costs more, and neither takes the lead away by itself.** The program ends above every free
+rule on:
+- **18 of the 28 where the reviewer does not know and is never wrong**, as many as where they always know;
+- **15 where they always reply, and are wrong at the files where the signed one is**;
+- **13 with both at once**, which is `AK-d`;
+- **18 where they say that they do not know at every file where they would have been wrong.**
+
+**Having to answer is worse than either.** With somebody who guesses at what they do not know, and is wrong
+where the signed one is, it is above on 8.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_asking.failures`, on 2027-01-02, from `2a977fb` with
+its code clean. It takes five minutes on eight processes.
+- **`2a977fb` carries the reading and its expectation**, committed before any of these reviewers but the
+  two the plan signed had replied on one of the 28. `2c8a636` carries the record, as it came out.
+- **The development set** is the 69 lists of the rehearsal. The reviewers and the eleven clauses were
+  written on them, and all eleven held there. **They read the 28.** The expectation says what of them had
+  been seen: `AK-a` and `AK-d`, and that the program is above on 16 and on 7 where the signed reviewer is
+  wrong at one reply in twenty and in five.
+- **The record is [`failures.json`](failures.json).** Its two gates passed:
+  - with the reviewer who knows and with the one who fails, as signed, every run on the 97 lists is the
+    one in [`runs.json.gz`](runs.json.gz): the same arrivals right, and as many complaints, questions and
+    failed replies;
+  - each history is the one [`population.json`](population.json) fixes.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
+  `e8f177ac6f1a014a`.
+- **A second version, over the stage's own second one, decides as many right wherever it played.** It
+  played each of the thirteen reviewers on all 28 lists: once in every draw on the 19 with the smallest
+  histories, and once in all on the other nine. That is 858 runs of 3,108. Before the 28 were read it had
+  played 585 on 15 of the development lists, where the complaints, the questions and the failed replies are
+  the same too. The clauses and the table below were counted again as well, from the two records, by a
+  script that shares no code with the reading. Neither is committed.
+- **It needs the histories**, which are not in the repository. The clauses come back from the two
+  committed records alone.
+
+### How it is read
+
+- **The reviewers fail at the same lots.** The plan draws one for each file asked about at an arrival.
+  In the first quarter of them the signed reviewer does not know, and in the 0.075 that follow they are
+  wrong. Each one here changes what is said in one of those two places, and nothing else. Two runs that have
+  written different lines go on to put different questions.
+- **Whose the file of the complaint is, is always told right**, as in the rows.
+- **A cost** is what the program loses against itself asking somebody who always knows, in arrivals
+  after the first quarter.
+- **The best free rule** is each list's own, chosen once its year is known, as in `AK-d`.
+
+### The clauses
+
+| clause | what it says | line | the 69 lists | the 28 lists | |
+|---|---|---|---|---|---|
+| `D1` | not knowing one file in four, alone, leaves the program above every free rule | 1/2 of the lists | 52 of 69 | 18 of 28 | holds |
+| `D2` | so does being wrong, alone | 1/2 of the lists | 46 of 69 | 15 of 28 | holds |
+| `D3` | being wrong does on fewer lists than not knowing (**the bet**) | fewer | 46 and 52 | 15 and 18 | holds |
+| `D4` | and leaves it lower than not knowing does | 3/5 of the lists | 49 of 69 | 20 of 28 | holds |
+| `D5` | a wrong reply costs more arrivals than none | 5 times as many | 0.75 and 0.07 | 0.76 and 0.08 | holds |
+| `D6` | both at once cost more arrivals than the two apart | more | 1,015 and 754 | 357 and 280 | holds |
+| `D7` | to say so where they would have been wrong leaves it above every free rule | 1/2 of the lists | 48 of 69 | 18 of 28 | holds |
+| `D8` | with whoever guesses it ends lower than with the signed one, on the typical list | by 0.005 | 0.0095 | 0.0080 | holds |
+| `D9` | and below `climbs` | over 1/10 of the lists | 16 of 69 | 3 of 28 | holds |
+| `D10` | not knowing half of the files leaves it above every free rule | 1/2 of the lists | 44 of 69 | 15 of 28 | holds |
+| `D11` | being wrong at one in five does not | under 1/2 of the lists | 19 of 69 | 7 of 28 | holds |
+
+**All eleven hold, the bet among them.** Three are near their lines. `D9` would fail without any one of its
+three lists, and `D2` and `D10` have one to spare. Read with one of each draw's three reviewers alone,
+`D1`, `D5`, `D6`, `D7`, `D9` and `D11` hold with all three, and the other five with two. With the second
+of them the bet is level, at 16 lists and 16.
+
+**Three of them say again what was known.** `real_capable/unsure.py` had read on 22 other lists that not
+knowing costs little and that one wrong reply in five takes the lead away, which is `D1`, `D10` and `D11`.
+
+### What each failure costs
+
+After the first quarter, on the 28 lists and their 28,156 arrivals. The second and the fourth columns are
+medians over the lists, and the fifth and the sixth are of a run over them all:
+
+| the reviewer | over the best free rule | above it | costs | arrivals lost | for each question that failed |
+|---|---|---|---|---|---|
+| always knows | +0.0100 | 18 | — | — | — |
+| fails, as signed | −0.0017 | 13 | 0.0103 | 357 | 0.28 |
+| does not know | +0.0051 | 18 | 0.0024 | 72 | 0.08 |
+| is wrong | +0.0037 | 15 | 0.0056 | 209 | 0.76 |
+| says so where they would be wrong | +0.0052 | 18 | 0.0027 | 119 | 0.10 |
+| guesses where they do not know | −0.0111 | 8 | 0.0243 | 704 | 0.82 |
+| says no where they do not know | −0.0078 | 8 | 0.0246 | 756 | 0.73 |
+| is wrong, and only to a yes | +0.0036 | 17 | 0.0021 | 80 | 0.72 |
+| is wrong, and only to a no | +0.0067 | 17 | 0.0034 | 148 | 0.95 |
+| is wrong at 1 in 10 | −0.0014 | 13 | 0.0080 | 344 | 0.91 |
+| at 1 in 5 | −0.0126 | 7 | 0.0227 | 751 | 0.87 |
+| does not know 1 in 2 | +0.0016 | 15 | 0.0056 | 371 | 0.19 |
+| 3 in 4 | −0.0109 | 7 | 0.0133 | 950 | 0.26 |
+
+- **Five lists part `AK-a` from `AK-d`, and no failure alone loses all five.** Not knowing keeps them all.
+  Being wrong loses `lf-edge/eve`, `thunder-id/thunderid` and `zama-ai/tfhe-rs`. It takes both to lose
+  `radius-project/radius` and `smithy-lang/smithy-rs`.
+- **Without a reply the program learns less, and a wrong one misleads it.** Asking somebody who always knows,
+  the questions mend the answer at 0.226 of the complaints and spoil it at 0.016. Not knowing makes
+  that 0.197 and 0.017, and being wrong 0.196 and 0.033. So both mend less, and only the second
+  spoils more.
+- **Both at once cost more than the two apart over all the lists**, and not on each: on 16 of the 28.
+- **A little more wrong is enough.** Alone, being wrong at one file in ten leaves the program above on 13
+  lists, as the two signed failures do together. On the 69 it was 40.
+- **The side they err to settles nothing here.** Each wrong yes costs 0.72 arrivals and each wrong no 0.95,
+  and on the 69 lists 1.02 and 0.51. The reading on the 22 other lists had found the yes the dearer, with a
+  program that trusts each reply more.
+- **One list goes the other way.** On `flagos-ai/FlagGems` the program does better when they do not
+  know, by 57 arrivals, and when they are wrong, by 44. There the best free rule is
+  the one that hands over the file's own folder and no more. Without that list no reply costs 0.16
+  arrivals and a wrong one 0.97, which is six times as many and not nine.
+
+### What it says for a plan
+
+- **Let whoever replies say that they do not know, and do not press them.** It is the cheap failure. To make
+  somebody answer turns it into the dear one.
+- **What to find out first is how often they are wrong.** How often they do not know matters far less.
+- **Band the two apart.** A row whose reviewer has both, as `AK-d`'s had, cannot say which lost it.
+
+### What the reading does not settle
+
+1. **How often people are wrong, or do not know.** Both rates are still made up.
+2. **Whether people can tell.** To say *I do not know* in place of every wrong reply takes somebody who knows
+   which of theirs would be wrong.
+3. **Mistakes that go together.** Each lot is its own here, and whoever remembers an old list is wrong at
+   many files for one reason.
+4. **Whether other lists would say the same.** The rows had been read on these, and the clauses were
+   written on lists that several plans have spent.
 
 ---
 
@@ -538,10 +671,12 @@ record.
 | [`population.json`](population.json) | each history's repository, its first and last commit, its counts and digests: the 136 new ones and the 69 rehearsed |
 | [`runs.json.gz`](runs.json.gz) | the 97 lists as numbers, the 28 and the 69, and for every run which arrivals it decided right, how many complaints and replies it had and what came of them. No path and no owner |
 | [`score.json`](score.json) | the checks, the six verdicts, the readings of `AK-g`, and what each list brings to each row |
+| [`failures.json`](failures.json) | the POST-RUN reading of the reviewer's two failures: its gates, its eleven clauses, and what each of thirteen reviewers leaves on the 28 lists and on the 69 |
 | `FINDINGS_REAL_ASKING.md` | this record |
 
 The code is `real_asking/`: `plan.py`, `fetch.py`, `material.py`, `play.py`, `plain.py`, `rows.py`,
-`gates.py` and `score.py`, with `tests/test_real_asking.py`. **The histories are not here**: the lists, the
+`gates.py`, `score.py` and `failures.py`, with `tests/test_real_asking.py` and
+`tests/test_real_asking_failures.py`. **The histories are not here**: the lists, the
 paths and the names are other people's. `real_asking/fetch.py` takes each of the new ones again by its
 commits, for as long as its repository stands. **The rows reproduce without them**, from `runs.json.gz`.
 The readings marked as read after the verdicts were counted from that file by a script that is not
@@ -549,3 +684,4 @@ committed.
 
     python3 -m real_asking.score --dry-run          # AK-g1..AK-g3; must pass first
     PYTHONHASHSEED=0 python3 -m real_asking.score   # the stage: AK-a to AK-f, the readings of AK-g
+    PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN: which of the reviewer's two failures costs the lead
