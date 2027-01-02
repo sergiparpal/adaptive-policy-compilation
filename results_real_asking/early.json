@@ -1,0 +1,7679 @@
+{
+ "_env": {
+  "recorded_at": "2027-01-02T11:35:41Z",
+  "python": "3.12.3",
+  "openai": null,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pythonhashseed": "0",
+  "git_commit": "93e945f585dd7da7cd6a48db5a164ef1c7b20e34",
+  "git_dirty": true,
+  "code_dirty": false,
+  "code_digest": "df3bd6bc62fcd63a",
+  "line": "1/10",
+  "draws": [0,1,2],
+  "copies": 3,
+  "development": 28
+ },
+ "what": "whether the complaints of a list's first quarter say where it pays to ask whoever complains",
+ "plan": "PLAN_REAL_ASKING.md",
+ "gate": {
+  "what": "every line starting `**Signed by Sergi:` in PLAN_REAL_ASKING.md, of which there must be at least 1. A gate that stopped at the first would report ok over an unsigned amendment.",
+  "source": "PLAN_REAL_ASKING.md",
+  "found": 1,
+  "unsigned": 0,
+  "passes": true
+ },
+ "provenance": "POST-RUN: written after the verdicts, by someone who knew them. The clauses were written on the 28 lists of the rows, where the cut had been seen, and read on the 69 of the rehearsal",
+ "surface": "the arrivals after the first quarter; the signal reads that quarter alone",
+ "closed": "results_real_asking/runs.json.gz",
+ "gates": [
+  {
+   "gate": 1,
+   "what": "the complaints of each first quarter are the ones the record keeps",
+   "passes": true,
+   "lists": 97,
+   "part": []
+  },
+  {
+   "gate": 2,
+   "what": "AK-a and AK-d come back as the stage scored them",
+   "passes": true,
+   "lists": 97,
+   "part": []
+  }
+ ],
+ "adjudicates": false,
+ "expectation": [
+  {
+   "clause": "P1",
+   "what": "the share puts the lists in order",
+   "pairs": {
+    "exact": "305/589",
+    "decimal": 0.517827
+   },
+   "line": {
+    "exact": "3/5",
+    "decimal": 0.6
+   },
+   "holds": false
+  },
+  {
+   "clause": "P2",
+   "what": "asking pays more often on the marked lists",
+   "bet": true,
+   "marked": {
+    "exact": "19/33",
+    "decimal": 0.575758
+   },
+   "others": {
+    "exact": "19/36",
+    "decimal": 0.527778
+   },
+   "gap": {
+    "exact": "19/396",
+    "decimal": 0.04798
+   },
+   "line": {
+    "exact": "1/5",
+    "decimal": 0.2
+   },
+   "holds": false
+  },
+  {
+   "clause": "P3",
+   "what": "the typical marked list has a lead",
+   "median": {
+    "exact": "2/1125",
+    "decimal": 0.001778
+   },
+   "line": {
+    "exact": "1/200",
+    "decimal": 0.005
+   },
+   "holds": false
+  },
+  {
+   "clause": "P4",
+   "what": "the typical list of the others has none",
+   "median": {
+    "exact": "11/13500",
+    "decimal": 0.000815
+   },
+   "line": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "holds": false
+  },
+  {
+   "clause": "P5",
+   "what": "a question is worth twice as much on the marked lists",
+   "marked": {
+    "exact": "5233/20699",
+    "decimal": 0.252814
+   },
+   "others": {
+    "exact": "2720/37743",
+    "decimal": 0.072066
+   },
+   "holds": true
+  },
+  {
+   "clause": "P6",
+   "what": "asking there alone keeps what asking earns, for fewer questions",
+   "earned": {
+    "exact": "15699/18419",
+    "decimal": 0.852326
+   },
+   "questions": {
+    "exact": "20699/33280",
+    "decimal": 0.621965
+   },
+   "lines": [
+    {
+     "exact": "9/10",
+     "decimal": 0.9
+    },
+    {
+     "exact": "3/4",
+     "decimal": 0.75
+    }
+   ],
+   "holds": false
+  },
+  {
+   "clause": "P7",
+   "what": "it says so too where the reviewer always knows",
+   "marked": {
+    "exact": "8/11",
+    "decimal": 0.727273
+   },
+   "others": {
+    "exact": "7/9",
+    "decimal": 0.777778
+   },
+   "gap": {
+    "exact": "-5/99",
+    "decimal": -0.050505
+   },
+   "line": {
+    "exact": "1/10",
+    "decimal": 0.1
+   },
+   "holds": false
+  },
+  {
+   "clause": "P8",
+   "what": "no size puts the lists in order as well",
+   "share": {
+    "exact": "305/589",
+    "decimal": 0.517827
+   },
+   "sizes": {
+    "arrivals": {
+     "exact": "583/1178",
+     "decimal": 0.494907
+    },
+    "files": {
+     "exact": "268/589",
+     "decimal": 0.455008
+    },
+    "lines": {
+     "exact": "1003/2356",
+     "decimal": 0.425722
+    }
+   },
+   "holds": true
+  },
+  {
+   "clause": "P9",
+   "what": "one draw is enough",
+   "gaps": [
+    {
+     "exact": "44/595",
+     "decimal": 0.07395
+    },
+    {
+     "exact": "-5/119",
+     "decimal": -0.042017
+    },
+    {
+     "exact": "-13/592",
+     "decimal": -0.021959
+    }
+   ],
+   "line": {
+    "exact": "1/10",
+    "decimal": 0.1
+   },
+   "holds": false
+  }
+ ],
+ "turns_without": {
+  "P1": [],
+  "P2": [],
+  "P3": [],
+  "P4": [],
+  "P5": [],
+  "P6": [],
+  "P7": [],
+  "P8": [],
+  "P9": []
+ },
+ "readings": {
+  "at_the_line": {
+   "marked": {
+    "lists": 33,
+    "ahead": {
+     "knows": 24,
+     "fails": 19
+    },
+    "lead": {
+     "knows": {
+      "exact": "52/3249",
+      "decimal": 0.016005
+     },
+     "fails": {
+      "exact": "2/1125",
+      "decimal": 0.001778
+     }
+    },
+    "ahead_of": {
+     "pair": 25,
+     "climbs": 30,
+     "checks": 29,
+     "hears all": 11
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "5233/3",
+      "decimal": 1744.333333
+     },
+     "climbs": {
+      "exact": "11434/3",
+      "decimal": 3811.333333
+     },
+     "checks": {
+      "exact": "4678/3",
+      "decimal": 1559.333333
+     },
+     "hears all": {
+      "exact": "95/3",
+      "decimal": 31.666667
+     }
+    },
+    "questions": {
+     "exact": "20699/3",
+     "decimal": 6899.666667
+    },
+    "a_question": {
+     "pair": {
+      "exact": "5233/20699",
+      "decimal": 0.252814
+     },
+     "climbs": {
+      "exact": "11434/20699",
+      "decimal": 0.552394
+     }
+    }
+   },
+   "others": {
+    "lists": 36,
+    "ahead": {
+     "knows": 28,
+     "fails": 19
+    },
+    "lead": {
+     "knows": {
+      "exact": "11473/1224000",
+      "decimal": 0.009373
+     },
+     "fails": {
+      "exact": "11/13500",
+      "decimal": 0.000815
+     }
+    },
+    "ahead_of": {
+     "pair": 24,
+     "climbs": 31,
+     "checks": 26,
+     "hears all": 11
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "2720/9",
+      "decimal": 302.222222
+     },
+     "climbs": {
+      "exact": "13328/9",
+      "decimal": 1480.888889
+     },
+     "checks": {
+      "exact": "4183/9",
+      "decimal": 464.777778
+     },
+     "hears all": {
+      "exact": "-5050/9",
+      "decimal": -561.111111
+     }
+    },
+    "questions": {
+     "exact": "12581/3",
+     "decimal": 4193.666667
+    },
+    "a_question": {
+     "pair": {
+      "exact": "2720/37743",
+      "decimal": 0.072066
+     },
+     "climbs": {
+      "exact": "13328/37743",
+      "decimal": 0.353125
+     }
+    }
+   },
+   "gap": {
+    "knows": {
+     "exact": "-5/99",
+     "decimal": -0.050505
+    },
+    "fails": {
+     "exact": "19/396",
+     "decimal": 0.04798
+    }
+   }
+  },
+  "at_other_lines": {
+   "3/40": {
+    "marked": {
+     "lists": 46,
+     "ahead": {
+      "knows": 34,
+      "fails": 24
+     },
+     "lead": {
+      "knows": {
+       "exact": "11/750",
+       "decimal": 0.014667
+      },
+      "fails": {
+       "exact": "1799/2470500",
+       "decimal": 0.000728
+      }
+     },
+     "ahead_of": {
+      "pair": 33,
+      "climbs": 41,
+      "checks": 39,
+      "hears all": 16
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "16375/9",
+       "decimal": 1819.444444
+      },
+      "climbs": {
+       "exact": "39784/9",
+       "decimal": 4420.444444
+      },
+      "checks": {
+       "exact": "15170/9",
+       "decimal": 1685.555556
+      },
+      "hears all": {
+       "exact": "-2141/9",
+       "decimal": -237.888889
+      }
+     },
+     "questions": {
+      "exact": "77981/9",
+      "decimal": 8664.555556
+     },
+     "a_question": {
+      "pair": {
+       "exact": "16375/77981",
+       "decimal": 0.209987
+      },
+      "climbs": {
+       "exact": "39784/77981",
+       "decimal": 0.510176
+      }
+     }
+    },
+    "others": {
+     "lists": 23,
+     "ahead": {
+      "knows": 18,
+      "fails": 14
+     },
+     "lead": {
+      "knows": {
+       "exact": "43/4500",
+       "decimal": 0.009556
+      },
+      "fails": {
+       "exact": "31/13500",
+       "decimal": 0.002296
+      }
+     },
+     "ahead_of": {
+      "pair": 16,
+      "climbs": 20,
+      "checks": 16,
+      "hears all": 6
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "2044/9",
+       "decimal": 227.111111
+      },
+      "climbs": {
+       "exact": "7846/9",
+       "decimal": 871.777778
+      },
+      "checks": {
+       "exact": "3047/9",
+       "decimal": 338.555556
+      },
+      "hears all": {
+       "exact": "-2624/9",
+       "decimal": -291.555556
+      }
+     },
+     "questions": {
+      "exact": "21859/9",
+      "decimal": 2428.777778
+     },
+     "a_question": {
+      "pair": {
+       "exact": "2044/21859",
+       "decimal": 0.093508
+      },
+      "climbs": {
+       "exact": "7846/21859",
+       "decimal": 0.358937
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "-1/23",
+      "decimal": -0.043478
+     },
+     "fails": {
+      "exact": "-2/23",
+      "decimal": -0.086957
+     }
+    }
+   },
+   "3/20": {
+    "marked": {
+     "lists": 21,
+     "ahead": {
+      "knows": 16,
+      "fails": 12
+     },
+     "lead": {
+      "knows": {
+       "exact": "14/873",
+       "decimal": 0.016037
+      },
+      "fails": {
+       "exact": "59/13500",
+       "decimal": 0.00437
+      }
+     },
+     "ahead_of": {
+      "pair": 16,
+      "climbs": 19,
+      "checks": 19,
+      "hears all": 7
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "13370/9",
+       "decimal": 1485.555556
+      },
+      "climbs": {
+       "exact": "28298/9",
+       "decimal": 3144.222222
+      },
+      "checks": {
+       "exact": "3694/3",
+       "decimal": 1231.333333
+      },
+      "hears all": {
+       "exact": "2393/9",
+       "decimal": 265.888889
+      }
+     },
+     "questions": {
+      "exact": "34433/9",
+      "decimal": 3825.888889
+     },
+     "a_question": {
+      "pair": {
+       "exact": "1910/4919",
+       "decimal": 0.38829
+      },
+      "climbs": {
+       "exact": "28298/34433",
+       "decimal": 0.821828
+      }
+     }
+    },
+    "others": {
+     "lists": 48,
+     "ahead": {
+      "knows": 36,
+      "fails": 26
+     },
+     "lead": {
+      "knows": {
+       "exact": "47/4500",
+       "decimal": 0.010444
+      },
+      "fails": {
+       "exact": "11/13500",
+       "decimal": 0.000815
+      }
+     },
+     "ahead_of": {
+      "pair": 33,
+      "climbs": 42,
+      "checks": 36,
+      "hears all": 15
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "561",
+       "decimal": 561.0
+      },
+      "climbs": {
+       "exact": "2148",
+       "decimal": 2148.0
+      },
+      "checks": {
+       "exact": "7135/9",
+       "decimal": 792.777778
+      },
+      "hears all": {
+       "exact": "-2386/3",
+       "decimal": -795.333333
+      }
+     },
+     "questions": {
+      "exact": "65407/9",
+      "decimal": 7267.444444
+     },
+     "a_question": {
+      "pair": {
+       "exact": "5049/65407",
+       "decimal": 0.077194
+      },
+      "climbs": {
+       "exact": "19332/65407",
+       "decimal": 0.295565
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "1/84",
+      "decimal": 0.011905
+     },
+     "fails": {
+      "exact": "5/168",
+      "decimal": 0.029762
+     }
+    }
+   },
+   "1/5": {
+    "marked": {
+     "lists": 14,
+     "ahead": {
+      "knows": 11,
+      "fails": 10
+     },
+     "lead": {
+      "knows": {
+       "exact": "1556/77115",
+       "decimal": 0.020178
+      },
+      "fails": {
+       "exact": "13877/1431000",
+       "decimal": 0.009697
+      }
+     },
+     "ahead_of": {
+      "pair": 12,
+      "climbs": 12,
+      "checks": 12,
+      "hears all": 6
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "1389",
+       "decimal": 1389.0
+      },
+      "climbs": {
+       "exact": "7841/3",
+       "decimal": 2613.666667
+      },
+      "checks": {
+       "exact": "1054",
+       "decimal": 1054.0
+      },
+      "hears all": {
+       "exact": "1309/3",
+       "decimal": 436.333333
+      }
+     },
+     "questions": {
+      "exact": "18614/9",
+      "decimal": 2068.222222
+     },
+     "a_question": {
+      "pair": {
+       "exact": "12501/18614",
+       "decimal": 0.671591
+      },
+      "climbs": {
+       "exact": "23523/18614",
+       "decimal": 1.263726
+      }
+     }
+    },
+    "others": {
+     "lists": 55,
+     "ahead": {
+      "knows": 41,
+      "fails": 28
+     },
+     "lead": {
+      "knows": {
+       "exact": "19/1500",
+       "decimal": 0.012667
+      },
+      "fails": {
+       "exact": "1/2250",
+       "decimal": 0.000444
+      }
+     },
+     "ahead_of": {
+      "pair": 37,
+      "climbs": 49,
+      "checks": 43,
+      "hears all": 16
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "5918/9",
+       "decimal": 657.555556
+      },
+      "climbs": {
+       "exact": "24107/9",
+       "decimal": 2678.555556
+      },
+      "checks": {
+       "exact": "8731/9",
+       "decimal": 970.111111
+      },
+      "hears all": {
+       "exact": "-8692/9",
+       "decimal": -965.777778
+      }
+     },
+     "questions": {
+      "exact": "81226/9",
+      "decimal": 9025.111111
+     },
+     "a_question": {
+      "pair": {
+       "exact": "2959/40613",
+       "decimal": 0.072858
+      },
+      "climbs": {
+       "exact": "24107/81226",
+       "decimal": 0.296789
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "31/770",
+      "decimal": 0.04026
+     },
+     "fails": {
+      "exact": "79/385",
+      "decimal": 0.205195
+     }
+    }
+   }
+  },
+  "in_halves_by_complaints": {
+   "middle": {
+    "exact": "21",
+    "decimal": 21.0
+   },
+   "fewer": {
+    "lists": 33,
+    "ahead": {
+     "knows": 25,
+     "fails": 17
+    },
+    "lead": {
+     "knows": {
+      "exact": "5/544",
+      "decimal": 0.009191
+     },
+     "fails": {
+      "exact": "11/13500",
+      "decimal": 0.000815
+     }
+    },
+    "ahead_of": {
+     "pair": 23,
+     "climbs": 27,
+     "checks": 25,
+     "hears all": 10
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "2371/9",
+      "decimal": 263.444444
+     },
+     "climbs": {
+      "exact": "9178/9",
+      "decimal": 1019.777778
+     },
+     "checks": {
+      "exact": "394",
+      "decimal": 394.0
+     },
+     "hears all": {
+      "exact": "-3722/9",
+      "decimal": -413.555556
+     }
+    },
+    "questions": {
+     "exact": "3410",
+     "decimal": 3410.0
+    },
+    "a_question": {
+     "pair": {
+      "exact": "2371/30690",
+      "decimal": 0.077256
+     },
+     "climbs": {
+      "exact": "4589/15345",
+      "decimal": 0.299055
+     }
+    }
+   },
+   "as_many_or_more": {
+    "lists": 36,
+    "ahead": {
+     "knows": 27,
+     "fails": 21
+    },
+    "lead": {
+     "knows": {
+      "exact": "561/35017",
+      "decimal": 0.016021
+     },
+     "fails": {
+      "exact": "45131/11043000",
+      "decimal": 0.004087
+     }
+    },
+    "ahead_of": {
+     "pair": 26,
+     "climbs": 34,
+     "checks": 30,
+     "hears all": 12
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "16048/9",
+      "decimal": 1783.111111
+     },
+     "climbs": {
+      "exact": "38452/9",
+      "decimal": 4272.444444
+     },
+     "checks": {
+      "exact": "14671/9",
+      "decimal": 1630.111111
+     },
+     "hears all": {
+      "exact": "-1043/9",
+      "decimal": -115.888889
+     }
+    },
+    "questions": {
+     "exact": "23050/3",
+     "decimal": 7683.333333
+    },
+    "a_question": {
+     "pair": {
+      "exact": "8024/34575",
+      "decimal": 0.232075
+     },
+     "climbs": {
+      "exact": "19226/34575",
+      "decimal": 0.556067
+     }
+    }
+   }
+  },
+  "in_thirds": [
+   {
+    "from": {
+     "exact": "2/59",
+     "decimal": 0.033898
+    },
+    "to": {
+     "exact": "2/27",
+     "decimal": 0.074074
+    },
+    "lists": 23,
+    "ahead": {
+     "knows": 18,
+     "fails": 14
+    },
+    "lead": {
+     "knows": {
+      "exact": "43/4500",
+      "decimal": 0.009556
+     },
+     "fails": {
+      "exact": "31/13500",
+      "decimal": 0.002296
+     }
+    },
+    "ahead_of": {
+     "pair": 16,
+     "climbs": 20,
+     "checks": 16,
+     "hears all": 6
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "2044/9",
+      "decimal": 227.111111
+     },
+     "climbs": {
+      "exact": "7846/9",
+      "decimal": 871.777778
+     },
+     "checks": {
+      "exact": "3047/9",
+      "decimal": 338.555556
+     },
+     "hears all": {
+      "exact": "-2624/9",
+      "decimal": -291.555556
+     }
+    },
+    "questions": {
+     "exact": "21859/9",
+     "decimal": 2428.777778
+    },
+    "a_question": {
+     "pair": {
+      "exact": "2044/21859",
+      "decimal": 0.093508
+     },
+     "climbs": {
+      "exact": "7846/21859",
+      "decimal": 0.358937
+     }
+    }
+   },
+   {
+    "from": {
+     "exact": "19/250",
+     "decimal": 0.076
+    },
+    "to": {
+     "exact": "7/50",
+     "decimal": 0.14
+    },
+    "lists": 23,
+    "ahead": {
+     "knows": 16,
+     "fails": 10
+    },
+    "lead": {
+     "knows": {
+      "exact": "5/544",
+      "decimal": 0.009191
+     },
+     "fails": {
+      "exact": "-16/3375",
+      "decimal": -0.004741
+     }
+    },
+    "ahead_of": {
+     "pair": 15,
+     "climbs": 20,
+     "checks": 18,
+     "hears all": 9
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "835/3",
+      "decimal": 278.333333
+     },
+     "climbs": {
+      "exact": "1071",
+      "decimal": 1071.0
+     },
+     "checks": {
+      "exact": "3383/9",
+      "decimal": 375.888889
+     },
+     "hears all": {
+      "exact": "-477",
+      "decimal": -477.0
+     }
+    },
+    "questions": {
+     "exact": "12941/3",
+     "decimal": 4313.666667
+    },
+    "a_question": {
+     "pair": {
+      "exact": "835/12941",
+      "decimal": 0.064524
+     },
+     "climbs": {
+      "exact": "3213/12941",
+      "decimal": 0.248281
+     }
+    }
+   },
+   {
+    "from": {
+     "exact": "58/409",
+     "decimal": 0.141809
+    },
+    "to": {
+     "exact": "167/250",
+     "decimal": 0.668
+    },
+    "lists": 23,
+    "ahead": {
+     "knows": 18,
+     "fails": 14
+    },
+    "lead": {
+     "knows": {
+      "exact": "23/1227",
+      "decimal": 0.018745
+     },
+     "fails": {
+      "exact": "59/13500",
+      "decimal": 0.00437
+     }
+    },
+    "ahead_of": {
+     "pair": 18,
+     "climbs": 21,
+     "checks": 21,
+     "hears all": 7
+    },
+    "earned_over": {
+     "pair": {
+      "exact": "13870/9",
+      "decimal": 1541.111111
+     },
+     "climbs": {
+      "exact": "30145/9",
+      "decimal": 3349.444444
+     },
+     "checks": {
+      "exact": "3929/3",
+      "decimal": 1309.666667
+     },
+     "hears all": {
+      "exact": "2152/9",
+      "decimal": 239.111111
+     }
+    },
+    "questions": {
+     "exact": "39158/9",
+     "decimal": 4350.888889
+    },
+    "a_question": {
+     "pair": {
+      "exact": "6935/19579",
+      "decimal": 0.354206
+     },
+     "climbs": {
+      "exact": "30145/39158",
+      "decimal": 0.76983
+     }
+    }
+   }
+  ],
+  "order": {
+   "knows": {
+    "share": {
+     "exact": "427/884",
+     "decimal": 0.483032
+    },
+    "complaints": {
+     "exact": "467/884",
+     "decimal": 0.528281
+    },
+    "arrivals": {
+     "exact": "122/221",
+     "decimal": 0.552036
+    },
+    "files": {
+     "exact": "118/221",
+     "decimal": 0.533937
+    },
+    "lines": {
+     "exact": "223/442",
+     "decimal": 0.504525
+    }
+   },
+   "fails": {
+    "share": {
+     "exact": "305/589",
+     "decimal": 0.517827
+    },
+    "complaints": {
+     "exact": "316/589",
+     "decimal": 0.536503
+    },
+    "arrivals": {
+     "exact": "583/1178",
+     "decimal": 0.494907
+    },
+    "files": {
+     "exact": "268/589",
+     "decimal": 0.455008
+    },
+    "lines": {
+     "exact": "1003/2356",
+     "decimal": 0.425722
+    }
+   }
+  },
+  "by_draw": [
+   {
+    "marked": {
+     "lists": 34,
+     "ahead": {
+      "knows": 26,
+      "fails": 20
+     },
+     "lead": {
+      "knows": {
+       "exact": "561/35017",
+       "decimal": 0.016021
+      },
+      "fails": {
+       "exact": "428/153375",
+       "decimal": 0.002791
+      }
+     },
+     "ahead_of": {
+      "pair": 26,
+      "climbs": 32,
+      "checks": 31,
+      "hears all": 12
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "17587/9",
+       "decimal": 1954.111111
+      },
+      "climbs": {
+       "exact": "35137/9",
+       "decimal": 3904.111111
+      },
+      "checks": {
+       "exact": "15704/9",
+       "decimal": 1744.888889
+      },
+      "hears all": {
+       "exact": "2050/9",
+       "decimal": 227.777778
+      }
+     },
+     "questions": {
+      "exact": "56695/9",
+      "decimal": 6299.444444
+     },
+     "a_question": {
+      "pair": {
+       "exact": "17587/56695",
+       "decimal": 0.310204
+      },
+      "climbs": {
+       "exact": "35137/56695",
+       "decimal": 0.619755
+      }
+     }
+    },
+    "others": {
+     "lists": 35,
+     "ahead": {
+      "knows": 26,
+      "fails": 18
+     },
+     "lead": {
+      "knows": {
+       "exact": "5/544",
+       "decimal": 0.009191
+      },
+      "fails": {
+       "exact": "11/13500",
+       "decimal": 0.000815
+      }
+     },
+     "ahead_of": {
+      "pair": 23,
+      "climbs": 29,
+      "checks": 24,
+      "hears all": 10
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "832/9",
+       "decimal": 92.444444
+      },
+      "climbs": {
+       "exact": "12493/9",
+       "decimal": 1388.111111
+      },
+      "checks": {
+       "exact": "2513/9",
+       "decimal": 279.222222
+      },
+      "hears all": {
+       "exact": "-6815/9",
+       "decimal": -757.222222
+      }
+     },
+     "questions": {
+      "exact": "43145/9",
+      "decimal": 4793.888889
+     },
+     "a_question": {
+      "pair": {
+       "exact": "832/43145",
+       "decimal": 0.019284
+      },
+      "climbs": {
+       "exact": "12493/43145",
+       "decimal": 0.289558
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "13/595",
+      "decimal": 0.021849
+     },
+     "fails": {
+      "exact": "44/595",
+      "decimal": 0.07395
+     }
+    }
+   },
+   {
+    "marked": {
+     "lists": 34,
+     "ahead": {
+      "knows": 24,
+      "fails": 18
+     },
+     "lead": {
+      "knows": {
+       "exact": "24913/1624500",
+       "decimal": 0.015336
+      },
+      "fails": {
+       "exact": "428/153375",
+       "decimal": 0.002791
+      }
+     },
+     "ahead_of": {
+      "pair": 24,
+      "climbs": 30,
+      "checks": 28,
+      "hears all": 11
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "4688/3",
+       "decimal": 1562.666667
+      },
+      "climbs": {
+       "exact": "11045/3",
+       "decimal": 3681.666667
+      },
+      "checks": {
+       "exact": "12401/9",
+       "decimal": 1377.888889
+      },
+      "hears all": {
+       "exact": "-72",
+       "decimal": -72.0
+      }
+     },
+     "questions": {
+      "exact": "59258/9",
+      "decimal": 6584.222222
+     },
+     "a_question": {
+      "pair": {
+       "exact": "7032/29629",
+       "decimal": 0.237335
+      },
+      "climbs": {
+       "exact": "33135/59258",
+       "decimal": 0.559165
+      }
+     }
+    },
+    "others": {
+     "lists": 35,
+     "ahead": {
+      "knows": 28,
+      "fails": 20
+     },
+     "lead": {
+      "knows": {
+       "exact": "19/1500",
+       "decimal": 0.012667
+      },
+      "fails": {
+       "exact": "11/13500",
+       "decimal": 0.000815
+      }
+     },
+     "ahead_of": {
+      "pair": 25,
+      "climbs": 31,
+      "checks": 27,
+      "hears all": 11
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "4355/9",
+       "decimal": 483.888889
+      },
+      "climbs": {
+       "exact": "14495/9",
+       "decimal": 1610.555556
+      },
+      "checks": {
+       "exact": "5816/9",
+       "decimal": 646.222222
+      },
+      "hears all": {
+       "exact": "-4117/9",
+       "decimal": -457.444444
+      }
+     },
+     "questions": {
+      "exact": "40582/9",
+      "decimal": 4509.111111
+     },
+     "a_question": {
+      "pair": {
+       "exact": "4355/40582",
+       "decimal": 0.107314
+      },
+      "climbs": {
+       "exact": "14495/40582",
+       "decimal": 0.357178
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "-8/85",
+      "decimal": -0.094118
+     },
+     "fails": {
+      "exact": "-5/119",
+      "decimal": -0.042017
+     }
+    }
+   },
+   {
+    "marked": {
+     "lists": 37,
+     "ahead": {
+      "knows": 27,
+      "fails": 20
+     },
+     "lead": {
+      "knows": {
+       "exact": "7/450",
+       "decimal": 0.015556
+      },
+      "fails": {
+       "exact": "10/6993",
+       "decimal": 0.00143
+      }
+     },
+     "ahead_of": {
+      "pair": 27,
+      "climbs": 34,
+      "checks": 32,
+      "hears all": 12
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "15757/9",
+       "decimal": 1750.777778
+      },
+      "climbs": {
+       "exact": "37333/9",
+       "decimal": 4148.111111
+      },
+      "checks": {
+       "exact": "14269/9",
+       "decimal": 1585.444444
+      },
+      "hears all": {
+       "exact": "-1148/9",
+       "decimal": -127.555556
+      }
+     },
+     "questions": {
+      "exact": "70294/9",
+      "decimal": 7810.444444
+     },
+     "a_question": {
+      "pair": {
+       "exact": "2251/10042",
+       "decimal": 0.224159
+      },
+      "climbs": {
+       "exact": "37333/70294",
+       "decimal": 0.531098
+      }
+     }
+    },
+    "others": {
+     "lists": 32,
+     "ahead": {
+      "knows": 25,
+      "fails": 18
+     },
+     "lead": {
+      "knows": {
+       "exact": "8753/1224000",
+       "decimal": 0.007151
+      },
+      "fails": {
+       "exact": "4513/4941000",
+       "decimal": 0.000913
+      }
+     },
+     "ahead_of": {
+      "pair": 22,
+      "climbs": 27,
+      "checks": 23,
+      "hears all": 10
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "2662/9",
+       "decimal": 295.777778
+      },
+      "climbs": {
+       "exact": "10297/9",
+       "decimal": 1144.111111
+      },
+      "checks": {
+       "exact": "1316/3",
+       "decimal": 438.666667
+      },
+      "hears all": {
+       "exact": "-3617/9",
+       "decimal": -401.888889
+      }
+     },
+     "questions": {
+      "exact": "29546/9",
+      "decimal": 3282.888889
+     },
+     "a_question": {
+      "pair": {
+       "exact": "121/1343",
+       "decimal": 0.090097
+      },
+      "climbs": {
+       "exact": "10297/29546",
+       "decimal": 0.348507
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "-61/1184",
+      "decimal": -0.05152
+     },
+     "fails": {
+      "exact": "-13/592",
+      "decimal": -0.021959
+     }
+    }
+   }
+  ],
+  "by_group": {
+   "PLAN_REAL_DRIFT": {
+    "clauses": [
+     {
+      "clause": "P1",
+      "what": "the share puts the lists in order",
+      "pairs": {
+       "exact": "100/171",
+       "decimal": 0.584795
+      },
+      "line": {
+       "exact": "3/5",
+       "decimal": 0.6
+      },
+      "holds": false
+     },
+     {
+      "clause": "P2",
+      "what": "asking pays more often on the marked lists",
+      "bet": true,
+      "marked": {
+       "exact": "11/19",
+       "decimal": 0.578947
+      },
+      "others": {
+       "exact": "7/18",
+       "decimal": 0.388889
+      },
+      "gap": {
+       "exact": "65/342",
+       "decimal": 0.190058
+      },
+      "line": {
+       "exact": "1/5",
+       "decimal": 0.2
+      },
+      "holds": false
+     },
+     {
+      "clause": "P3",
+      "what": "the typical marked list has a lead",
+      "median": {
+       "exact": "14/3681",
+       "decimal": 0.003803
+      },
+      "line": {
+       "exact": "1/200",
+       "decimal": 0.005
+      },
+      "holds": false
+     },
+     {
+      "clause": "P4",
+      "what": "the typical list of the others has none",
+      "median": {
+       "exact": "-53/13500",
+       "decimal": -0.003926
+      },
+      "line": {
+       "exact": "0",
+       "decimal": 0.0
+      },
+      "holds": true
+     },
+     {
+      "clause": "P5",
+      "what": "a question is worth twice as much on the marked lists",
+      "marked": {
+       "exact": "11815/39563",
+       "decimal": 0.298638
+      },
+      "others": {
+       "exact": "914/23477",
+       "decimal": 0.038932
+      },
+      "holds": true
+     },
+     {
+      "clause": "P6",
+      "what": "asking there alone keeps what asking earns, for fewer questions",
+      "earned": {
+       "exact": "11815/12729",
+       "decimal": 0.928195
+      },
+      "questions": {
+       "exact": "39563/63040",
+       "decimal": 0.627586
+      },
+      "lines": [
+       {
+        "exact": "9/10",
+        "decimal": 0.9
+       },
+       {
+        "exact": "3/4",
+        "decimal": 0.75
+       }
+      ],
+      "holds": true
+     },
+     {
+      "clause": "P7",
+      "what": "it says so too where the reviewer always knows",
+      "marked": {
+       "exact": "14/19",
+       "decimal": 0.736842
+      },
+      "others": {
+       "exact": "7/9",
+       "decimal": 0.777778
+      },
+      "gap": {
+       "exact": "-7/171",
+       "decimal": -0.040936
+      },
+      "line": {
+       "exact": "1/10",
+       "decimal": 0.1
+      },
+      "holds": false
+     },
+     {
+      "clause": "P8",
+      "what": "no size puts the lists in order as well",
+      "share": {
+       "exact": "100/171",
+       "decimal": 0.584795
+      },
+      "sizes": {
+       "arrivals": {
+        "exact": "77/171",
+        "decimal": 0.450292
+       },
+       "files": {
+        "exact": "59/171",
+        "decimal": 0.345029
+       },
+       "lines": {
+        "exact": "199/684",
+        "decimal": 0.290936
+       }
+      },
+      "holds": true
+     },
+     {
+      "clause": "P9",
+      "what": "one draw is enough",
+      "gaps": [
+       {
+        "exact": "83/342",
+        "decimal": 0.24269
+       },
+       {
+        "exact": "1/38",
+        "decimal": 0.026316
+       },
+       {
+        "exact": "15/161",
+        "decimal": 0.093168
+       }
+      ],
+      "line": {
+       "exact": "1/10",
+       "decimal": 0.1
+      },
+      "holds": false
+     }
+    ],
+    "marked": {
+     "lists": 19,
+     "ahead": {
+      "knows": 14,
+      "fails": 11
+     },
+     "lead": {
+      "knows": {
+       "exact": "23/1227",
+       "decimal": 0.018745
+      },
+      "fails": {
+       "exact": "14/3681",
+       "decimal": 0.003803
+      }
+     },
+     "ahead_of": {
+      "pair": 15,
+      "climbs": 18,
+      "checks": 17,
+      "hears all": 6
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "11815/9",
+       "decimal": 1312.777778
+      },
+      "climbs": {
+       "exact": "19087/9",
+       "decimal": 2120.777778
+      },
+      "checks": {
+       "exact": "10199/9",
+       "decimal": 1133.222222
+      },
+      "hears all": {
+       "exact": "655/9",
+       "decimal": 72.777778
+      }
+     },
+     "questions": {
+      "exact": "39563/9",
+      "decimal": 4395.888889
+     },
+     "a_question": {
+      "pair": {
+       "exact": "11815/39563",
+       "decimal": 0.298638
+      },
+      "climbs": {
+       "exact": "19087/39563",
+       "decimal": 0.482446
+      }
+     }
+    },
+    "others": {
+     "lists": 18,
+     "ahead": {
+      "knows": 14,
+      "fails": 7
+     },
+     "lead": {
+      "knows": {
+       "exact": "41/9000",
+       "decimal": 0.004556
+      },
+      "fails": {
+       "exact": "-53/13500",
+       "decimal": -0.003926
+      }
+     },
+     "ahead_of": {
+      "pair": 10,
+      "climbs": 13,
+      "checks": 11,
+      "hears all": 5
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "914/9",
+       "decimal": 101.555556
+      },
+      "climbs": {
+       "exact": "6506/9",
+       "decimal": 722.888889
+      },
+      "checks": {
+       "exact": "1682/9",
+       "decimal": 186.888889
+      },
+      "hears all": {
+       "exact": "-3481/9",
+       "decimal": -386.777778
+      }
+     },
+     "questions": {
+      "exact": "23477/9",
+      "decimal": 2608.555556
+     },
+     "a_question": {
+      "pair": {
+       "exact": "914/23477",
+       "decimal": 0.038932
+      },
+      "climbs": {
+       "exact": "6506/23477",
+       "decimal": 0.277122
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "-7/171",
+      "decimal": -0.040936
+     },
+     "fails": {
+      "exact": "65/342",
+      "decimal": 0.190058
+     }
+    }
+   },
+   "PLAN_REAL_MODEL": {
+    "clauses": [
+     {
+      "clause": "P1",
+      "what": "the share puts the lists in order",
+      "pairs": {
+       "exact": "7/15",
+       "decimal": 0.466667
+      },
+      "line": {
+       "exact": "3/5",
+       "decimal": 0.6
+      },
+      "holds": false
+     },
+     {
+      "clause": "P2",
+      "what": "asking pays more often on the marked lists",
+      "bet": true,
+      "marked": {
+       "exact": "4/7",
+       "decimal": 0.571429
+      },
+      "others": {
+       "exact": "2/3",
+       "decimal": 0.666667
+      },
+      "gap": {
+       "exact": "-2/21",
+       "decimal": -0.095238
+      },
+      "line": {
+       "exact": "1/5",
+       "decimal": 0.2
+      },
+      "holds": false
+     },
+     {
+      "clause": "P3",
+      "what": "the typical marked list has a lead",
+      "median": {
+       "exact": "1402/874125",
+       "decimal": 0.001604
+      },
+      "line": {
+       "exact": "1/200",
+       "decimal": 0.005
+      },
+      "holds": false
+     },
+     {
+      "clause": "P4",
+      "what": "the typical list of the others has none",
+      "median": {
+       "exact": "11/4500",
+       "decimal": 0.002444
+      },
+      "line": {
+       "exact": "0",
+       "decimal": 0.0
+      },
+      "holds": false
+     },
+     {
+      "clause": "P5",
+      "what": "a question is worth twice as much on the marked lists",
+      "marked": {
+       "exact": "1942/11267",
+       "decimal": 0.172362
+      },
+      "others": {
+       "exact": "129/1019",
+       "decimal": 0.126595
+      },
+      "holds": false
+     },
+     {
+      "clause": "P6",
+      "what": "asking there alone keeps what asking earns, for fewer questions",
+      "earned": {
+       "exact": "1942/2845",
+       "decimal": 0.682601
+      },
+      "questions": {
+       "exact": "11267/18400",
+       "decimal": 0.612337
+      },
+      "lines": [
+       {
+        "exact": "9/10",
+        "decimal": 0.9
+       },
+       {
+        "exact": "3/4",
+        "decimal": 0.75
+       }
+      ],
+      "holds": false
+     },
+     {
+      "clause": "P7",
+      "what": "it says so too where the reviewer always knows",
+      "marked": {
+       "exact": "5/7",
+       "decimal": 0.714286
+      },
+      "others": {
+       "exact": "7/9",
+       "decimal": 0.777778
+      },
+      "gap": {
+       "exact": "-4/63",
+       "decimal": -0.063492
+      },
+      "line": {
+       "exact": "1/10",
+       "decimal": 0.1
+      },
+      "holds": false
+     },
+     {
+      "clause": "P8",
+      "what": "no size puts the lists in order as well",
+      "share": {
+       "exact": "7/15",
+       "decimal": 0.466667
+      },
+      "sizes": {
+       "arrivals": {
+        "exact": "47/80",
+        "decimal": 0.5875
+       },
+       "files": {
+        "exact": "131/240",
+        "decimal": 0.545833
+       },
+       "lines": {
+        "exact": "77/120",
+        "decimal": 0.641667
+       }
+      },
+      "holds": false
+     },
+     {
+      "clause": "P9",
+      "what": "one draw is enough",
+      "gaps": [
+       {
+        "exact": "-1/8",
+        "decimal": -0.125
+       },
+       {
+        "exact": "-1/8",
+        "decimal": -0.125
+       },
+       {
+        "exact": "-2/21",
+        "decimal": -0.095238
+       }
+      ],
+      "line": {
+       "exact": "1/10",
+       "decimal": 0.1
+      },
+      "holds": false
+     }
+    ],
+    "marked": {
+     "lists": 14,
+     "ahead": {
+      "knows": 10,
+      "fails": 8
+     },
+     "lead": {
+      "knows": {
+       "exact": "8287/662004",
+       "decimal": 0.012518
+      },
+      "fails": {
+       "exact": "1402/874125",
+       "decimal": 0.001604
+      }
+     },
+     "ahead_of": {
+      "pair": 10,
+      "climbs": 12,
+      "checks": 12,
+      "hears all": 5
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "3884/9",
+       "decimal": 431.555556
+      },
+      "climbs": {
+       "exact": "15215/9",
+       "decimal": 1690.555556
+      },
+      "checks": {
+       "exact": "3835/9",
+       "decimal": 426.111111
+      },
+      "hears all": {
+       "exact": "-370/9",
+       "decimal": -41.111111
+      }
+     },
+     "questions": {
+      "exact": "22534/9",
+      "decimal": 2503.777778
+     },
+     "a_question": {
+      "pair": {
+       "exact": "1942/11267",
+       "decimal": 0.172362
+      },
+      "climbs": {
+       "exact": "15215/22534",
+       "decimal": 0.675202
+      }
+     }
+    },
+    "others": {
+     "lists": 18,
+     "ahead": {
+      "knows": 14,
+      "fails": 12
+     },
+     "lead": {
+      "knows": {
+       "exact": "31/2250",
+       "decimal": 0.013778
+      },
+      "fails": {
+       "exact": "11/4500",
+       "decimal": 0.002444
+      }
+     },
+     "ahead_of": {
+      "pair": 14,
+      "climbs": 18,
+      "checks": 15,
+      "hears all": 6
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "602/3",
+       "decimal": 200.666667
+      },
+      "climbs": {
+       "exact": "758",
+       "decimal": 758.0
+      },
+      "checks": {
+       "exact": "2501/9",
+       "decimal": 277.888889
+      },
+      "hears all": {
+       "exact": "-523/3",
+       "decimal": -174.333333
+      }
+     },
+     "questions": {
+      "exact": "14266/9",
+      "decimal": 1585.111111
+     },
+     "a_question": {
+      "pair": {
+       "exact": "129/1019",
+       "decimal": 0.126595
+      },
+      "climbs": {
+       "exact": "3411/7133",
+       "decimal": 0.4782
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "-4/63",
+      "decimal": -0.063492
+     },
+     "fails": {
+      "exact": "-2/21",
+      "decimal": -0.095238
+     }
+    }
+   }
+  }
+ },
+ "lists": [
+  {
+   "case": "DataDog/datadog-agent",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 18516,
+   "lines": 731,
+   "heard": [27,28,30],
+   "lead": {
+    "knows": {
+     "exact": "1/60",
+     "decimal": 0.016667
+    },
+    "fails": {
+     "exact": "89/6750",
+     "decimal": 0.013185
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "442/9",
+     "decimal": 49.111111
+    },
+    "climbs": {
+     "exact": "328/9",
+     "decimal": 36.444444
+    },
+    "checks": {
+     "exact": "562/9",
+     "decimal": 62.444444
+    },
+    "hears all": {
+     "exact": "232/9",
+     "decimal": 25.777778
+    }
+   },
+   "questions": {
+    "exact": "3821/9",
+    "decimal": 424.555556
+   },
+   "wrong": {
+    "exact": "14/125",
+    "decimal": 0.112
+   }
+  },
+  {
+   "case": "LearningCircuit/local-deep-research",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 1351,
+   "lines": 84,
+   "heard": [51,81,59],
+   "lead": {
+    "knows": {
+     "exact": "49/4500",
+     "decimal": 0.010889
+    },
+    "fails": {
+     "exact": "3/500",
+     "decimal": 0.006
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "9",
+     "decimal": 9.0
+    },
+    "climbs": {
+     "exact": "56",
+     "decimal": 56.0
+    },
+    "checks": {
+     "exact": "80/9",
+     "decimal": 8.888889
+    },
+    "hears all": {
+     "exact": "-26/3",
+     "decimal": -8.666667
+    }
+   },
+   "questions": {
+    "exact": "383/9",
+    "decimal": 42.555556
+   },
+   "wrong": {
+    "exact": "59/250",
+    "decimal": 0.236
+   }
+  },
+  {
+   "case": "MetaMask/metamask-extension",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 8161,
+   "lines": 105,
+   "heard": [21,16,7],
+   "lead": {
+    "knows": {
+     "exact": "1/50",
+     "decimal": 0.02
+    },
+    "fails": {
+     "exact": "43/6750",
+     "decimal": 0.00637
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "317/9",
+     "decimal": 35.222222
+    },
+    "climbs": {
+     "exact": "296/9",
+     "decimal": 32.888889
+    },
+    "checks": {
+     "exact": "542/9",
+     "decimal": 60.222222
+    },
+    "hears all": {
+     "exact": "110/9",
+     "decimal": 12.222222
+    }
+   },
+   "questions": {
+    "exact": "592/3",
+    "decimal": 197.333333
+   },
+   "wrong": {
+    "exact": "8/125",
+    "decimal": 0.064
+   }
+  },
+  {
+   "case": "OWASP/CheatSheetSeries",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 947,
+   "files": 306,
+   "lines": 21,
+   "heard": [29,16,24],
+   "lead": {
+    "knows": {
+     "exact": "217/2133",
+     "decimal": 0.101735
+    },
+    "fails": {
+     "exact": "490/6399",
+     "decimal": 0.076574
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "1894/9",
+     "decimal": 210.444444
+    },
+    "climbs": {
+     "exact": "1936/9",
+     "decimal": 215.111111
+    },
+    "checks": {
+     "exact": "158",
+     "decimal": 158.0
+    },
+    "hears all": {
+     "exact": "892/9",
+     "decimal": 99.111111
+    }
+   },
+   "questions": {
+    "exact": "523/9",
+    "decimal": 58.111111
+   },
+   "wrong": {
+    "exact": "12/59",
+    "decimal": 0.20339
+   }
+  },
+  {
+   "case": "PowerShell/PowerShell",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 347,
+   "files": 2648,
+   "lines": 14,
+   "heard": [4,4,9],
+   "lead": {
+    "knows": {
+     "exact": "-11/783",
+     "decimal": -0.014049
+    },
+    "fails": {
+     "exact": "-53/2349",
+     "decimal": -0.022563
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "91/9",
+     "decimal": 10.111111
+    },
+    "climbs": {
+     "exact": "46/9",
+     "decimal": 5.111111
+    },
+    "checks": {
+     "exact": "103/9",
+     "decimal": 11.444444
+    },
+    "hears all": {
+     "exact": "40/9",
+     "decimal": 4.444444
+    }
+   },
+   "questions": {
+    "exact": "9",
+    "decimal": 9.0
+   },
+   "wrong": {
+    "exact": "4/43",
+    "decimal": 0.093023
+   }
+  },
+  {
+   "case": "RLinf/RLinf",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 732,
+   "files": 771,
+   "lines": 31,
+   "heard": [7,7,8],
+   "lead": {
+    "knows": {
+     "exact": "4/1647",
+     "decimal": 0.002429
+    },
+    "fails": {
+     "exact": "5/4941",
+     "decimal": 0.001012
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "5/9",
+     "decimal": 0.555556
+    },
+    "climbs": {
+     "exact": "254/9",
+     "decimal": 28.222222
+    },
+    "checks": {
+     "exact": "25/9",
+     "decimal": 2.777778
+    },
+    "hears all": {
+     "exact": "-52/9",
+     "decimal": -5.777778
+    }
+   },
+   "questions": {
+    "exact": "205/9",
+    "decimal": 22.777778
+   },
+   "wrong": {
+    "exact": "14/183",
+    "decimal": 0.076503
+   }
+  },
+  {
+   "case": "RevenueCat/purchases-ios",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 1802,
+   "files": 3639,
+   "lines": 4,
+   "heard": [13,9,8],
+   "lead": {
+    "knows": {
+     "exact": "77/4056",
+     "decimal": 0.018984
+    },
+    "fails": {
+     "exact": "119/12168",
+     "decimal": 0.00978
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "137/9",
+     "decimal": 15.222222
+    },
+    "climbs": {
+     "exact": "221/9",
+     "decimal": 24.555556
+    },
+    "checks": {
+     "exact": "15",
+     "decimal": 15.0
+    },
+    "hears all": {
+     "exact": "-118/9",
+     "decimal": -13.111111
+    }
+   },
+   "questions": {
+    "exact": "1151/9",
+    "decimal": 127.888889
+   },
+   "wrong": {
+    "exact": "1/25",
+    "decimal": 0.04
+   }
+  },
+  {
+   "case": "SchemaStore/schemastore",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 1625,
+   "files": 3430,
+   "lines": 46,
+   "heard": [44,31,21],
+   "lead": {
+    "knows": {
+     "exact": "-13/3657",
+     "decimal": -0.003555
+    },
+    "fails": {
+     "exact": "-1/159",
+     "decimal": -0.006289
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "climbs": {
+     "exact": "187",
+     "decimal": 187.0
+    },
+    "checks": {
+     "exact": "22/9",
+     "decimal": 2.444444
+    },
+    "hears all": {
+     "exact": "-20/3",
+     "decimal": -6.666667
+    }
+   },
+   "questions": {
+    "exact": "386/9",
+    "decimal": 42.888889
+   },
+   "wrong": {
+    "exact": "31/203",
+    "decimal": 0.152709
+   }
+  },
+  {
+   "case": "SigNoz/signoz",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 5900,
+   "lines": 31,
+   "heard": [44,47,38],
+   "lead": {
+    "knows": {
+     "exact": "49/2250",
+     "decimal": 0.021778
+    },
+    "fails": {
+     "exact": "-1/900",
+     "decimal": -0.001111
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "44",
+     "decimal": 44.0
+    },
+    "climbs": {
+     "exact": "245/3",
+     "decimal": 81.666667
+    },
+    "checks": {
+     "exact": "559/9",
+     "decimal": 62.111111
+    },
+    "hears all": {
+     "exact": "13/3",
+     "decimal": 4.333333
+    }
+   },
+   "questions": {
+    "exact": "3188/9",
+    "decimal": 354.222222
+   },
+   "wrong": {
+    "exact": "22/125",
+    "decimal": 0.176
+   }
+  },
+  {
+   "case": "Stirling-Tools/Stirling-PDF",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 2976,
+   "lines": 9,
+   "heard": [10,17,19],
+   "lead": {
+    "knows": {
+     "exact": "113/4500",
+     "decimal": 0.025111
+    },
+    "fails": {
+     "exact": "31/1350",
+     "decimal": 0.022963
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "310/9",
+     "decimal": 34.444444
+    },
+    "climbs": {
+     "exact": "964/9",
+     "decimal": 107.111111
+    },
+    "checks": {
+     "exact": "196/9",
+     "decimal": 21.777778
+    },
+    "hears all": {
+     "exact": "-8/9",
+     "decimal": -0.888889
+    }
+   },
+   "questions": {
+    "exact": "335/9",
+    "decimal": 37.222222
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "ag2ai/faststream",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 473,
+   "files": 1843,
+   "lines": 11,
+   "heard": [3,2,1],
+   "lead": {
+    "knows": {
+     "exact": "82/1065",
+     "decimal": 0.076995
+    },
+    "fails": {
+     "exact": "122/3195",
+     "decimal": 0.038185
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "122/9",
+     "decimal": 13.555556
+    },
+    "climbs": {
+     "exact": "125/9",
+     "decimal": 13.888889
+    },
+    "checks": {
+     "exact": "8",
+     "decimal": 8.0
+    },
+    "hears all": {
+     "exact": "-97/9",
+     "decimal": -10.777778
+    }
+   },
+   "questions": {
+    "exact": "563/9",
+    "decimal": 62.555556
+   },
+   "wrong": {
+    "exact": "2/59",
+    "decimal": 0.033898
+   }
+  },
+  {
+   "case": "airbytehq/airbyte",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 17775,
+   "lines": 50,
+   "heard": [79,68,71],
+   "lead": {
+    "knows": {
+     "exact": "-37/1500",
+     "decimal": -0.024667
+    },
+    "fails": {
+     "exact": "-3/125",
+     "decimal": -0.024
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "1013/3",
+     "decimal": 337.666667
+    },
+    "climbs": {
+     "exact": "337",
+     "decimal": 337.0
+    },
+    "checks": {
+     "exact": "2870/9",
+     "decimal": 318.888889
+    },
+    "hears all": {
+     "exact": "238",
+     "decimal": 238.0
+    }
+   },
+   "questions": {
+    "exact": "1205/9",
+    "decimal": 133.888889
+   },
+   "wrong": {
+    "exact": "71/250",
+    "decimal": 0.284
+   }
+  },
+  {
+   "case": "apache/airflow",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 11100,
+   "lines": 86,
+   "heard": [40,49,41],
+   "lead": {
+    "knows": {
+     "exact": "3/100",
+     "decimal": 0.03
+    },
+    "fails": {
+     "exact": "-23/3375",
+     "decimal": -0.006815
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-50/9",
+     "decimal": -5.555556
+    },
+    "climbs": {
+     "exact": "418/9",
+     "decimal": 46.444444
+    },
+    "checks": {
+     "exact": "98/9",
+     "decimal": 10.888889
+    },
+    "hears all": {
+     "exact": "-608/9",
+     "decimal": -67.555556
+    }
+   },
+   "questions": {
+    "exact": "2410/9",
+    "decimal": 267.777778
+   },
+   "wrong": {
+    "exact": "41/250",
+    "decimal": 0.164
+   }
+  },
+  {
+   "case": "apecloud/kubeblocks",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 378,
+   "files": 1863,
+   "lines": 30,
+   "heard": [19,13,10],
+   "lead": {
+    "knows": {
+     "exact": "5/426",
+     "decimal": 0.011737
+    },
+    "fails": {
+     "exact": "-41/2556",
+     "decimal": -0.016041
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "175/9",
+     "decimal": 19.444444
+    },
+    "climbs": {
+     "exact": "7/9",
+     "decimal": 0.777778
+    },
+    "checks": {
+     "exact": "122/9",
+     "decimal": 13.555556
+    },
+    "hears all": {
+     "exact": "154/9",
+     "decimal": 17.111111
+    }
+   },
+   "questions": {
+    "exact": "409/9",
+    "decimal": 45.444444
+   },
+   "wrong": {
+    "exact": "13/47",
+    "decimal": 0.276596
+   }
+  },
+  {
+   "case": "armbian/build",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 8581,
+   "lines": 348,
+   "heard": [65,65,59],
+   "lead": {
+    "knows": {
+     "exact": "83/1500",
+     "decimal": 0.055333
+    },
+    "fails": {
+     "exact": "2/1125",
+     "decimal": 0.001778
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "58/3",
+     "decimal": 19.333333
+    },
+    "climbs": {
+     "exact": "788/3",
+     "decimal": 262.666667
+    },
+    "checks": {
+     "exact": "115/9",
+     "decimal": 12.777778
+    },
+    "hears all": {
+     "exact": "-259/3",
+     "decimal": -86.333333
+    }
+   },
+   "questions": {
+    "exact": "599",
+    "decimal": 599.0
+   },
+   "wrong": {
+    "exact": "13/50",
+    "decimal": 0.26
+   }
+  },
+  {
+   "case": "astral-sh/ruff",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 10049,
+   "lines": 15,
+   "heard": [20,14,19],
+   "lead": {
+    "knows": {
+     "exact": "67/4500",
+     "decimal": 0.014889
+    },
+    "fails": {
+     "exact": "1/108",
+     "decimal": 0.009259
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "125/9",
+     "decimal": 13.888889
+    },
+    "climbs": {
+     "exact": "302/9",
+     "decimal": 33.555556
+    },
+    "checks": {
+     "exact": "226/9",
+     "decimal": 25.111111
+    },
+    "hears all": {
+     "exact": "-121/9",
+     "decimal": -13.444444
+    }
+   },
+   "questions": {
+    "exact": "253/3",
+    "decimal": 84.333333
+   },
+   "wrong": {
+    "exact": "19/250",
+    "decimal": 0.076
+   }
+  },
+  {
+   "case": "awslabs/mcp",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 1036,
+   "files": 3087,
+   "lines": 81,
+   "heard": [15,12,16],
+   "lead": {
+    "knows": {
+     "exact": "31/2331",
+     "decimal": 0.013299
+    },
+    "fails": {
+     "exact": "10/6993",
+     "decimal": 0.00143
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "85/9",
+     "decimal": 9.444444
+    },
+    "climbs": {
+     "exact": "1204/9",
+     "decimal": 133.777778
+    },
+    "checks": {
+     "exact": "107/9",
+     "decimal": 11.888889
+    },
+    "hears all": {
+     "exact": "-293/9",
+     "decimal": -32.555556
+    }
+   },
+   "questions": {
+    "exact": "1609/9",
+    "decimal": 178.777778
+   },
+   "wrong": {
+    "exact": "30/259",
+    "decimal": 0.11583
+   }
+  },
+  {
+   "case": "backstage/backstage",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 10373,
+   "lines": 82,
+   "heard": [17,14,19],
+   "lead": {
+    "knows": {
+     "exact": "43/4500",
+     "decimal": 0.009556
+    },
+    "fails": {
+     "exact": "23/3375",
+     "decimal": 0.006815
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "104/9",
+     "decimal": 11.555556
+    },
+    "climbs": {
+     "exact": "347/9",
+     "decimal": 38.555556
+    },
+    "checks": {
+     "exact": "158/9",
+     "decimal": 17.555556
+    },
+    "hears all": {
+     "exact": "65/9",
+     "decimal": 7.222222
+    }
+   },
+   "questions": {
+    "exact": "148/3",
+    "decimal": 49.333333
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "backstage/backstage@2023",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 7800,
+   "lines": 75,
+   "heard": [46,35,34],
+   "lead": {
+    "knows": {
+     "exact": "-1/250",
+     "decimal": -0.004
+    },
+    "fails": {
+     "exact": "-16/3375",
+     "decimal": -0.004741
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "758/9",
+     "decimal": 84.222222
+    },
+    "climbs": {
+     "exact": "512/9",
+     "decimal": 56.888889
+    },
+    "checks": {
+     "exact": "57",
+     "decimal": 57.0
+    },
+    "hears all": {
+     "exact": "-229/9",
+     "decimal": -25.444444
+    }
+   },
+   "questions": {
+    "exact": "1972/9",
+    "decimal": 219.111111
+   },
+   "wrong": {
+    "exact": "7/50",
+    "decimal": 0.14
+   }
+  },
+  {
+   "case": "brave/brave-core",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 61449,
+   "lines": 161,
+   "heard": [21,27,20],
+   "lead": {
+    "knows": {
+     "exact": "-37/4500",
+     "decimal": -0.008222
+    },
+    "fails": {
+     "exact": "-409/13500",
+     "decimal": -0.030296
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-409/9",
+     "decimal": -45.444444
+    },
+    "climbs": {
+     "exact": "644/9",
+     "decimal": 71.555556
+    },
+    "checks": {
+     "exact": "-379/9",
+     "decimal": -42.111111
+    },
+    "hears all": {
+     "exact": "-532/9",
+     "decimal": -59.111111
+    }
+   },
+   "questions": {
+    "exact": "1145/9",
+    "decimal": 127.222222
+   },
+   "wrong": {
+    "exact": "21/250",
+    "decimal": 0.084
+   }
+  },
+  {
+   "case": "camunda/camunda",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 18928,
+   "lines": 87,
+   "heard": [55,51,44],
+   "lead": {
+    "knows": {
+     "exact": "16/1125",
+     "decimal": 0.014222
+    },
+    "fails": {
+     "exact": "109/13500",
+     "decimal": 0.008074
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "160/9",
+     "decimal": 17.777778
+    },
+    "climbs": {
+     "exact": "373/9",
+     "decimal": 41.444444
+    },
+    "checks": {
+     "exact": "79/3",
+     "decimal": 26.333333
+    },
+    "hears all": {
+     "exact": "-59/9",
+     "decimal": -6.555556
+    }
+   },
+   "questions": {
+    "exact": "1789/9",
+    "decimal": 198.777778
+   },
+   "wrong": {
+    "exact": "51/250",
+    "decimal": 0.204
+   }
+  },
+  {
+   "case": "cilium/cilium",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 24608,
+   "lines": 468,
+   "heard": [16,16,13],
+   "lead": {
+    "knows": {
+     "exact": "1/450",
+     "decimal": 0.002222
+    },
+    "fails": {
+     "exact": "-8/3375",
+     "decimal": -0.00237
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "178/9",
+     "decimal": 19.777778
+    },
+    "climbs": {
+     "exact": "328/9",
+     "decimal": 36.444444
+    },
+    "checks": {
+     "exact": "278/9",
+     "decimal": 30.888889
+    },
+    "hears all": {
+     "exact": "169/9",
+     "decimal": 18.777778
+    }
+   },
+   "questions": {
+    "exact": "76",
+    "decimal": 76.0
+   },
+   "wrong": {
+    "exact": "8/125",
+    "decimal": 0.064
+   }
+  },
+  {
+   "case": "cloudflare/workerd",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 2262,
+   "lines": 13,
+   "heard": [13,13,16],
+   "lead": {
+    "knows": {
+     "exact": "-101/1500",
+     "decimal": -0.067333
+    },
+    "fails": {
+     "exact": "-233/13500",
+     "decimal": -0.017259
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "292/9",
+     "decimal": 32.444444
+    },
+    "climbs": {
+     "exact": "148/9",
+     "decimal": 16.444444
+    },
+    "checks": {
+     "exact": "157/3",
+     "decimal": 52.333333
+    },
+    "hears all": {
+     "exact": "169/9",
+     "decimal": 18.777778
+    }
+   },
+   "questions": {
+    "exact": "115/3",
+    "decimal": 38.333333
+   },
+   "wrong": {
+    "exact": "13/250",
+    "decimal": 0.052
+   }
+  },
+  {
+   "case": "cube-js/cube",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 3863,
+   "lines": 18,
+   "heard": [15,13,16],
+   "lead": {
+    "knows": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "fails": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "climbs": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "checks": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "hears all": {
+     "exact": "0",
+     "decimal": 0.0
+    }
+   },
+   "questions": {
+    "exact": "0",
+    "decimal": 0.0
+   },
+   "wrong": {
+    "exact": "3/50",
+    "decimal": 0.06
+   }
+  },
+  {
+   "case": "element-hq/element-web",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 3741,
+   "lines": 25,
+   "heard": [31,28,26],
+   "lead": {
+    "knows": {
+     "exact": "1/225",
+     "decimal": 0.004444
+    },
+    "fails": {
+     "exact": "-23/6750",
+     "decimal": -0.003407
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "440/9",
+     "decimal": 48.888889
+    },
+    "climbs": {
+     "exact": "227/9",
+     "decimal": 25.222222
+    },
+    "checks": {
+     "exact": "554/9",
+     "decimal": 61.555556
+    },
+    "hears all": {
+     "exact": "392/9",
+     "decimal": 43.555556
+    }
+   },
+   "questions": {
+    "exact": "253/3",
+    "decimal": 84.333333
+   },
+   "wrong": {
+    "exact": "14/125",
+    "decimal": 0.112
+   }
+  },
+  {
+   "case": "envoyproxy/envoy",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 12522,
+   "lines": 312,
+   "heard": [14,13,11],
+   "lead": {
+    "knows": {
+     "exact": "1/250",
+     "decimal": 0.004
+    },
+    "fails": {
+     "exact": "11/13500",
+     "decimal": 0.000815
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "44/9",
+     "decimal": 4.888889
+    },
+    "climbs": {
+     "exact": "38/9",
+     "decimal": 4.222222
+    },
+    "checks": {
+     "exact": "91/9",
+     "decimal": 10.111111
+    },
+    "hears all": {
+     "exact": "-106/9",
+     "decimal": -11.777778
+    }
+   },
+   "questions": {
+    "exact": "1117/9",
+    "decimal": 124.111111
+   },
+   "wrong": {
+    "exact": "13/250",
+    "decimal": 0.052
+   }
+  },
+  {
+   "case": "firebase/firebase-js-sdk",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 282,
+   "files": 2934,
+   "lines": 42,
+   "heard": [4,3,2],
+   "lead": {
+    "knows": {
+     "exact": "-1/212",
+     "decimal": -0.004717
+    },
+    "fails": {
+     "exact": "-5/954",
+     "decimal": -0.005241
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-10/9",
+     "decimal": -1.111111
+    },
+    "climbs": {
+     "exact": "71/9",
+     "decimal": 7.888889
+    },
+    "checks": {
+     "exact": "1/9",
+     "decimal": 0.111111
+    },
+    "hears all": {
+     "exact": "-67/9",
+     "decimal": -7.444444
+    }
+   },
+   "questions": {
+    "exact": "269/9",
+    "decimal": 29.888889
+   },
+   "wrong": {
+    "exact": "3/35",
+    "decimal": 0.085714
+   }
+  },
+  {
+   "case": "flashinfer-ai/flashinfer",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 993,
+   "lines": 43,
+   "heard": [167,160,175],
+   "lead": {
+    "knows": {
+     "exact": "77/750",
+     "decimal": 0.102667
+    },
+    "fails": {
+     "exact": "269/3375",
+     "decimal": 0.079704
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "1076/9",
+     "decimal": 119.555556
+    },
+    "climbs": {
+     "exact": "4436/9",
+     "decimal": 492.888889
+    },
+    "checks": {
+     "exact": "78",
+     "decimal": 78.0
+    },
+    "hears all": {
+     "exact": "-64/9",
+     "decimal": -7.111111
+    }
+   },
+   "questions": {
+    "exact": "1714/3",
+    "decimal": 571.333333
+   },
+   "wrong": {
+    "exact": "167/250",
+    "decimal": 0.668
+   }
+  },
+  {
+   "case": "fleetdm/fleet",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 11592,
+   "lines": 60,
+   "heard": [20,16,17],
+   "lead": {
+    "knows": {
+     "exact": "7/1500",
+     "decimal": 0.004667
+    },
+    "fails": {
+     "exact": "7/2700",
+     "decimal": 0.002593
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "41/9",
+     "decimal": 4.555556
+    },
+    "climbs": {
+     "exact": "194/9",
+     "decimal": 21.555556
+    },
+    "checks": {
+     "exact": "26/3",
+     "decimal": 8.666667
+    },
+    "hears all": {
+     "exact": "-31/9",
+     "decimal": -3.444444
+    }
+   },
+   "questions": {
+    "exact": "725/9",
+    "decimal": 80.555556
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "flipperdevices/flipperzero-firmware@2024",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 387,
+   "files": 3288,
+   "lines": 49,
+   "heard": [22,17,18],
+   "lead": {
+    "knows": {
+     "exact": "14/873",
+     "decimal": 0.016037
+    },
+    "fails": {
+     "exact": "31/2619",
+     "decimal": 0.011837
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "31/9",
+     "decimal": 3.444444
+    },
+    "climbs": {
+     "exact": "133/9",
+     "decimal": 14.777778
+    },
+    "checks": {
+     "exact": "32/9",
+     "decimal": 3.555556
+    },
+    "hears all": {
+     "exact": "-74/9",
+     "decimal": -8.222222
+    }
+   },
+   "questions": {
+    "exact": "574/9",
+    "decimal": 63.777778
+   },
+   "wrong": {
+    "exact": "3/8",
+    "decimal": 0.375
+   }
+  },
+  {
+   "case": "freeCodeCamp/freeCodeCamp",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 18217,
+   "lines": 15,
+   "heard": [122,119,124],
+   "lead": {
+    "knows": {
+     "exact": "773/4500",
+     "decimal": 0.171778
+    },
+    "fails": {
+     "exact": "2281/13500",
+     "decimal": 0.168963
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "4507/9",
+     "decimal": 500.777778
+    },
+    "climbs": {
+     "exact": "5551/9",
+     "decimal": 616.777778
+    },
+    "checks": {
+     "exact": "2483/9",
+     "decimal": 275.888889
+    },
+    "hears all": {
+     "exact": "1432/9",
+     "decimal": 159.111111
+    }
+   },
+   "questions": {
+    "exact": "202/3",
+    "decimal": 67.333333
+   },
+   "wrong": {
+    "exact": "61/125",
+    "decimal": 0.488
+   }
+  },
+  {
+   "case": "freebsd/freebsd-src",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 110384,
+   "lines": 86,
+   "heard": [15,15,13],
+   "lead": {
+    "knows": {
+     "exact": "7/4500",
+     "decimal": 0.001556
+    },
+    "fails": {
+     "exact": "11/13500",
+     "decimal": 0.000815
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "11/9",
+     "decimal": 1.222222
+    },
+    "climbs": {
+     "exact": "329/9",
+     "decimal": 36.555556
+    },
+    "checks": {
+     "exact": "49/9",
+     "decimal": 5.444444
+    },
+    "hears all": {
+     "exact": "-40/9",
+     "decimal": -4.444444
+    }
+   },
+   "questions": {
+    "exact": "55",
+    "decimal": 55.0
+   },
+   "wrong": {
+    "exact": "3/50",
+    "decimal": 0.06
+   }
+  },
+  {
+   "case": "getsentry/sentry",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 19046,
+   "lines": 535,
+   "heard": [30,22,29],
+   "lead": {
+    "knows": {
+     "exact": "131/4500",
+     "decimal": 0.029111
+    },
+    "fails": {
+     "exact": "1/2250",
+     "decimal": 0.000444
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "233/3",
+     "decimal": 77.666667
+    },
+    "climbs": {
+     "exact": "2/3",
+     "decimal": 0.666667
+    },
+    "checks": {
+     "exact": "238/3",
+     "decimal": 79.333333
+    },
+    "hears all": {
+     "exact": "3",
+     "decimal": 3.0
+    }
+   },
+   "questions": {
+    "exact": "520",
+    "decimal": 520.0
+   },
+   "wrong": {
+    "exact": "29/250",
+    "decimal": 0.116
+   }
+  },
+  {
+   "case": "ggml-org/llama.cpp",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 2092,
+   "lines": 105,
+   "heard": [36,25,30],
+   "lead": {
+    "knows": {
+     "exact": "17/1500",
+     "decimal": 0.011333
+    },
+    "fails": {
+     "exact": "13/2700",
+     "decimal": 0.004815
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "182/9",
+     "decimal": 20.222222
+    },
+    "climbs": {
+     "exact": "98/9",
+     "decimal": 10.888889
+    },
+    "checks": {
+     "exact": "286/9",
+     "decimal": 31.777778
+    },
+    "hears all": {
+     "exact": "-25/9",
+     "decimal": -2.777778
+    }
+   },
+   "questions": {
+    "exact": "805/9",
+    "decimal": 89.444444
+   },
+   "wrong": {
+    "exact": "3/25",
+    "decimal": 0.12
+   }
+  },
+  {
+   "case": "godotengine/godot",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 13837,
+   "lines": 192,
+   "heard": [19,20,22],
+   "lead": {
+    "knows": {
+     "exact": "13/4500",
+     "decimal": 0.002889
+    },
+    "fails": {
+     "exact": "-37/6750",
+     "decimal": -0.005481
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "226/9",
+     "decimal": 25.111111
+    },
+    "climbs": {
+     "exact": "-74/9",
+     "decimal": -8.222222
+    },
+    "checks": {
+     "exact": "322/9",
+     "decimal": 35.777778
+    },
+    "hears all": {
+     "exact": "133/9",
+     "decimal": 14.777778
+    }
+   },
+   "questions": {
+    "exact": "965/9",
+    "decimal": 107.222222
+   },
+   "wrong": {
+    "exact": "2/25",
+    "decimal": 0.08
+   }
+  },
+  {
+   "case": "googleapis/mcp-toolbox",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 1347,
+   "files": 1117,
+   "lines": 11,
+   "heard": [23,11,10],
+   "lead": {
+    "knows": {
+     "exact": "2/1011",
+     "decimal": 0.001978
+    },
+    "fails": {
+     "exact": "-73/9099",
+     "decimal": -0.008023
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-73/9",
+     "decimal": -8.111111
+    },
+    "climbs": {
+     "exact": "356/9",
+     "decimal": 39.555556
+    },
+    "checks": {
+     "exact": "-50/9",
+     "decimal": -5.555556
+    },
+    "hears all": {
+     "exact": "-250/9",
+     "decimal": -27.777778
+    }
+   },
+   "questions": {
+    "exact": "755/9",
+    "decimal": 83.888889
+   },
+   "wrong": {
+    "exact": "11/168",
+    "decimal": 0.065476
+   }
+  },
+  {
+   "case": "grafana/grafana",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 21235,
+   "lines": 1180,
+   "heard": [19,21,26],
+   "lead": {
+    "knows": {
+     "exact": "101/4500",
+     "decimal": 0.022444
+    },
+    "fails": {
+     "exact": "-59/4500",
+     "decimal": -0.013111
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-14/3",
+     "decimal": -4.666667
+    },
+    "climbs": {
+     "exact": "100/3",
+     "decimal": 33.333333
+    },
+    "checks": {
+     "exact": "31/9",
+     "decimal": 3.444444
+    },
+    "hears all": {
+     "exact": "-56",
+     "decimal": -56.0
+    }
+   },
+   "questions": {
+    "exact": "3379/9",
+    "decimal": 375.444444
+   },
+   "wrong": {
+    "exact": "21/250",
+    "decimal": 0.084
+   }
+  },
+  {
+   "case": "grafana/grafana@2023",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 11665,
+   "lines": 272,
+   "heard": [47,49,46],
+   "lead": {
+    "knows": {
+     "exact": "11/750",
+     "decimal": 0.014667
+    },
+    "fails": {
+     "exact": "59/13500",
+     "decimal": 0.00437
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "134/9",
+     "decimal": 14.888889
+    },
+    "climbs": {
+     "exact": "200/9",
+     "decimal": 22.222222
+    },
+    "checks": {
+     "exact": "91/3",
+     "decimal": 30.333333
+    },
+    "hears all": {
+     "exact": "-292/9",
+     "decimal": -32.444444
+    }
+   },
+   "questions": {
+    "exact": "5003/9",
+    "decimal": 555.888889
+   },
+   "wrong": {
+    "exact": "47/250",
+    "decimal": 0.188
+   }
+  },
+  {
+   "case": "home-assistant/core",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 23122,
+   "lines": 1907,
+   "heard": [23,26,26],
+   "lead": {
+    "knows": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "fails": {
+     "exact": "-341/13500",
+     "decimal": -0.025259
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-341/9",
+     "decimal": -37.888889
+    },
+    "climbs": {
+     "exact": "-332/9",
+     "decimal": -36.888889
+    },
+    "checks": {
+     "exact": "-268/9",
+     "decimal": -29.777778
+    },
+    "hears all": {
+     "exact": "-734/9",
+     "decimal": -81.555556
+    }
+   },
+   "questions": {
+    "exact": "3613/9",
+    "decimal": 401.444444
+   },
+   "wrong": {
+    "exact": "13/125",
+    "decimal": 0.104
+   }
+  },
+  {
+   "case": "home-assistant/core@2023",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 29514,
+   "lines": 1357,
+   "heard": [19,30,18],
+   "lead": {
+    "knows": {
+     "exact": "23/4500",
+     "decimal": 0.005111
+    },
+    "fails": {
+     "exact": "-92/3375",
+     "decimal": -0.027259
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-302/9",
+     "decimal": -33.555556
+    },
+    "climbs": {
+     "exact": "-296/9",
+     "decimal": -32.888889
+    },
+    "checks": {
+     "exact": "-224/9",
+     "decimal": -24.888889
+    },
+    "hears all": {
+     "exact": "-623/9",
+     "decimal": -69.222222
+    }
+   },
+   "questions": {
+    "exact": "2942/9",
+    "decimal": 326.888889
+   },
+   "wrong": {
+    "exact": "19/250",
+    "decimal": 0.076
+   }
+  },
+  {
+   "case": "home-assistant/core@2024",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 14868,
+   "lines": 1548,
+   "heard": [17,18,16],
+   "lead": {
+    "knows": {
+     "exact": "-1/1125",
+     "decimal": -0.000889
+    },
+    "fails": {
+     "exact": "-91/6750",
+     "decimal": -0.013481
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-182/9",
+     "decimal": -20.222222
+    },
+    "climbs": {
+     "exact": "151/9",
+     "decimal": 16.777778
+    },
+    "checks": {
+     "exact": "-128/9",
+     "decimal": -14.222222
+    },
+    "hears all": {
+     "exact": "-674/9",
+     "decimal": -74.888889
+    }
+   },
+   "questions": {
+    "exact": "2404/9",
+    "decimal": 267.111111
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "home-assistant/core@2025",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 19276,
+   "lines": 1756,
+   "heard": [20,17,15],
+   "lead": {
+    "knows": {
+     "exact": "1/375",
+     "decimal": 0.002667
+    },
+    "fails": {
+     "exact": "-263/13500",
+     "decimal": -0.019481
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-236/9",
+     "decimal": -26.222222
+    },
+    "climbs": {
+     "exact": "-227/9",
+     "decimal": -25.222222
+    },
+    "checks": {
+     "exact": "-173/9",
+     "decimal": -19.222222
+    },
+    "hears all": {
+     "exact": "-554/9",
+     "decimal": -61.555556
+    }
+   },
+   "questions": {
+    "exact": "2281/9",
+    "decimal": 253.444444
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "invoke-ai/InvokeAI",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 1060,
+   "files": 2903,
+   "lines": 18,
+   "heard": [34,27,27],
+   "lead": {
+    "knows": {
+     "exact": "58/2385",
+     "decimal": 0.024319
+    },
+    "fails": {
+     "exact": "3/265",
+     "decimal": 0.011321
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "9",
+     "decimal": 9.0
+    },
+    "climbs": {
+     "exact": "460/3",
+     "decimal": 153.333333
+    },
+    "checks": {
+     "exact": "130/9",
+     "decimal": 14.444444
+    },
+    "hears all": {
+     "exact": "-10",
+     "decimal": -10.0
+    }
+   },
+   "questions": {
+    "exact": "208/3",
+    "decimal": 69.333333
+   },
+   "wrong": {
+    "exact": "54/265",
+    "decimal": 0.203774
+   }
+  },
+  {
+   "case": "kubevela/kubevela",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 371,
+   "files": 1919,
+   "lines": 15,
+   "heard": [3,2,1],
+   "lead": {
+    "knows": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "fails": {
+     "exact": "-158/2511",
+     "decimal": -0.062923
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-158/9",
+     "decimal": -17.555556
+    },
+    "climbs": {
+     "exact": "946/9",
+     "decimal": 105.111111
+    },
+    "checks": {
+     "exact": "-215/9",
+     "decimal": -23.888889
+    },
+    "hears all": {
+     "exact": "-377/9",
+     "decimal": -41.888889
+    }
+   },
+   "questions": {
+    "exact": "238/3",
+    "decimal": 79.333333
+   },
+   "wrong": {
+    "exact": "1/23",
+    "decimal": 0.043478
+   }
+  },
+  {
+   "case": "kvcache-ai/Mooncake",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 703,
+   "lines": 9,
+   "heard": [17,16,16],
+   "lead": {
+    "knows": {
+     "exact": "41/1500",
+     "decimal": 0.027333
+    },
+    "fails": {
+     "exact": "283/13500",
+     "decimal": 0.020963
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "283/9",
+     "decimal": 31.444444
+    },
+    "climbs": {
+     "exact": "988/9",
+     "decimal": 109.777778
+    },
+    "checks": {
+     "exact": "481/9",
+     "decimal": 53.444444
+    },
+    "hears all": {
+     "exact": "-116/9",
+     "decimal": -12.888889
+    }
+   },
+   "questions": {
+    "exact": "1412/9",
+    "decimal": 156.888889
+   },
+   "wrong": {
+    "exact": "8/125",
+    "decimal": 0.064
+   }
+  },
+  {
+   "case": "loft-sh/vcluster",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 488,
+   "files": 13496,
+   "lines": 39,
+   "heard": [4,5,4],
+   "lead": {
+    "knows": {
+     "exact": "7/122",
+     "decimal": 0.057377
+    },
+    "fails": {
+     "exact": "97/3294",
+     "decimal": 0.029447
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "97/9",
+     "decimal": 10.777778
+    },
+    "climbs": {
+     "exact": "205/9",
+     "decimal": 22.777778
+    },
+    "checks": {
+     "exact": "89/9",
+     "decimal": 9.888889
+    },
+    "hears all": {
+     "exact": "-95/9",
+     "decimal": -10.555556
+    }
+   },
+   "questions": {
+    "exact": "103",
+    "decimal": 103.0
+   },
+   "wrong": {
+    "exact": "4/61",
+    "decimal": 0.065574
+   }
+  },
+  {
+   "case": "mdn/content",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 15774,
+   "lines": 27,
+   "heard": [68,52,62],
+   "lead": {
+    "knows": {
+     "exact": "131/1500",
+     "decimal": 0.087333
+    },
+    "fails": {
+     "exact": "583/6750",
+     "decimal": 0.08637
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "1241/9",
+     "decimal": 137.888889
+    },
+    "climbs": {
+     "exact": "2663/9",
+     "decimal": 295.888889
+    },
+    "checks": {
+     "exact": "1252/9",
+     "decimal": 139.111111
+    },
+    "hears all": {
+     "exact": "812/9",
+     "decimal": 90.222222
+    }
+   },
+   "questions": {
+    "exact": "298/9",
+    "decimal": 33.111111
+   },
+   "wrong": {
+    "exact": "31/125",
+    "decimal": 0.248
+   }
+  },
+  {
+   "case": "modelcontextprotocol/modelcontextprotocol",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 725,
+   "files": 289,
+   "lines": 5,
+   "heard": [5,8,7],
+   "lead": {
+    "knows": {
+     "exact": "5/544",
+     "decimal": 0.009191
+    },
+    "fails": {
+     "exact": "-35/4896",
+     "decimal": -0.007149
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "37/9",
+     "decimal": 4.111111
+    },
+    "climbs": {
+     "exact": "25/9",
+     "decimal": 2.777778
+    },
+    "checks": {
+     "exact": "73/9",
+     "decimal": 8.111111
+    },
+    "hears all": {
+     "exact": "4/9",
+     "decimal": 0.444444
+    }
+   },
+   "questions": {
+    "exact": "397/9",
+    "decimal": 44.111111
+   },
+   "wrong": {
+    "exact": "14/181",
+    "decimal": 0.077348
+   }
+  },
+  {
+   "case": "open-edge-platform/anomalib",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 392,
+   "files": 961,
+   "lines": 45,
+   "heard": [4,6,3],
+   "lead": {
+    "knows": {
+     "exact": "3/98",
+     "decimal": 0.030612
+    },
+    "fails": {
+     "exact": "32/1323",
+     "decimal": 0.024187
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "199/9",
+     "decimal": 22.111111
+    },
+    "climbs": {
+     "exact": "190/9",
+     "decimal": 21.111111
+    },
+    "checks": {
+     "exact": "221/9",
+     "decimal": 24.555556
+    },
+    "hears all": {
+     "exact": "121/9",
+     "decimal": 13.444444
+    }
+   },
+   "questions": {
+    "exact": "266/9",
+    "decimal": 29.555556
+   },
+   "wrong": {
+    "exact": "4/49",
+    "decimal": 0.081633
+   }
+  },
+  {
+   "case": "open-quantum-safe/liboqs",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 220,
+   "files": 7057,
+   "lines": 22,
+   "heard": [2,3,2],
+   "lead": {
+    "knows": {
+     "exact": "17/495",
+     "decimal": 0.034343
+    },
+    "fails": {
+     "exact": "4/297",
+     "decimal": 0.013468
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "140/9",
+     "decimal": 15.555556
+    },
+    "climbs": {
+     "exact": "77/9",
+     "decimal": 8.555556
+    },
+    "checks": {
+     "exact": "41/3",
+     "decimal": 13.666667
+    },
+    "hears all": {
+     "exact": "68/9",
+     "decimal": 7.555556
+    }
+   },
+   "questions": {
+    "exact": "116/3",
+    "decimal": 38.666667
+   },
+   "wrong": {
+    "exact": "4/55",
+    "decimal": 0.072727
+   }
+  },
+  {
+   "case": "paradedb/paradedb",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 1068,
+   "lines": 9,
+   "heard": [64,59,55],
+   "lead": {
+    "knows": {
+     "exact": "-11/900",
+     "decimal": -0.012222
+    },
+    "fails": {
+     "exact": "-119/6750",
+     "decimal": -0.01763
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-238/9",
+     "decimal": -26.444444
+    },
+    "climbs": {
+     "exact": "-34/9",
+     "decimal": -3.777778
+    },
+    "checks": {
+     "exact": "-181/9",
+     "decimal": -20.111111
+    },
+    "hears all": {
+     "exact": "-349/9",
+     "decimal": -38.777778
+    }
+   },
+   "questions": {
+    "exact": "610/9",
+    "decimal": 67.777778
+   },
+   "wrong": {
+    "exact": "59/250",
+    "decimal": 0.236
+   }
+  },
+  {
+   "case": "paradigmxyz/reth",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 2026,
+   "lines": 45,
+   "heard": [32,27,35],
+   "lead": {
+    "knows": {
+     "exact": "-1/1500",
+     "decimal": -0.000667
+    },
+    "fails": {
+     "exact": "-67/6750",
+     "decimal": -0.009926
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-32/9",
+     "decimal": -3.555556
+    },
+    "climbs": {
+     "exact": "283/9",
+     "decimal": 31.444444
+    },
+    "checks": {
+     "exact": "41/9",
+     "decimal": 4.555556
+    },
+    "hears all": {
+     "exact": "-266/9",
+     "decimal": -29.555556
+    }
+   },
+   "questions": {
+    "exact": "877/9",
+    "decimal": 97.444444
+   },
+   "wrong": {
+    "exact": "16/125",
+    "decimal": 0.128
+   }
+  },
+  {
+   "case": "prometheus/prometheus",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 1444,
+   "files": 1547,
+   "lines": 12,
+   "heard": [33,26,28],
+   "lead": {
+    "knows": {
+     "exact": "52/3249",
+     "decimal": 0.016005
+    },
+    "fails": {
+     "exact": "67/9747",
+     "decimal": 0.006874
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "115/9",
+     "decimal": 12.777778
+    },
+    "climbs": {
+     "exact": "67/9",
+     "decimal": 7.444444
+    },
+    "checks": {
+     "exact": "182/9",
+     "decimal": 20.222222
+    },
+    "hears all": {
+     "exact": "-32/9",
+     "decimal": -3.555556
+    }
+   },
+   "questions": {
+    "exact": "460/9",
+    "decimal": 51.111111
+   },
+   "wrong": {
+    "exact": "56/361",
+    "decimal": 0.155125
+   }
+  },
+  {
+   "case": "promptfoo/promptfoo",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 4133,
+   "lines": 41,
+   "heard": [48,42,42],
+   "lead": {
+    "knows": {
+     "exact": "11/450",
+     "decimal": 0.024444
+    },
+    "fails": {
+     "exact": "-41/1500",
+     "decimal": -0.027333
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-3",
+     "decimal": -3.0
+    },
+    "climbs": {
+     "exact": "115/3",
+     "decimal": 38.333333
+    },
+    "checks": {
+     "exact": "25/3",
+     "decimal": 8.333333
+    },
+    "hears all": {
+     "exact": "-64",
+     "decimal": -64.0
+    }
+   },
+   "questions": {
+    "exact": "836/3",
+    "decimal": 278.666667
+   },
+   "wrong": {
+    "exact": "21/125",
+    "decimal": 0.168
+   }
+  },
+  {
+   "case": "python/cpython",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 5399,
+   "lines": 351,
+   "heard": [35,47,47],
+   "lead": {
+    "knows": {
+     "exact": "-59/4500",
+     "decimal": -0.013111
+    },
+    "fails": {
+     "exact": "-22/675",
+     "decimal": -0.032593
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "301/9",
+     "decimal": 33.444444
+    },
+    "climbs": {
+     "exact": "1327/9",
+     "decimal": 147.444444
+    },
+    "checks": {
+     "exact": "43",
+     "decimal": 43.0
+    },
+    "hears all": {
+     "exact": "-5/9",
+     "decimal": -0.555556
+    }
+   },
+   "questions": {
+    "exact": "1864/9",
+    "decimal": 207.111111
+   },
+   "wrong": {
+    "exact": "47/250",
+    "decimal": 0.188
+   }
+  },
+  {
+   "case": "pytorch/torchtitan",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 357,
+   "lines": 3,
+   "heard": [27,12,24],
+   "lead": {
+    "knows": {
+     "exact": "7/125",
+     "decimal": 0.056
+    },
+    "fails": {
+     "exact": "41/900",
+     "decimal": 0.045556
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "83",
+     "decimal": 83.0
+    },
+    "climbs": {
+     "exact": "445/3",
+     "decimal": 148.333333
+    },
+    "checks": {
+     "exact": "212/3",
+     "decimal": 70.666667
+    },
+    "hears all": {
+     "exact": "16",
+     "decimal": 16.0
+    }
+   },
+   "questions": {
+    "exact": "739/9",
+    "decimal": 82.111111
+   },
+   "wrong": {
+    "exact": "12/125",
+    "decimal": 0.096
+   }
+  },
+  {
+   "case": "ray-project/ray",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 9593,
+   "lines": 55,
+   "heard": [16,17,17],
+   "lead": {
+    "knows": {
+     "exact": "14/375",
+     "decimal": 0.037333
+    },
+    "fails": {
+     "exact": "343/13500",
+     "decimal": 0.025407
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "520/9",
+     "decimal": 57.777778
+    },
+    "climbs": {
+     "exact": "748/9",
+     "decimal": 83.111111
+    },
+    "checks": {
+     "exact": "574/9",
+     "decimal": 63.777778
+    },
+    "hears all": {
+     "exact": "109/9",
+     "decimal": 12.111111
+    }
+   },
+   "questions": {
+    "exact": "1661/9",
+    "decimal": 184.555556
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "ray-project/ray@2023",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 5935,
+   "lines": 43,
+   "heard": [22,24,26],
+   "lead": {
+    "knows": {
+     "exact": "11/750",
+     "decimal": 0.014667
+    },
+    "fails": {
+     "exact": "23/2700",
+     "decimal": 0.008519
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "124/9",
+     "decimal": 13.777778
+    },
+    "climbs": {
+     "exact": "1015/9",
+     "decimal": 112.777778
+    },
+    "checks": {
+     "exact": "21",
+     "decimal": 21.0
+    },
+    "hears all": {
+     "exact": "-320/9",
+     "decimal": -35.555556
+    }
+   },
+   "questions": {
+    "exact": "965/9",
+    "decimal": 107.222222
+   },
+   "wrong": {
+    "exact": "12/125",
+    "decimal": 0.096
+   }
+  },
+  {
+   "case": "ray-project/ray@2024",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 7340,
+   "lines": 43,
+   "heard": [13,9,13],
+   "lead": {
+    "knows": {
+     "exact": "19/1500",
+     "decimal": 0.012667
+    },
+    "fails": {
+     "exact": "103/13500",
+     "decimal": 0.00763
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "154/9",
+     "decimal": 17.111111
+    },
+    "climbs": {
+     "exact": "856/9",
+     "decimal": 95.111111
+    },
+    "checks": {
+     "exact": "21",
+     "decimal": 21.0
+    },
+    "hears all": {
+     "exact": "-146/9",
+     "decimal": -16.222222
+    }
+   },
+   "questions": {
+    "exact": "875/9",
+    "decimal": 97.222222
+   },
+   "wrong": {
+    "exact": "13/250",
+    "decimal": 0.052
+   }
+  },
+  {
+   "case": "root-project/root",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 31082,
+   "lines": 66,
+   "heard": [13,8,14],
+   "lead": {
+    "knows": {
+     "exact": "16/1125",
+     "decimal": 0.014222
+    },
+    "fails": {
+     "exact": "-77/6750",
+     "decimal": -0.011407
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-130/9",
+     "decimal": -14.444444
+    },
+    "climbs": {
+     "exact": "635/9",
+     "decimal": 70.555556
+    },
+    "checks": {
+     "exact": "-68/9",
+     "decimal": -7.555556
+    },
+    "hears all": {
+     "exact": "-481/9",
+     "decimal": -53.444444
+    }
+   },
+   "questions": {
+    "exact": "1531/9",
+    "decimal": 170.111111
+   },
+   "wrong": {
+    "exact": "13/250",
+    "decimal": 0.052
+   }
+  },
+  {
+   "case": "sgl-project/sglang",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 3312,
+   "lines": 53,
+   "heard": [36,35,36],
+   "lead": {
+    "knows": {
+     "exact": "103/2250",
+     "decimal": 0.045778
+    },
+    "fails": {
+     "exact": "299/13500",
+     "decimal": 0.022148
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "299/9",
+     "decimal": 33.222222
+    },
+    "climbs": {
+     "exact": "1664/9",
+     "decimal": 184.888889
+    },
+    "checks": {
+     "exact": "428/9",
+     "decimal": 47.555556
+    },
+    "hears all": {
+     "exact": "-151/9",
+     "decimal": -16.777778
+    }
+   },
+   "questions": {
+    "exact": "1150/3",
+    "decimal": 383.333333
+   },
+   "wrong": {
+    "exact": "18/125",
+    "decimal": 0.144
+   }
+  },
+  {
+   "case": "swiftlang/swift",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 29478,
+   "lines": 273,
+   "heard": [23,25,35],
+   "lead": {
+    "knows": {
+     "exact": "-71/900",
+     "decimal": -0.078889
+    },
+    "fails": {
+     "exact": "-883/13500",
+     "decimal": -0.065407
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-883/9",
+     "decimal": -98.111111
+    },
+    "climbs": {
+     "exact": "1259/9",
+     "decimal": 139.888889
+    },
+    "checks": {
+     "exact": "-815/9",
+     "decimal": -90.555556
+    },
+    "hears all": {
+     "exact": "-1204/9",
+     "decimal": -133.777778
+    }
+   },
+   "questions": {
+    "exact": "1184/3",
+    "decimal": 394.666667
+   },
+   "wrong": {
+    "exact": "1/10",
+    "decimal": 0.1
+   }
+  },
+  {
+   "case": "temporalio/temporal",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 3109,
+   "lines": 1,
+   "heard": [25,20,26],
+   "lead": {
+    "knows": {
+     "exact": "28/1125",
+     "decimal": 0.024889
+    },
+    "fails": {
+     "exact": "91/6750",
+     "decimal": 0.013481
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "479/9",
+     "decimal": 53.222222
+    },
+    "climbs": {
+     "exact": "572/9",
+     "decimal": 63.555556
+    },
+    "checks": {
+     "exact": "553/9",
+     "decimal": 61.444444
+    },
+    "hears all": {
+     "exact": "233/9",
+     "decimal": 25.888889
+    }
+   },
+   "questions": {
+    "exact": "139",
+    "decimal": 139.0
+   },
+   "wrong": {
+    "exact": "1/10",
+    "decimal": 0.1
+   }
+  },
+  {
+   "case": "unitycatalog/unitycatalog",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 851,
+   "files": 907,
+   "lines": 20,
+   "heard": [27,37,25],
+   "lead": {
+    "knows": {
+     "exact": "26/639",
+     "decimal": 0.040689
+    },
+    "fails": {
+     "exact": "133/5751",
+     "decimal": 0.023126
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "298/9",
+     "decimal": 33.111111
+    },
+    "climbs": {
+     "exact": "1222/9",
+     "decimal": 135.777778
+    },
+    "checks": {
+     "exact": "238/9",
+     "decimal": 26.444444
+    },
+    "hears all": {
+     "exact": "16/9",
+     "decimal": 1.777778
+    }
+   },
+   "questions": {
+    "exact": "979/9",
+    "decimal": 108.777778
+   },
+   "wrong": {
+    "exact": "27/106",
+    "decimal": 0.254717
+   }
+  },
+  {
+   "case": "vercel/vercel",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 1636,
+   "files": 10346,
+   "lines": 20,
+   "heard": [29,26,32],
+   "lead": {
+    "knows": {
+     "exact": "23/1227",
+     "decimal": 0.018745
+    },
+    "fails": {
+     "exact": "14/3681",
+     "decimal": 0.003803
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "67/3",
+     "decimal": 22.333333
+    },
+    "climbs": {
+     "exact": "61/3",
+     "decimal": 20.333333
+    },
+    "checks": {
+     "exact": "277/9",
+     "decimal": 30.777778
+    },
+    "hears all": {
+     "exact": "-10",
+     "decimal": -10.0
+    }
+   },
+   "questions": {
+    "exact": "425/3",
+    "decimal": 141.666667
+   },
+   "wrong": {
+    "exact": "58/409",
+    "decimal": 0.141809
+   }
+  },
+  {
+   "case": "vllm-project/vllm",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 2000,
+   "files": 3630,
+   "lines": 118,
+   "heard": [24,23,37],
+   "lead": {
+    "knows": {
+     "exact": "7/450",
+     "decimal": 0.015556
+    },
+    "fails": {
+     "exact": "-23/2700",
+     "decimal": -0.008519
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-115/9",
+     "decimal": -12.777778
+    },
+    "climbs": {
+     "exact": "1670/9",
+     "decimal": 185.555556
+    },
+    "checks": {
+     "exact": "-88/9",
+     "decimal": -9.777778
+    },
+    "hears all": {
+     "exact": "-649/9",
+     "decimal": -72.111111
+    }
+   },
+   "questions": {
+    "exact": "3772/9",
+    "decimal": 419.111111
+   },
+   "wrong": {
+    "exact": "12/125",
+    "decimal": 0.096
+   }
+  },
+  {
+   "case": "wasm-micro-runtime/wasm-micro-runtime",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 278,
+   "files": 1933,
+   "lines": 1,
+   "heard": [8,11,8],
+   "lead": {
+    "knows": {
+     "exact": "-2/627",
+     "decimal": -0.00319
+    },
+    "fails": {
+     "exact": "-5/209",
+     "decimal": -0.023923
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-2",
+     "decimal": -2.0
+    },
+    "climbs": {
+     "exact": "-5",
+     "decimal": -5.0
+    },
+    "checks": {
+     "exact": "-16/9",
+     "decimal": -1.777778
+    },
+    "hears all": {
+     "exact": "-10/3",
+     "decimal": -3.333333
+    }
+   },
+   "questions": {
+    "exact": "9",
+    "decimal": 9.0
+   },
+   "wrong": {
+    "exact": "16/69",
+    "decimal": 0.231884
+   }
+  },
+  {
+   "case": "ydb-platform/ydb",
+   "group": "PLAN_REAL_MODEL",
+   "arrivals": 2000,
+   "files": 135589,
+   "lines": 89,
+   "heard": [17,19,15],
+   "lead": {
+    "knows": {
+     "exact": "1/75",
+     "decimal": 0.013333
+    },
+    "fails": {
+     "exact": "31/13500",
+     "decimal": 0.002296
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "85/9",
+     "decimal": 9.444444
+    },
+    "climbs": {
+     "exact": "139/9",
+     "decimal": 15.444444
+    },
+    "checks": {
+     "exact": "167/9",
+     "decimal": 18.555556
+    },
+    "hears all": {
+     "exact": "-179/9",
+     "decimal": -19.888889
+    }
+   },
+   "questions": {
+    "exact": "1258/9",
+    "decimal": 139.777778
+   },
+   "wrong": {
+    "exact": "17/250",
+    "decimal": 0.068
+   }
+  },
+  {
+   "case": "yeasy/docker_practice",
+   "group": "PLAN_REAL_DRIFT",
+   "arrivals": 435,
+   "files": 297,
+   "lines": 39,
+   "heard": [3,4,4],
+   "lead": {
+    "knows": {
+     "exact": "-2/981",
+     "decimal": -0.002039
+    },
+    "fails": {
+     "exact": "-2/327",
+     "decimal": -0.006116
+    }
+   },
+   "over": {
+    "pair": {
+     "exact": "-4/3",
+     "decimal": -1.333333
+    },
+    "climbs": {
+     "exact": "-2",
+     "decimal": -2.0
+    },
+    "checks": {
+     "exact": "-4/3",
+     "decimal": -1.333333
+    },
+    "hears all": {
+     "exact": "-14/3",
+     "decimal": -4.666667
+    }
+   },
+   "questions": {
+    "exact": "58/9",
+    "decimal": 6.444444
+   },
+   "wrong": {
+    "exact": "2/27",
+    "decimal": 0.074074
+   }
+  }
+ ],
+ "development": {
+  "expectation": [
+   {
+    "clause": "P1",
+    "what": "the share puts the lists in order",
+    "pairs": {
+     "exact": "28/39",
+     "decimal": 0.717949
+    },
+    "line": {
+     "exact": "3/5",
+     "decimal": 0.6
+    },
+    "holds": true
+   },
+   {
+    "clause": "P2",
+    "what": "asking pays more often on the marked lists",
+    "bet": true,
+    "marked": {
+     "exact": "11/18",
+     "decimal": 0.611111
+    },
+    "others": {
+     "exact": "1/5",
+     "decimal": 0.2
+    },
+    "gap": {
+     "exact": "37/90",
+     "decimal": 0.411111
+    },
+    "line": {
+     "exact": "1/5",
+     "decimal": 0.2
+    },
+    "holds": true
+   },
+   {
+    "clause": "P3",
+    "what": "the typical marked list has a lead",
+    "median": {
+     "exact": "4709/423000",
+     "decimal": 0.011132
+    },
+    "line": {
+     "exact": "1/200",
+     "decimal": 0.005
+    },
+    "holds": true
+   },
+   {
+    "clause": "P4",
+    "what": "the typical list of the others has none",
+    "median": {
+     "exact": "-1049/133764",
+     "decimal": -0.007842
+    },
+    "line": {
+     "exact": "0",
+     "decimal": 0.0
+    },
+    "holds": true
+   },
+   {
+    "clause": "P5",
+    "what": "a question is worth twice as much on the marked lists",
+    "marked": {
+     "exact": "6055/23992",
+     "decimal": 0.252376
+    },
+    "others": {
+     "exact": "-13/322",
+     "decimal": -0.040373
+    },
+    "holds": true
+   },
+   {
+    "clause": "P6",
+    "what": "asking there alone keeps what asking earns, for fewer questions",
+    "earned": {
+     "exact": "6055/5613",
+     "decimal": 1.078746
+    },
+    "questions": {
+     "exact": "5998/8735",
+     "decimal": 0.686663
+    },
+    "lines": [
+     {
+      "exact": "9/10",
+      "decimal": 0.9
+     },
+     {
+      "exact": "3/4",
+      "decimal": 0.75
+     }
+    ],
+    "holds": true
+   },
+   {
+    "clause": "P7",
+    "what": "it says so too where the reviewer always knows",
+    "marked": {
+     "exact": "13/18",
+     "decimal": 0.722222
+    },
+    "others": {
+     "exact": "1/2",
+     "decimal": 0.5
+    },
+    "gap": {
+     "exact": "2/9",
+     "decimal": 0.222222
+    },
+    "line": {
+     "exact": "1/10",
+     "decimal": 0.1
+    },
+    "holds": true
+   },
+   {
+    "clause": "P8",
+    "what": "no size puts the lists in order as well",
+    "share": {
+     "exact": "28/39",
+     "decimal": 0.717949
+    },
+    "sizes": {
+     "arrivals": {
+      "exact": "47/78",
+      "decimal": 0.602564
+     },
+     "files": {
+      "exact": "32/65",
+      "decimal": 0.492308
+     },
+     "lines": {
+      "exact": "17/39",
+      "decimal": 0.435897
+     }
+    },
+    "holds": true
+   },
+   {
+    "clause": "P9",
+    "what": "one draw is enough",
+    "gaps": [
+     {
+      "exact": "59/187",
+      "decimal": 0.315508
+     },
+     {
+      "exact": "87/187",
+      "decimal": 0.465241
+     },
+     {
+      "exact": "3/8",
+      "decimal": 0.375
+     }
+    ],
+    "line": {
+     "exact": "1/10",
+     "decimal": 0.1
+    },
+    "holds": true
+   }
+  ],
+  "turns_without": {
+   "P1": [],
+   "P2": [],
+   "P3": [],
+   "P4": [],
+   "P5": [],
+   "P6": ["dfinity/ic"],
+   "P7": [],
+   "P8": [],
+   "P9": []
+  },
+  "readings": {
+   "at_the_line": {
+    "marked": {
+     "lists": 18,
+     "ahead": {
+      "knows": 13,
+      "fails": 11
+     },
+     "lead": {
+      "knows": {
+       "exact": "167/6300",
+       "decimal": 0.026508
+      },
+      "fails": {
+       "exact": "4709/423000",
+       "decimal": 0.011132
+      }
+     },
+     "ahead_of": {
+      "pair": 15,
+      "climbs": 17,
+      "checks": 15,
+      "hears all": 9
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "6055/9",
+       "decimal": 672.777778
+      },
+      "climbs": {
+       "exact": "19675/9",
+       "decimal": 2186.111111
+      },
+      "checks": {
+       "exact": "5861/9",
+       "decimal": 651.222222
+      },
+      "hears all": {
+       "exact": "907/9",
+       "decimal": 100.777778
+      }
+     },
+     "questions": {
+      "exact": "23992/9",
+      "decimal": 2665.777778
+     },
+     "a_question": {
+      "pair": {
+       "exact": "6055/23992",
+       "decimal": 0.252376
+      },
+      "climbs": {
+       "exact": "19675/23992",
+       "decimal": 0.820065
+      }
+     }
+    },
+    "others": {
+     "lists": 10,
+     "ahead": {
+      "knows": 5,
+      "fails": 2
+     },
+     "lead": {
+      "knows": {
+       "exact": "7/3000",
+       "decimal": 0.002333
+      },
+      "fails": {
+       "exact": "-1049/133764",
+       "decimal": -0.007842
+      }
+     },
+     "ahead_of": {
+      "pair": 3,
+      "climbs": 9,
+      "checks": 6,
+      "hears all": 2
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "-442/9",
+       "decimal": -49.111111
+      },
+      "climbs": {
+       "exact": "3299/9",
+       "decimal": 366.555556
+      },
+      "checks": {
+       "exact": "4/9",
+       "decimal": 0.444444
+      },
+      "hears all": {
+       "exact": "-2926/9",
+       "decimal": -325.111111
+      }
+     },
+     "questions": {
+      "exact": "10948/9",
+      "decimal": 1216.444444
+     },
+     "a_question": {
+      "pair": {
+       "exact": "-13/322",
+       "decimal": -0.040373
+      },
+      "climbs": {
+       "exact": "3299/10948",
+       "decimal": 0.301334
+      }
+     }
+    },
+    "gap": {
+     "knows": {
+      "exact": "2/9",
+      "decimal": 0.222222
+     },
+     "fails": {
+      "exact": "37/90",
+      "decimal": 0.411111
+     }
+    }
+   },
+   "at_other_lines": {
+    "3/40": {
+     "marked": {
+      "lists": 23,
+      "ahead": {
+       "knows": 15,
+       "fails": 12
+      },
+      "lead": {
+       "knows": {
+        "exact": "7/500",
+        "decimal": 0.014
+       },
+       "fails": {
+        "exact": "7/2700",
+        "decimal": 0.002593
+       }
+      },
+      "ahead_of": {
+       "pair": 16,
+       "climbs": 21,
+       "checks": 17,
+       "hears all": 10
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "627",
+        "decimal": 627.0
+       },
+       "climbs": {
+        "exact": "2312",
+        "decimal": 2312.0
+       },
+       "checks": {
+        "exact": "5675/9",
+        "decimal": 630.555556
+       },
+       "hears all": {
+        "exact": "-335/3",
+        "decimal": -111.666667
+       }
+      },
+      "questions": {
+       "exact": "10405/3",
+       "decimal": 3468.333333
+      },
+      "a_question": {
+       "pair": {
+        "exact": "1881/10405",
+        "decimal": 0.180778
+       },
+       "climbs": {
+        "exact": "6936/10405",
+        "decimal": 0.666603
+       }
+      }
+     },
+     "others": {
+      "lists": 5,
+      "ahead": {
+       "knows": 3,
+       "fails": 1
+      },
+      "lead": {
+       "knows": {
+        "exact": "7/771",
+        "decimal": 0.009079
+       },
+       "fails": {
+        "exact": "-41/6750",
+        "decimal": -0.006074
+       }
+      },
+      "ahead_of": {
+       "pair": 2,
+       "climbs": 5,
+       "checks": 4,
+       "hears all": 1
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "-10/3",
+        "decimal": -3.333333
+       },
+       "climbs": {
+        "exact": "722/3",
+        "decimal": 240.666667
+       },
+       "checks": {
+        "exact": "190/9",
+        "decimal": 21.111111
+       },
+       "hears all": {
+        "exact": "-338/3",
+        "decimal": -112.666667
+       }
+      },
+      "questions": {
+       "exact": "3725/9",
+       "decimal": 413.888889
+      },
+      "a_question": {
+       "pair": {
+        "exact": "-6/745",
+        "decimal": -0.008054
+       },
+       "climbs": {
+        "exact": "2166/3725",
+        "decimal": 0.581477
+       }
+      }
+     },
+     "gap": {
+      "knows": {
+       "exact": "6/115",
+       "decimal": 0.052174
+      },
+      "fails": {
+       "exact": "37/115",
+       "decimal": 0.321739
+      }
+     }
+    },
+    "3/20": {
+     "marked": {
+      "lists": 8,
+      "ahead": {
+       "knows": 6,
+       "fails": 5
+      },
+      "lead": {
+       "knows": {
+        "exact": "161/4500",
+        "decimal": 0.035778
+       },
+       "fails": {
+        "exact": "461/27000",
+        "decimal": 0.017074
+       }
+      },
+      "ahead_of": {
+       "pair": 8,
+       "climbs": 8,
+       "checks": 8,
+       "hears all": 5
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "4216/9",
+        "decimal": 468.444444
+       },
+       "climbs": {
+        "exact": "14122/9",
+        "decimal": 1569.111111
+       },
+       "checks": {
+        "exact": "3856/9",
+        "decimal": 428.444444
+       },
+       "hears all": {
+        "exact": "985/9",
+        "decimal": 109.444444
+       }
+      },
+      "questions": {
+       "exact": "16160/9",
+       "decimal": 1795.555556
+      },
+      "a_question": {
+       "pair": {
+        "exact": "527/2020",
+        "decimal": 0.260891
+       },
+       "climbs": {
+        "exact": "7061/8080",
+        "decimal": 0.873886
+       }
+      }
+     },
+     "others": {
+      "lists": 20,
+      "ahead": {
+       "knows": 12,
+       "fails": 8
+      },
+      "lead": {
+       "knows": {
+        "exact": "3997/484188",
+        "decimal": 0.008255
+       },
+       "fails": {
+        "exact": "-401/64125",
+        "decimal": -0.006253
+       }
+      },
+      "ahead_of": {
+       "pair": 10,
+       "climbs": 18,
+       "checks": 13,
+       "hears all": 6
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "1397/9",
+        "decimal": 155.222222
+       },
+       "climbs": {
+        "exact": "8852/9",
+        "decimal": 983.555556
+       },
+       "checks": {
+        "exact": "2009/9",
+        "decimal": 223.222222
+       },
+       "hears all": {
+        "exact": "-3004/9",
+        "decimal": -333.777778
+       }
+      },
+      "questions": {
+       "exact": "6260/3",
+       "decimal": 2086.666667
+      },
+      "a_question": {
+       "pair": {
+        "exact": "1397/18780",
+        "decimal": 0.074388
+       },
+       "climbs": {
+        "exact": "2213/4695",
+        "decimal": 0.471353
+       }
+      }
+     },
+     "gap": {
+      "knows": {
+       "exact": "3/20",
+       "decimal": 0.15
+      },
+      "fails": {
+       "exact": "9/40",
+       "decimal": 0.225
+      }
+     }
+    },
+    "1/5": {
+     "marked": {
+      "lists": 7,
+      "ahead": {
+       "knows": 5,
+       "fails": 5
+      },
+      "lead": {
+       "knows": {
+        "exact": "43/1125",
+        "decimal": 0.038222
+       },
+       "fails": {
+        "exact": "7/250",
+        "decimal": 0.028
+       }
+      },
+      "ahead_of": {
+       "pair": 7,
+       "climbs": 7,
+       "checks": 7,
+       "hears all": 4
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "449",
+        "decimal": 449.0
+       },
+       "climbs": {
+        "exact": "4510/3",
+        "decimal": 1503.333333
+       },
+       "checks": {
+        "exact": "402",
+        "decimal": 402.0
+       },
+       "hears all": {
+        "exact": "78",
+        "decimal": 78.0
+       }
+      },
+      "questions": {
+       "exact": "15607/9",
+       "decimal": 1734.111111
+      },
+      "a_question": {
+       "pair": {
+        "exact": "4041/15607",
+        "decimal": 0.258922
+       },
+       "climbs": {
+        "exact": "13530/15607",
+        "decimal": 0.866919
+       }
+      }
+     },
+     "others": {
+      "lists": 21,
+      "ahead": {
+       "knows": 13,
+       "fails": 8
+      },
+      "lead": {
+       "knows": {
+        "exact": "7/942",
+        "decimal": 0.007431
+       },
+       "fails": {
+        "exact": "-41/6750",
+        "decimal": -0.006074
+       }
+      },
+      "ahead_of": {
+       "pair": 11,
+       "climbs": 19,
+       "checks": 14,
+       "hears all": 7
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "524/3",
+        "decimal": 174.666667
+       },
+       "climbs": {
+        "exact": "3148/3",
+        "decimal": 1049.333333
+       },
+       "checks": {
+        "exact": "749/3",
+        "decimal": 249.666667
+       },
+       "hears all": {
+        "exact": "-907/3",
+        "decimal": -302.333333
+       }
+      },
+      "questions": {
+       "exact": "19333/9",
+       "decimal": 2148.111111
+      },
+      "a_question": {
+       "pair": {
+        "exact": "1572/19333",
+        "decimal": 0.081312
+       },
+       "climbs": {
+        "exact": "9444/19333",
+        "decimal": 0.488491
+       }
+      }
+     },
+     "gap": {
+      "knows": {
+       "exact": "2/21",
+       "decimal": 0.095238
+      },
+      "fails": {
+       "exact": "1/3",
+       "decimal": 0.333333
+      }
+     }
+    }
+   },
+   "in_halves_by_complaints": {
+    "middle": {
+     "exact": "37/2",
+     "decimal": 18.5
+    },
+    "fewer": {
+     "lists": 14,
+     "ahead": {
+      "knows": 7,
+      "fails": 4
+     },
+     "lead": {
+      "knows": {
+       "exact": "7/1884",
+       "decimal": 0.003715
+      },
+      "fails": {
+       "exact": "-1625/237384",
+       "decimal": -0.006845
+      }
+     },
+     "ahead_of": {
+      "pair": 7,
+      "climbs": 13,
+      "checks": 9,
+      "hears all": 4
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "29/3",
+       "decimal": 9.666667
+      },
+      "climbs": {
+       "exact": "1627/3",
+       "decimal": 542.333333
+      },
+      "checks": {
+       "exact": "448/9",
+       "decimal": 49.777778
+      },
+      "hears all": {
+       "exact": "-265",
+       "decimal": -265.0
+      }
+     },
+     "questions": {
+      "exact": "1347",
+      "decimal": 1347.0
+     },
+     "a_question": {
+      "pair": {
+       "exact": "29/4041",
+       "decimal": 0.007176
+      },
+      "climbs": {
+       "exact": "1627/4041",
+       "decimal": 0.402623
+      }
+     }
+    },
+    "as_many_or_more": {
+     "lists": 14,
+     "ahead": {
+      "knows": 11,
+      "fails": 9
+     },
+     "lead": {
+      "knows": {
+       "exact": "101/4275",
+       "decimal": 0.023626
+      },
+      "fails": {
+       "exact": "28/3375",
+       "decimal": 0.008296
+      }
+     },
+     "ahead_of": {
+      "pair": 11,
+      "climbs": 13,
+      "checks": 12,
+      "hears all": 7
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "614",
+       "decimal": 614.0
+      },
+      "climbs": {
+       "exact": "6031/3",
+       "decimal": 2010.333333
+      },
+      "checks": {
+       "exact": "5417/9",
+       "decimal": 601.888889
+      },
+      "hears all": {
+       "exact": "122/3",
+       "decimal": 40.666667
+      }
+     },
+     "questions": {
+      "exact": "22817/9",
+      "decimal": 2535.222222
+     },
+     "a_question": {
+      "pair": {
+       "exact": "5526/22817",
+       "decimal": 0.242188
+      },
+      "climbs": {
+       "exact": "18093/22817",
+       "decimal": 0.792961
+      }
+     }
+    }
+   },
+   "in_thirds": [
+    {
+     "from": {
+      "exact": "4/71",
+      "decimal": 0.056338
+     },
+     "to": {
+      "exact": "17/186",
+      "decimal": 0.091398
+     },
+     "lists": 9,
+     "ahead": {
+      "knows": 4,
+      "fails": 2
+     },
+     "lead": {
+      "knows": {
+       "exact": "0",
+       "decimal": 0.0
+      },
+      "fails": {
+       "exact": "-11/1278",
+       "decimal": -0.008607
+      }
+     },
+     "ahead_of": {
+      "pair": 3,
+      "climbs": 8,
+      "checks": 6,
+      "hears all": 2
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "-422/9",
+       "decimal": -46.888889
+      },
+      "climbs": {
+       "exact": "3151/9",
+       "decimal": 350.111111
+      },
+      "checks": {
+       "exact": "4/9",
+       "decimal": 0.444444
+      },
+      "hears all": {
+       "exact": "-2786/9",
+       "decimal": -309.555556
+      }
+     },
+     "questions": {
+      "exact": "10577/9",
+      "decimal": 1175.222222
+     },
+     "a_question": {
+      "pair": {
+       "exact": "-422/10577",
+       "decimal": -0.039898
+      },
+      "climbs": {
+       "exact": "3151/10577",
+       "decimal": 0.297911
+      }
+     }
+    },
+    {
+     "from": {
+      "exact": "5/52",
+      "decimal": 0.096154
+     },
+     "to": {
+      "exact": "36/281",
+      "decimal": 0.128114
+     },
+     "lists": 9,
+     "ahead": {
+      "knows": 6,
+      "fails": 5
+     },
+     "lead": {
+      "knows": {
+       "exact": "7/500",
+       "decimal": 0.014
+      },
+      "fails": {
+       "exact": "47/4500",
+       "decimal": 0.010444
+      }
+     },
+     "ahead_of": {
+      "pair": 6,
+      "climbs": 8,
+      "checks": 5,
+      "hears all": 3
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "1783/9",
+       "decimal": 198.111111
+      },
+      "climbs": {
+       "exact": "4915/9",
+       "decimal": 546.111111
+      },
+      "checks": {
+       "exact": "1838/9",
+       "decimal": 204.222222
+      },
+      "hears all": {
+       "exact": "-2/9",
+       "decimal": -0.222222
+      }
+     },
+     "questions": {
+      "exact": "5920/9",
+      "decimal": 657.777778
+     },
+     "a_question": {
+      "pair": {
+       "exact": "1783/5920",
+       "decimal": 0.301182
+      },
+      "climbs": {
+       "exact": "983/1184",
+       "decimal": 0.830236
+      }
+     }
+    },
+    {
+     "from": {
+      "exact": "21/158",
+      "decimal": 0.132911
+     },
+     "to": {
+      "exact": "118/221",
+      "decimal": 0.533937
+     },
+     "lists": 10,
+     "ahead": {
+      "knows": 8,
+      "fails": 6
+     },
+     "lead": {
+      "knows": {
+       "exact": "13/420",
+       "decimal": 0.030952
+      },
+      "fails": {
+       "exact": "283/27000",
+       "decimal": 0.010481
+      }
+     },
+     "ahead_of": {
+      "pair": 9,
+      "climbs": 10,
+      "checks": 10,
+      "hears all": 6
+     },
+     "earned_over": {
+      "pair": {
+       "exact": "4252/9",
+       "decimal": 472.444444
+      },
+      "climbs": {
+       "exact": "14908/9",
+       "decimal": 1656.444444
+      },
+      "checks": {
+       "exact": "447",
+       "decimal": 447.0
+      },
+      "hears all": {
+       "exact": "769/9",
+       "decimal": 85.444444
+      }
+     },
+     "questions": {
+      "exact": "18443/9",
+      "decimal": 2049.222222
+     },
+     "a_question": {
+      "pair": {
+       "exact": "4252/18443",
+       "decimal": 0.230548
+      },
+      "climbs": {
+       "exact": "14908/18443",
+       "decimal": 0.808328
+      }
+     }
+    }
+   ],
+   "order": {
+    "knows": {
+     "share": {
+      "exact": "23/36",
+      "decimal": 0.638889
+     },
+     "complaints": {
+      "exact": "41/60",
+      "decimal": 0.683333
+     },
+     "arrivals": {
+      "exact": "223/360",
+      "decimal": 0.619444
+     },
+     "files": {
+      "exact": "53/90",
+      "decimal": 0.588889
+     },
+     "lines": {
+      "exact": "169/360",
+      "decimal": 0.469444
+     }
+    },
+    "fails": {
+     "share": {
+      "exact": "28/39",
+      "decimal": 0.717949
+     },
+     "complaints": {
+      "exact": "136/195",
+      "decimal": 0.697436
+     },
+     "arrivals": {
+      "exact": "47/78",
+      "decimal": 0.602564
+     },
+     "files": {
+      "exact": "32/65",
+      "decimal": 0.492308
+     },
+     "lines": {
+      "exact": "17/39",
+      "decimal": 0.435897
+     }
+    }
+   },
+   "by_draw": [
+    {
+     "marked": {
+      "lists": 17,
+      "ahead": {
+       "knows": 12,
+       "fails": 10
+      },
+      "lead": {
+       "knows": {
+        "exact": "11/450",
+        "decimal": 0.024444
+       },
+       "fails": {
+        "exact": "47/4500",
+        "decimal": 0.010444
+       }
+      },
+      "ahead_of": {
+       "pair": 14,
+       "climbs": 16,
+       "checks": 14,
+       "hears all": 8
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "5899/9",
+        "decimal": 655.444444
+       },
+       "climbs": {
+        "exact": "19045/9",
+        "decimal": 2116.111111
+       },
+       "checks": {
+        "exact": "1885/3",
+        "decimal": 628.333333
+       },
+       "hears all": {
+        "exact": "775/9",
+        "decimal": 86.111111
+       }
+      },
+      "questions": {
+       "exact": "7805/3",
+       "decimal": 2601.666667
+      },
+      "a_question": {
+       "pair": {
+        "exact": "5899/23415",
+        "decimal": 0.251933
+       },
+       "climbs": {
+        "exact": "3809/4683",
+        "decimal": 0.813367
+       }
+      }
+     },
+     "others": {
+      "lists": 11,
+      "ahead": {
+       "knows": 6,
+       "fails": 3
+      },
+      "lead": {
+       "knows": {
+        "exact": "7/1500",
+        "decimal": 0.004667
+       },
+       "fails": {
+        "exact": "-10/1413",
+        "decimal": -0.007077
+       }
+      },
+      "ahead_of": {
+       "pair": 4,
+       "climbs": 10,
+       "checks": 7,
+       "hears all": 3
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "-286/9",
+        "decimal": -31.777778
+       },
+       "climbs": {
+        "exact": "3929/9",
+        "decimal": 436.555556
+       },
+       "checks": {
+        "exact": "70/3",
+        "decimal": 23.333333
+       },
+       "hears all": {
+        "exact": "-2794/9",
+        "decimal": -310.444444
+       }
+      },
+      "questions": {
+       "exact": "11525/9",
+       "decimal": 1280.555556
+      },
+      "a_question": {
+       "pair": {
+        "exact": "-286/11525",
+        "decimal": -0.024816
+       },
+       "climbs": {
+        "exact": "3929/11525",
+        "decimal": 0.340911
+       }
+      }
+     },
+     "gap": {
+      "knows": {
+       "exact": "30/187",
+       "decimal": 0.160428
+      },
+      "fails": {
+       "exact": "59/187",
+       "decimal": 0.315508
+      }
+     }
+    },
+    {
+     "marked": {
+      "lists": 17,
+      "ahead": {
+       "knows": 14,
+       "fails": 11
+      },
+      "lead": {
+       "knows": {
+        "exact": "1/35",
+        "decimal": 0.028571
+       },
+       "fails": {
+        "exact": "5/423",
+        "decimal": 0.01182
+       }
+      },
+      "ahead_of": {
+       "pair": 14,
+       "climbs": 17,
+       "checks": 14,
+       "hears all": 9
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "1969/3",
+        "decimal": 656.333333
+       },
+       "climbs": {
+        "exact": "2204",
+        "decimal": 2204.0
+       },
+       "checks": {
+        "exact": "5716/9",
+        "decimal": 635.111111
+       },
+       "hears all": {
+        "exact": "269/3",
+        "decimal": 89.666667
+       }
+      },
+      "questions": {
+       "exact": "23954/9",
+       "decimal": 2661.555556
+      },
+      "a_question": {
+       "pair": {
+        "exact": "5907/23954",
+        "decimal": 0.246598
+       },
+       "climbs": {
+        "exact": "342/413",
+        "decimal": 0.828087
+       }
+      }
+     },
+     "others": {
+      "lists": 11,
+      "ahead": {
+       "knows": 4,
+       "fails": 2
+      },
+      "lead": {
+       "knows": {
+        "exact": "0",
+        "decimal": 0.0
+       },
+       "fails": {
+        "exact": "-11/1278",
+        "decimal": -0.008607
+       }
+      },
+      "ahead_of": {
+       "pair": 4,
+       "climbs": 9,
+       "checks": 7,
+       "hears all": 2
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "-98/3",
+        "decimal": -32.666667
+       },
+       "climbs": {
+        "exact": "1046/3",
+        "decimal": 348.666667
+       },
+       "checks": {
+        "exact": "149/9",
+        "decimal": 16.555556
+       },
+       "hears all": {
+        "exact": "-314",
+        "decimal": -314.0
+       }
+      },
+      "questions": {
+       "exact": "3662/3",
+       "decimal": 1220.666667
+      },
+      "a_question": {
+       "pair": {
+        "exact": "-49/1831",
+        "decimal": -0.026761
+       },
+       "climbs": {
+        "exact": "523/1831",
+        "decimal": 0.285636
+       }
+      }
+     },
+     "gap": {
+      "knows": {
+       "exact": "86/187",
+       "decimal": 0.459893
+      },
+      "fails": {
+       "exact": "87/187",
+       "decimal": 0.465241
+      }
+     }
+    },
+    {
+     "marked": {
+      "lists": 16,
+      "ahead": {
+       "knows": 12,
+       "fails": 10
+      },
+      "lead": {
+       "knows": {
+        "exact": "167/6300",
+        "decimal": 0.026508
+       },
+       "fails": {
+        "exact": "4709/423000",
+        "decimal": 0.011132
+       }
+      },
+      "ahead_of": {
+       "pair": 14,
+       "climbs": 15,
+       "checks": 14,
+       "hears all": 8
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "570",
+        "decimal": 570.0
+       },
+       "climbs": {
+        "exact": "6289/3",
+        "decimal": 2096.333333
+       },
+       "checks": {
+        "exact": "4957/9",
+        "decimal": 550.777778
+       },
+       "hears all": {
+        "exact": "74",
+        "decimal": 74.0
+       }
+      },
+      "questions": {
+       "exact": "7382/3",
+       "decimal": 2460.666667
+      },
+      "a_question": {
+       "pair": {
+        "exact": "855/3691",
+        "decimal": 0.231645
+       },
+       "climbs": {
+        "exact": "6289/7382",
+        "decimal": 0.851937
+       }
+      }
+     },
+     "others": {
+      "lists": 12,
+      "ahead": {
+       "knows": 6,
+       "fails": 3
+      },
+      "lead": {
+       "knows": {
+        "exact": "7/3000",
+        "decimal": 0.002333
+       },
+       "fails": {
+        "exact": "-1049/133764",
+        "decimal": -0.007842
+       }
+      },
+      "ahead_of": {
+       "pair": 4,
+       "climbs": 11,
+       "checks": 7,
+       "hears all": 3
+      },
+      "earned_over": {
+       "pair": {
+        "exact": "161/3",
+        "decimal": 53.666667
+       },
+       "climbs": {
+        "exact": "1369/3",
+        "decimal": 456.333333
+       },
+       "checks": {
+        "exact": "908/9",
+        "decimal": 100.888889
+       },
+       "hears all": {
+        "exact": "-895/3",
+        "decimal": -298.333333
+       }
+      },
+      "questions": {
+       "exact": "12794/9",
+       "decimal": 1421.555556
+      },
+      "a_question": {
+       "pair": {
+        "exact": "483/12794",
+        "decimal": 0.037752
+       },
+       "climbs": {
+        "exact": "4107/12794",
+        "decimal": 0.32101
+       }
+      }
+     },
+     "gap": {
+      "knows": {
+       "exact": "1/4",
+       "decimal": 0.25
+      },
+      "fails": {
+       "exact": "3/8",
+       "decimal": 0.375
+      }
+     }
+    }
+   ],
+   "by_group": {}
+  },
+  "lists": [
+   {
+    "case": "AI-Hypercomputer/maxtext",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 941,
+    "lines": 22,
+    "heard": [75,78,89],
+    "lead": {
+     "knows": {
+      "exact": "131/750",
+      "decimal": 0.174667
+     },
+     "fails": {
+      "exact": "91/750",
+      "decimal": 0.121333
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "598/3",
+      "decimal": 199.333333
+     },
+     "climbs": {
+      "exact": "1664/3",
+      "decimal": 554.666667
+     },
+     "checks": {
+      "exact": "421/3",
+      "decimal": 140.333333
+     },
+     "hears all": {
+      "exact": "166/3",
+      "decimal": 55.333333
+     }
+    },
+    "questions": {
+     "exact": "380",
+     "decimal": 380.0
+    },
+    "wrong": {
+     "exact": "39/125",
+     "decimal": 0.312
+    }
+   },
+   {
+    "case": "Comfy-Org/ComfyUI_frontend",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 2161,
+    "lines": 33,
+    "heard": [26,34,21],
+    "lead": {
+     "knows": {
+      "exact": "17/300",
+      "decimal": 0.056667
+     },
+     "fails": {
+      "exact": "463/13500",
+      "decimal": 0.034296
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "937/9",
+      "decimal": 104.111111
+     },
+     "climbs": {
+      "exact": "673/9",
+      "decimal": 74.777778
+     },
+     "checks": {
+      "exact": "907/9",
+      "decimal": 100.777778
+     },
+     "hears all": {
+      "exact": "349/9",
+      "decimal": 38.777778
+     }
+    },
+    "questions": {
+     "exact": "539/3",
+     "decimal": 179.666667
+    },
+    "wrong": {
+     "exact": "13/125",
+     "decimal": 0.104
+    }
+   },
+   {
+    "case": "HDFGroup/hdf5",
+    "group": "new",
+    "arrivals": 426,
+    "files": 5009,
+    "lines": 4,
+    "heard": [4,7,6],
+    "lead": {
+     "knows": {
+      "exact": "7/192",
+      "decimal": 0.036458
+     },
+     "fails": {
+      "exact": "3/160",
+      "decimal": 0.01875
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "52/3",
+      "decimal": 17.333333
+     },
+     "climbs": {
+      "exact": "70",
+      "decimal": 70.0
+     },
+     "checks": {
+      "exact": "206/9",
+      "decimal": 22.888889
+     },
+     "hears all": {
+      "exact": "44/3",
+      "decimal": 14.666667
+     }
+    },
+    "questions": {
+     "exact": "577/9",
+     "decimal": 64.111111
+    },
+    "wrong": {
+     "exact": "6/53",
+     "decimal": 0.113208
+    }
+   },
+   {
+    "case": "LedgerHQ/ledger-live",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 13333,
+    "lines": 183,
+    "heard": [86,57,74],
+    "lead": {
+     "knows": {
+      "exact": "43/1125",
+      "decimal": 0.038222
+     },
+     "fails": {
+      "exact": "7/250",
+      "decimal": 0.028
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "42",
+      "decimal": 42.0
+     },
+     "climbs": {
+      "exact": "134/3",
+      "decimal": 44.666667
+     },
+     "checks": {
+      "exact": "170/3",
+      "decimal": 56.666667
+     },
+     "hears all": {
+      "exact": "25/3",
+      "decimal": 8.333333
+     }
+    },
+    "questions": {
+     "exact": "4864/9",
+     "decimal": 540.444444
+    },
+    "wrong": {
+     "exact": "37/125",
+     "decimal": 0.296
+    }
+   },
+   {
+    "case": "NethermindEth/nethermind",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 4935,
+    "lines": 41,
+    "heard": [20,22,19],
+    "lead": {
+     "knows": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "fails": {
+      "exact": "-53/4500",
+      "decimal": -0.011778
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-3",
+      "decimal": -3.0
+     },
+     "climbs": {
+      "exact": "-2/3",
+      "decimal": -0.666667
+     },
+     "checks": {
+      "exact": "32/9",
+      "decimal": 3.555556
+     },
+     "hears all": {
+      "exact": "-19",
+      "decimal": -19.0
+     }
+    },
+    "questions": {
+     "exact": "314/3",
+     "decimal": 104.666667
+    },
+    "wrong": {
+     "exact": "2/25",
+     "decimal": 0.08
+    }
+   },
+   {
+    "case": "ROCm/TheRock",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 732,
+    "lines": 3,
+    "heard": [28,28,29],
+    "lead": {
+     "knows": {
+      "exact": "11/450",
+      "decimal": 0.024444
+     },
+     "fails": {
+      "exact": "79/4500",
+      "decimal": 0.017556
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "121/3",
+      "decimal": 40.333333
+     },
+     "climbs": {
+      "exact": "295/3",
+      "decimal": 98.333333
+     },
+     "checks": {
+      "exact": "133/3",
+      "decimal": 44.333333
+     },
+     "hears all": {
+      "exact": "20",
+      "decimal": 20.0
+     }
+    },
+    "questions": {
+     "exact": "595/9",
+     "decimal": 66.111111
+    },
+    "wrong": {
+     "exact": "14/125",
+     "decimal": 0.112
+    }
+   },
+   {
+    "case": "Xilinx/mlir-aie",
+    "group": "new",
+    "arrivals": 1127,
+    "files": 3642,
+    "lines": 28,
+    "heard": [19,18,18],
+    "lead": {
+     "knows": {
+      "exact": "1/27",
+      "decimal": 0.037037
+     },
+     "fails": {
+      "exact": "5/423",
+      "decimal": 0.01182
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "10",
+      "decimal": 10.0
+     },
+     "climbs": {
+      "exact": "248",
+      "decimal": 248.0
+     },
+     "checks": {
+      "exact": "-43/9",
+      "decimal": -4.777778
+     },
+     "hears all": {
+      "exact": "-118/3",
+      "decimal": -39.333333
+     }
+    },
+    "questions": {
+     "exact": "487/3",
+     "decimal": 162.333333
+    },
+    "wrong": {
+     "exact": "36/281",
+     "decimal": 0.128114
+    }
+   },
+   {
+    "case": "autowarefoundation/autoware_universe",
+    "group": "new",
+    "arrivals": 1491,
+    "files": 5902,
+    "lines": 252,
+    "heard": [17,17,17],
+    "lead": {
+     "knows": {
+      "exact": "-2/3357",
+      "decimal": -0.000596
+     },
+     "fails": {
+      "exact": "-10/1119",
+      "decimal": -0.008937
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-10",
+      "decimal": -10.0
+     },
+     "climbs": {
+      "exact": "269/3",
+      "decimal": 89.666667
+     },
+     "checks": {
+      "exact": "-37/9",
+      "decimal": -4.111111
+     },
+     "hears all": {
+      "exact": "-58",
+      "decimal": -58.0
+     }
+    },
+    "questions": {
+     "exact": "2008/9",
+     "decimal": 223.111111
+    },
+    "wrong": {
+     "exact": "17/186",
+     "decimal": 0.091398
+    }
+   },
+   {
+    "case": "catppuccin/userstyles",
+    "group": "new",
+    "arrivals": 258,
+    "files": 364,
+    "lines": 123,
+    "heard": [9,9,9],
+    "lead": {
+     "knows": {
+      "exact": "-4/291",
+      "decimal": -0.013746
+     },
+     "fails": {
+      "exact": "-2/97",
+      "decimal": -0.020619
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "1",
+      "decimal": 1.0
+     },
+     "climbs": {
+      "exact": "22/3",
+      "decimal": 7.333333
+     },
+     "checks": {
+      "exact": "4/3",
+      "decimal": 1.333333
+     },
+     "hears all": {
+      "exact": "-2",
+      "decimal": -2.0
+     }
+    },
+    "questions": {
+     "exact": "103/9",
+     "decimal": 11.444444
+    },
+    "wrong": {
+     "exact": "9/32",
+     "decimal": 0.28125
+    }
+   },
+   {
+    "case": "celestiaorg/celestia-node",
+    "group": "new",
+    "arrivals": 428,
+    "files": 567,
+    "lines": 2,
+    "heard": [12,14,15],
+    "lead": {
+     "knows": {
+      "exact": "76/963",
+      "decimal": 0.07892
+     },
+     "fails": {
+      "exact": "11/321",
+      "decimal": 0.034268
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "122/3",
+      "decimal": 40.666667
+     },
+     "climbs": {
+      "exact": "94",
+      "decimal": 94.0
+     },
+     "checks": {
+      "exact": "98/3",
+      "decimal": 32.666667
+     },
+     "hears all": {
+      "exact": "71/3",
+      "decimal": 23.666667
+     }
+    },
+    "questions": {
+     "exact": "331/9",
+     "decimal": 36.777778
+    },
+    "wrong": {
+     "exact": "28/107",
+     "decimal": 0.261682
+    }
+   },
+   {
+    "case": "cozystack/cozystack",
+    "group": "new",
+    "arrivals": 1770,
+    "files": 2730,
+    "lines": 1,
+    "heard": [118,108,124],
+    "lead": {
+     "knows": {
+      "exact": "493/3984",
+      "decimal": 0.123745
+     },
+     "fails": {
+      "exact": "41/498",
+      "decimal": 0.082329
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "370/3",
+      "decimal": 123.333333
+     },
+     "climbs": {
+      "exact": "508",
+      "decimal": 508.0
+     },
+     "checks": {
+      "exact": "926/9",
+      "decimal": 102.888889
+     },
+     "hears all": {
+      "exact": "25",
+      "decimal": 25.0
+     }
+    },
+    "questions": {
+     "exact": "3601/9",
+     "decimal": 400.111111
+    },
+    "wrong": {
+     "exact": "118/221",
+     "decimal": 0.533937
+    }
+   },
+   {
+    "case": "dfinity/ic",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 6542,
+    "lines": 276,
+    "heard": [18,21,20],
+    "lead": {
+     "knows": {
+      "exact": "-131/4500",
+      "decimal": -0.029111
+     },
+     "fails": {
+      "exact": "-523/13500",
+      "decimal": -0.038741
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-523/9",
+      "decimal": -58.111111
+     },
+     "climbs": {
+      "exact": "80/9",
+      "decimal": 8.888889
+     },
+     "checks": {
+      "exact": "-470/9",
+      "decimal": -52.222222
+     },
+     "hears all": {
+      "exact": "-1084/9",
+      "decimal": -120.444444
+     }
+    },
+    "questions": {
+     "exact": "3485/9",
+     "decimal": 387.222222
+    },
+    "wrong": {
+     "exact": "2/25",
+     "decimal": 0.08
+    }
+   },
+   {
+    "case": "finos/architecture-as-code",
+    "group": "new",
+    "arrivals": 1382,
+    "files": 1536,
+    "lines": 12,
+    "heard": [14,10,12],
+    "lead": {
+     "knows": {
+      "exact": "-26/3111",
+      "decimal": -0.008357
+     },
+     "fails": {
+      "exact": "-127/9333",
+      "decimal": -0.013608
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-127/9",
+      "decimal": -14.111111
+     },
+     "climbs": {
+      "exact": "860/9",
+      "decimal": 95.555556
+     },
+     "checks": {
+      "exact": "-12",
+      "decimal": -12.0
+     },
+     "hears all": {
+      "exact": "-244/9",
+      "decimal": -27.111111
+     }
+    },
+    "questions": {
+     "exact": "653/9",
+     "decimal": 72.555556
+    },
+    "wrong": {
+     "exact": "8/115",
+     "decimal": 0.069565
+    }
+   },
+   {
+    "case": "flagos-ai/FlagGems",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 993,
+    "lines": 8,
+    "heard": [55,58,50],
+    "lead": {
+     "knows": {
+      "exact": "-341/4500",
+      "decimal": -0.075778
+     },
+     "fails": {
+      "exact": "-449/13500",
+      "decimal": -0.033259
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "172/9",
+      "decimal": 19.111111
+     },
+     "climbs": {
+      "exact": "814/9",
+      "decimal": 90.444444
+     },
+     "checks": {
+      "exact": "27",
+      "decimal": 27.0
+     },
+     "hears all": {
+      "exact": "-116/9",
+      "decimal": -12.888889
+     }
+    },
+    "questions": {
+     "exact": "488/3",
+     "decimal": 162.666667
+    },
+    "wrong": {
+     "exact": "11/50",
+     "decimal": 0.22
+    }
+   },
+   {
+    "case": "freriadoc/Avalon",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 2092,
+    "lines": 105,
+    "heard": [32,33,28],
+    "lead": {
+     "knows": {
+      "exact": "7/500",
+      "decimal": 0.014
+     },
+     "fails": {
+      "exact": "47/4500",
+      "decimal": 0.010444
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "47/3",
+      "decimal": 15.666667
+     },
+     "climbs": {
+      "exact": "25",
+      "decimal": 25.0
+     },
+     "checks": {
+      "exact": "227/9",
+      "decimal": 25.222222
+     },
+     "hears all": {
+      "exact": "-7/3",
+      "decimal": -2.333333
+     }
+    },
+    "questions": {
+     "exact": "661/9",
+     "decimal": 73.444444
+    },
+    "wrong": {
+     "exact": "16/125",
+     "decimal": 0.128
+    }
+   },
+   {
+    "case": "lf-edge/eve",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 35631,
+    "lines": 67,
+    "heard": [16,11,15],
+    "lead": {
+     "knows": {
+      "exact": "49/4500",
+      "decimal": 0.010889
+     },
+     "fails": {
+      "exact": "-41/6750",
+      "decimal": -0.006074
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-82/9",
+      "decimal": -9.111111
+     },
+     "climbs": {
+      "exact": "353/9",
+      "decimal": 39.222222
+     },
+     "checks": {
+      "exact": "32/9",
+      "decimal": 3.555556
+     },
+     "hears all": {
+      "exact": "-565/9",
+      "decimal": -62.777778
+     }
+    },
+    "questions": {
+     "exact": "1682/9",
+     "decimal": 186.888889
+    },
+    "wrong": {
+     "exact": "3/50",
+     "decimal": 0.06
+    }
+   },
+   {
+    "case": "matrix-org/matrix-js-sdk",
+    "group": "new",
+    "arrivals": 568,
+    "files": 466,
+    "lines": 16,
+    "heard": [5,4,3],
+    "lead": {
+     "knows": {
+      "exact": "-1/142",
+      "decimal": -0.007042
+     },
+     "fails": {
+      "exact": "-11/1278",
+      "decimal": -0.008607
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "38/3",
+      "decimal": 12.666667
+     },
+     "climbs": {
+      "exact": "28/3",
+      "decimal": 9.333333
+     },
+     "checks": {
+      "exact": "44/3",
+      "decimal": 14.666667
+     },
+     "hears all": {
+      "exact": "34/3",
+      "decimal": 11.333333
+     }
+    },
+    "questions": {
+     "exact": "17/3",
+     "decimal": 5.666667
+    },
+    "wrong": {
+     "exact": "4/71",
+     "decimal": 0.056338
+    }
+   },
+   {
+    "case": "matrixorigin/matrixone",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 5369,
+    "lines": 153,
+    "heard": [64,37,69],
+    "lead": {
+     "knows": {
+      "exact": "1/30",
+      "decimal": 0.033333
+     },
+     "fails": {
+      "exact": "83/13500",
+      "decimal": 0.006148
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "212/9",
+      "decimal": 23.555556
+     },
+     "climbs": {
+      "exact": "1838/9",
+      "decimal": 204.222222
+     },
+     "checks": {
+      "exact": "370/9",
+      "decimal": 41.111111
+     },
+     "hears all": {
+      "exact": "-175/9",
+      "decimal": -19.444444
+     }
+    },
+    "questions": {
+     "exact": "608/3",
+     "decimal": 202.666667
+    },
+    "wrong": {
+     "exact": "32/125",
+     "decimal": 0.256
+    }
+   },
+   {
+    "case": "omegat-org/omegat",
+    "group": "new",
+    "arrivals": 447,
+    "files": 3215,
+    "lines": 13,
+    "heard": [7,4,9],
+    "lead": {
+     "knows": {
+      "exact": "-5/504",
+      "decimal": -0.009921
+     },
+     "fails": {
+      "exact": "-11/1008",
+      "decimal": -0.010913
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "46/3",
+      "decimal": 15.333333
+     },
+     "climbs": {
+      "exact": "-11/3",
+      "decimal": -3.666667
+     },
+     "checks": {
+      "exact": "149/9",
+      "decimal": 16.555556
+     },
+     "hears all": {
+      "exact": "-5/3",
+      "decimal": -1.666667
+     }
+    },
+    "questions": {
+     "exact": "370/9",
+     "decimal": 41.111111
+    },
+    "wrong": {
+     "exact": "14/111",
+     "decimal": 0.126126
+    }
+   },
+   {
+    "case": "openeverest/openeverest",
+    "group": "new",
+    "arrivals": 982,
+    "files": 1289,
+    "lines": 2,
+    "heard": [28,15,6],
+    "lead": {
+     "knows": {
+      "exact": "-49/2211",
+      "decimal": -0.022162
+     },
+     "fails": {
+      "exact": "-16/737",
+      "decimal": -0.02171
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-4/3",
+      "decimal": -1.333333
+     },
+     "climbs": {
+      "exact": "15",
+      "decimal": 15.0
+     },
+     "checks": {
+      "exact": "-1/3",
+      "decimal": -0.333333
+     },
+     "hears all": {
+      "exact": "-12",
+      "decimal": -12.0
+     }
+    },
+    "questions": {
+     "exact": "229/9",
+     "decimal": 25.444444
+    },
+    "wrong": {
+     "exact": "6/49",
+     "decimal": 0.122449
+    }
+   },
+   {
+    "case": "radius-project/radius",
+    "group": "new",
+    "arrivals": 1370,
+    "files": 3163,
+    "lines": 10,
+    "heard": [14,10,4],
+    "lead": {
+     "knows": {
+      "exact": "7/771",
+      "decimal": 0.009079
+     },
+     "fails": {
+      "exact": "-5/2313",
+      "decimal": -0.002162
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-20/9",
+      "decimal": -2.222222
+     },
+     "climbs": {
+      "exact": "244/9",
+      "decimal": 27.111111
+     },
+     "checks": {
+      "exact": "8/3",
+      "decimal": 2.666667
+     },
+     "hears all": {
+      "exact": "-80/9",
+      "decimal": -8.888889
+     }
+    },
+    "questions": {
+     "exact": "142/3",
+     "decimal": 47.333333
+    },
+    "wrong": {
+     "exact": "10/171",
+     "decimal": 0.05848
+    }
+   },
+   {
+    "case": "smithy-lang/smithy-rs",
+    "group": "new",
+    "arrivals": 418,
+    "files": 3278,
+    "lines": 33,
+    "heard": [4,6,5],
+    "lead": {
+     "knows": {
+      "exact": "7/942",
+      "decimal": 0.007431
+     },
+     "fails": {
+      "exact": "-10/1413",
+      "decimal": -0.007077
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-20/9",
+      "decimal": -2.222222
+     },
+     "climbs": {
+      "exact": "148/9",
+      "decimal": 16.444444
+     },
+     "checks": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "hears all": {
+      "exact": "-140/9",
+      "decimal": -15.555556
+     }
+    },
+    "questions": {
+     "exact": "371/9",
+     "decimal": 41.222222
+    },
+    "wrong": {
+     "exact": "5/52",
+     "decimal": 0.096154
+    }
+   },
+   {
+    "case": "thunder-id/thunderid",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 1726,
+    "lines": 32,
+    "heard": [41,37,43],
+    "lead": {
+     "knows": {
+      "exact": "1/500",
+      "decimal": 0.002
+     },
+     "fails": {
+      "exact": "-17/13500",
+      "decimal": -0.001259
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "175/9",
+      "decimal": 19.444444
+     },
+     "climbs": {
+      "exact": "592/9",
+      "decimal": 65.777778
+     },
+     "checks": {
+      "exact": "238/9",
+      "decimal": 26.444444
+     },
+     "hears all": {
+      "exact": "283/9",
+      "decimal": 31.444444
+     }
+    },
+    "questions": {
+     "exact": "553/9",
+     "decimal": 61.444444
+    },
+    "wrong": {
+     "exact": "41/250",
+     "decimal": 0.164
+    }
+   },
+   {
+    "case": "wasmCloud/wasmCloud",
+    "group": "new",
+    "arrivals": 2000,
+    "files": 638,
+    "lines": 1,
+    "heard": [23,18,19],
+    "lead": {
+     "knows": {
+      "exact": "7/1500",
+      "decimal": 0.004667
+     },
+     "fails": {
+      "exact": "7/2700",
+      "decimal": 0.002593
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "248/9",
+      "decimal": 27.555556
+     },
+     "climbs": {
+      "exact": "104/9",
+      "decimal": 11.555556
+     },
+     "checks": {
+      "exact": "289/9",
+      "decimal": 32.111111
+     },
+     "hears all": {
+      "exact": "5/9",
+      "decimal": 0.555556
+     }
+    },
+    "questions": {
+     "exact": "139/3",
+     "decimal": 46.333333
+    },
+    "wrong": {
+     "exact": "19/250",
+     "decimal": 0.076
+    }
+   },
+   {
+    "case": "wormhole-foundation/wormhole",
+    "group": "new",
+    "arrivals": 280,
+    "files": 3192,
+    "lines": 63,
+    "heard": [5,5,5],
+    "lead": {
+     "knows": {
+      "exact": "1/35",
+      "decimal": 0.028571
+     },
+     "fails": {
+      "exact": "2/135",
+      "decimal": 0.014815
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "91/9",
+      "decimal": 10.111111
+     },
+     "climbs": {
+      "exact": "151/9",
+      "decimal": 16.777778
+     },
+     "checks": {
+      "exact": "12",
+      "decimal": 12.0
+     },
+     "hears all": {
+      "exact": "88/9",
+      "decimal": 9.777778
+     }
+    },
+    "questions": {
+     "exact": "1114/9",
+     "decimal": 123.777778
+    },
+    "wrong": {
+     "exact": "1/7",
+     "decimal": 0.142857
+    }
+   },
+   {
+    "case": "wundergraph/cosmo",
+    "group": "new",
+    "arrivals": 1095,
+    "files": 2939,
+    "lines": 24,
+    "heard": [9,8,9],
+    "lead": {
+     "knows": {
+      "exact": "3/137",
+      "decimal": 0.021898
+     },
+     "fails": {
+      "exact": "85/7398",
+      "decimal": 0.01149
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "85/9",
+      "decimal": 9.444444
+     },
+     "climbs": {
+      "exact": "625/9",
+      "decimal": 69.444444
+     },
+     "checks": {
+      "exact": "110/9",
+      "decimal": 12.222222
+     },
+     "hears all": {
+      "exact": "-227/9",
+      "decimal": -25.222222
+     }
+    },
+    "questions": {
+     "exact": "913/9",
+     "decimal": 101.444444
+    },
+    "wrong": {
+     "exact": "6/91",
+     "decimal": 0.065934
+    }
+   },
+   {
+    "case": "yt-project/yt",
+    "group": "new",
+    "arrivals": 223,
+    "files": 1245,
+    "lines": 8,
+    "heard": [3,1,3],
+    "lead": {
+     "knows": {
+      "exact": "0",
+      "decimal": 0.0
+     },
+     "fails": {
+      "exact": "-5/756",
+      "decimal": -0.006614
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-10/9",
+      "decimal": -1.111111
+     },
+     "climbs": {
+      "exact": "20/9",
+      "decimal": 2.222222
+     },
+     "checks": {
+      "exact": "-4/9",
+      "decimal": -0.444444
+     },
+     "hears all": {
+      "exact": "-25/9",
+      "decimal": -2.777778
+     }
+    },
+    "questions": {
+     "exact": "13/3",
+     "decimal": 4.333333
+    },
+    "wrong": {
+     "exact": "6/55",
+     "decimal": 0.109091
+    }
+   },
+   {
+    "case": "zama-ai/tfhe-rs",
+    "group": "new",
+    "arrivals": 1266,
+    "files": 2595,
+    "lines": 18,
+    "heard": [21,18,25],
+    "lead": {
+     "knows": {
+      "exact": "13/570",
+      "decimal": 0.022807
+     },
+     "fails": {
+      "exact": "-11/1710",
+      "decimal": -0.006433
+     }
+    },
+    "over": {
+     "pair": {
+      "exact": "-55/9",
+      "decimal": -6.111111
+     },
+     "climbs": {
+      "exact": "635/9",
+      "decimal": 70.555556
+     },
+     "checks": {
+      "exact": "59/9",
+      "decimal": 6.555556
+     },
+     "hears all": {
+      "exact": "-304/9",
+      "decimal": -33.777778
+     }
+    },
+    "questions": {
+     "exact": "1169/9",
+     "decimal": 129.888889
+    },
+    "wrong": {
+     "exact": "21/158",
+     "decimal": 0.132911
+    }
+   }
+  ]
+ }
+}
