@@ -1456,6 +1456,14 @@ third recovers 61% of what full supervision buys, on corpus test.
 > that they do not know where they would have been wrong, it is above on 18 again, and if they guess
 > where they do not know, on 8. Alone, being wrong at one file in ten leaves it on 13. No signed row
 > moves (the same record, *Which of the reviewer's two failures costs the lead*).
+>
+> **[NOTE 2027-01-02, later still] And how much a list complains in its first quarter does not say
+> whether asking will pay there.** On the 28 lists it had seemed to: with somebody who fails, the program
+> is above every free rule on 9 of the 14 that complained most and on 4 of the others. Read POST-RUN and
+> free on the 69 lists of the rehearsal, with nine clauses written on the 28, it is above on 19 of the 33
+> that complain more and on 19 of the other 36. Seven of the nine clauses fail, the bet among them. Of
+> the two that hold, one rests on two lists. No signed row moves (the same record, *Whether the first
+> quarter's complaints say where asking pays*).
 
 ---
 

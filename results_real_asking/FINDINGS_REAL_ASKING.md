@@ -413,7 +413,9 @@ Two cuts at the median, chosen after the verdicts:
 
 - **The questions pay where the list moves most, and where there is most to earn.** The first of the two
   can be known beforehand, from the first quarter. It is a lead and no more: it was looked for once the
-  rows were known, and the halves have 14 lists each.
+  rows were known, and the halves have 14 lists each. **[NOTE 2027-01-02, later]** Read since on the 69 lists
+  of the rehearsal, POST-RUN, the first of the two is not there: how much a list complains does not say whether
+  asking will pay (*Whether the first quarter's complaints say where asking pays*).
 
 ### The rehearsal, beside it
 
@@ -525,6 +527,8 @@ record.
 9. **People whose mistakes go together.** Each failure here is drawn apart. Somebody who remembers an old
    list is wrong at many files for one reason, and where the questions fall.
 10. **How to tell beforehand where asking pays.** The first quarter seems to say something of it.
+    **[NOTE 2027-01-02, later]** Read below, POST-RUN, on the 69 lists of the rehearsal. How many complaints it
+    brings does not say it.
 11. **Whether the list in force was right.** Lists lag, and a program is right here when it agrees with the
     list of that day.
 12. **Whether two people would write these programs alike.** The two versions share no code, and one hand
@@ -668,6 +672,127 @@ medians over the lists, and the fifth and the sixth are of a run over them all:
 4. **Whether other lists would say the same.** The rows had been read on these, and the clauses were
    written on lists that several plans have spent.
 
+## Whether the first quarter's complaints say where asking pays — POST-RUN
+
+**Opened at Sergi's word on 2027-01-02, after the verdicts.** *The rows on other lists* cuts the 28 in halves
+by how many complaints their first quarter brought. Asked of somebody who fails, the program was above every
+free rule on 9 of the 14 that complained most, and on 4 of the others. If that is so on other lists, a
+deployment can tell beforehand where to ask. The 69 lists of the rehearsal had been played with the same
+programs, and nobody had cut them. This cuts them. It plays nothing, asks no model and spends nothing. It
+moves no signed row and is no calibration event.
+
+**They do not say it. The cut is not there on the 69 lists.** A list is marked where its complaints put a
+tenth of its first quarter or more on the wrong owner:
+- **Asking pays on 19 of the 33 marked lists and on 19 of the 36 others.** On the 28 it had been 11 of 18 and
+  2 of 10.
+- **The share of wrong files puts a list where asking pays above one where it does not in 0.518 of the
+  pairs**, and one half is chance. On the 28 it had been 0.718.
+- **Seven of the nine clauses fail, the bet among them.** All nine had held on the lists where the cut had
+  been seen.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_asking.early`, on 2027-01-02, from `93e945f` with its
+code clean. It takes seconds.
+- **`93e945f` carries the reading and its expectation**, committed before any clause had been read on the 69.
+  `850e3e1` carries the record, as it came out.
+- **The development set is the 28 lists of the rows**, the other way round from the reading above, because the
+  cut had been seen on them. The clauses read the 69. The expectation says what of those had been seen: that
+  asking pays on 38 with somebody who fails and on 52 with somebody who knows, and some figure of what asking
+  was worth on 37 of them, by name. Nobody had set their complaints beside it.
+- **The record is [`early.json`](early.json).** Its two gates passed:
+  - what `climbs` decided in each first quarter and the channel's seed give back the complaints of
+    [`population.json`](population.json), in the three draws of the 97 lists;
+  - `AK-a` and `AK-d` come back as [`score.json`](score.json) has them, list by list on the 28 and in all on
+    the 69.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
+  `df3bd6bc62fcd63a`.
+- **The nine clauses were counted again** by a script that shares no code with the reading, on the 28 and on the
+  69, and every figure of theirs is the same. It is not committed.
+- **It needs no history.** Everything comes from [`runs.json.gz`](runs.json.gz).
+
+### How it is read
+
+- **The signal** is the complaints `climbs` heard in the first quarter, doubled because the channel speaks for
+  half of the wrong ones, over the arrivals of that quarter. It is the median of the three draws. `asks` takes
+  over after that quarter, so nothing it does is in the signal.
+- **Asking pays** on a list where, with the reviewer who fails, the program decides more right than each of the
+  nine free rules. That is `AK-d`'s unit, and a list's lead is how much more.
+- **What it earns** is counted over `pair`, a rule that can be chosen beforehand, in arrivals of a run over all
+  the lists of a side.
+
+### The clauses
+
+| clause | what it says | line | the 28 lists | the 69 lists | |
+|---|---|---|---|---|---|
+| `P1` | the share puts a list where asking pays above one where it does not | 3/5 of the pairs | 0.718 | 0.518 | fails |
+| `P2` | asking pays more often on the marked lists (**the bet**) | by 1/5 | 11 of 18, 2 of 10 | 19 of 33, 19 of 36 | fails |
+| `P3` | the typical marked list has a lead | 0.005 | 0.0111 | 0.0018 | fails |
+| `P4` | the typical one of the others has none | 0 | −0.0078 | +0.0008 | fails |
+| `P5` | a question is worth twice as much on the marked lists, or more, in arrivals | twice | 0.25 and −0.04 | 0.25 and 0.07 | holds |
+| `P6` | asking there alone keeps what asking earns, and asks less | 9/10 for 3/4 | 1.08 for 0.69 | 0.85 for 0.62 | fails |
+| `P7` | it says so too where the reviewer always knows | by 1/10 | 13 of 18, 5 of 10 | 24 of 33, 28 of 36 | fails |
+| `P8` | no size of a list puts them in order as well | lower | 0.603, 0.492, 0.436 | 0.495, 0.455, 0.426 | holds |
+| `P9` | any one of the three draws is enough | by 1/10 | 0.32, 0.47, 0.38 | 0.07, −0.04, −0.02 | fails |
+
+**No clause turns on one list, and the two that hold say little.**
+- **`P8` holds because nothing puts the lists in order**, the share included.
+- **`P5` hangs on two lists.** Without `freeCodeCamp/freeCodeCamp` and `airbytehq/airbyte` a question on the
+  marked lists is worth 0.135 arrivals, which is no longer twice what it is on the others (read after the
+  clauses).
+
+### Cut in other ways
+
+Lists where asking somebody who fails pays, among the 69 and among the 28:
+
+| the cut | the 69: on the side that complains more | on the other | the 28: more | other |
+|---|---|---|---|---|
+| a tenth wrong or more, as above | 19 of 33 | 19 of 36 | 11 of 18 | 2 of 10 |
+| in halves by the count of complaints, as the record cut them | 21 of 36 | 17 of 33 | 9 of 14 | 4 of 14 |
+| 3/40 wrong or more | 24 of 46 | 14 of 23 | 12 of 23 | 1 of 5 |
+| 3/20 | 12 of 21 | 26 of 48 | 5 of 8 | 8 of 20 |
+| 1/5 | 10 of 14 | 28 of 55 | 5 of 7 | 8 of 21 |
+
+- **In thirds of the 69, from the quietest to the one that complains most, it pays on 14, 10 and 14 of 23.**
+- **On the 37 lists that had not set the program's numbers it pays on 11 of the 19 marked and on 7 of the other
+  18**, just short of the bet's line. On the 32 that had, on 8 of 14 and on 12 of 18. With whoever always
+  knows neither part has the cut.
+- **Neither the repeated repositories nor the short years hide it** (read after the clauses). The 69 are years of
+  62 repositories. With one year of each it pays on 18 of 31 and on 17 of 31, and on the 47 lists with the full
+  2,000 arrivals on 12 of 23 and on 13 of 24.
+- **From a fifth wrong on, it pays more often in both sets.** No clause reads that line. Lot alone would give as
+  many on the 69 about one time in seven. To take it up now would be to look for a cut once more with the
+  results in view.
+
+### Why the 28 had said so
+
+- **The cut was one of six the drafter tried once the rows were known.** Lot alone puts 9 or more of the 13
+  lists where asking pays in one half about one time in sixteen, and there had been six tries. Then the line
+  and the signal were chosen on the same lists, among three and two. The module's header counts five cuts: it
+  leaves out one by the share itself.
+- **On the lists that complain less there were only ten**, and asking paid on two. On the 69 there are 36, and it
+  pays on more than half.
+- **What asking earns does sit in lists that change a lot, and in few of them.** Over `pair` it earns 2,047
+  arrivals a run on the 69 lists. Three bring half of them, `freeCodeCamp/freeCodeCamp`, `airbytehq/airbyte`
+  and `OWASP/CheatSheetSeries`, and all three are marked. On the second it is still below the best free rule.
+
+### What it says for a plan
+
+- **Do not choose the lists of this program by how much they complain.** Nothing read here says beforehand
+  where it will pay.
+- **Read a cut that was looked for afterwards on lists already played, before anything rests on it.** This took
+  seconds and no new run.
+- **What a program earns in all can be a few lists'.** A plan that bands a total should band the typical list
+  beside it.
+
+### What the reading does not settle
+
+1. **A small difference.** If asking paid on a fifth more of the marked lists, sets of this size would show
+   as little as this, or less, about one time in ten.
+2. **Another signal.** Only how many complaints there were is read here, and not what they said.
+3. **Whether trying it would do what telling does not.** A deployment could play both for a while and keep the one
+   that its complaints favour. The histories allow it.
+4. **Whether other lists would say the same.** The 69 are spent, and the program's numbers were chosen on 32 of
+   them.
+
 ---
 
 ## Files
@@ -678,16 +803,18 @@ medians over the lists, and the fifth and the sixth are of a run over them all:
 | [`runs.json.gz`](runs.json.gz) | the 97 lists as numbers, the 28 and the 69, and for every run which arrivals it decided right, how many complaints and replies it had and what came of them. No path and no owner |
 | [`score.json`](score.json) | the checks, the six verdicts, the readings of `AK-g`, and what each list brings to each row |
 | [`failures.json`](failures.json) | the POST-RUN reading of the reviewer's two failures: its gates, its eleven clauses, and what each of thirteen reviewers leaves on the 28 lists and on the 69 |
+| [`early.json`](early.json) | the POST-RUN reading of the first quarter's complaints: its gates, its nine clauses, the other cuts, and what each of the 97 lists brings |
 | `FINDINGS_REAL_ASKING.md` | this record |
 
 The code is `real_asking/`: `plan.py`, `fetch.py`, `material.py`, `play.py`, `plain.py`, `rows.py`,
-`gates.py`, `score.py` and `failures.py`, with `tests/test_real_asking.py` and
-`tests/test_real_asking_failures.py`. **The histories are not here**: the lists, the
-paths and the names are other people's. `real_asking/fetch.py` takes each of the new ones again by its
-commits, for as long as its repository stands. **The rows reproduce without them**, from `runs.json.gz`.
-The readings marked as read after the verdicts were counted from that file by a script that is not
-committed.
+`gates.py`, `score.py`, `failures.py` and `early.py`, with `tests/test_real_asking.py`,
+`tests/test_real_asking_failures.py` and `tests/test_real_asking_early.py`. **The histories are not here**:
+the lists, the paths and the names are other people's. `real_asking/fetch.py` takes each of the new ones
+again by its commits, for as long as its repository stands. **The rows reproduce without them**, from
+`runs.json.gz`. The readings marked as read after the verdicts were counted from that file by a script that
+is not committed.
 
     python3 -m real_asking.score --dry-run          # AK-g1..AK-g3; must pass first
     PYTHONHASHSEED=0 python3 -m real_asking.score   # the stage: AK-a to AK-f, the readings of AK-g
     PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN: which of the reviewer's two failures costs the lead
+    PYTHONHASHSEED=0 python3 -m real_asking.early     # POST-RUN: whether the first quarter's complaints say where asking pays

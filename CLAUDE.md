@@ -4076,6 +4076,7 @@ The first command is blocking and writes nothing:
     python3 -m real_asking.score --dry-run          # AK-g1..AK-g4; must pass first
     PYTHONHASHSEED=0 python3 -m real_asking.score   # AK-a to AK-f, the readings of AK-g
     PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN: which of the reviewer's two failures costs the lead
+    PYTHONHASHSEED=0 python3 -m real_asking.early     # POST-RUN: whether the first quarter's complaints say where asking pays
 
 **Asking whoever complained beats every free rule on most lists where that person always knows** (`AK-a`
 holds), **and the same replies are worth less spent on hearing of more errors** (`AK-b` and `AK-e` hold). So
@@ -4104,6 +4105,11 @@ itself on most lists.** Both at once do. Somebody who says that they do not know
 wrong gives the lead back, and somebody who has to guess takes it away. A plan that asks a reviewer more
 should let them say that they do not know, and find out first how often they are wrong. **And play each
 failure alone beside the two together**: a row whose reviewer has both cannot say which one lost it.
+
+**Read POST-RUN, how much a list complains in its first quarter does not say whether asking will pay there.**
+On the lists of the rows it had seemed to, and on those of the rehearsal it did not. A plan that plays that
+program should not choose its lists by their complaints. **And read a cut that was looked for afterwards on lists
+already played before a plan rests on it**: this one took seconds, and undid a lead.
 
 **A rival matched in all is not matched list by list.** The checks had as many replies as the questions on
 about half of the lists. Say in §0 what is read there, as this plan did.
