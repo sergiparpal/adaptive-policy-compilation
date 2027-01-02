@@ -1,5 +1,34 @@
 # PLAN_REAL_ASKING — ownership lists that are moving, and a program that asks whoever complains
 
+> **[CLOSED 2027-01-02] Executed in full, with §0 signed.** Sergi filled in the signature line on
+> 2027-01-02, before any program had run past the first quarter of a new list. The stage ran from that
+> commit within the hour, launched by the agent, and the six rows were read from it.
+> - **`AK-a`, `AK-b`, `AK-c`, `AK-e` and `AK-f` hold**, `AK-c` thinly.
+> - **`AK-d` is refuted.**
+> - `AK-g` is reported.
+>
+> **The bet is lost.** It was that `AK-d` holds. §0 also expected `AK-c` to be refuted, and the other
+> four verdicts are the ones it expected.
+>
+> **The figures are owned by
+> [`results_real_asking/FINDINGS_REAL_ASKING.md`](results_real_asking/FINDINGS_REAL_ASKING.md)**, and
+> no result is to be read off this file. §0's figures are of lists that closed plans had spent, and
+> §1's of the new ones, and stand as what the drafter had seen. The scoreboard is in
+> [`STATUS.md`](STATUS.md).
+>
+> **Of *What it would change*, three outcomes apply.**
+> - **`AK-a` and `AK-b` hold**, so the program is the free control of any model on a list that is
+>   moving, reply for reply.
+> - **`AK-d` is refuted**, so asking is for people who are hardly ever wrong, and the program is no
+>   default.
+> - **`AK-c` holds**, so on the typical list asking makes up for the half of the errors that nobody
+>   reports. It is thin, and says *level*.
+>
+> **The reserve stands.** `PLAN_REAL_BIRTHS.md`'s 83 repositories were not fetched or read.
+>
+> **The text below is the plan as it was signed**, its first paragraph included, which still calls it
+> unsigned.
+
 **Status: drafted by Claude on 2027-01-01, corrected on 2027-01-02, unsigned.** Sergi asked for the
 draft, and then for the package before the signature. Under hard rule 2 of `CLAUDE.md` a model may
 draft a band and may not sign it. **Nothing is scored and no record is written until Sergi has signed
