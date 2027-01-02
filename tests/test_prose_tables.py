@@ -130,6 +130,7 @@ THREADS = {
     "OM": ("results_real_model/score.json", ("rows",)),
     "BI": ("results_real_births/score.json", ("rows",)),
     "CM": ("results_real_capable/score.json", ("rows",)),
+    "AK": ("results_real_asking/score.json", ("rows",)),
 }
 
 # Rows a thread's record keeps somewhere else. `P-c`'s record states its verdict
@@ -203,6 +204,7 @@ TABLES = {
     "results_real_model/FINDINGS_REAL_MODEL.md": ("OM",),
     "results_real_births/FINDINGS_REAL_BIRTHS.md": ("BI",),
     "results_real_capable/FINDINGS_REAL_CAPABLE.md": ("CM",),
+    "results_real_asking/FINDINGS_REAL_ASKING.md": ("AK",),
 }
 PROSE_ONLY = {"P": "results2/FINDINGS2.md", "B": "results3/FINDINGS3.md"}
 NOT_TABLES = {
@@ -221,7 +223,8 @@ COPIES = ("STATUS.md", "IDEAS.md", "README.md", "CLAUDE.md", "PAIRWISE_WRITEUP.m
 DEVELOPMENT_SET = frozenset({"Y-a", "Y-b", "Y-c", "Y-d", "V-b", "V-c", "V-d",
                              "RE-a", "RE-b", "RE-c", "RE-d", "RE-e", "RE-f", "RE-g", "RE-h",
                              "OW-a", "OW-b", "OW-c", "OW-d", "OW-e", "OW-f", "OW-g", "OW-h",
-                             "BI-a", "BI-b", "BI-c", "BI-d", "BI-e", "BI-f", "BI-g", "BI-h"})
+                             "BI-a", "BI-b", "BI-c", "BI-d", "BI-e", "BI-f", "BI-g", "BI-h",
+                             "AK-a", "AK-b", "AK-c", "AK-d", "AK-e", "AK-f"})
 
 HOLDS, REFUTED, DEAD, NONE, REPORTED = (
     "holds", "refuted", "dead zone", "not adjudicated", "reported")

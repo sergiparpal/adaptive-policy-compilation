@@ -1,6 +1,6 @@
 # Parking lot
 
-Status as of January 1, 2027. Rungs 1, 2, 3 and 4 closed; see
+Status as of January 2, 2027. Rungs 1, 2, 3 and 4 closed; see
 `results/FINDINGS.md`, `results2/FINDINGS2.md`, `results3/FINDINGS3.md` and
 `results4/FINDINGS4.md`. The optimizer audit of August 8, 2026
 (`results3/FINDINGS_AUDIT.md`)
@@ -276,6 +276,9 @@ message those models read holds the answer, **and then what it opened first**, h
 more to the reviewer is worth, **and what is left of that where the reviewer does not know, or errs,
 whether another way of asking misleads less, and what it is worth to ask how far it reaches**. The
 five items are struck in place too.
+**A program that asks whoever complained, on ownership lists that are moving, closed on January 2,
+2027**: `PLAN_REAL_ASKING.md`, seven signed rows, five held, one refuted and one reported, written up
+in `results_real_asking/`. The item it answers is struck in place, and five others carry a note.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -286,6 +289,16 @@ against, a threshold a next run would have to clear.
 
 ## No longer here
 
+- **A program that asks whoever complained.** January 2, 2027, `PLAN_REAL_ASKING.md`, zero calls. It
+  played 28 ownership lists nobody here had read, all of them moving, with up to three questions at
+  each complaint: whose another file is.
+  - **Asking somebody who always knows, it beats every free rule on most lists**, and is worth about as
+    much as hearing of every error.
+  - **Asking somebody who is wrong at one reply in ten, it does on fewer than half**, by one list. The
+    same replies are still worth more so than spent on hearing of more errors.
+  - **So it is the free control of any model there**, and no default.
+
+  What it leaves is in its own section below. `results_real_asking/`.
 - **A more capable model at those notices.** January 1, 2027, `PLAN_REAL_CAPABLE.md`, $5.31. It sent
   237 of the closed session's questions, byte for byte, to Claude Sonnet 5.5 and to the first model
   again, and played no list.
@@ -1078,6 +1091,49 @@ against, a threshold a next run would have to clear.
 
 ---
 
+## What `PLAN_REAL_ASKING.md` opens and does not resolve
+
+Closed January 2, 2027, at zero calls. It played a year of 28 ownership lists that were moving with a
+program that asks whoever complained whose other files are. Where that person always knows, it beats
+every free rule on most of them, and where they are wrong at one reply in ten, on one fewer than half.
+What that leaves:
+
+- **How often people are wrong.** It is an item of the section below, and it comes first now: the
+  verdict that was lost turns on a rate nobody has measured.
+- **Which of the two failures costs the lead.** The reviewer who fails does not know one file in four
+  and is wrong at one in ten of the rest. Only the second was varied. A reviewer who never errs and
+  does not know, and one who always answers and errs, would say it on these lists. Free, POST-RUN.
+- **Mistakes that go together.** Each failure was drawn apart. Somebody who remembers an old list is
+  wrong at many files for one reason, and mostly says no. The histories hold the old list. Free, POST-RUN.
+- **Telling beforehand where asking pays.** On the 14 lists whose first quarter brought more complaints
+  the program beats every free rule on 9, even asking somebody who fails, and on 4 of the other 14. That
+  cut was looked for once the rows were known. The 69 rehearsed lists are in the committed runs, and can
+  say whether it was there too. Free, POST-RUN, and then other lists.
+- **How to split what a reviewer will bear.** Asking and hearing of every error add up. With so many
+  replies a month to spend, how many should go to each has not been read. Free, POST-RUN.
+- **The same question to two people.** A wrong reply is the dear failure, and a second person might catch
+  it, for one reply more. What it buys depends on whether they err together. Free, and made up as well.
+- **A model in the program's place.** It would be told the same replies and have to beat this program
+  reply for reply, on other lists. It could choose the question, or read what was said. The lists that
+  are left are quieter, smaller, or the reserve. Calls, and a plan.
+
+Lessons it leaves:
+
+- **Read a bet on the part of the rehearsal that did not set the program.** §0 put `AK-d` at three chances
+  in four from all 69 lists. On the 37 where nothing had been chosen it was short by one list, §0 said so,
+  and it came out short by one list.
+- **The best of nine, chosen once the year is known, is a bar no deployment meets.** Against any one of
+  them chosen beforehand the program is ahead on most lists, in both cases. A plan that bands the best of
+  several should band one named beforehand beside it.
+- **Write a closed reading's program again before a plan rests on it.** Doing so found that the old one
+  counted files that had not come yet. No count changed, and it could have.
+- **Two rivals that cost the same in all do not cost the same on each list.** The checks had as many
+  replies as the questions on about half of the lists. §0 had said what it would read there.
+- **A median of nothing can hold.** `AK-c` asked for no less than zero and got six ten-thousandths. It
+  says *level*, and a line at zero cannot say more.
+
+---
+
 ## What `PLAN_REAL_CAPABLE.md` opens and does not resolve
 
 Closed January 1, 2027, at $5.31. It took 237 notices at which `PLAN_REAL_MODEL.md` had asked its
@@ -1104,7 +1160,7 @@ again. The two are right equally often, and mostly at the same notices. What tha
   reviewer is worth*). Two or three are enough, and one is not. With three a notice, a program that has
   learned from no list ends above every free rule on most of the lists, close to one that never
   errs. The reviewer there always knew, and never erred.
-- **A plan that asks the reviewer more.** It is the next free one, on other lists of the same kind.
+- ~~**A plan that asks the reviewer more.** It is the next free one, on other lists of the same kind.
   Its control at equal effort is an arm told of more errors, with every reply counted: on the closed
   lists one question a notice was worth less than that. Its §0 has to say how often the reviewer
   knows and errs. It needs lists that exist and are moving, so `PLAN_REAL_BIRTHS.md`'s reserve, whose
@@ -1113,7 +1169,8 @@ again. The two are right equally often, and mostly at the same notices. What tha
   may often not know, and must seldom be wrong. Its reviewers should be able to say that they do not
   know, and it should band one who errs beside one who never does.
   **[NOTE 2027-01-01, later]** Its question can be the plain one, whose the file is. The next item says why.
-  And up to three of them: one reply about how far it reaches is worth one, as the item on it says.
+  And up to three of them: one reply about how far it reaches is worth one, as the item on it says.~~
+  **Asked on January 2, 2027, by `PLAN_REAL_ASKING.md`**, on 28 other lists. *No longer here*, above.
 - ~~**A question that is not misled.** Where three questions missed an answer that was there, a reply
   had mostly been true for another reason: the second file was that owner's by another line, or had
   been taken back. Asked whether the second file changed hands with the first, the reviewer would not
@@ -1134,13 +1191,20 @@ again. The two are right equally often, and mostly at the same notices. What tha
   something, which is no work of this repository. A share could be had from the histories: how often an
   owner who changes a list has it changed back soon after. That says something of errors on the record
   and nothing of a reply. Free, and it may not settle it.
+  **[NOTE 2027-01-02]** It is now what the verdict turns on. In `PLAN_REAL_ASKING.md` the program beats
+  every free rule on 16, 13 and 7 of 28 lists as the reviewer is wrong at one reply in twenty, in ten
+  and in five.
 - **A program that doubts a yes more than a no.** Both weigh alike in the closed reading, and the yes
   was the dearer to have wrong. How much lighter it should weigh can be read on the closed lists, and
   would have to be read again on others. Free, POST-RUN.
+  **[NOTE 2027-01-02]** `PLAN_REAL_ASKING.md`'s drafter tried ten ways to weigh the two on closed lists
+  and kept one that weighs both alike. Its own lists are read now too.
 - **What to do where nobody owns the file.** One notice in ten is so on those lists, and most
   of the misleading replies fall there. What was counted right is the file alone. The one trial that kept to
   it did worse over a whole list. Whether the files around it had lost their owner too, and what an arm
   earns by saying so, can be read on the closed lists. Free, POST-RUN.
+  **[NOTE 2027-01-02]** The same on 28 other lists. The questions make the answer right less often
+  there, at one notice in twenty.
 - ~~**Asking how far it reaches.** All three questions read so far are about a file. Whoever took a part of a
   repository could say instead up to which folder, which is one reply and not three. What an answer like
   that is worth, and how often it is a folder at all, can be counted on the closed lists. Free, POST-RUN.~~
@@ -1163,6 +1227,8 @@ again. The two are right equally often, and mostly at the same notices. What tha
 - **The free pair, played whole.** The line where it can answer and its check lets it through, and
   elsewhere the widest folder. It was right more often than either model, and it was chosen on these
   lists. Being right more often is not being worth more. Free, on other lists, and a plan.
+  **[NOTE 2027-01-02]** Played whole in `PLAN_REAL_ASKING.md`, with no row of its own. It is the best free
+  rule on 12 of the 28 lists, and level with the line alone on the median one.
 - **A model above this one.** They cost four times as much, or are too new for these notices. Nothing
   here gives a reason to expect more of one, and the item on the message could.
 
@@ -1342,6 +1408,8 @@ level. What that leaves:
   **[NOTE 2026-12-31]** It has rows now on lists that start from nothing, in
   `PLAN_REAL_BIRTHS.md`, and can be left to run there. On lists that people wrote it still has
   none.
+  **[NOTE 2027-01-02]** Still none. In `PLAN_REAL_ASKING.md` it was one of the nine to beat, and it ended
+  below the climbing folder on 5 of 28 moving lists.
 
 Lessons it leaves:
 

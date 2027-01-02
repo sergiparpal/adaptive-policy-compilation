@@ -4044,6 +4044,66 @@ result.
 **Its runs were launched by the agent, at Sergi's word**, detached from the agent's harness, one launch
 each. The agent committed each record alone through the hook, and pushed nothing. No call failed.
 
+**`PLAN_REAL_ASKING.md` closed on 2027-01-02: ownership lists that are moving, and a program that asks
+whoever complains.** Seven signed rows: six adjudicated, five held and one refuted, and one reported.
+Sergi signed §0 on 2027-01-02, before any figure it governs existed.
+- **What it asked.** Read POST-RUN on closed lists, two or three questions to whoever had named a file had
+  settled much of what two models could not. This plan took other repositories, kept the ownership lists
+  that were moving, and played the rest of a year of each.
+  - **`asks`** puts up to three questions at each complaint, whose another file is, and writes the pattern
+    the replies leave. It has no model and has learned from no list.
+  - **Beside it** stand nine free rules that ask nothing, `checks`, which spends as many replies on having
+    its next decisions checked, `hears all`, which is told of every error, and `never errs`.
+  - **Two reviewers.** One always knows. The other does not know some files, says so, and is now and then
+    wrong. Both name the right owner when they complain.
+  - **The rows** read the arrivals after the first quarter: `asks` beside the best free rule of each list,
+    beside `checks`, beside `hears all`, and beside the rule it would take over from.
+- **Where it is written up.** The record is `results_real_asking/FINDINGS_REAL_ASKING.md`, and `STATUS.md`
+  indexes its figures.
+- **Everything in it is free.** The rows reproduce from the committed runs. The dry run and the stage need
+  the histories, which are not in the repository: `python3 -m real_asking.fetch` takes the new ones again
+  by their commits, and the closed plans' are needed too. **Never commit or print a list's text, a path of
+  its repository or an owner's name.**
+- **The gate.** Its one writer refuses while the plan carries a blank signature line. The gate reads
+  `PLAN_REAL_ASKING.md` and no other plan, counts every such line, and takes one without a name or a date
+  for blank.
+- **What it calls.** `real_drift/`, `real_model/`, `real_capable/`, `erring/` and `grown/` are called by it,
+  with their callees, and not edited. **Its programs are not touched**: an error found in them is an
+  erratum, with both readings given.
+
+The first command is blocking and writes nothing:
+
+    python3 -m real_asking.score --dry-run          # AK-g1..AK-g4; must pass first
+    PYTHONHASHSEED=0 python3 -m real_asking.score   # AK-a to AK-f, the readings of AK-g
+
+**Asking whoever complained beats every free rule on most lists where that person always knows** (`AK-a`
+holds), **and the same replies are worth less spent on hearing of more errors** (`AK-b` and `AK-e` hold). So
+it is the free control of any model on a list that is moving, reply for reply. On the typical list it is
+worth about what hearing of every error is (`AK-c` holds, thin), for more replies.
+
+**It is for people who are hardly ever wrong** (`AK-d` refuted, the bet). Where they are wrong now and then it
+beats every free rule on fewer than half of the lists, by one. It can still stand in for the rule it would
+take over from (`AK-f` holds). A plan that asks a reviewer more rests on how often they err, and nobody has
+measured that.
+
+**Read a bet on the part of the rehearsal that did not set the program.** §0 gave the bet good odds from every
+rehearsed list, and said beside them that the lists on which nothing had been chosen would have lost it by
+one. It was lost by one.
+
+**The best of several rules, chosen once the year is known, is a bar no deployment meets.** Against any one of
+them named beforehand the program is ahead on most lists, whoever replies. A plan that bands the best of
+several should band one named beforehand beside it.
+
+**Write a closed reading's program again before a plan rests on it.** Doing so found that the old one counted
+files that had not come yet. Nothing published changed, and it could have. And play the two versions side by
+side on made-up histories too: one of those showed a slip that no real list had.
+
+**A rival matched in all is not matched list by list.** The checks had as many replies as the questions on
+about half of the lists. Say in §0 what is read there, as this plan did.
+
+**Its stage was launched by the agent, at Sergi's word**, detached from the agent's harness. The signature was
+committed alone, and the stage ran from that commit.
+
 **Every paid call keeps what OpenRouter says about it, since 2026-10-16.**
 `harness/call_record.py` wraps the clients of `rung2/proposers2.py`,
 `authorship/protocol.py` and `rung2/pair_judgement.py`, since 2026-10-17
