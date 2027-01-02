@@ -548,9 +548,14 @@ rule on:
 where the signed one is, it is above on 8.
 
 **What was run.** `PYTHONHASHSEED=0 python3 -m real_asking.failures`, on 2027-01-02, from `2a977fb` with
-its code clean. It takes five minutes on eight processes.
+its code clean, on the branch of #425. On `main` that commit is `fd70e62`. It takes five minutes on eight
+processes.
 - **`2a977fb` carries the reading and its expectation**, committed before any of these reviewers but the
-  two the plan signed had replied on one of the 28. `2c8a636` carries the record, as it came out.
+  two the plan signed had replied on one of the 28. `2c8a636`, which is `e4b822b` on `main`, carries the
+  record, as it came out.
+- **The reading, its record and this section** reached `main` in #425, merged by rebase on 2027-01-02 at
+  Sergi's word, once both runs of CI were green on its last head. Each pair of commits has the same
+  subject, the same tree and the same `git patch-id --stable`.
 - **The development set** is the 69 lists of the rehearsal. The reviewers and the eleven clauses were
   written on them, and all eleven held there. **They read the 28.** The expectation says what of them had
   been seen: `AK-a` and `AK-d`, and that the program is above on 16 and on 7 where the signed reviewer is
@@ -561,7 +566,8 @@ its code clean. It takes five minutes on eight processes.
     failed replies;
   - each history is the one [`population.json`](population.json) fixes.
 - **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
-  `e8f177ac6f1a014a`.
+  `e8f177ac6f1a014a`. Rebuilt from git's trees on `main`, it is the same at #425's three commits, up to its
+  last, `39d617b`.
 - **A second version, over the stage's own second one, decides as many right wherever it played.** It
   played each of the thirteen reviewers on all 28 lists: once in every draw on the 19 with the smallest
   histories, and once in all on the other nine. That is 858 runs of 3,108. Before the 28 were read it had
