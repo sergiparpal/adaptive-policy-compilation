@@ -2053,7 +2053,7 @@ dry run reads the closed plans' as well. The rows can be counted from `runs.json
 ```bash
 python3 -m real_asking.score --dry-run            # AK-g1..AK-g4, blocking; writes nothing · twelve minutes on eight processes
 PYTHONHASHSEED=0 python3 -m real_asking.score     # AK-a to AK-f, and AK-g · a quarter of an hour
-PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN · which of the reviewer's two failures costs the lead · some six minutes
+PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN · which of the reviewer's two failures costs the lead · five minutes
 ```
 
 What each of them should produce is in the record it belongs to; the corrected
@@ -3829,7 +3829,8 @@ adaptive-policy-compilation/
 │   ├── plain.py             the programs again, file by file from §3 · shares no code with the rest
 │   ├── rows.py              every figure, from the committed runs alone, and §0's two tables
 │   ├── gates.py             AK-g1..AK-g4 · blocking; the histories counted again, the programs played twice, and the rehearsal and the closed records given back
-│   └── score.py             the stage · AK-a to AK-f and the readings of AK-g, gated on PLAN_REAL_ASKING.md
+│   ├── score.py             the stage · AK-a to AK-f and the readings of AK-g, gated on PLAN_REAL_ASKING.md
+│   └── failures.py          POST-RUN · which of the reviewer's two failures costs the lead
 │
 ├── edges/                W · what the edges declared at write time bought
 │   ├── plan.py              the gate and §8's constants; §0's three lines
