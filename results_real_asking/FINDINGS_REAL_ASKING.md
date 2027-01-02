@@ -526,6 +526,8 @@ record.
    either alone it still leads on half of the lists or more.
 9. **People whose mistakes go together.** Each failure here is drawn apart. Somebody who remembers an old
    list is wrong at many files for one reason, and where the questions fall.
+   **[NOTE 2027-01-02, last of the day]** Read below, POST-RUN. Mistakes of that kind cost less than as many
+   drawn apart, and where the news of a change is slow they still take the lead away.
 10. **How to tell beforehand where asking pays.** The first quarter seems to say something of it.
     **[NOTE 2027-01-02, later]** Read below, POST-RUN, on the 69 lists of the rehearsal. How many complaints it
     brings does not say it.
@@ -668,7 +670,8 @@ medians over the lists, and the fifth and the sixth are of a run over them all:
 2. **Whether people can tell.** To say *I do not know* in place of every wrong reply takes somebody who knows
    which of theirs would be wrong.
 3. **Mistakes that go together.** Each lot is its own here, and whoever remembers an old list is wrong at
-   many files for one reason.
+   many files for one reason. **[NOTE 2027-01-02, last of the day]** Read below, in *Whoever replies remembers
+   an older list*.
 4. **Whether other lists would say the same.** The rows had been read on these, and the clauses were
    written on lists that several plans have spent.
 
@@ -797,6 +800,150 @@ Lists where asking somebody who fails pays, among the 69 and among the 28:
 4. **Whether other lists would say the same.** The 69 are spent, and the program's numbers were chosen on 32 of
    them.
 
+## Whoever replies remembers an older list — POST-RUN
+
+**Opened at Sergi's word on 2027-01-02, after the verdicts.** Every reviewer above is wrong at each file by a
+lot of its own. People are not wrong like that. Somebody who has not heard of a change is wrong at all it
+moved, for one reason, and mostly says no. The histories hold every older list, so here whoever replies goes
+by one of them. It plays the signed program again, asks no model and spends nothing. It moves no signed row
+and is no calibration event.
+
+**Mistakes that go together cost the program less than as many with nothing in common**: half as much with one
+complaint in three from memory, and two thirds with one in six. They still take its lead away where they are
+many, or where the news is slow:
+- **One complaint in six by somebody who remembers leaves the program above every free rule on 17 of the 28
+  lists**, and on 15 where they do not know one file in four either (the bet). That is `AK-d`'s reviewer, as
+  often wrong, with mistakes that go together. As it was signed, it is above on 13.
+- **One complaint in three leaves it above on 12**, and as many wrong replies scattered over the files, on 7.
+- **Where everybody hears of a change 25 arrivals late it is above on 12 too**, and a hundred arrivals late,
+  on 6. Where nobody ever hears of it, it ends below the rule it would take over from on 23 of the 28.
+- **Ten of the eleven clauses hold, the bet among them.** `M5` fails: it had put most of the difference on a
+  remembered mistake being a no.
+
+**What was run.** `PYTHONHASHSEED=0 python3 -m real_asking.remembers`, on 2027-01-02, from `9d3ce4c` with its
+code clean. It took eleven and a half minutes on eight processes.
+- **`9d3ce4c` carries the reading and its expectation**, committed before anybody had replied by an older list
+  on the 28. `8a257a1` carries the record, as it came out.
+- **The development set** is the 69 lists of the rehearsal. The reviewers and the eleven clauses were written
+  on them, and all eleven held there. **They read the 28.** The expectation says what of them had been seen.
+  It says too that a version thrown away had tried other shares and 500 arrivals late, and that they said the
+  same. Those shares had been played on 61 of the 69 lists, and the 500 arrivals on seven.
+- **The record is [`remembers.json`](remembers.json).** Its two gates passed:
+  - with the reviewer who knows and with the one who fails, as signed, every run on the 97 lists is the one
+    in [`runs.json.gz`](runs.json.gz): the same arrivals right, and as many complaints, questions and failed
+    replies;
+  - each history is the one [`population.json`](population.json) fixes.
+- **`git_dirty` is true** for the sandbox's placeholders. `code_dirty` is false, and the code digest is
+  `0a24dc304148068c`.
+- **A second version, over the stage's own second one, decides as many right wherever it played.** It played each
+  of the fourteen reviewers that go by an older list, or stand beside one, on 27 of the 28: in every draw on the
+  14 with the smallest histories, and mostly in one on the others. On the largest list it had time for two runs.
+  That is 787 of 3,024. Before the 28 were read it had played 582 on the 14 smallest of the development lists,
+  where the complaints, the questions, the wrong replies and what the answers left out and handed over are the
+  same too. The clauses were counted again as well, from the two records, by a script that shares no code with
+  the reading. Neither is committed.
+- **It needs the histories**, which are not in the repository. The clauses come back from the two committed
+  records alone.
+
+### How it is read
+
+- **Whoever remembers** goes by the last list in which the file they complain of was not yet that owner's. They
+  have heard of that one file, and of no other. At the other complaints everybody goes by the list in force.
+- **Whoever hears late** goes by the list that was in force 25 arrivals before, or 100. On the typical one of
+  the 28 that is six days, and 25.
+- **Beside four of them stand two that are wrong as often, list by list, by a lot for each file**: one in a yes
+  or a no alike, as in the plan, and one in a yes alone, which they turn into a no. The first says what it is
+  worth that the mistakes be an older list's. The second says what of that is left when all are noes.
+- **Whose the file of the complaint is, is always told right**, as in the rows.
+- **A cost** is what the program loses against itself asking somebody who always knows, in arrivals after the
+  first quarter.
+
+### The clauses
+
+| clause | what it says | line | the 69 lists | the 28 lists | |
+|---|---|---|---|---|---|
+| `M1` | one complaint in six from memory leaves the program above every free rule | 1/2 of the lists | 43 of 69 | 17 of 28 | holds |
+| `M2` | so it does where they do not know one file in four either (**the bet**) | 1/2 of the lists | 40 of 69 | 15 of 28 | holds |
+| `M3` | with one in three it ends higher than with as many mistakes scattered | 2/3 of the lists | 62 of 69 | 23 of 28 | holds |
+| `M4` | which cost more arrivals | twice as many | 4,229 and 1,077 | 1,088 and 536 | holds |
+| `M5` | the part of that difference that is there because they are noes | 1/2 | 0.84 | 0.42 | fails |
+| `M6` | it ends higher than with as many noes scattered too | 3/5 of the lists | 53 of 69 | 23 of 28 | holds |
+| `M7` | beside whoever knows, more answers give too little, and no more too much | more, and no more | +1,003 and −116 | +368 and −27 | holds |
+| `M8` | above every free rule on more lists than with as many scattered | more | 34 and 17 | 12 and 7 | holds |
+| `M9` | a wrong reply costs more where everybody hears 25 arrivals late | more | 0.62 and 0.45 | 0.81 and 0.60 | holds |
+| `M10` | a hundred arrivals late it is above every free rule | under 1/2 of the lists | 19 of 69 | 6 of 28 | holds |
+| `M11` | where nobody ever hears of it, it is below `climbs` | over 1/2 of the lists | 59 of 69 | 23 of 28 | holds |
+
+`M3` to `M8` are with one complaint in three from memory.
+
+- **Two are near their lines.** `M4` is at 2.03 times, and would fail without any one of four lists. The bet
+  has one list to spare. Read with one of each draw's three reviewers alone it holds with all three, and so do
+  the other nine but `M4`, which fails with one of them.
+- **`M5` fails on one list.** Without `cozystack/cozystack` the part is 0.54, and it would hold. It is one of the
+  two the expectation trusted least: one part of the 69 did not give it, and on the 28 a mistake that was only
+  ever a no had already cost more than one that was only ever a yes.
+
+### What each costs
+
+After the first quarter, on the 28 lists and their 28,156 arrivals. The third and the fifth columns are
+medians over the lists, and the sixth is of a run over them all. The last column is left out where they do not
+know some files, because that costs as well:
+
+| the reviewer | wrong replies | over the best free rule | above it | costs | arrivals lost | for each wrong reply |
+|---|---|---|---|---|---|---|
+| always knows | — | +0.0100 | 18 | — | — | — |
+| fails, as signed | 0.102 | −0.0017 | 13 | 0.0103 | 357 | |
+| **remembers, one complaint in six** | 0.113 | +0.0068 | 17 | 0.0063 | 266 | 0.67 |
+| as many, scattered | 0.113 | +0.0007 | 14 | 0.0106 | 402 | 0.94 |
+| as many noes, scattered | 0.118 | +0.0035 | 17 | 0.0101 | 404 | 0.92 |
+| **the same, and does not know one file in four** | 0.113 | +0.0027 | 15 | 0.0060 | 302 | |
+| as many, scattered | 0.114 | −0.0024 | 12 | 0.0108 | 434 | |
+| as many noes, scattered | 0.117 | −0.0006 | 11 | 0.0089 | 421 | |
+| **remembers, one in three** | 0.230 | −0.0038 | 12 | 0.0177 | 536 | 0.60 |
+| as many, scattered | 0.238 | −0.0165 | 7 | 0.0362 | 1,088 | 0.95 |
+| as many noes, scattered | 0.243 | −0.0077 | 9 | 0.0244 | 856 | 0.80 |
+| **everybody hears 25 arrivals late** | 0.197 | −0.0042 | 12 | 0.0165 | 638 | 0.81 |
+| as many, scattered | 0.216 | −0.0094 | 10 | 0.0101 | 826 | 0.86 |
+| as many noes, scattered | 0.225 | −0.0063 | 11 | 0.0120 | 894 | 0.91 |
+| everybody, 100 arrivals late | 0.468 | −0.0361 | 6 | 0.0512 | 1,883 | 0.72 |
+| nobody ever hears of it | 0.880 | −0.2007 | 1 | 0.1859 | 6,930 | 0.68 |
+
+- **They mislead fewer complaints.** With one complaint in three from memory, 415 complaints a run have a wrong
+  reply, and 2.1 of them each. As many scattered fall on 896, at 1.3.
+- **A remembered reply makes for too little, and the scattered ones for both.** Beside whoever knows, one
+  complaint in three from memory brings 368 more answers a run that leave files out and 27 fewer that hand some
+  over. As many scattered bring 374 more and 171 more.
+- **How much of it is the no, these lists and the others do not agree.** On the 69 a wrong no costs half of what
+  a scattered mistake does, and on the 28 nearly as much. That a mistake shares its complaint with others helps
+  on both (`M6`).
+- **Where the news is slow, going together is worth little.** With everybody 25 arrivals late, the program ends
+  above as many scattered noes on 13 lists, level on 5 and below on 10. Every complaint after a change is then
+  answered alike, and the same line is got wrong until the news comes.
+- **Whoever always remembers is wrong at 0.880 of the files they are asked about.** The closed reading had found
+  0.877 on 22 other lists, with somebody who goes by the list the year began with.
+
+### What it says for a plan
+
+- **A lot for each file overstates what mistakes cost, if people are wrong because they remember**: one and a
+  half to two times on these lists, and three to four on the 69. A plan that bands a reviewer who errs should
+  band one who goes by an older list beside them.
+- **Ask how fast the news gets round before asking how often people are wrong.** Six days late for everybody
+  was enough to lose the lead here, and not on the 69.
+- **Do not rest anything on which side the mistakes fall.** Two readings have now each given it one answer on
+  the 69 lists and another on these.
+
+### What the reading does not settle
+
+1. **How often people go by an older list.** Every share and both delays are made up.
+2. **Whoever remembers here has heard of one file and never thinks of the ones beside it.** Somebody who knows
+   that one has moved may well say that they are not sure of the rest, which is the cheap failure.
+3. **Somebody who is wrong of the file they complain of.** That would hurt every program, and here
+   nobody is.
+4. **Whether the program could notice.** Three noes at one complaint are what an older list says, and also what
+   is so when that file moved alone. Whether anything free parts the two has not been read.
+5. **Whether other lists would say the same.** The rows had been read on these, and the clauses were written on
+   lists that several plans have spent.
+
 ---
 
 ## Files
@@ -808,13 +955,14 @@ Lists where asking somebody who fails pays, among the 69 and among the 28:
 | [`score.json`](score.json) | the checks, the six verdicts, the readings of `AK-g`, and what each list brings to each row |
 | [`failures.json`](failures.json) | the POST-RUN reading of the reviewer's two failures: its gates, its eleven clauses, and what each of thirteen reviewers leaves on the 28 lists and on the 69 |
 | [`early.json`](early.json) | the POST-RUN reading of the first quarter's complaints: its gates, its nine clauses, the other cuts, and what each of the 97 lists brings |
+| [`remembers.json`](remembers.json) | the POST-RUN reading of whoever goes by an older list: its gates, its eleven clauses, and what each of sixteen reviewers leaves on the 28 lists and on the 69 |
 | `FINDINGS_REAL_ASKING.md` | this record |
 
 The code is `real_asking/`: `plan.py`, `fetch.py`, `material.py`, `play.py`, `plain.py`, `rows.py`,
-`gates.py`, `score.py`, `failures.py` and `early.py`, with `tests/test_real_asking.py`,
-`tests/test_real_asking_failures.py` and `tests/test_real_asking_early.py`. **The histories are not here**:
-the lists, the paths and the names are other people's. `real_asking/fetch.py` takes each of the new ones
-again by its commits, for as long as its repository stands. **The rows reproduce without them**, from
+`gates.py`, `score.py`, `failures.py`, `early.py` and `remembers.py`, with `tests/test_real_asking.py` and
+`tests/test_real_asking_failures.py`, `_early.py` and `_remembers.py`. **The histories are not here**: the
+lists, the paths and the names are other people's. `real_asking/fetch.py` takes each of the new ones again
+by its commits, for as long as its repository stands. **The rows reproduce without them**, from
 `runs.json.gz`. The readings marked as read after the verdicts were counted from that file by a script that
 is not committed.
 
@@ -822,3 +970,4 @@ is not committed.
     PYTHONHASHSEED=0 python3 -m real_asking.score   # the stage: AK-a to AK-f, the readings of AK-g
     PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN: which of the reviewer's two failures costs the lead
     PYTHONHASHSEED=0 python3 -m real_asking.early     # POST-RUN: whether the first quarter's complaints say where asking pays
+    PYTHONHASHSEED=0 python3 -m real_asking.remembers # POST-RUN: whoever replies goes by an older list

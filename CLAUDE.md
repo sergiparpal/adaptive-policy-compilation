@@ -4077,6 +4077,7 @@ The first command is blocking and writes nothing:
     PYTHONHASHSEED=0 python3 -m real_asking.score   # AK-a to AK-f, the readings of AK-g
     PYTHONHASHSEED=0 python3 -m real_asking.failures  # POST-RUN: which of the reviewer's two failures costs the lead
     PYTHONHASHSEED=0 python3 -m real_asking.early     # POST-RUN: whether the first quarter's complaints say where asking pays
+    PYTHONHASHSEED=0 python3 -m real_asking.remembers # POST-RUN: whoever replies goes by an older list
 
 **Asking whoever complained beats every free rule on most lists where that person always knows** (`AK-a`
 holds), **and the same replies are worth less spent on hearing of more errors** (`AK-b` and `AK-e` hold). So
@@ -4110,6 +4111,14 @@ failure alone beside the two together**: a row whose reviewer has both cannot sa
 On the lists of the rows it had seemed to, and on those of the rehearsal it did not. A plan that plays that
 program should not choose its lists by their complaints. **And read a cut that was looked for afterwards on lists
 already played before a plan rests on it**: this one took seconds, and undid a lead.
+
+**Read POST-RUN, mistakes that go together cost that program less than as many drawn apart.** Somebody who
+remembers an older list is wrong at many files for one reason. They mislead fewer complaints, and mostly
+make an answer too small. Where many complaints are by such people, or everybody hears of a change some days
+late, the lead is lost all the same. A plan that bands a reviewer who errs should say in §0 what makes them
+err, and play one who goes by an older list beside one whose every mistake has its own lot. **And do not
+rest a plan on which side a mistake falls**: two readings each gave it one answer on the rehearsal's lists and
+another on the rows'.
 
 **A rival matched in all is not matched list by list.** The checks had as many replies as the questions on
 about half of the lists. Say in §0 what is read there, as this plan did.

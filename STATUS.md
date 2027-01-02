@@ -1464,6 +1464,16 @@ third recovers 61% of what full supervision buys, on corpus test.
 > that complain more and on 19 of the other 36. Seven of the nine clauses fail, the bet among them. Of
 > the two that hold, one rests on two lists. No signed row moves (the same record, *Whether the first
 > quarter's complaints say where asking pays*).
+>
+> **[NOTE 2027-01-02, last of the day] And mistakes that go together cost that program less than as
+> many drawn apart.** Read POST-RUN and free, on the same 28 lists, with eleven clauses written on the 69
+> of the rehearsal. Ten hold, the bet among them. Whoever replies goes by the list from before the change, in
+> one complaint in six: the program is above every free rule on 17 lists, and on 15 where one file in four is
+> unknown to them too. With one complaint in three it is above on 12, and with as many wrong replies
+> scattered over the files, on 7; those cost 1,088 arrivals a run and the remembered ones 536. Where
+> everybody hears of a change 25 arrivals late, some six days, it is above on 12, and a hundred late, on 6.
+> Every share and both delays are made up. No signed row moves (the same record, *Whoever replies remembers
+> an older list*).
 
 ---
 

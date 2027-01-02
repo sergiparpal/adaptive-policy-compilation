@@ -278,10 +278,11 @@ whether another way of asking misleads less, and what it is worth to ask how far
 five items are struck in place too.
 **A program that asks whoever complained, on ownership lists that are moving, closed on January 2,
 2027**: `PLAN_REAL_ASKING.md`, seven signed rows, five held, one refuted and one reported, written up
-in `results_real_asking/`. The item it answers is struck in place, and five others carry a note. **Two
+in `results_real_asking/`. The item it answers is struck in place, and five others carry a note. **Three
 things its record left free were read POST-RUN the same day**: which of the reviewer's two failures costs
-the program its lead, and whether a list's first complaints say that asking will pay there, which they do
-not. Those two items are struck in place too.
+the program its lead, whether a list's first complaints say that asking will pay there, which they do
+not, and what it does that whoever replies remembers an older list. Those three items are struck in
+place too.
 This is a list of things not done, none of them developed and in no order of precedence.
 
 **Figures live in the FINDINGS that owns them and in `STATUS.md`.** What appears
@@ -1110,8 +1111,14 @@ What that leaves:
   failures costs the lead*). Being wrong costs more, and neither takes the lead away by itself on most
   lists. Somebody who says that they do not know where they would have been wrong gives it back, and
   somebody made to guess takes it away.
-- **Mistakes that go together.** Each failure was drawn apart. Somebody who remembers an old list is
-  wrong at many files for one reason, and mostly says no. The histories hold the old list. Free, POST-RUN.
+- ~~**Mistakes that go together.** Each failure was drawn apart. Somebody who remembers an old list is
+  wrong at many files for one reason, and mostly says no. The histories hold the old list. Free, POST-RUN.~~
+  **Read POST-RUN on 2027-01-02, and free** (`FINDINGS_REAL_ASKING.md`, *Whoever replies remembers an
+  older list*). They cost less than as many drawn apart. They still take the lead away where one complaint
+  in three is by somebody who remembers, or where everybody hears of a change some days late.
+- **Noticing that somebody goes by an older list.** Three noes at one complaint are what they say, and
+  also what is so when that file moved alone. The program takes both alike. It might ask how sure they are,
+  or ask again about that line at the next complaint. Free, POST-RUN, on spent lists.
 - ~~**Telling beforehand where asking pays.** On the 14 lists whose first quarter brought more complaints
   the program beats every free rule on 9, even asking somebody who fails, and on 4 of the other 14. That
   cut was looked for once the rows were known. The 69 rehearsed lists are in the committed runs, and can
@@ -1148,6 +1155,9 @@ Lessons it leaves:
 - **A cut looked for once the results are known is worth what it says on other lists.** On the 28 where it had
   been seen nine clauses about it held, and on the 69 two. Those had been played already, so to ask them took
   seconds. A lead of this kind should be read so before a plan is drafted on it.
+- **Draw a reviewer's mistakes as people make them, or play both.** Each file's lot being its own made the same
+  number of wrong replies cost more than it does where they have one cause. A plan that bands somebody who
+  errs should say in §0 what makes them err.
 - **A median of nothing can hold.** `AK-c` asked for no less than zero and got six ten-thousandths. It
   says *level*, and a line at zero cannot say more.
 
